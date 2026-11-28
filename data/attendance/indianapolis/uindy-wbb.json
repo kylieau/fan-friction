@@ -2,8 +2,151 @@
   "schema": 1,
   "metroId": "indianapolis",
   "teamId": "uindy-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2025-11-20",
+      "start": null,
+      "opponent": "Walsh",
+      "venueId": "nicoson-hall",
+      "attendance": 111,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2025-12-04",
+      "start": null,
+      "opponent": "Maryville (MO)",
+      "venueId": "nicoson-hall",
+      "attendance": 268,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2025-12-06",
+      "start": null,
+      "opponent": "Mo.-St. Louis",
+      "venueId": "nicoson-hall",
+      "attendance": 303,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2025-12-16",
+      "start": null,
+      "opponent": "Findlay",
+      "venueId": "nicoson-hall",
+      "attendance": 124,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2025-12-18",
+      "start": null,
+      "opponent": "Ohio Dominican",
+      "venueId": "nicoson-hall",
+      "attendance": 112,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2026-01-15",
+      "start": null,
+      "opponent": "William Jewell",
+      "venueId": "nicoson-hall",
+      "attendance": 170,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2026-01-17",
+      "start": null,
+      "opponent": "Rockhurst",
+      "venueId": "nicoson-hall",
+      "attendance": 217,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2026-01-29",
+      "start": null,
+      "opponent": "Missouri S&T",
+      "venueId": "nicoson-hall",
+      "attendance": 151,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2026-01-31",
+      "start": null,
+      "opponent": "Lincoln (MO)",
+      "venueId": "nicoson-hall",
+      "attendance": 636,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2026-02-12",
+      "start": null,
+      "opponent": "McKendree",
+      "venueId": "nicoson-hall",
+      "attendance": 271,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2026-02-14",
+      "start": null,
+      "opponent": "Ill. Springfield",
+      "venueId": "nicoson-hall",
+      "attendance": 130,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2026-02-21",
+      "start": null,
+      "opponent": "Lewis",
+      "venueId": "nicoson-hall",
+      "attendance": 346,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2026,
+      "date": "2026-02-28",
+      "start": null,
+      "opponent": "Quincy",
+      "venueId": "nicoson-hall",
+      "attendance": 545,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
     {
       "teamId": "uindy-wbb",
       "season": 2027,
@@ -12,6 +155,28 @@
       "opponent": "Lake Superior St.",
       "venueId": "nicoson-hall",
       "attendance": 162,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2027,
+      "date": "2026-11-15",
+      "start": null,
+      "opponent": "Ky. Wesleyan",
+      "venueId": "nicoson-hall",
+      "attendance": 111,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-wbb",
+      "season": 2027,
+      "date": "2026-11-21",
+      "start": null,
+      "opponent": "Ursuline",
+      "venueId": "nicoson-hall",
+      "attendance": 107,
       "kind": "announced",
       "sourceId": "sidearm"
     }

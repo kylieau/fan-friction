@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-ht-cleveland-monsters-1029388",
+      "metroId": "cleveland",
+      "date": "2026-11-27",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "rocket-arena",
+      "homeTeamId": "cleveland-monsters",
+      "home": {
+        "name": "Monsters",
+        "score": 2
+      },
+      "away": {
+        "name": "Hammers",
+        "score": 5
+      },
+      "attendance": 10119,
+      "capturedAt": "2026-11-28T16:55:08.953Z"
+    }
+  ]
+}

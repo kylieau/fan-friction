@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "santa-clara-mbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "santa-clara-mbb",
@@ -67,6 +67,105 @@
       "opponent": "Utah St.",
       "venueId": "leavey-center",
       "attendance": 1107,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-mbb",
+      "season": 2024,
+      "date": "2023-12-30",
+      "start": null,
+      "opponent": "Yale",
+      "venueId": "leavey-center",
+      "attendance": 1751,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-mbb",
+      "season": 2024,
+      "date": "2024-01-11",
+      "start": null,
+      "opponent": "Gonzaga",
+      "venueId": "leavey-center",
+      "attendance": 4200,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-mbb",
+      "season": 2024,
+      "date": "2024-01-13",
+      "start": null,
+      "opponent": "Saint Mary's (CA)",
+      "venueId": "leavey-center",
+      "attendance": 4200,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-mbb",
+      "season": 2024,
+      "date": "2024-01-20",
+      "start": null,
+      "opponent": "Portland",
+      "venueId": "leavey-center",
+      "attendance": 2036,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-mbb",
+      "season": 2024,
+      "date": "2024-01-25",
+      "start": null,
+      "opponent": "Pepperdine",
+      "venueId": "leavey-center",
+      "attendance": 1686,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-mbb",
+      "season": 2024,
+      "date": "2024-02-03",
+      "start": null,
+      "opponent": "San Diego",
+      "venueId": "leavey-center",
+      "attendance": 2351,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-mbb",
+      "season": 2024,
+      "date": "2024-02-15",
+      "start": null,
+      "opponent": "Pacific",
+      "venueId": "leavey-center",
+      "attendance": 1330,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-mbb",
+      "season": 2024,
+      "date": "2024-02-22",
+      "start": null,
+      "opponent": "LMU (CA)",
+      "venueId": "leavey-center",
+      "attendance": 2385,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-mbb",
+      "season": 2024,
+      "date": "2024-03-02",
+      "start": null,
+      "opponent": "San Francisco",
+      "venueId": "leavey-center",
+      "attendance": 3000,
       "kind": "announced",
       "sourceId": "sidearm"
     },

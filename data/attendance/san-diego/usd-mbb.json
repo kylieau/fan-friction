@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "usd-mbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "usd-mbb",
@@ -122,6 +122,83 @@
       "opponent": "Saint Mary's (CA)",
       "venueId": "jenny-craig-pavilion",
       "attendance": 1159,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-mbb",
+      "season": 2024,
+      "date": "2024-01-11",
+      "start": null,
+      "opponent": "San Francisco",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 753,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-mbb",
+      "season": 2024,
+      "date": "2024-01-13",
+      "start": null,
+      "opponent": "Pepperdine",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 631,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-mbb",
+      "season": 2024,
+      "date": "2024-01-20",
+      "start": null,
+      "opponent": "Gonzaga",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 3007,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-mbb",
+      "season": 2024,
+      "date": "2024-02-07",
+      "start": null,
+      "opponent": "LMU (CA)",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 1003,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-mbb",
+      "season": 2024,
+      "date": "2024-02-15",
+      "start": null,
+      "opponent": "Portland",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 976,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-mbb",
+      "season": 2024,
+      "date": "2024-02-17",
+      "start": null,
+      "opponent": "Santa Clara",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 2371,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-mbb",
+      "season": 2024,
+      "date": "2024-03-02",
+      "start": null,
+      "opponent": "Pacific",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 1308,
       "kind": "announced",
       "sourceId": "sidearm"
     },

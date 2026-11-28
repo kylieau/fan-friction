@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-steelers-401873083",
+      "metroId": "pittsburgh",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "acrisure-stadium",
+      "homeTeamId": "steelers",
+      "home": {
+        "name": "Steelers",
+        "score": 27
+      },
+      "away": {
+        "name": "Broncos",
+        "score": 5
+      },
+      "attendance": 66902,
+      "capturedAt": "2026-11-28T16:55:07.644Z",
+      "duration": {
+        "minutes": 170,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "edmonton",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-oilers-401892809",
+      "metroId": "edmonton",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rogers-place",
+      "homeTeamId": "oilers",
+      "home": {
+        "name": "Oilers",
+        "score": 2
+      },
+      "away": {
+        "name": "Kraken",
+        "score": 4
+      },
+      "attendance": 18081,
+      "capturedAt": "2026-11-28T16:55:14.170Z",
+      "duration": {
+        "minutes": 153,
+        "kind": "estimated"
+      },
+      "startedAt": "20:12"
+    }
+  ]
+}

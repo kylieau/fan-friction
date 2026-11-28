@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-rice-wbb-401913836",
+      "metroId": "houston",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "tudor-fieldhouse",
+      "homeTeamId": "rice-wbb",
+      "home": {
+        "name": "Rice Owls",
+        "score": 60
+      },
+      "away": {
+        "name": "Lamar",
+        "score": 46
+      },
+      "attendance": 764,
+      "capturedAt": "2026-11-28T16:55:11.844Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    },
+    {
+      "eventId": "2026-11-27-espn-uh-mbb-401925703",
+      "metroId": "houston",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fertitta-center",
+      "homeTeamId": "uh-mbb",
+      "home": {
+        "name": "Houston",
+        "score": 77
+      },
+      "away": {
+        "name": "Oakland",
+        "score": 46
+      },
+      "attendance": 7035,
+      "capturedAt": "2026-11-28T16:55:11.844Z",
+      "duration": {
+        "minutes": 116,
+        "kind": "estimated"
+      },
+      "startedAt": "19:35"
+    }
+  ]
+}

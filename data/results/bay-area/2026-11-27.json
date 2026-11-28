@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-cal-wbb-401927985",
+      "metroId": "bay-area",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "haas-pavilion",
+      "homeTeamId": "cal-wbb",
+      "home": {
+        "name": "California",
+        "score": 79
+      },
+      "away": {
+        "name": "Delaware",
+        "score": 71
+      },
+      "capturedAt": "2026-11-28T16:55:04.764Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-11-27-espn-sharks-401892805",
+      "metroId": "bay-area",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "sap-center",
+      "homeTeamId": "sharks",
+      "home": {
+        "name": "Sharks",
+        "score": 4
+      },
+      "away": {
+        "name": "Golden Knights",
+        "score": 1
+      },
+      "attendance": 17435,
+      "capturedAt": "2026-11-28T16:55:04.764Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "16:09"
+    },
+    {
+      "eventId": "2026-11-27-espn-sjsu-football-401864549",
+      "metroId": "bay-area",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "cefcu-stadium",
+      "homeTeamId": "sjsu-football",
+      "home": {
+        "name": "San José St",
+        "score": 31
+      },
+      "away": {
+        "name": "N Dakota St",
+        "score": 38
+      },
+      "attendance": 14012,
+      "capturedAt": "2026-11-28T16:55:04.764Z",
+      "duration": {
+        "minutes": 233,
+        "kind": "estimated"
+      },
+      "startedAt": "15:30"
+    }
+  ]
+}

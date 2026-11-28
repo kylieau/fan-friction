@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-lightning-401892799",
+      "metroId": "tampa",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "benchmark-international-arena",
+      "homeTeamId": "lightning",
+      "home": {
+        "name": "Lightning",
+        "score": 2
+      },
+      "away": {
+        "name": "Senators",
+        "score": 6
+      },
+      "attendance": 19092,
+      "capturedAt": "2026-11-28T16:55:08.003Z",
+      "duration": {
+        "minutes": 151,
+        "kind": "estimated"
+      },
+      "startedAt": "15:09"
+    }
+  ]
+}

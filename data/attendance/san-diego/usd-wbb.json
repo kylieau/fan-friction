@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "metroId": "san-diego",
+  "teamId": "usd-wbb",
+  "collectedOn": "2026-11-28",
+  "games": [
+    {
+      "teamId": "usd-wbb",
+      "season": 2026,
+      "date": "2025-11-03",
+      "start": null,
+      "opponent": "Bethesda (CA)",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 343,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-wbb",
+      "season": 2026,
+      "date": "2025-11-13",
+      "start": null,
+      "opponent": "Arizona St.",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 619,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-wbb",
+      "season": 2026,
+      "date": "2025-11-24",
+      "start": null,
+      "opponent": "New Mexico St.",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 357,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-wbb",
+      "season": 2026,
+      "date": "2025-12-03",
+      "start": null,
+      "opponent": "Binghamton",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 1027,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-wbb",
+      "season": 2026,
+      "date": "2025-12-07",
+      "start": null,
+      "opponent": "Utah St.",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 389,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-wbb",
+      "season": 2027,
+      "date": "2026-11-10",
+      "start": null,
+      "opponent": "Portland St.",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 558,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-wbb",
+      "season": 2027,
+      "date": "2026-11-14",
+      "start": null,
+      "opponent": "CSUN",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 840,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-wbb",
+      "season": 2027,
+      "date": "2026-11-21",
+      "start": null,
+      "opponent": "UC Irvine",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 399,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
+}

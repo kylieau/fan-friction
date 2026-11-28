@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-butler-mbb-401902282",
+      "metroId": "indianapolis",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hinkle-fieldhouse",
+      "homeTeamId": "butler-mbb",
+      "home": {
+        "name": "Butler",
+        "score": 92
+      },
+      "away": {
+        "name": "Bellarmine",
+        "score": 56
+      },
+      "attendance": 6973,
+      "capturedAt": "2026-11-28T16:55:12.216Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-11-27-espn-pacers-401909328",
+      "metroId": "indianapolis",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gainbridge-fieldhouse",
+      "homeTeamId": "pacers",
+      "home": {
+        "name": "Pacers",
+        "score": 87
+      },
+      "away": {
+        "name": "76ers",
+        "score": 111
+      },
+      "attendance": 17274,
+      "capturedAt": "2026-11-28T16:55:12.216Z",
+      "duration": {
+        "minutes": 138,
+        "kind": "estimated"
+      },
+      "startedAt": "19:40"
+    }
+  ]
+}

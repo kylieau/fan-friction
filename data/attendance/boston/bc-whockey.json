@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "bc-whockey",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "bc-whockey",
@@ -67,6 +67,105 @@
       "opponent": "Boston U.",
       "venueId": "conte-forum",
       "attendance": 1345,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bc-whockey",
+      "season": 2024,
+      "date": "2023-12-30",
+      "start": null,
+      "opponent": "St. Anselm",
+      "venueId": "conte-forum",
+      "attendance": 876,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bc-whockey",
+      "season": 2024,
+      "date": "2024-01-12",
+      "start": null,
+      "opponent": "Holy Cross",
+      "venueId": "conte-forum",
+      "attendance": 377,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bc-whockey",
+      "season": 2024,
+      "date": "2024-01-19",
+      "start": null,
+      "opponent": "Merrimack",
+      "venueId": "conte-forum",
+      "attendance": 611,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bc-whockey",
+      "season": 2024,
+      "date": "2024-01-27",
+      "start": null,
+      "opponent": "Providence",
+      "venueId": "conte-forum",
+      "attendance": 197,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bc-whockey",
+      "season": 2024,
+      "date": "2024-02-03",
+      "start": null,
+      "opponent": "Boston U.",
+      "venueId": "conte-forum",
+      "attendance": 581,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bc-whockey",
+      "season": 2024,
+      "date": "2024-02-09",
+      "start": null,
+      "opponent": "Vermont",
+      "venueId": "conte-forum",
+      "attendance": 287,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bc-whockey",
+      "season": 2024,
+      "date": "2024-02-16",
+      "start": null,
+      "opponent": "Northeastern",
+      "venueId": "conte-forum",
+      "attendance": 179,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bc-whockey",
+      "season": 2024,
+      "date": "2024-02-24",
+      "start": null,
+      "opponent": "New Hampshire",
+      "venueId": "conte-forum",
+      "attendance": 361,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bc-whockey",
+      "season": 2024,
+      "date": "2024-03-01",
+      "start": null,
+      "opponent": "Providence",
+      "venueId": "conte-forum",
+      "attendance": 589,
       "kind": "announced",
       "sourceId": "sidearm"
     },

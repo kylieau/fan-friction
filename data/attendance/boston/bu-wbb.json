@@ -2,6 +2,260 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "bu-wbb",
-  "collectedOn": "2026-10-12",
-  "games": []
+  "collectedOn": "2026-11-28",
+  "games": [
+    {
+      "teamId": "bu-wbb",
+      "season": 2025,
+      "date": "2024-11-04",
+      "start": null,
+      "opponent": "Northeastern",
+      "venueId": "case-gym",
+      "attendance": 1676,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2025,
+      "date": "2024-11-21",
+      "start": null,
+      "opponent": "Maine",
+      "venueId": "case-gym",
+      "attendance": 459,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2025,
+      "date": "2024-11-27",
+      "start": null,
+      "opponent": "Georgetown",
+      "venueId": "case-gym",
+      "attendance": 594,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2025,
+      "date": "2024-12-01",
+      "start": null,
+      "opponent": "Rider",
+      "venueId": "case-gym",
+      "attendance": 864,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2025,
+      "date": "2024-12-10",
+      "start": null,
+      "opponent": "UAlbany",
+      "venueId": "case-gym",
+      "attendance": 498,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2025-11-03",
+      "start": null,
+      "opponent": "Quinnipiac",
+      "venueId": "case-gym",
+      "attendance": 845,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2025-11-07",
+      "start": null,
+      "opponent": "Dartmouth",
+      "venueId": "case-gym",
+      "attendance": 670,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2025-11-22",
+      "start": null,
+      "opponent": "UMass Lowell",
+      "venueId": "case-gym",
+      "attendance": 648,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2025-11-26",
+      "start": null,
+      "opponent": "Bryant",
+      "venueId": "case-gym",
+      "attendance": 630,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2025-12-20",
+      "start": null,
+      "opponent": "Me.-Fort Kent",
+      "venueId": "case-gym",
+      "attendance": 390,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2025-12-31",
+      "start": null,
+      "opponent": "Navy",
+      "venueId": "case-gym",
+      "attendance": 357,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2026-01-07",
+      "start": null,
+      "opponent": "Lafayette",
+      "venueId": "case-gym",
+      "attendance": 647,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2026-01-17",
+      "start": null,
+      "opponent": "Loyola Maryland",
+      "venueId": "case-gym",
+      "attendance": 692,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2026-01-24",
+      "start": null,
+      "opponent": "Colgate",
+      "venueId": "case-gym",
+      "attendance": 584,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2026-01-31",
+      "start": null,
+      "opponent": "Bucknell",
+      "venueId": "case-gym",
+      "attendance": 515,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2026-02-11",
+      "start": null,
+      "opponent": "Army West Point",
+      "venueId": "case-gym",
+      "attendance": 330,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2026-02-21",
+      "start": null,
+      "opponent": "Lehigh",
+      "venueId": "case-gym",
+      "attendance": 788,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2026-02-28",
+      "start": null,
+      "opponent": "American",
+      "venueId": "case-gym",
+      "attendance": 704,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2026-03-04",
+      "start": null,
+      "opponent": "Holy Cross",
+      "venueId": "case-gym",
+      "attendance": 638,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2026,
+      "date": "2026-03-07",
+      "start": null,
+      "opponent": "American",
+      "venueId": "case-gym",
+      "attendance": 211,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2027,
+      "date": "2026-11-10",
+      "start": null,
+      "opponent": "UMass Boston",
+      "venueId": "case-gym",
+      "attendance": 377,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2027,
+      "date": "2026-11-22",
+      "start": null,
+      "opponent": "New Hampshire",
+      "venueId": "case-gym",
+      "attendance": 407,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2027,
+      "date": "2026-11-25",
+      "start": null,
+      "opponent": "Brown",
+      "venueId": "case-gym",
+      "attendance": 457,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
 }

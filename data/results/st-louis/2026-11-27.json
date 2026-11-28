@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "st-louis",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-blues-401892798",
+      "metroId": "st-louis",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "enterprise-center",
+      "homeTeamId": "blues",
+      "home": {
+        "name": "Blues",
+        "score": 5
+      },
+      "away": {
+        "name": "Stars",
+        "score": 3
+      },
+      "attendance": 18096,
+      "capturedAt": "2026-11-28T16:55:15.860Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "14:08"
+    }
+  ]
+}

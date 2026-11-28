@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "indianapolis",
   "teamId": "butler-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "butler-wbb",
@@ -144,6 +144,61 @@
       "opponent": "Creighton",
       "venueId": "hinkle-fieldhouse",
       "attendance": 1041,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "butler-wbb",
+      "season": 2024,
+      "date": "2024-02-09",
+      "start": null,
+      "opponent": "St. John's (NY)",
+      "venueId": "hinkle-fieldhouse",
+      "attendance": 1238,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "butler-wbb",
+      "season": 2024,
+      "date": "2024-02-21",
+      "start": null,
+      "opponent": "Xavier",
+      "venueId": "hinkle-fieldhouse",
+      "attendance": 933,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "butler-wbb",
+      "season": 2024,
+      "date": "2024-03-02",
+      "start": null,
+      "opponent": "Marquette",
+      "venueId": "hinkle-fieldhouse",
+      "attendance": 1780,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "butler-wbb",
+      "season": 2024,
+      "date": "2024-03-21",
+      "start": null,
+      "opponent": "Bowling Green",
+      "venueId": "hinkle-fieldhouse",
+      "attendance": 537,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "butler-wbb",
+      "season": 2024,
+      "date": "2024-03-25",
+      "start": null,
+      "opponent": "Purdue",
+      "venueId": "hinkle-fieldhouse",
+      "attendance": 1968,
       "kind": "announced",
       "sourceId": "sidearm"
     },

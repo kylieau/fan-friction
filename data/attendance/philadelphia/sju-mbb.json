@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "philadelphia",
   "teamId": "sju-mbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "sju-mbb",
@@ -89,6 +89,105 @@
       "opponent": "Loyola Maryland",
       "venueId": "hagan-arena",
       "attendance": 2872,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-mbb",
+      "season": 2024,
+      "date": "2024-01-13",
+      "start": null,
+      "opponent": "Loyola Chicago",
+      "venueId": "hagan-arena",
+      "attendance": 2142,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-mbb",
+      "season": 2024,
+      "date": "2024-01-15",
+      "start": null,
+      "opponent": "La Salle",
+      "venueId": "hagan-arena",
+      "attendance": 2796,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-mbb",
+      "season": 2024,
+      "date": "2024-01-20",
+      "start": null,
+      "opponent": "Duquesne",
+      "venueId": "hagan-arena",
+      "attendance": 2507,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-mbb",
+      "season": 2024,
+      "date": "2024-01-31",
+      "start": null,
+      "opponent": "George Mason",
+      "venueId": "hagan-arena",
+      "attendance": 1844,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-mbb",
+      "season": 2024,
+      "date": "2024-02-06",
+      "start": null,
+      "opponent": "Dayton",
+      "venueId": "hagan-arena",
+      "attendance": 2923,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-mbb",
+      "season": 2024,
+      "date": "2024-02-10",
+      "start": null,
+      "opponent": "Saint Louis",
+      "venueId": "hagan-arena",
+      "attendance": 2407,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-mbb",
+      "season": 2024,
+      "date": "2024-02-21",
+      "start": null,
+      "opponent": "George Washington",
+      "venueId": "hagan-arena",
+      "attendance": 1707,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-mbb",
+      "season": 2024,
+      "date": "2024-03-02",
+      "start": null,
+      "opponent": "Fordham",
+      "venueId": "hagan-arena",
+      "attendance": 2676,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-mbb",
+      "season": 2024,
+      "date": "2024-03-09",
+      "start": null,
+      "opponent": "Davidson",
+      "venueId": "hagan-arena",
+      "attendance": 2257,
       "kind": "announced",
       "sourceId": "sidearm"
     },

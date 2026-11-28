@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-michigan-mhockey-401904611",
+      "metroId": "detroit",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "yost-ice-arena",
+      "homeTeamId": "michigan-mhockey",
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 3
+      },
+      "away": {
+        "name": "Ferris State",
+        "score": 1
+      },
+      "capturedAt": "2026-11-28T16:55:05.894Z"
+    },
+    {
+      "eventId": "2026-11-27-espn-motor-city-cruise-401914606",
+      "metroId": "detroit",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wayne-state-fieldhouse",
+      "homeTeamId": "motor-city-cruise",
+      "home": {
+        "name": "Cruise",
+        "score": 92
+      },
+      "away": {
+        "name": "Windy City Bulls",
+        "score": 115
+      },
+      "capturedAt": "2026-11-28T16:55:05.894Z",
+      "duration": {
+        "minutes": 162,
+        "kind": "estimated"
+      },
+      "startedAt": "17:55"
+    },
+    {
+      "eventId": "2026-11-27-espn-pistons-401909327",
+      "metroId": "detroit",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "pistons",
+      "home": {
+        "name": "Pistons",
+        "score": 113
+      },
+      "away": {
+        "name": "Bucks",
+        "score": 98
+      },
+      "attendance": 19109,
+      "capturedAt": "2026-11-28T16:55:05.894Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "19:42"
+    }
+  ]
+}

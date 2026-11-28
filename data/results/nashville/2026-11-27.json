@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-predators-401892797",
+      "metroId": "nashville",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bridgestone-arena",
+      "homeTeamId": "predators",
+      "home": {
+        "name": "Predators",
+        "score": 5
+      },
+      "away": {
+        "name": "Mammoth",
+        "score": 6
+      },
+      "attendance": 17291,
+      "note": "SO",
+      "capturedAt": "2026-11-28T16:55:09.440Z",
+      "duration": {
+        "minutes": 170,
+        "kind": "estimated"
+      },
+      "startedAt": "13:09"
+    },
+    {
+      "eventId": "2026-11-27-espn-vanderbilt-mbb-401921827",
+      "metroId": "nashville",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "vanderbilt-memorial-gymnasium",
+      "homeTeamId": "vanderbilt-mbb",
+      "home": {
+        "name": "Vanderbilt",
+        "score": 111
+      },
+      "away": {
+        "name": "Southern",
+        "score": 56
+      },
+      "attendance": 7895,
+      "capturedAt": "2026-11-28T16:55:09.440Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "14:01"
+    }
+  ]
+}

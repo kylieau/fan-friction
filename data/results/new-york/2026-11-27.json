@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-devils-401892796",
+      "metroId": "new-york",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "prudential-center",
+      "homeTeamId": "devils",
+      "home": {
+        "name": "Devils",
+        "score": 5
+      },
+      "away": {
+        "name": "Flames",
+        "score": 3
+      },
+      "attendance": 16671,
+      "capturedAt": "2026-11-28T16:55:03.808Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "13:08"
+    },
+    {
+      "eventId": "2026-11-27-espn-islanders-401892807",
+      "metroId": "new-york",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ubs-arena",
+      "homeTeamId": "islanders",
+      "home": {
+        "name": "Islanders",
+        "score": 1
+      },
+      "away": {
+        "name": "Winnipeg Jets",
+        "score": 3
+      },
+      "attendance": 17345,
+      "capturedAt": "2026-11-28T16:55:03.808Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "19:38"
+    },
+    {
+      "eventId": "2026-11-27-espn-knicks-401909326",
+      "metroId": "new-york",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "knicks",
+      "home": {
+        "name": "Knicks",
+        "score": 105
+      },
+      "away": {
+        "name": "Heat",
+        "score": 108
+      },
+      "attendance": 19812,
+      "capturedAt": "2026-11-28T16:55:03.808Z",
+      "duration": {
+        "minutes": 153,
+        "kind": "estimated"
+      },
+      "startedAt": "19:13"
+    },
+    {
+      "eventId": "2026-11-27-espn-stjohns-mbb-401920533",
+      "metroId": "new-york",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "michelob-ultra-arena",
+      "homeTeamId": "stjohns-mbb",
+      "home": {
+        "name": "St John's",
+        "score": 80
+      },
+      "away": {
+        "name": "Iowa State",
+        "score": 75
+      },
+      "capturedAt": "2026-11-28T16:55:03.808Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "13:07"
+    }
+  ]
+}

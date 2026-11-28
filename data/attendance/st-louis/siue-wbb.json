@@ -2,6 +2,150 @@
   "schema": 1,
   "metroId": "st-louis",
   "teamId": "siue-wbb",
-  "collectedOn": "2026-10-13",
-  "games": []
+  "collectedOn": "2026-11-28",
+  "games": [
+    {
+      "teamId": "siue-wbb",
+      "season": 2026,
+      "date": "2025-11-03",
+      "start": null,
+      "opponent": "Mo. Baptist",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 819,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2026,
+      "date": "2025-11-19",
+      "start": null,
+      "opponent": "Indiana St.",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 1957,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2026,
+      "date": "2025-11-21",
+      "start": null,
+      "opponent": "NIU",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 1347,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2026,
+      "date": "2025-11-25",
+      "start": null,
+      "opponent": "Evansville",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 708,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2026,
+      "date": "2025-12-04",
+      "start": null,
+      "opponent": "Calumet Col.",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 357,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2026,
+      "date": "2025-12-14",
+      "start": null,
+      "opponent": "Harris-Stowe",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 1004,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2026,
+      "date": "2026-01-01",
+      "start": null,
+      "opponent": "Southern Ind.",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 1572,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2026,
+      "date": "2026-01-03",
+      "start": null,
+      "opponent": "Morehead St.",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 1454,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2027,
+      "date": "2026-11-03",
+      "start": null,
+      "opponent": "Judson (IL)",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 792,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2027,
+      "date": "2026-11-08",
+      "start": null,
+      "opponent": "Milwaukee",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 637,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2027,
+      "date": "2026-11-12",
+      "start": null,
+      "opponent": "Central Methodist",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 2559,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2027,
+      "date": "2026-11-14",
+      "start": null,
+      "opponent": "Eureka",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 737,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2027,
+      "date": "2026-11-22",
+      "start": null,
+      "opponent": "Valparaiso",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 881,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-baptist-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "cal-baptist-wbb",
@@ -89,6 +89,72 @@
       "opponent": "UTRGV",
       "venueId": "fowler-events-center",
       "attendance": 4417,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-baptist-wbb",
+      "season": 2024,
+      "date": "2024-01-27",
+      "start": null,
+      "opponent": "SFA",
+      "venueId": "fowler-events-center",
+      "attendance": 616,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-baptist-wbb",
+      "season": 2024,
+      "date": "2024-02-10",
+      "start": null,
+      "opponent": "Utah Tech",
+      "venueId": "fowler-events-center",
+      "attendance": 414,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-baptist-wbb",
+      "season": 2024,
+      "date": "2024-02-17",
+      "start": null,
+      "opponent": "Grand Canyon",
+      "venueId": "fowler-events-center",
+      "attendance": 687,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-baptist-wbb",
+      "season": 2024,
+      "date": "2024-02-22",
+      "start": null,
+      "opponent": "Abilene Christian",
+      "venueId": "fowler-events-center",
+      "attendance": 337,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-baptist-wbb",
+      "season": 2024,
+      "date": "2024-02-24",
+      "start": null,
+      "opponent": "Tarleton St.",
+      "venueId": "fowler-events-center",
+      "attendance": 401,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-baptist-wbb",
+      "season": 2024,
+      "date": "2024-03-07",
+      "start": null,
+      "opponent": "UT Arlington",
+      "venueId": "fowler-events-center",
+      "attendance": 1157,
       "kind": "announced",
       "sourceId": "sidearm"
     },
@@ -419,6 +485,17 @@
       "opponent": "Pacific",
       "venueId": "fowler-events-center",
       "attendance": 1433,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-baptist-wbb",
+      "season": 2027,
+      "date": "2026-11-27",
+      "start": null,
+      "opponent": "Idaho",
+      "venueId": "fowler-events-center",
+      "attendance": 502,
       "kind": "announced",
       "sourceId": "sidearm"
     }

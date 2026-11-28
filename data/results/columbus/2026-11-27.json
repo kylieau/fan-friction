@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-blue-jackets-401892802",
+      "metroId": "columbus",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "nationwide-arena",
+      "homeTeamId": "blue-jackets",
+      "home": {
+        "name": "Blue Jackets",
+        "score": 0
+      },
+      "away": {
+        "name": "Red Wings",
+        "score": 2
+      },
+      "attendance": 17245,
+      "capturedAt": "2026-11-28T16:55:08.615Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "15:08"
+    },
+    {
+      "eventId": "2026-11-27-espn-columbus-crew-401933727",
+      "metroId": "columbus",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "scottsmiracle-gro-field",
+      "homeTeamId": "columbus-crew",
+      "home": {
+        "name": "Crew",
+        "score": 1
+      },
+      "away": {
+        "name": "Inter Miami",
+        "score": 0
+      },
+      "capturedAt": "2026-11-28T16:55:08.615Z"
+    }
+  ]
+}

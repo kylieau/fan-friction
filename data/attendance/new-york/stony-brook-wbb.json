@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "teamId": "stony-brook-wbb",
+  "collectedOn": "2026-11-28",
+  "games": [
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2026,
+      "date": "2025-11-07",
+      "start": null,
+      "opponent": "Molloy",
+      "venueId": "island-federal-arena",
+      "attendance": 684,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2026,
+      "date": "2025-12-01",
+      "start": null,
+      "opponent": "New Jersey City",
+      "venueId": "island-federal-arena",
+      "attendance": 347,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2026,
+      "date": "2025-12-10",
+      "start": null,
+      "opponent": "St. John's (NY)",
+      "venueId": "island-federal-arena",
+      "attendance": 500,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2026,
+      "date": "2025-12-14",
+      "start": null,
+      "opponent": "Duquesne",
+      "venueId": "island-federal-arena",
+      "attendance": 292,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2026,
+      "date": "2025-12-17",
+      "start": null,
+      "opponent": "Georgian Court",
+      "venueId": "island-federal-arena",
+      "attendance": 1004,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2026,
+      "date": "2026-01-09",
+      "start": null,
+      "opponent": "Drexel",
+      "venueId": "island-federal-arena",
+      "attendance": 552,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2026,
+      "date": "2026-01-11",
+      "start": null,
+      "opponent": "N.C. A&T",
+      "venueId": "island-federal-arena",
+      "attendance": 454,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2026,
+      "date": "2026-01-18",
+      "start": null,
+      "opponent": "Towson",
+      "venueId": "island-federal-arena",
+      "attendance": 553,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2026,
+      "date": "2026-01-30",
+      "start": null,
+      "opponent": "Hofstra",
+      "venueId": "island-federal-arena",
+      "attendance": 688,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2026,
+      "date": "2026-02-01",
+      "start": null,
+      "opponent": "Monmouth",
+      "venueId": "island-federal-arena",
+      "attendance": 845,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2026,
+      "date": "2026-02-06",
+      "start": null,
+      "opponent": "Northeastern",
+      "venueId": "island-federal-arena",
+      "attendance": 630,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2026,
+      "date": "2026-02-20",
+      "start": null,
+      "opponent": "UNCW",
+      "venueId": "island-federal-arena",
+      "attendance": 844,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2027,
+      "date": "2026-11-02",
+      "start": null,
+      "opponent": "Molloy",
+      "venueId": "island-federal-arena",
+      "attendance": 2086,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2027,
+      "date": "2026-11-15",
+      "start": null,
+      "opponent": "Sacred Heart",
+      "venueId": "island-federal-arena",
+      "attendance": 327,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2027,
+      "date": "2026-11-24",
+      "start": null,
+      "opponent": "Lehigh",
+      "venueId": "island-federal-arena",
+      "attendance": 319,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
+}

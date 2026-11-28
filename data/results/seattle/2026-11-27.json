@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-ht-everett-silvertips-1023346",
+      "metroId": "seattle",
+      "date": "2026-11-27",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "angel-of-the-winds-arena",
+      "homeTeamId": "everett-silvertips",
+      "home": {
+        "name": "Silvertips",
+        "score": 4
+      },
+      "away": {
+        "name": "Winterhawks",
+        "score": 2
+      },
+      "attendance": 7383,
+      "capturedAt": "2026-11-28T16:55:03.334Z"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "bu-mhockey",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "bu-mhockey",
@@ -144,6 +144,39 @@
       "opponent": "Providence",
       "venueId": "agganis-arena",
       "attendance": 5856,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-mhockey",
+      "season": 2024,
+      "date": "2024-02-24",
+      "start": null,
+      "opponent": "UConn",
+      "venueId": "agganis-arena",
+      "attendance": 5857,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-mhockey",
+      "season": 2024,
+      "date": "2024-03-09",
+      "start": null,
+      "opponent": "Vermont",
+      "venueId": "agganis-arena",
+      "attendance": 5597,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-mhockey",
+      "season": 2024,
+      "date": "2024-03-16",
+      "start": null,
+      "opponent": "Northeastern",
+      "venueId": "agganis-arena",
+      "attendance": 5455,
       "kind": "announced",
       "sourceId": "sidearm"
     },
@@ -595,6 +628,17 @@
       "opponent": "Merrimack",
       "venueId": "agganis-arena",
       "attendance": 4561,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-mhockey",
+      "season": 2027,
+      "date": "2026-11-27",
+      "start": null,
+      "opponent": "Denver",
+      "venueId": "agganis-arena",
+      "attendance": 4513,
       "kind": "announced",
       "sourceId": "sidearm"
     }

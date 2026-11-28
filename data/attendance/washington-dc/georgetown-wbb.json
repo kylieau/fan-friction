@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "washington-dc",
   "teamId": "georgetown-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "georgetown-wbb",
@@ -100,6 +100,61 @@
       "opponent": "Creighton",
       "venueId": "mcdonough-arena",
       "attendance": 522,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "georgetown-wbb",
+      "season": 2024,
+      "date": "2024-02-04",
+      "start": null,
+      "opponent": "DePaul",
+      "venueId": "mcdonough-arena",
+      "attendance": 738,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "georgetown-wbb",
+      "season": 2024,
+      "date": "2024-02-10",
+      "start": null,
+      "opponent": "Providence",
+      "venueId": "mcdonough-arena",
+      "attendance": 621,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "georgetown-wbb",
+      "season": 2024,
+      "date": "2024-02-13",
+      "start": null,
+      "opponent": "Villanova",
+      "venueId": "mcdonough-arena",
+      "attendance": 632,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "georgetown-wbb",
+      "season": 2024,
+      "date": "2024-02-20",
+      "start": null,
+      "opponent": "St. John's (NY)",
+      "venueId": "mcdonough-arena",
+      "attendance": 322,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "georgetown-wbb",
+      "season": 2024,
+      "date": "2024-02-24",
+      "start": null,
+      "opponent": "Butler",
+      "venueId": "mcdonough-arena",
+      "attendance": 919,
       "kind": "announced",
       "sourceId": "sidearm"
     },

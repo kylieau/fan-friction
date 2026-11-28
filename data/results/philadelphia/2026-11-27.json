@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-flyers-401892800",
+      "metroId": "philadelphia",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "flyers",
+      "home": {
+        "name": "Flyers",
+        "score": 5
+      },
+      "away": {
+        "name": "Canucks",
+        "score": 2
+      },
+      "attendance": 19155,
+      "capturedAt": "2026-11-28T16:55:07.316Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "15:08"
+    },
+    {
+      "eventId": "2026-11-27-espn-penn-mbb-401921185",
+      "metroId": "philadelphia",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "the-palestra",
+      "homeTeamId": "penn-mbb",
+      "home": {
+        "name": "Penn",
+        "score": 61
+      },
+      "away": {
+        "name": "Towson",
+        "score": 72
+      },
+      "attendance": 1733,
+      "capturedAt": "2026-11-28T16:55:07.316Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "18:49"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-blackhawks-401892806",
+      "metroId": "chicago",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "united-center",
+      "homeTeamId": "blackhawks",
+      "home": {
+        "name": "Blackhawks",
+        "score": 2
+      },
+      "away": {
+        "name": "Rangers",
+        "score": 1
+      },
+      "attendance": 20302,
+      "capturedAt": "2026-11-28T16:55:05.127Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "17:38"
+    },
+    {
+      "eventId": "2026-11-27-espn-northwestern-mbb-401920737",
+      "metroId": "chicago",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "welsh-ryan-arena",
+      "homeTeamId": "northwestern-mbb",
+      "home": {
+        "name": "Northwestern",
+        "score": 65
+      },
+      "away": {
+        "name": "Northeastern",
+        "score": 61
+      },
+      "attendance": 3924,
+      "capturedAt": "2026-11-28T16:55:05.127Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "20:09"
+    },
+    {
+      "eventId": "2026-11-27-espn-northwestern-wbb-401913050",
+      "metroId": "chicago",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "welsh-ryan-arena",
+      "homeTeamId": "northwestern-wbb",
+      "home": {
+        "name": "Northwestern",
+        "score": 75
+      },
+      "away": {
+        "name": "DePaul",
+        "score": 80
+      },
+      "attendance": 1240,
+      "capturedAt": "2026-11-28T16:55:05.127Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "12:01"
+    },
+    {
+      "eventId": "2026-11-27-ht-chicago-wolves-1029387",
+      "metroId": "chicago",
+      "date": "2026-11-27",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "allstate-arena",
+      "homeTeamId": "chicago-wolves",
+      "home": {
+        "name": "Wolves",
+        "score": 3
+      },
+      "away": {
+        "name": "Admirals",
+        "score": 4
+      },
+      "attendance": 6837,
+      "capturedAt": "2026-11-28T16:55:05.129Z"
+    }
+  ]
+}

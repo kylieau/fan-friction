@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "phoenix",
   "teamId": "gcu-baseball",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "gcu-baseball",
@@ -199,6 +199,116 @@
       "opponent": "Seattle U",
       "venueId": "gcu-ballpark",
       "attendance": 1046,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gcu-baseball",
+      "season": 2023,
+      "date": "2023-04-07",
+      "start": null,
+      "opponent": "Seattle U",
+      "venueId": "gcu-ballpark",
+      "attendance": 914,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gcu-baseball",
+      "season": 2023,
+      "date": "2023-04-08",
+      "start": null,
+      "opponent": "Seattle U",
+      "venueId": "gcu-ballpark",
+      "attendance": 602,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gcu-baseball",
+      "season": 2023,
+      "date": "2023-04-11",
+      "start": null,
+      "opponent": "Arizona State",
+      "venueId": "gcu-ballpark",
+      "attendance": 4311,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gcu-baseball",
+      "season": 2023,
+      "date": "2023-04-21",
+      "start": null,
+      "opponent": "Utah Tech",
+      "venueId": "gcu-ballpark",
+      "attendance": 979,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gcu-baseball",
+      "season": 2023,
+      "date": "2023-04-22",
+      "start": null,
+      "opponent": "Utah Tech",
+      "venueId": "gcu-ballpark",
+      "attendance": 813,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gcu-baseball",
+      "season": 2023,
+      "date": "2023-04-23",
+      "start": null,
+      "opponent": "Utah Tech",
+      "venueId": "gcu-ballpark",
+      "attendance": 503,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gcu-baseball",
+      "season": 2023,
+      "date": "2023-04-24",
+      "start": null,
+      "opponent": "Oregon State",
+      "venueId": "gcu-ballpark",
+      "attendance": 940,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gcu-baseball",
+      "season": 2023,
+      "date": "2023-05-02",
+      "start": null,
+      "opponent": "Arizona",
+      "venueId": "gcu-ballpark",
+      "attendance": 2342,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gcu-baseball",
+      "season": 2023,
+      "date": "2023-05-18",
+      "start": null,
+      "opponent": "California Baptist",
+      "venueId": "gcu-ballpark",
+      "attendance": 383,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gcu-baseball",
+      "season": 2023,
+      "date": "2023-05-19",
+      "start": null,
+      "opponent": "California Baptist",
+      "venueId": "gcu-ballpark",
+      "attendance": 491,
       "kind": "announced",
       "sourceId": "sidearm"
     },

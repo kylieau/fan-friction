@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-gophers-hockey-401904663",
+      "metroId": "minneapolis",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mariucci-arena",
+      "homeTeamId": "gophers-hockey",
+      "home": {
+        "name": "Minnesota",
+        "score": 3
+      },
+      "away": {
+        "name": "Minnesota State",
+        "score": 0
+      },
+      "capturedAt": "2026-11-28T16:55:12.820Z"
+    },
+    {
+      "eventId": "2026-11-27-espn-timberwolves-401909331",
+      "metroId": "minneapolis",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "target-center",
+      "homeTeamId": "timberwolves",
+      "home": {
+        "name": "Timberwolves",
+        "score": 109
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "score": 114
+      },
+      "attendance": 18517,
+      "capturedAt": "2026-11-28T16:55:12.820Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "20:40"
+    },
+    {
+      "eventId": "2026-11-27-espn-wild-401892803",
+      "metroId": "minneapolis",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "grand-casino-arena",
+      "homeTeamId": "wild",
+      "home": {
+        "name": "Wild",
+        "score": 3
+      },
+      "away": {
+        "name": "Avalanche",
+        "score": 4
+      },
+      "attendance": 19074,
+      "note": "SO",
+      "capturedAt": "2026-11-28T16:55:12.820Z",
+      "duration": {
+        "minutes": 165,
+        "kind": "estimated"
+      },
+      "startedAt": "16:08"
+    }
+  ]
+}

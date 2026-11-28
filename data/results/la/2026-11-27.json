@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-clippers-401909335",
+      "metroId": "la",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "intuit-dome",
+      "homeTeamId": "clippers",
+      "home": {
+        "name": "Clippers",
+        "score": 104
+      },
+      "away": {
+        "name": "Pelicans",
+        "score": 105
+      },
+      "attendance": 17927,
+      "capturedAt": "2026-11-28T16:55:01.977Z",
+      "duration": {
+        "minutes": 138,
+        "kind": "estimated"
+      },
+      "startedAt": "21:40"
+    },
+    {
+      "eventId": "2026-11-27-espn-ducks-401892804",
+      "metroId": "la",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "honda-center",
+      "homeTeamId": "ducks",
+      "home": {
+        "name": "Ducks",
+        "score": 3
+      },
+      "away": {
+        "name": "Kings",
+        "score": 5
+      },
+      "attendance": 17174,
+      "capturedAt": "2026-11-28T16:55:01.977Z",
+      "duration": {
+        "minutes": 157,
+        "kind": "estimated"
+      },
+      "startedAt": "16:08"
+    }
+  ]
+}

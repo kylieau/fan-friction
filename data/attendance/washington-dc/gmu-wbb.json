@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "washington-dc",
   "teamId": "gmu-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "gmu-wbb",
@@ -122,6 +122,28 @@
       "opponent": "George Washington",
       "venueId": "eaglebank-arena",
       "attendance": 1891,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gmu-wbb",
+      "season": 2024,
+      "date": "2024-02-24",
+      "start": null,
+      "opponent": "Richmond",
+      "venueId": "eaglebank-arena",
+      "attendance": 2457,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gmu-wbb",
+      "season": 2024,
+      "date": "2024-02-28",
+      "start": null,
+      "opponent": "Dayton",
+      "venueId": "eaglebank-arena",
+      "attendance": 1142,
       "kind": "announced",
       "sourceId": "sidearm"
     },

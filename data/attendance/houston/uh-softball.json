@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "teamId": "uh-softball",
+  "collectedOn": "2026-11-28",
+  "games": [
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-02-05",
+      "start": null,
+      "opponent": "Houston Christian",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 134,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-02-06",
+      "start": null,
+      "opponent": "Fairfield",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 187,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-02-12",
+      "start": null,
+      "opponent": "Pittsburgh",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 199,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-02-15",
+      "start": null,
+      "opponent": "Incarnate Word",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 400,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
+}

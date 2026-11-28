@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-antonio",
   "teamId": "uiw-mbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "uiw-mbb",
@@ -89,6 +89,39 @@
       "opponent": "Lamar University",
       "venueId": "mcdermott-convocation-center",
       "attendance": 204,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-mbb",
+      "season": 2024,
+      "date": "2024-02-17",
+      "start": null,
+      "opponent": "Northwestern St.",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 150,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-mbb",
+      "season": 2024,
+      "date": "2024-03-02",
+      "start": null,
+      "opponent": "New Orleans",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 151,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-mbb",
+      "season": 2024,
+      "date": "2024-03-04",
+      "start": null,
+      "opponent": "Southeastern La.",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 146,
       "kind": "announced",
       "sourceId": "sidearm"
     },

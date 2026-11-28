@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "teamId": "iona-wbb",
+  "collectedOn": "2026-11-28",
+  "games": [
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2025-11-03",
+      "start": null,
+      "opponent": "Mercy",
+      "venueId": "hynes-athletics-center",
+      "attendance": 1036,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2025-11-28",
+      "start": null,
+      "opponent": "Saint Francis",
+      "venueId": "hynes-athletics-center",
+      "attendance": 790,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2025-11-29",
+      "start": null,
+      "opponent": "UIC",
+      "venueId": "hynes-athletics-center",
+      "attendance": 390,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2027,
+      "date": "2026-11-02",
+      "start": null,
+      "opponent": "Dominican (NY)",
+      "venueId": "hynes-athletics-center",
+      "attendance": 925,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2027,
+      "date": "2026-11-05",
+      "start": null,
+      "opponent": "Stony Brook",
+      "venueId": "hynes-athletics-center",
+      "attendance": 234,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2027,
+      "date": "2026-11-15",
+      "start": null,
+      "opponent": "Hofstra",
+      "venueId": "hynes-athletics-center",
+      "attendance": 557,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2027,
+      "date": "2026-11-18",
+      "start": null,
+      "opponent": "New Haven",
+      "venueId": "hynes-athletics-center",
+      "attendance": 320,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2027,
+      "date": "2026-11-27",
+      "start": null,
+      "opponent": "UMBC",
+      "venueId": "hynes-athletics-center",
+      "attendance": 565,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
+}

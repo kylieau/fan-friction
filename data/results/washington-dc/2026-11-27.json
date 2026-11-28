@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-capitals-401892801",
+      "metroId": "washington-dc",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "capital-one-arena",
+      "homeTeamId": "capitals",
+      "home": {
+        "name": "Capitals",
+        "score": 2
+      },
+      "away": {
+        "name": "Panthers",
+        "score": 3
+      },
+      "attendance": 18347,
+      "capturedAt": "2026-11-28T16:55:14.499Z",
+      "duration": {
+        "minutes": 159,
+        "kind": "estimated"
+      },
+      "startedAt": "15:08"
+    },
+    {
+      "eventId": "2026-11-27-espn-gw-mbb-401911212",
+      "metroId": "washington-dc",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "charles-e-smith-center",
+      "homeTeamId": "gw-mbb",
+      "home": {
+        "name": "G Washington",
+        "score": 91
+      },
+      "away": {
+        "name": "UMBC",
+        "score": 51
+      },
+      "attendance": 1987,
+      "capturedAt": "2026-11-28T16:55:14.499Z",
+      "duration": {
+        "minutes": 99,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

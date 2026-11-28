@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-bruins-401892795",
+      "metroId": "boston",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "bruins",
+      "home": {
+        "name": "Bruins",
+        "score": 1
+      },
+      "away": {
+        "name": "Maple Leafs",
+        "score": 3
+      },
+      "attendance": 17850,
+      "capturedAt": "2026-11-28T16:55:06.829Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "13:08"
+    },
+    {
+      "eventId": "2026-11-27-espn-celtics-401909330",
+      "metroId": "boston",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "celtics",
+      "home": {
+        "name": "Celtics",
+        "score": 86
+      },
+      "away": {
+        "name": "Hawks",
+        "score": 87
+      },
+      "attendance": 19156,
+      "capturedAt": "2026-11-28T16:55:06.829Z",
+      "duration": {
+        "minutes": 130,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

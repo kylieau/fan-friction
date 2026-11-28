@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-blazers-401909336",
+      "metroId": "portland",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moda-center",
+      "homeTeamId": "blazers",
+      "home": {
+        "name": "Blazers",
+        "score": 116
+      },
+      "away": {
+        "name": "Warriors",
+        "score": 94
+      },
+      "attendance": 19395,
+      "capturedAt": "2026-11-28T16:55:15.250Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "21:41"
+    }
+  ]
+}

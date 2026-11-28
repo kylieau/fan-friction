@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-ht-vancouver-giants-1023352",
+      "metroId": "vancouver",
+      "date": "2026-11-27",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "langley-events-centre",
+      "homeTeamId": "vancouver-giants",
+      "home": {
+        "name": "Giants",
+        "score": 5
+      },
+      "away": {
+        "name": "Pats",
+        "score": 2
+      },
+      "attendance": 4407,
+      "capturedAt": "2026-11-28T16:55:10.422Z"
+    }
+  ]
+}

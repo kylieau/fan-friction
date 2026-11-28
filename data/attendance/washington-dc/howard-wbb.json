@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "washington-dc",
   "teamId": "howard-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "howard-wbb",
@@ -78,6 +78,61 @@
       "opponent": "UMES",
       "venueId": "burr-gymnasium",
       "attendance": 786,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "howard-wbb",
+      "season": 2024,
+      "date": "2024-02-17",
+      "start": null,
+      "opponent": "N.C. Central",
+      "venueId": "burr-gymnasium",
+      "attendance": 567,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "howard-wbb",
+      "season": 2024,
+      "date": "2024-02-19",
+      "start": null,
+      "opponent": "South Carolina St.",
+      "venueId": "burr-gymnasium",
+      "attendance": 500,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "howard-wbb",
+      "season": 2024,
+      "date": "2024-02-24",
+      "start": null,
+      "opponent": "Morgan St.",
+      "venueId": "burr-gymnasium",
+      "attendance": 850,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "howard-wbb",
+      "season": 2024,
+      "date": "2024-02-26",
+      "start": null,
+      "opponent": "Coppin St.",
+      "venueId": "burr-gymnasium",
+      "attendance": 500,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "howard-wbb",
+      "season": 2024,
+      "date": "2024-03-04",
+      "start": null,
+      "opponent": "Delaware St.",
+      "venueId": "burr-gymnasium",
+      "attendance": 250,
       "kind": "announced",
       "sourceId": "sidearm"
     },

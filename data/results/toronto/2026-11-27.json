@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-raptors-401909329",
+      "metroId": "toronto",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "scotiabank-arena",
+      "homeTeamId": "raptors",
+      "home": {
+        "name": "Raptors",
+        "score": 124
+      },
+      "away": {
+        "name": "Nets",
+        "score": 100
+      },
+      "attendance": 19800,
+      "capturedAt": "2026-11-28T16:55:12.551Z",
+      "duration": {
+        "minutes": 139,
+        "kind": "estimated"
+      },
+      "startedAt": "19:42"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-unlv-wbb-401920255",
+      "metroId": "las-vegas",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "thomas-mack-center",
+      "homeTeamId": "unlv-wbb",
+      "home": {
+        "name": "UNLV WBB",
+        "score": 54
+      },
+      "away": {
+        "name": "Butler",
+        "score": 72
+      },
+      "attendance": 510,
+      "capturedAt": "2026-11-28T16:55:11.190Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "17:34"
+    },
+    {
+      "eventId": "2026-11-27-ht-henderson-silver-knights-1029393",
+      "metroId": "las-vegas",
+      "date": "2026-11-27",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "lees-family-forum",
+      "homeTeamId": "henderson-silver-knights",
+      "home": {
+        "name": "Silver Knights",
+        "score": 2
+      },
+      "away": {
+        "name": "Canucks",
+        "score": 1
+      },
+      "attendance": 3718,
+      "note": "SO",
+      "capturedAt": "2026-11-28T16:55:11.190Z"
+    }
+  ]
+}

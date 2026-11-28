@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "miami",
   "teamId": "fiu-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "fiu-wbb",
@@ -155,6 +155,72 @@
       "opponent": "Western Ky.",
       "venueId": "ocean-bank-convocation-center",
       "attendance": 405,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fiu-wbb",
+      "season": 2024,
+      "date": "2024-01-27",
+      "start": null,
+      "opponent": "Middle Tenn.",
+      "venueId": "ocean-bank-convocation-center",
+      "attendance": 325,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fiu-wbb",
+      "season": 2024,
+      "date": "2024-02-15",
+      "start": null,
+      "opponent": "Sam Houston",
+      "venueId": "ocean-bank-convocation-center",
+      "attendance": 2084,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fiu-wbb",
+      "season": 2024,
+      "date": "2024-02-17",
+      "start": null,
+      "opponent": "Louisiana Tech",
+      "venueId": "ocean-bank-convocation-center",
+      "attendance": 419,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fiu-wbb",
+      "season": 2024,
+      "date": "2024-03-07",
+      "start": null,
+      "opponent": "UTEP",
+      "venueId": "ocean-bank-convocation-center",
+      "attendance": 444,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fiu-wbb",
+      "season": 2024,
+      "date": "2024-03-09",
+      "start": null,
+      "opponent": "New Mexico St.",
+      "venueId": "ocean-bank-convocation-center",
+      "attendance": 405,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fiu-wbb",
+      "season": 2024,
+      "date": "2024-03-21",
+      "start": null,
+      "opponent": "Stetson",
+      "venueId": "ocean-bank-convocation-center",
+      "attendance": 358,
       "kind": "announced",
       "sourceId": "sidearm"
     },
@@ -551,6 +617,17 @@
       "opponent": "Stetson",
       "venueId": "ocean-bank-convocation-center",
       "attendance": 203,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fiu-wbb",
+      "season": 2027,
+      "date": "2026-11-27",
+      "start": null,
+      "opponent": "North Dakota",
+      "venueId": "ocean-bank-convocation-center",
+      "attendance": 78,
       "kind": "announced",
       "sourceId": "sidearm"
     }

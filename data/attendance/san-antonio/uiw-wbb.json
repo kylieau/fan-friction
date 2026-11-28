@@ -2,6 +2,84 @@
   "schema": 1,
   "metroId": "san-antonio",
   "teamId": "uiw-wbb",
-  "collectedOn": "2026-10-13",
-  "games": []
+  "collectedOn": "2026-11-28",
+  "games": [
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2025-11-10",
+      "start": null,
+      "opponent": "St. Thomas (TX)",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 389,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2025-11-19",
+      "start": null,
+      "opponent": "UTSA",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 1138,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2025-12-11",
+      "start": null,
+      "opponent": "St. Mary's (TX)",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 376,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2025-12-31",
+      "start": null,
+      "opponent": "Southeastern La.",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 101,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2026-01-03",
+      "start": null,
+      "opponent": "Houston Christian",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 100,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2027,
+      "date": "2026-11-17",
+      "start": null,
+      "opponent": "Texas St.",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 314,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2027,
+      "date": "2026-11-23",
+      "start": null,
+      "opponent": "Tex. A&M-Kingsville",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 216,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
 }

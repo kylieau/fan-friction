@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-13",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "salt-lake-city",
+      "venueId": "city",
+      "date": "2026-12-13",
+      "basis": "forecast",
+      "capturedAt": "2026-11-28T16:45:51.217Z",
+      "feelsLikeHighF": 23.1,
+      "feelsLikeLowF": 18,
+      "code": 71,
+      "precipProbability": 58,
+      "precipMm": 1.5
+    }
+  ]
+}

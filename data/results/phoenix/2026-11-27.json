@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-asu-hockey-401904922",
+      "metroId": "phoenix",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mullett-arena",
+      "homeTeamId": "asu-hockey",
+      "home": {
+        "name": "Arizona State",
+        "score": 8
+      },
+      "away": {
+        "name": "Alaska Anchorage",
+        "score": 7
+      },
+      "note": "OT",
+      "capturedAt": "2026-11-28T16:55:10.026Z"
+    },
+    {
+      "eventId": "2026-11-27-espn-suns-401909332",
+      "metroId": "phoenix",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mortgage-matchup-center",
+      "homeTeamId": "suns",
+      "home": {
+        "name": "Suns",
+        "score": 109
+      },
+      "away": {
+        "name": "Mavericks",
+        "score": 113
+      },
+      "attendance": 17071,
+      "capturedAt": "2026-11-28T16:55:10.026Z",
+      "duration": {
+        "minutes": 140,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    }
+  ]
+}

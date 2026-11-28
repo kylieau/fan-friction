@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "teamId": "azusa-pacific-wbb",
+  "collectedOn": "2026-11-28",
+  "games": [
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2025-11-18",
+      "start": null,
+      "opponent": "Cal State LA",
+      "venueId": "felix-event-center",
+      "attendance": 78,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2025-11-29",
+      "start": null,
+      "opponent": "Cal St. Dom. Hills",
+      "venueId": "felix-event-center",
+      "attendance": 89,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2025-12-02",
+      "start": null,
+      "opponent": "Menlo",
+      "venueId": "felix-event-center",
+      "attendance": 67,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2025-12-17",
+      "start": null,
+      "opponent": "Chaminade",
+      "venueId": "felix-event-center",
+      "attendance": 43,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2025-12-18",
+      "start": null,
+      "opponent": "Alas. Fairbanks",
+      "venueId": "felix-event-center",
+      "attendance": 45,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2025-12-20",
+      "start": null,
+      "opponent": "Point Loma",
+      "venueId": "felix-event-center",
+      "attendance": 107,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2026-01-08",
+      "start": null,
+      "opponent": "Biola",
+      "venueId": "felix-event-center",
+      "attendance": 208,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2026-01-10",
+      "start": null,
+      "opponent": "Jessup",
+      "venueId": "felix-event-center",
+      "attendance": 70,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2026-01-29",
+      "start": null,
+      "opponent": "Hawaii Hilo",
+      "venueId": "felix-event-center",
+      "attendance": 132,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2026-01-31",
+      "start": null,
+      "opponent": "Dominican (CA)",
+      "venueId": "felix-event-center",
+      "attendance": 100,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2026-02-02",
+      "start": null,
+      "opponent": "Hawaii Pacific",
+      "venueId": "felix-event-center",
+      "attendance": 82,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2026-02-05",
+      "start": null,
+      "opponent": "CUI",
+      "venueId": "felix-event-center",
+      "attendance": 156,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2026,
+      "date": "2026-02-12",
+      "start": null,
+      "opponent": "Vanguard",
+      "venueId": "felix-event-center",
+      "attendance": 115,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
+}

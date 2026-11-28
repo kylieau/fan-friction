@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "san-antonio",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-spurs-401909333",
+      "metroId": "san-antonio",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "frost-bank-center",
+      "homeTeamId": "spurs",
+      "home": {
+        "name": "Spurs",
+        "score": 99
+      },
+      "away": {
+        "name": "Lakers",
+        "score": 96
+      },
+      "attendance": 18918,
+      "capturedAt": "2026-11-28T16:55:14.887Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "21:43"
+    },
+    {
+      "eventId": "2026-11-27-espn-utsa-football-401862840",
+      "metroId": "san-antonio",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "alamodome",
+      "homeTeamId": "utsa-football",
+      "home": {
+        "name": "UTSA",
+        "score": 28
+      },
+      "away": {
+        "name": "Tulsa",
+        "score": 22
+      },
+      "attendance": 17302,
+      "capturedAt": "2026-11-28T16:55:14.887Z",
+      "duration": {
+        "minutes": 212,
+        "kind": "estimated"
+      },
+      "startedAt": "12:01"
+    }
+  ]
+}

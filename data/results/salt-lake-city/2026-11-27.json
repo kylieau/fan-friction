@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-11-27",
+  "results": [
+    {
+      "eventId": "2026-11-27-espn-real-salt-lake-401933725",
+      "metroId": "salt-lake-city",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "america-first-field",
+      "homeTeamId": "real-salt-lake",
+      "home": {
+        "name": "Real Salt Lake",
+        "score": 0
+      },
+      "away": {
+        "name": "Vancouver",
+        "score": 1
+      },
+      "capturedAt": "2026-11-28T16:55:13.511Z"
+    },
+    {
+      "eventId": "2026-11-27-espn-utah-jazz-401909334",
+      "metroId": "salt-lake-city",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-jazz",
+      "home": {
+        "name": "Jazz",
+        "score": 107
+      },
+      "away": {
+        "name": "Nuggets",
+        "score": 120
+      },
+      "attendance": 17867,
+      "capturedAt": "2026-11-28T16:55:13.511Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "21:41"
+    },
+    {
+      "eventId": "2026-11-27-espn-utah-utes-football-401856880",
+      "metroId": "salt-lake-city",
+      "date": "2026-11-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rice-eccles-stadium",
+      "homeTeamId": "utah-utes-football",
+      "home": {
+        "name": "Utah Utes",
+        "score": 52
+      },
+      "away": {
+        "name": "West Virginia",
+        "score": 28
+      },
+      "attendance": 51544,
+      "capturedAt": "2026-11-28T16:55:13.511Z",
+      "duration": {
+        "minutes": 202,
+        "kind": "estimated"
+      },
+      "startedAt": "21:12"
+    }
+  ]
+}

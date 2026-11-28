@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "uc-irvine-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-28",
   "games": [
     {
       "teamId": "uc-irvine-wbb",
@@ -89,6 +89,50 @@
       "opponent": "UC Santa Barbara",
       "venueId": "bren-events-center",
       "attendance": 643,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uc-irvine-wbb",
+      "season": 2024,
+      "date": "2024-02-10",
+      "start": null,
+      "opponent": "UC Riverside",
+      "venueId": "bren-events-center",
+      "attendance": 789,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uc-irvine-wbb",
+      "season": 2024,
+      "date": "2024-02-24",
+      "start": null,
+      "opponent": "UC San Diego",
+      "venueId": "bren-events-center",
+      "attendance": 837,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uc-irvine-wbb",
+      "season": 2024,
+      "date": "2024-02-29",
+      "start": null,
+      "opponent": "CSUN",
+      "venueId": "bren-events-center",
+      "attendance": 524,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uc-irvine-wbb",
+      "season": 2024,
+      "date": "2024-03-09",
+      "start": null,
+      "opponent": "Cal St. Fullerton",
+      "venueId": "bren-events-center",
+      "attendance": 890,
       "kind": "announced",
       "sourceId": "sidearm"
     },
@@ -419,6 +463,17 @@
       "opponent": "Idaho St.",
       "venueId": "bren-events-center",
       "attendance": 900,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uc-irvine-wbb",
+      "season": 2027,
+      "date": "2026-11-27",
+      "start": null,
+      "opponent": "Jacksonville St.",
+      "venueId": "bren-events-center",
+      "attendance": 498,
       "kind": "announced",
       "sourceId": "sidearm"
     }
