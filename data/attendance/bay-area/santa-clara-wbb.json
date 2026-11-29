@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "santa-clara-wbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "santa-clara-wbb",
@@ -12,6 +12,138 @@
       "opponent": "Stanislaus St.",
       "venueId": "leavey-center",
       "attendance": 321,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2026,
+      "date": "2025-11-14",
+      "start": null,
+      "opponent": "Wyoming",
+      "venueId": "leavey-center",
+      "attendance": 415,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2026,
+      "date": "2025-11-16",
+      "start": null,
+      "opponent": "Arizona St.",
+      "venueId": "leavey-center",
+      "attendance": 448,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2026,
+      "date": "2025-11-23",
+      "start": null,
+      "opponent": "Fresno St.",
+      "venueId": "leavey-center",
+      "attendance": 283,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2026,
+      "date": "2025-12-06",
+      "start": null,
+      "opponent": "Simpson (CA)",
+      "venueId": "leavey-center",
+      "attendance": 640,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2026,
+      "date": "2025-12-28",
+      "start": null,
+      "opponent": "San Diego",
+      "venueId": "leavey-center",
+      "attendance": 356,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2026,
+      "date": "2025-12-30",
+      "start": null,
+      "opponent": "Seattle U",
+      "venueId": "leavey-center",
+      "attendance": 331,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2026,
+      "date": "2026-01-04",
+      "start": null,
+      "opponent": "Gonzaga",
+      "venueId": "leavey-center",
+      "attendance": 376,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2026,
+      "date": "2026-01-15",
+      "start": null,
+      "opponent": "Portland",
+      "venueId": "leavey-center",
+      "attendance": 346,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2026,
+      "date": "2026-01-29",
+      "start": null,
+      "opponent": "Washington St.",
+      "venueId": "leavey-center",
+      "attendance": 441,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2026,
+      "date": "2026-01-31",
+      "start": null,
+      "opponent": "Pepperdine",
+      "venueId": "leavey-center",
+      "attendance": 1952,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2026,
+      "date": "2026-02-19",
+      "start": null,
+      "opponent": "Saint Mary's (CA)",
+      "venueId": "leavey-center",
+      "attendance": 1178,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2026,
+      "date": "2026-02-26",
+      "start": null,
+      "opponent": "Pacific",
+      "venueId": "leavey-center",
+      "attendance": 370,
       "kind": "announced",
       "sourceId": "sidearm"
     },

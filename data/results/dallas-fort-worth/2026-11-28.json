@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-dallas-stars-401892819",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "american-airlines-center",
+      "homeTeamId": "dallas-stars",
+      "home": {
+        "name": "Stars",
+        "score": 7
+      },
+      "away": {
+        "name": "Mammoth",
+        "score": 4
+      },
+      "attendance": 18532,
+      "capturedAt": "2026-11-29T16:59:55.902Z",
+      "duration": {
+        "minutes": 163,
+        "kind": "estimated"
+      },
+      "startedAt": "20:13"
+    },
+    {
+      "eventId": "2026-11-28-espn-unt-football-401862843",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "datcu-stadium",
+      "homeTeamId": "unt-football",
+      "home": {
+        "name": "North Texas",
+        "score": 23
+      },
+      "away": {
+        "name": "UAB",
+        "score": 8
+      },
+      "attendance": 21351,
+      "capturedAt": "2026-11-29T16:59:55.902Z",
+      "duration": {
+        "minutes": 193,
+        "kind": "estimated"
+      },
+      "startedAt": "16:03"
+    }
+  ]
+}

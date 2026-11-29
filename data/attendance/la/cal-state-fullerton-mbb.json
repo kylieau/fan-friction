@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-state-fullerton-mbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "cal-state-fullerton-mbb",
@@ -474,6 +474,17 @@
       "opponent": "Lincoln (CA)",
       "venueId": "titan-gym",
       "attendance": 675,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-mbb",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "Weber St.",
+      "venueId": "titan-gym",
+      "attendance": 528,
       "kind": "announced",
       "sourceId": "sidearm"
     }

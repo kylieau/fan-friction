@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-golden-knights-401892810",
+      "metroId": "las-vegas",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "t-mobile-arena",
+      "homeTeamId": "golden-knights",
+      "home": {
+        "name": "Golden Knights",
+        "score": 6
+      },
+      "away": {
+        "name": "Canadiens",
+        "score": 2
+      },
+      "attendance": 17657,
+      "capturedAt": "2026-11-29T17:00:00.681Z",
+      "duration": {
+        "minutes": 159,
+        "kind": "estimated"
+      },
+      "startedAt": "16:12"
+    },
+    {
+      "eventId": "2026-11-28-espn-unlv-football-401864548",
+      "metroId": "las-vegas",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "allegiant-stadium",
+      "homeTeamId": "unlv-football",
+      "home": {
+        "name": "UNLV",
+        "score": 34
+      },
+      "away": {
+        "name": "Nevada",
+        "score": 14
+      },
+      "attendance": 33894,
+      "capturedAt": "2026-11-29T17:00:00.681Z",
+      "duration": {
+        "minutes": 194,
+        "kind": "estimated"
+      },
+      "startedAt": "21:00"
+    },
+    {
+      "eventId": "2026-11-28-espn-unlv-mbb-401924913",
+      "metroId": "las-vegas",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "thomas-mack-center",
+      "homeTeamId": "unlv-mbb",
+      "home": {
+        "name": "UNLV",
+        "score": 99
+      },
+      "away": {
+        "name": "UT Rio Grande",
+        "score": 76
+      },
+      "attendance": 4076,
+      "capturedAt": "2026-11-29T17:00:00.681Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    }
+  ]
+}

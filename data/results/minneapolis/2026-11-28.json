@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-st-thomas-hockey-401904563",
+      "metroId": "minneapolis",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "anderson-arena",
+      "homeTeamId": "st-thomas-hockey",
+      "home": {
+        "name": "St Thomas",
+        "score": 2
+      },
+      "away": {
+        "name": "Bemidji State",
+        "score": 1
+      },
+      "note": "OT",
+      "capturedAt": "2026-11-29T17:00:02.093Z"
+    }
+  ]
+}

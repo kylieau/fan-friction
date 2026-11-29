@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-devils-401892813",
+      "metroId": "new-york",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "prudential-center",
+      "homeTeamId": "devils",
+      "home": {
+        "name": "Devils",
+        "score": 2
+      },
+      "away": {
+        "name": "Winnipeg Jets",
+        "score": 1
+      },
+      "attendance": 16514,
+      "capturedAt": "2026-11-29T16:59:54.343Z",
+      "duration": {
+        "minutes": 138,
+        "kind": "estimated"
+      },
+      "startedAt": "19:15"
+    },
+    {
+      "eventId": "2026-11-28-espn-ny-rangers-401892814",
+      "metroId": "new-york",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "ny-rangers",
+      "home": {
+        "name": "Rangers",
+        "score": 1
+      },
+      "away": {
+        "name": "Flames",
+        "score": 0
+      },
+      "attendance": 18006,
+      "capturedAt": "2026-11-29T16:59:54.343Z",
+      "duration": {
+        "minutes": 145,
+        "kind": "estimated"
+      },
+      "startedAt": "19:15"
+    },
+    {
+      "eventId": "2026-11-28-espn-rutgers-401858542",
+      "metroId": "new-york",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "shi-stadium",
+      "homeTeamId": "rutgers",
+      "home": {
+        "name": "Rutgers",
+        "score": 21
+      },
+      "away": {
+        "name": "Michigan St",
+        "score": 25
+      },
+      "attendance": 34388,
+      "capturedAt": "2026-11-29T16:59:54.343Z",
+      "duration": {
+        "minutes": 201,
+        "kind": "estimated"
+      },
+      "startedAt": "16:16"
+    },
+    {
+      "eventId": "2026-11-28-espn-seton-hall-mbb-401920890",
+      "metroId": "new-york",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "prudential-center",
+      "homeTeamId": "seton-hall-mbb",
+      "home": {
+        "name": "Seton Hall",
+        "score": 92
+      },
+      "away": {
+        "name": "Siena",
+        "score": 89
+      },
+      "attendance": 6644,
+      "capturedAt": "2026-11-29T16:59:54.343Z",
+      "duration": {
+        "minutes": 132,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

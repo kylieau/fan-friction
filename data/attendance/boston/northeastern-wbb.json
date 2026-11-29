@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "northeastern-wbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "northeastern-wbb",
@@ -45,6 +45,105 @@
       "opponent": "Boston U.",
       "venueId": "cabot-center",
       "attendance": 352,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-wbb",
+      "season": 2024,
+      "date": "2024-01-05",
+      "start": null,
+      "opponent": "Delaware",
+      "venueId": "cabot-center",
+      "attendance": 264,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-wbb",
+      "season": 2024,
+      "date": "2024-01-14",
+      "start": null,
+      "opponent": "Hofstra",
+      "venueId": "cabot-center",
+      "attendance": 271,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-wbb",
+      "season": 2024,
+      "date": "2024-01-21",
+      "start": null,
+      "opponent": "Col. of Charleston",
+      "venueId": "cabot-center",
+      "attendance": 241,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-wbb",
+      "season": 2024,
+      "date": "2024-01-28",
+      "start": null,
+      "opponent": "Campbell",
+      "venueId": "cabot-center",
+      "attendance": 201,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-wbb",
+      "season": 2024,
+      "date": "2024-02-09",
+      "start": null,
+      "opponent": "Monmouth",
+      "venueId": "cabot-center",
+      "attendance": 1172,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-wbb",
+      "season": 2024,
+      "date": "2024-02-11",
+      "start": null,
+      "opponent": "Stony Brook",
+      "venueId": "cabot-center",
+      "attendance": 312,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-wbb",
+      "season": 2024,
+      "date": "2024-02-16",
+      "start": null,
+      "opponent": "Elon",
+      "venueId": "cabot-center",
+      "attendance": 201,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-wbb",
+      "season": 2024,
+      "date": "2024-03-01",
+      "start": null,
+      "opponent": "N.C. A&T",
+      "venueId": "cabot-center",
+      "attendance": 201,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-wbb",
+      "season": 2024,
+      "date": "2024-03-03",
+      "start": null,
+      "opponent": "Hampton",
+      "venueId": "cabot-center",
+      "attendance": 251,
       "kind": "announced",
       "sourceId": "sidearm"
     },
@@ -320,6 +419,17 @@
       "opponent": "Bryant",
       "venueId": "cabot-center",
       "attendance": 174,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-wbb",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "Merrimack",
+      "venueId": "cabot-center",
+      "attendance": 105,
       "kind": "announced",
       "sourceId": "sidearm"
     }

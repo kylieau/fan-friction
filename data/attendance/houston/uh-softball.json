@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "houston",
   "teamId": "uh-softball",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "uh-softball",
@@ -45,6 +45,138 @@
       "opponent": "Incarnate Word",
       "venueId": "cougar-softball-stadium",
       "attendance": 400,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-03-03",
+      "start": null,
+      "opponent": "McNeese",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 316,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-03-06",
+      "start": null,
+      "opponent": "Texas Tech",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 1113,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-03-07",
+      "start": null,
+      "opponent": "Texas Tech",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 1086,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-03-10",
+      "start": null,
+      "opponent": "Lamar",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 232,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-03-13",
+      "start": null,
+      "opponent": "Kansas",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 525,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-03-14",
+      "start": null,
+      "opponent": "Kansas",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 480,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-03-15",
+      "start": null,
+      "opponent": "Kansas",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 546,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-03-17",
+      "start": null,
+      "opponent": "Texas State",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 406,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-03-18",
+      "start": null,
+      "opponent": "Kentucky",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 438,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-03-27",
+      "start": null,
+      "opponent": "UCF",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 157,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-03-28",
+      "start": null,
+      "opponent": "UCF",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 276,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uh-softball",
+      "season": 2026,
+      "date": "2026-03-29",
+      "start": null,
+      "opponent": "UCF",
+      "venueId": "cougar-softball-stadium",
+      "attendance": 355,
       "kind": "announced",
       "sourceId": "sidearm"
     }

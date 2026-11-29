@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "stony-brook-mbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "stony-brook-mbb",
@@ -540,6 +540,17 @@
       "opponent": "Lindenwood",
       "venueId": "island-federal-arena",
       "attendance": 1309,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-mbb",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "Delaware",
+      "venueId": "island-federal-arena",
+      "attendance": 1232,
       "kind": "announced",
       "sourceId": "sidearm"
     }

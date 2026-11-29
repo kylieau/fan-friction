@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-michigan-mhockey-401904612",
+      "metroId": "detroit",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "yost-ice-arena",
+      "homeTeamId": "michigan-mhockey",
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 8
+      },
+      "away": {
+        "name": "Ferris State",
+        "score": 3
+      },
+      "capturedAt": "2026-11-29T16:59:56.277Z"
+    },
+    {
+      "eventId": "2026-11-28-espn-red-wings-401892812",
+      "metroId": "detroit",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "red-wings",
+      "home": {
+        "name": "Red Wings",
+        "score": 2
+      },
+      "away": {
+        "name": "Predators",
+        "score": 3
+      },
+      "attendance": 18494,
+      "capturedAt": "2026-11-29T16:59:56.277Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

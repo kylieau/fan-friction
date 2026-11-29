@@ -75,6 +75,18 @@
       "code": 61,
       "precipProbability": 35,
       "precipMm": 14
+    },
+    {
+      "metroId": "cleveland",
+      "venueId": "city",
+      "date": "2026-12-08",
+      "basis": "forecast",
+      "capturedAt": "2026-11-29T16:48:29.877Z",
+      "feelsLikeHighF": 36.9,
+      "feelsLikeLowF": 32.2,
+      "code": 53,
+      "precipProbability": 36,
+      "precipMm": 2.9
     }
   ]
 }

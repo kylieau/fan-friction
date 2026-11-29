@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "st-louis",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-blues-401892817",
+      "metroId": "st-louis",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "enterprise-center",
+      "homeTeamId": "blues",
+      "home": {
+        "name": "Blues",
+        "score": 1
+      },
+      "away": {
+        "name": "Capitals",
+        "score": 4
+      },
+      "attendance": 18096,
+      "capturedAt": "2026-11-29T17:00:04.414Z",
+      "duration": {
+        "minutes": 145,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

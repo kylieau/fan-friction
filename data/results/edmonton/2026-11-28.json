@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "edmonton",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-ht-oil-kings-1023359",
+      "metroId": "edmonton",
+      "date": "2026-11-28",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "rogers-place",
+      "homeTeamId": "oil-kings",
+      "home": {
+        "name": "Oil Kings",
+        "score": 7
+      },
+      "away": {
+        "name": "Wheat Kings",
+        "score": 4
+      },
+      "attendance": 7252,
+      "capturedAt": "2026-11-29T17:00:02.930Z"
+    }
+  ]
+}

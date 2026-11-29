@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "minneapolis",
   "teamId": "gophers-volleyball",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "gophers-volleyball",
@@ -628,6 +628,17 @@
       "opponent": "Michigan St.",
       "venueId": "maturi-pavilion",
       "attendance": 4863,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gophers-volleyball",
+      "season": 2026,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "High Point",
+      "venueId": "maturi-pavilion",
+      "attendance": 4724,
       "kind": "announced",
       "sourceId": "sidearm"
     }

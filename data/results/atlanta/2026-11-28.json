@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-gsu-football-401869959",
+      "metroId": "atlanta",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "center-parc-stadium",
+      "homeTeamId": "gsu-football",
+      "home": {
+        "name": "Georgia St",
+        "score": 38
+      },
+      "away": {
+        "name": "Louisiana",
+        "score": 40
+      },
+      "attendance": 13982,
+      "capturedAt": "2026-11-29T16:59:54.914Z",
+      "duration": {
+        "minutes": 194,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-11-28-espn-gt-mbb-401920310",
+      "metroId": "atlanta",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mccamish-pavilion",
+      "homeTeamId": "gt-mbb",
+      "home": {
+        "name": "Georgia Tech",
+        "score": 97
+      },
+      "away": {
+        "name": "Alcorn St",
+        "score": 77
+      },
+      "attendance": 5127,
+      "capturedAt": "2026-11-29T16:59:54.914Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "13:01"
+    },
+    {
+      "eventId": "2026-11-28-espn-ksu-wbb-401927999",
+      "metroId": "atlanta",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ksu-convocation-center",
+      "homeTeamId": "ksu-wbb",
+      "home": {
+        "name": "Kennesaw St",
+        "score": 41
+      },
+      "away": {
+        "name": "Middle Georgia",
+        "score": 55
+      },
+      "attendance": 435,
+      "capturedAt": "2026-11-29T16:59:54.914Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-usf-football-401862839",
+      "metroId": "tampa",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "raymond-james-stadium",
+      "homeTeamId": "usf-football",
+      "home": {
+        "name": "South Florida",
+        "score": 34
+      },
+      "away": {
+        "name": "Tulane",
+        "score": 24
+      },
+      "attendance": 26908,
+      "capturedAt": "2026-11-29T16:59:58.035Z",
+      "duration": {
+        "minutes": 203,
+        "kind": "estimated"
+      },
+      "startedAt": "15:32"
+    }
+  ]
+}

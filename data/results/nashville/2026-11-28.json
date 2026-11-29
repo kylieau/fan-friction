@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-mtsu-football-401871083",
+      "metroId": "nashville",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "floyd-stadium",
+      "homeTeamId": "mtsu-football",
+      "home": {
+        "name": "MTSU",
+        "score": 49
+      },
+      "away": {
+        "name": "New Mexico St",
+        "score": 35
+      },
+      "attendance": 8952,
+      "capturedAt": "2026-11-29T16:59:59.070Z",
+      "duration": {
+        "minutes": 203,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-11-28-espn-mtsu-mbb-401928620",
+      "metroId": "nashville",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "murphy-center",
+      "homeTeamId": "mtsu-mbb",
+      "home": {
+        "name": "MTSU",
+        "score": 91
+      },
+      "away": {
+        "name": "Toccoa Falls",
+        "score": 56
+      },
+      "attendance": 3575,
+      "capturedAt": "2026-11-29T16:59:59.070Z",
+      "duration": {
+        "minutes": 92,
+        "kind": "estimated"
+      },
+      "startedAt": "18:32"
+    },
+    {
+      "eventId": "2026-11-28-espn-vanderbilt-football-401856765",
+      "metroId": "nashville",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "firstbank-stadium",
+      "homeTeamId": "vanderbilt-football",
+      "home": {
+        "name": "Vanderbilt",
+        "score": 12
+      },
+      "away": {
+        "name": "Tennessee",
+        "score": 26
+      },
+      "attendance": 35000,
+      "capturedAt": "2026-11-29T16:59:59.070Z",
+      "duration": {
+        "minutes": 209,
+        "kind": "estimated"
+      },
+      "startedAt": "19:04"
+    }
+  ]
+}

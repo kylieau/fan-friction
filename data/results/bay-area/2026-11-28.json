@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-cal-football-401858315",
+      "metroId": "bay-area",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "california-memorial-stadium",
+      "homeTeamId": "cal-football",
+      "home": {
+        "name": "California",
+        "score": 41
+      },
+      "away": {
+        "name": "Pitt",
+        "score": 17
+      },
+      "attendance": 23480,
+      "capturedAt": "2026-11-29T16:59:55.183Z",
+      "duration": {
+        "minutes": 205,
+        "kind": "estimated"
+      },
+      "startedAt": "19:35"
+    },
+    {
+      "eventId": "2026-11-28-espn-cal-wbb-401930137",
+      "metroId": "bay-area",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "haas-pavilion",
+      "homeTeamId": "cal-wbb",
+      "home": {
+        "name": "California",
+        "score": 79
+      },
+      "away": {
+        "name": "East Carolina",
+        "score": 49
+      },
+      "attendance": 1954,
+      "capturedAt": "2026-11-29T16:59:55.183Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-11-28-espn-stanford-football-401858316",
+      "metroId": "bay-area",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "stanford-stadium",
+      "homeTeamId": "stanford-football",
+      "home": {
+        "name": "Stanford",
+        "score": 35
+      },
+      "away": {
+        "name": "SMU",
+        "score": 34
+      },
+      "attendance": 16795,
+      "capturedAt": "2026-11-29T16:59:55.183Z",
+      "duration": {
+        "minutes": 212,
+        "kind": "estimated"
+      },
+      "startedAt": "15:33"
+    }
+  ]
+}

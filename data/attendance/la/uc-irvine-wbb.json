@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "uc-irvine-wbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "uc-irvine-wbb",
@@ -474,6 +474,17 @@
       "opponent": "Jacksonville St.",
       "venueId": "bren-events-center",
       "attendance": 498,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uc-irvine-wbb",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "Utah St.",
+      "venueId": "bren-events-center",
+      "attendance": 549,
       "kind": "announced",
       "sourceId": "sidearm"
     }

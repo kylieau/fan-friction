@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "iona-wbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "iona-wbb",
@@ -34,6 +34,138 @@
       "opponent": "UIC",
       "venueId": "hynes-athletics-center",
       "attendance": 390,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2025-12-03",
+      "start": null,
+      "opponent": "UMass Lowell",
+      "venueId": "hynes-athletics-center",
+      "attendance": 630,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2025-12-13",
+      "start": null,
+      "opponent": "Dartmouth",
+      "venueId": "hynes-athletics-center",
+      "attendance": 637,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2025-12-19",
+      "start": null,
+      "opponent": "Sacred Heart",
+      "venueId": "hynes-athletics-center",
+      "attendance": 780,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2025-12-29",
+      "start": null,
+      "opponent": "Rider",
+      "venueId": "hynes-athletics-center",
+      "attendance": 675,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2026-01-03",
+      "start": null,
+      "opponent": "Siena",
+      "venueId": "hynes-athletics-center",
+      "attendance": 636,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2026-01-14",
+      "start": null,
+      "opponent": "Merrimack",
+      "venueId": "hynes-athletics-center",
+      "attendance": 1525,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2026-01-19",
+      "start": null,
+      "opponent": "Saint Peter's",
+      "venueId": "hynes-athletics-center",
+      "attendance": 579,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2026-01-24",
+      "start": null,
+      "opponent": "Marist",
+      "venueId": "hynes-athletics-center",
+      "attendance": 726,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2026-02-05",
+      "start": null,
+      "opponent": "Mount St. Mary's",
+      "venueId": "hynes-athletics-center",
+      "attendance": 546,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2026-02-12",
+      "start": null,
+      "opponent": "Canisius",
+      "venueId": "hynes-athletics-center",
+      "attendance": 805,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2026-02-14",
+      "start": null,
+      "opponent": "Niagara",
+      "venueId": "hynes-athletics-center",
+      "attendance": 846,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2026,
+      "date": "2026-02-26",
+      "start": null,
+      "opponent": "Manhattan",
+      "venueId": "hynes-athletics-center",
+      "attendance": 656,
       "kind": "announced",
       "sourceId": "sidearm"
     },

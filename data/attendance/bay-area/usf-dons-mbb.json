@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "usf-dons-mbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "usf-dons-mbb",
@@ -562,6 +562,17 @@
       "opponent": "Louisiana",
       "venueId": "war-memorial-sobrato-center",
       "attendance": 748,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usf-dons-mbb",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "Bethune-Cookman",
+      "venueId": "war-memorial-sobrato-center",
+      "attendance": 808,
       "kind": "announced",
       "sourceId": "sidearm"
     }

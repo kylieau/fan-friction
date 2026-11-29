@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-duquesne-mbb-401925783",
+      "metroId": "pittsburgh",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-cooper-fieldhouse",
+      "homeTeamId": "duquesne-mbb",
+      "home": {
+        "name": "Duquesne",
+        "score": 79
+      },
+      "away": {
+        "name": "SC State",
+        "score": 53
+      },
+      "attendance": 2378,
+      "capturedAt": "2026-11-29T16:59:57.749Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "19:32"
+    },
+    {
+      "eventId": "2026-11-28-espn-penguins-401892815",
+      "metroId": "pittsburgh",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "penguins",
+      "home": {
+        "name": "Penguins",
+        "score": 3
+      },
+      "away": {
+        "name": "Maple Leafs",
+        "score": 2
+      },
+      "attendance": 17566,
+      "note": "OT",
+      "capturedAt": "2026-11-29T16:59:57.749Z",
+      "duration": {
+        "minutes": 149,
+        "kind": "estimated"
+      },
+      "startedAt": "19:15"
+    }
+  ]
+}

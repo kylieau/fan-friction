@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-bulls-401910048",
+      "metroId": "chicago",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "united-center",
+      "homeTeamId": "bulls",
+      "home": {
+        "name": "Bulls",
+        "score": 108
+      },
+      "away": {
+        "name": "Pacers",
+        "score": 107
+      },
+      "attendance": 19755,
+      "capturedAt": "2026-11-29T16:59:55.560Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    },
+    {
+      "eventId": "2026-11-28-espn-northwestern-football-401858537",
+      "metroId": "chicago",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ryan-field",
+      "homeTeamId": "northwestern-football",
+      "home": {
+        "name": "Northwestern",
+        "score": 31
+      },
+      "away": {
+        "name": "Illinois",
+        "score": 17
+      },
+      "attendance": 29018,
+      "capturedAt": "2026-11-29T16:59:55.560Z",
+      "duration": {
+        "minutes": 178,
+        "kind": "estimated"
+      },
+      "startedAt": "12:31"
+    }
+  ]
+}

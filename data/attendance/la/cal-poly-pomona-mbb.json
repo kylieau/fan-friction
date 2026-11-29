@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-poly-pomona-mbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "cal-poly-pomona-mbb",
@@ -397,6 +397,17 @@
       "opponent": "Vanguard",
       "venueId": "kellogg-arena",
       "attendance": 125,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-poly-pomona-mbb",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "Biola",
+      "venueId": "kellogg-arena",
+      "attendance": 112,
       "kind": "announced",
       "sourceId": "sidearm"
     }

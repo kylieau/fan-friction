@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-osu-football-401858540",
+      "metroId": "columbus",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ohio-stadium",
+      "homeTeamId": "osu-football",
+      "home": {
+        "name": "Ohio State Buckeyes",
+        "score": 45
+      },
+      "away": {
+        "name": "Michigan Wolverines",
+        "score": 0
+      },
+      "attendance": 105708,
+      "capturedAt": "2026-11-29T16:59:58.624Z",
+      "duration": {
+        "minutes": 197,
+        "kind": "estimated"
+      },
+      "startedAt": "12:13"
+    }
+  ]
+}

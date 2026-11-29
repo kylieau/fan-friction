@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-texas-state-wbb-401928089",
+      "metroId": "austin",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "strahan-arena",
+      "homeTeamId": "texas-state-wbb",
+      "home": {
+        "name": "Texas St",
+        "score": 70
+      },
+      "away": {
+        "name": "UTEP",
+        "score": 48
+      },
+      "attendance": 777,
+      "capturedAt": "2026-11-29T16:59:59.418Z",
+      "duration": {
+        "minutes": 106,
+        "kind": "estimated"
+      },
+      "startedAt": "17:03"
+    }
+  ]
+}

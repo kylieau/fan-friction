@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-salt-lake-city-stars-401914614",
+      "metroId": "salt-lake-city",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "maverik-center",
+      "homeTeamId": "salt-lake-city-stars",
+      "home": {
+        "name": "Stars",
+        "score": 112
+      },
+      "away": {
+        "name": "Stockton Kings",
+        "score": 119
+      },
+      "attendance": 4347,
+      "note": "OT",
+      "capturedAt": "2026-11-29T17:00:02.564Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    }
+  ]
+}

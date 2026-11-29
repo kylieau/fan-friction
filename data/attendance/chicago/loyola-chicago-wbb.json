@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "teamId": "loyola-chicago-wbb",
+  "collectedOn": "2026-11-29",
+  "games": [
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2026,
+      "date": "2025-11-06",
+      "start": null,
+      "opponent": "Green Bay",
+      "venueId": "gentile-arena",
+      "attendance": 210,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2026,
+      "date": "2025-11-16",
+      "start": null,
+      "opponent": "UMES",
+      "venueId": "gentile-arena",
+      "attendance": 576,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2026,
+      "date": "2025-11-18",
+      "start": null,
+      "opponent": "Illinois St.",
+      "venueId": "gentile-arena",
+      "attendance": 566,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2026,
+      "date": "2025-12-07",
+      "start": null,
+      "opponent": "Western Mich.",
+      "venueId": "gentile-arena",
+      "attendance": 382,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2026,
+      "date": "2025-12-15",
+      "start": null,
+      "opponent": "Oakland",
+      "venueId": "gentile-arena",
+      "attendance": 3825,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2026,
+      "date": "2025-12-22",
+      "start": null,
+      "opponent": "Austin Peay",
+      "venueId": "gentile-arena",
+      "attendance": 390,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2026,
+      "date": "2025-12-31",
+      "start": null,
+      "opponent": "Davidson",
+      "venueId": "gentile-arena",
+      "attendance": 317,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2026,
+      "date": "2026-01-03",
+      "start": null,
+      "opponent": "Rhode Island",
+      "venueId": "gentile-arena",
+      "attendance": 371,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2026,
+      "date": "2026-01-11",
+      "start": null,
+      "opponent": "Saint Louis",
+      "venueId": "gentile-arena",
+      "attendance": 428,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2026,
+      "date": "2026-01-21",
+      "start": null,
+      "opponent": "La Salle",
+      "venueId": "gentile-arena",
+      "attendance": 420,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2027,
+      "date": "2026-11-03",
+      "start": null,
+      "opponent": "Wright St.",
+      "venueId": "gentile-arena",
+      "attendance": 347,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2027,
+      "date": "2026-11-11",
+      "start": null,
+      "opponent": "Arkansas St.",
+      "venueId": "gentile-arena",
+      "attendance": 189,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2027,
+      "date": "2026-11-14",
+      "start": null,
+      "opponent": "Milwaukee",
+      "venueId": "gentile-arena",
+      "attendance": 372,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2027,
+      "date": "2026-11-24",
+      "start": null,
+      "opponent": "DePaul",
+      "venueId": "gentile-arena",
+      "attendance": 437,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "metroId": "mexico-city",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-club-america-401931996",
+      "metroId": "mexico-city",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "estadio-banorte",
+      "homeTeamId": "club-america",
+      "home": {
+        "name": "América",
+        "score": 0
+      },
+      "away": {
+        "name": "Monterrey",
+        "score": 2
+      },
+      "capturedAt": "2026-11-29T17:00:00.461Z"
+    }
+  ]
+}

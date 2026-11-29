@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-avalanche-401892820",
+      "metroId": "denver",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ball-arena",
+      "homeTeamId": "avalanche",
+      "home": {
+        "name": "Avalanche",
+        "score": 6
+      },
+      "away": {
+        "name": "Sharks",
+        "score": 3
+      },
+      "attendance": 18120,
+      "capturedAt": "2026-11-29T17:00:04.669Z",
+      "duration": {
+        "minutes": 157,
+        "kind": "estimated"
+      },
+      "startedAt": "21:09"
+    }
+  ]
+}

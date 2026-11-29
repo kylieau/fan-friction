@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "montreal",
+  "date": "2026-12-14",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "montreal",
+      "venueId": "city",
+      "date": "2026-12-14",
+      "basis": "forecast",
+      "capturedAt": "2026-11-29T16:46:34.025Z",
+      "feelsLikeHighF": 40.3,
+      "feelsLikeLowF": 26.3,
+      "code": 63,
+      "precipProbability": 20,
+      "precipMm": 25.2
+    }
+  ]
+}

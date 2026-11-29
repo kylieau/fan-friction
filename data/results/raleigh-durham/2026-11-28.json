@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-hurricanes-401892816",
+      "metroId": "raleigh-durham",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lenovo-center",
+      "homeTeamId": "hurricanes",
+      "home": {
+        "name": "Hurricanes",
+        "score": 3
+      },
+      "away": {
+        "name": "Senators",
+        "score": 2
+      },
+      "attendance": 18859,
+      "capturedAt": "2026-11-29T17:00:04.118Z",
+      "duration": {
+        "minutes": 144,
+        "kind": "estimated"
+      },
+      "startedAt": "19:15"
+    },
+    {
+      "eventId": "2026-11-28-espn-nc-state-mbb-401918961",
+      "metroId": "raleigh-durham",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lenovo-center",
+      "homeTeamId": "nc-state-mbb",
+      "home": {
+        "name": "NC State",
+        "score": 96
+      },
+      "away": {
+        "name": "Elon",
+        "score": 72
+      },
+      "attendance": 11596,
+      "capturedAt": "2026-11-29T17:00:04.118Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "12:01"
+    },
+    {
+      "eventId": "2026-11-28-espn-unc-football-401858313",
+      "metroId": "raleigh-durham",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "kenan-stadium",
+      "homeTeamId": "unc-football",
+      "home": {
+        "name": "North Carolina",
+        "score": 35
+      },
+      "away": {
+        "name": "NC State",
+        "score": 6
+      },
+      "attendance": 45138,
+      "capturedAt": "2026-11-29T17:00:04.118Z",
+      "duration": {
+        "minutes": 190,
+        "kind": "estimated"
+      },
+      "startedAt": "12:01"
+    }
+  ]
+}

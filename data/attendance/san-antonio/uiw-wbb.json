@@ -2,8 +2,19 @@
   "schema": 1,
   "metroId": "san-antonio",
   "teamId": "uiw-wbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-29",
   "games": [
+    {
+      "teamId": "uiw-wbb",
+      "season": 2025,
+      "date": "2024-11-11",
+      "start": null,
+      "opponent": "Nelson",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 208,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
     {
       "teamId": "uiw-wbb",
       "season": 2026,
@@ -56,6 +67,94 @@
       "opponent": "Houston Christian",
       "venueId": "mcdermott-convocation-center",
       "attendance": 100,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2026-01-15",
+      "start": null,
+      "opponent": "East Texas A&M",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 150,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2026-01-17",
+      "start": null,
+      "opponent": "Northwestern St.",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 113,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2026-01-24",
+      "start": null,
+      "opponent": "A&M-Corpus Christi",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 90,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2026-01-31",
+      "start": null,
+      "opponent": "UTRGV",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 151,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2026-02-12",
+      "start": null,
+      "opponent": "New Orleans",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 100,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2026-02-14",
+      "start": null,
+      "opponent": "Nicholls",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 174,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2026-02-26",
+      "start": null,
+      "opponent": "SFA",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 150,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2026,
+      "date": "2026-02-28",
+      "start": null,
+      "opponent": "Lamar University",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 250,
       "kind": "announced",
       "sourceId": "sidearm"
     },

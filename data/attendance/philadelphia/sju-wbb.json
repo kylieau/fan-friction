@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "teamId": "sju-wbb",
+  "collectedOn": "2026-11-29",
+  "games": [
+    {
+      "teamId": "sju-wbb",
+      "season": 2025,
+      "date": "2024-11-06",
+      "start": null,
+      "opponent": "Goldey-Beacom",
+      "venueId": "hagan-arena",
+      "attendance": 985,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-wbb",
+      "season": 2025,
+      "date": "2024-11-27",
+      "start": null,
+      "opponent": "Saint Francis",
+      "venueId": "hagan-arena",
+      "attendance": 650,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-wbb",
+      "season": 2025,
+      "date": "2024-12-01",
+      "start": null,
+      "opponent": "Villanova",
+      "venueId": "hagan-arena",
+      "attendance": 1783,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-wbb",
+      "season": 2025,
+      "date": "2024-12-09",
+      "start": null,
+      "opponent": "Maine",
+      "venueId": "hagan-arena",
+      "attendance": 884,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-wbb",
+      "season": 2025,
+      "date": "2024-12-20",
+      "start": null,
+      "opponent": "Howard",
+      "venueId": "hagan-arena",
+      "attendance": 2102,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "sju-wbb",
+      "season": 2025,
+      "date": "2024-12-21",
+      "start": null,
+      "opponent": "Col. of Charleston",
+      "venueId": "hagan-arena",
+      "attendance": 864,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
+}

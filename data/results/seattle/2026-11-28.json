@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-kraken-401892822",
+      "metroId": "seattle",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "climate-pledge-arena",
+      "homeTeamId": "kraken",
+      "home": {
+        "name": "Kraken",
+        "score": 2
+      },
+      "away": {
+        "name": "Oilers",
+        "score": 3
+      },
+      "attendance": 17151,
+      "note": "OT",
+      "capturedAt": "2026-11-29T16:59:53.780Z",
+      "duration": {
+        "minutes": 153,
+        "kind": "estimated"
+      },
+      "startedAt": "22:10"
+    }
+  ]
+}

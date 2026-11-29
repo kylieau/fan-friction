@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "ucsd-mbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "ucsd-mbb",
@@ -122,6 +122,61 @@
       "opponent": "CSUN",
       "venueId": "liontree-arena",
       "attendance": 1277,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-mbb",
+      "season": 2024,
+      "date": "2024-02-15",
+      "start": null,
+      "opponent": "UC Santa Barbara",
+      "venueId": "liontree-arena",
+      "attendance": 1892,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-mbb",
+      "season": 2024,
+      "date": "2024-02-17",
+      "start": null,
+      "opponent": "Cal St. Fullerton",
+      "venueId": "liontree-arena",
+      "attendance": 1134,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-mbb",
+      "season": 2024,
+      "date": "2024-02-24",
+      "start": null,
+      "opponent": "UC Irvine",
+      "venueId": "liontree-arena",
+      "attendance": 1864,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-mbb",
+      "season": 2024,
+      "date": "2024-03-07",
+      "start": null,
+      "opponent": "UC Davis",
+      "venueId": "liontree-arena",
+      "attendance": 1373,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-mbb",
+      "season": 2024,
+      "date": "2024-03-09",
+      "start": null,
+      "opponent": "Cal Poly",
+      "venueId": "liontree-arena",
+      "attendance": 1454,
       "kind": "announced",
       "sourceId": "sidearm"
     },
@@ -485,6 +540,17 @@
       "opponent": "Texas Southern",
       "venueId": "liontree-arena",
       "attendance": 1632,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-mbb",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "LMU (CA)",
+      "venueId": "liontree-arena",
+      "attendance": 1144,
       "kind": "announced",
       "sourceId": "sidearm"
     }

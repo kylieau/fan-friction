@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "teamId": "bu-whockey",
+  "collectedOn": "2026-11-29",
+  "games": [
+    {
+      "teamId": "bu-whockey",
+      "season": 2027,
+      "date": "2026-10-16",
+      "start": null,
+      "opponent": "Colgate",
+      "venueId": "walter-brown-arena",
+      "attendance": 1221,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-whockey",
+      "season": 2027,
+      "date": "2026-10-17",
+      "start": null,
+      "opponent": "Colgate",
+      "venueId": "walter-brown-arena",
+      "attendance": 2425,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-whockey",
+      "season": 2027,
+      "date": "2026-10-23",
+      "start": null,
+      "opponent": "Yale",
+      "venueId": "walter-brown-arena",
+      "attendance": 802,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "usd-mbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "usd-mbb",
@@ -628,6 +628,17 @@
       "opponent": "UC Riverside",
       "venueId": "jenny-craig-pavilion",
       "attendance": 826,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-mbb",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "Northern Colo.",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 1519,
       "kind": "announced",
       "sourceId": "sidearm"
     }

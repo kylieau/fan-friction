@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "santa-clara-mbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "santa-clara-mbb",
@@ -573,6 +573,17 @@
       "opponent": "VCU",
       "venueId": "leavey-center",
       "attendance": 1977,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-mbb",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "Utah Tech",
+      "venueId": "leavey-center",
+      "attendance": 1394,
       "kind": "announced",
       "sourceId": "sidearm"
     }

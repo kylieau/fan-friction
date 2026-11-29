@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-psu-wbb-401927002",
+      "metroId": "portland",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "viking-pavilion",
+      "homeTeamId": "psu-wbb",
+      "home": {
+        "name": "Portland St",
+        "score": 47
+      },
+      "away": {
+        "name": "Santa Barbara",
+        "score": 58
+      },
+      "attendance": 587,
+      "capturedAt": "2026-11-29T17:00:03.855Z",
+      "duration": {
+        "minutes": 104,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-11-28-espn-timbers-401933721",
+      "metroId": "portland",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "providence-park",
+      "homeTeamId": "timbers",
+      "home": {
+        "name": "Timbers",
+        "score": 2
+      },
+      "away": {
+        "name": "FC Dallas",
+        "score": 2
+      },
+      "capturedAt": "2026-11-29T17:00:03.855Z"
+    },
+    {
+      "eventId": "2026-11-28-ht-portland-winterhawks-1023358",
+      "metroId": "portland",
+      "date": "2026-11-28",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "veterans-memorial-coliseum",
+      "homeTeamId": "portland-winterhawks",
+      "home": {
+        "name": "Winterhawks",
+        "score": 3
+      },
+      "away": {
+        "name": "Silvertips",
+        "score": 5
+      },
+      "attendance": 5328,
+      "capturedAt": "2026-11-29T17:00:03.856Z"
+    }
+  ]
+}

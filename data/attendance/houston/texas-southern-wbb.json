@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "teamId": "texas-southern-wbb",
+  "collectedOn": "2026-11-29",
+  "games": [
+    {
+      "teamId": "texas-southern-wbb",
+      "season": 2024,
+      "date": "2023-12-30",
+      "start": null,
+      "opponent": "Tarleton State",
+      "venueId": "hpe-arena",
+      "attendance": 340,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
+}

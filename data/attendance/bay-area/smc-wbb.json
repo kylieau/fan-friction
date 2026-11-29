@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "smc-wbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "smc-wbb",
@@ -485,6 +485,17 @@
       "opponent": "Chico St.",
       "venueId": "university-credit-union-pavilion",
       "attendance": 308,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "smc-wbb",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "San Jose St.",
+      "venueId": "university-credit-union-pavilion",
+      "attendance": 302,
       "kind": "announced",
       "sourceId": "sidearm"
     }

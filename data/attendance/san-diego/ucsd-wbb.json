@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "metroId": "san-diego",
+  "teamId": "ucsd-wbb",
+  "collectedOn": "2026-11-29",
+  "games": [
+    {
+      "teamId": "ucsd-wbb",
+      "season": 2026,
+      "date": "2025-11-07",
+      "start": null,
+      "opponent": "Denver",
+      "venueId": "liontree-arena",
+      "attendance": 1292,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-wbb",
+      "season": 2026,
+      "date": "2025-11-12",
+      "start": null,
+      "opponent": "Sacramento St.",
+      "venueId": "liontree-arena",
+      "attendance": 341,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-wbb",
+      "season": 2026,
+      "date": "2025-11-22",
+      "start": null,
+      "opponent": "Air Force",
+      "venueId": "liontree-arena",
+      "attendance": 1282,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-wbb",
+      "season": 2026,
+      "date": "2025-11-24",
+      "start": null,
+      "opponent": "Occidental",
+      "venueId": "liontree-arena",
+      "attendance": 1183,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-wbb",
+      "season": 2026,
+      "date": "2025-12-06",
+      "start": null,
+      "opponent": "Long Beach St.",
+      "venueId": "liontree-arena",
+      "attendance": 245,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-wbb",
+      "season": 2027,
+      "date": "2026-11-12",
+      "start": null,
+      "opponent": "Portland St.",
+      "venueId": "liontree-arena",
+      "attendance": 4000,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-wbb",
+      "season": 2027,
+      "date": "2026-11-15",
+      "start": null,
+      "opponent": "San Francisco",
+      "venueId": "liontree-arena",
+      "attendance": 1230,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-wbb",
+      "season": 2027,
+      "date": "2026-11-24",
+      "start": null,
+      "opponent": "Whittier",
+      "venueId": "liontree-arena",
+      "attendance": 1154,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-delaware-wbb-401930136",
+      "metroId": "philadelphia",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "haas-pavilion",
+      "homeTeamId": "delaware-wbb",
+      "home": {
+        "name": "Delaware",
+        "score": 77
+      },
+      "away": {
+        "name": "Gardner-Webb",
+        "score": 46
+      },
+      "attendance": 1954,
+      "capturedAt": "2026-11-29T16:59:57.378Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "17:29"
+    },
+    {
+      "eventId": "2026-11-28-espn-flyers-401892818",
+      "metroId": "philadelphia",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "flyers",
+      "home": {
+        "name": "Flyers",
+        "score": 1
+      },
+      "away": {
+        "name": "Islanders",
+        "score": 2
+      },
+      "attendance": 19154,
+      "capturedAt": "2026-11-29T16:59:57.378Z",
+      "duration": {
+        "minutes": 149,
+        "kind": "estimated"
+      },
+      "startedAt": "19:42"
+    },
+    {
+      "eventId": "2026-11-28-espn-penn-mbb-401921186",
+      "metroId": "philadelphia",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "the-palestra",
+      "homeTeamId": "penn-mbb",
+      "home": {
+        "name": "Penn",
+        "score": 83
+      },
+      "away": {
+        "name": "Bucknell",
+        "score": 68
+      },
+      "attendance": 1644,
+      "capturedAt": "2026-11-29T16:59:57.378Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "18:10"
+    },
+    {
+      "eventId": "2026-11-28-espn-philadelphia-union-401933723",
+      "metroId": "philadelphia",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "subaru-park",
+      "homeTeamId": "philadelphia-union",
+      "home": {
+        "name": "Union",
+        "score": 1
+      },
+      "away": {
+        "name": "Revolution",
+        "score": 0
+      },
+      "attendance": 19451,
+      "capturedAt": "2026-11-29T16:59:57.378Z"
+    }
+  ]
+}

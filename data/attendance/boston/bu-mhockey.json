@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "bu-mhockey",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "bu-mhockey",
@@ -639,6 +639,17 @@
       "opponent": "Denver",
       "venueId": "agganis-arena",
       "attendance": 4513,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-mhockey",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "Denver",
+      "venueId": "agganis-arena",
+      "attendance": 4511,
       "kind": "announced",
       "sourceId": "sidearm"
     }

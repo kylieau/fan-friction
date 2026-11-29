@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "fordham-mbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "fordham-mbb",
@@ -177,6 +177,17 @@
       "opponent": "George Mason",
       "venueId": "rose-hill-gymnasium",
       "attendance": 1246,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-mbb",
+      "season": 2024,
+      "date": "2024-03-09",
+      "start": null,
+      "opponent": "Rhode Island",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 2850,
       "kind": "announced",
       "sourceId": "sidearm"
     },

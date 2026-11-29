@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-asu-hockey-401904923",
+      "metroId": "phoenix",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mullett-arena",
+      "homeTeamId": "asu-hockey",
+      "home": {
+        "name": "Arizona State",
+        "score": 5
+      },
+      "away": {
+        "name": "Alaska Anchorage",
+        "score": 4
+      },
+      "capturedAt": "2026-11-29T16:59:59.632Z"
+    },
+    {
+      "eventId": "2026-11-28-espn-asu-wbb-401916087",
+      "metroId": "phoenix",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "desert-financial-arena",
+      "homeTeamId": "asu-wbb",
+      "home": {
+        "name": "Arizona St",
+        "score": 77
+      },
+      "away": {
+        "name": "Bakersfield",
+        "score": 41
+      },
+      "attendance": 2267,
+      "capturedAt": "2026-11-29T16:59:59.632Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "16:32"
+    }
+  ]
+}

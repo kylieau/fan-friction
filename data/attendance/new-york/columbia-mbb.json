@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "columbia-mbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-11-29",
   "games": [
     {
       "teamId": "columbia-mbb",
@@ -529,6 +529,17 @@
       "opponent": "Saint Peter's",
       "venueId": "levien-gymnasium",
       "attendance": 619,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "columbia-mbb",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "North Florida",
+      "venueId": "levien-gymnasium",
+      "attendance": 684,
       "kind": "announced",
       "sourceId": "sidearm"
     }

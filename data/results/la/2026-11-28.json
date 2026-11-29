@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-kings-401892821",
+      "metroId": "la",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crypto-com-arena",
+      "homeTeamId": "kings",
+      "home": {
+        "name": "Kings",
+        "score": 5
+      },
+      "away": {
+        "name": "Ducks",
+        "score": 4
+      },
+      "attendance": 18145,
+      "capturedAt": "2026-11-29T16:59:52.613Z",
+      "duration": {
+        "minutes": 162,
+        "kind": "estimated"
+      },
+      "startedAt": "21:09"
+    },
+    {
+      "eventId": "2026-11-28-espn-lafc-401933726",
+      "metroId": "la",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bmo-stadium",
+      "homeTeamId": "lafc",
+      "home": {
+        "name": "LAFC",
+        "score": 4
+      },
+      "away": {
+        "name": "CITY SC",
+        "score": 1
+      },
+      "capturedAt": "2026-11-29T16:59:52.613Z"
+    },
+    {
+      "eventId": "2026-11-28-espn-ucla-football-401858543",
+      "metroId": "la",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rose-bowl",
+      "homeTeamId": "ucla-football",
+      "home": {
+        "name": "UCLA",
+        "score": 10
+      },
+      "away": {
+        "name": "USC",
+        "score": 45
+      },
+      "attendance": 81258,
+      "capturedAt": "2026-11-29T16:59:52.613Z",
+      "duration": {
+        "minutes": 197,
+        "kind": "estimated"
+      },
+      "startedAt": "15:35"
+    }
+  ]
+}

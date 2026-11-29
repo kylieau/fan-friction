@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-11-28",
+  "results": [
+    {
+      "eventId": "2026-11-28-espn-fiu-football-401871082",
+      "metroId": "miami",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "pitbull-stadium",
+      "homeTeamId": "fiu-football",
+      "home": {
+        "name": "FIU",
+        "score": 28
+      },
+      "away": {
+        "name": "Sam Houston",
+        "score": 16
+      },
+      "attendance": 7292,
+      "capturedAt": "2026-11-29T16:59:58.295Z",
+      "duration": {
+        "minutes": 200,
+        "kind": "estimated"
+      },
+      "startedAt": "14:07"
+    },
+    {
+      "eventId": "2026-11-28-espn-fort-lauderdale-united-401878601",
+      "metroId": "miami",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "beyond-bancard-field",
+      "homeTeamId": "fort-lauderdale-united",
+      "home": {
+        "name": "Fort Lauderdale Utd",
+        "score": 0
+      },
+      "away": {
+        "name": "DC Power",
+        "score": 2
+      },
+      "attendance": 1324,
+      "capturedAt": "2026-11-29T16:59:58.295Z"
+    },
+    {
+      "eventId": "2026-11-28-espn-miami-hurricanes-football-401858311",
+      "metroId": "miami",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hard-rock-stadium",
+      "homeTeamId": "miami-hurricanes-football",
+      "home": {
+        "name": "Miami",
+        "score": 45
+      },
+      "away": {
+        "name": "Boston College",
+        "score": 11
+      },
+      "attendance": 64641,
+      "capturedAt": "2026-11-29T16:59:58.295Z",
+      "duration": {
+        "minutes": 190,
+        "kind": "estimated"
+      },
+      "startedAt": "12:08"
+    },
+    {
+      "eventId": "2026-11-28-espn-panthers-401892811",
+      "metroId": "miami",
+      "date": "2026-11-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "amerant-bank-arena",
+      "homeTeamId": "panthers",
+      "home": {
+        "name": "Panthers",
+        "score": 1
+      },
+      "away": {
+        "name": "Lightning",
+        "score": 2
+      },
+      "attendance": 19241,
+      "capturedAt": "2026-11-29T16:59:58.295Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "18:08"
+    }
+  ]
+}
