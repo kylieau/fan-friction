@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-blackhawks-401892823",
+      "metroId": "chicago",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "united-center",
+      "homeTeamId": "blackhawks",
+      "home": {
+        "name": "Blackhawks",
+        "score": 3
+      },
+      "away": {
+        "name": "Wild",
+        "score": 2
+      },
+      "attendance": 18867,
+      "capturedAt": "2026-11-30T21:05:14.778Z",
+      "duration": {
+        "minutes": 149,
+        "kind": "estimated"
+      },
+      "startedAt": "14:08"
+    },
+    {
+      "eventId": "2026-11-29-espn-depaul-wbb-401913051",
+      "metroId": "chicago",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wintrust-arena",
+      "homeTeamId": "depaul-wbb",
+      "home": {
+        "name": "DePaul",
+        "score": 74
+      },
+      "away": {
+        "name": "Bucknell",
+        "score": 52
+      },
+      "attendance": 1280,
+      "capturedAt": "2026-11-30T21:05:14.778Z",
+      "duration": {
+        "minutes": 99,
+        "kind": "estimated"
+      },
+      "startedAt": "15:01"
+    },
+    {
+      "eventId": "2026-11-29-espn-uic-mbb-401920280",
+      "metroId": "chicago",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "credit-union-1-arena",
+      "homeTeamId": "uic-mbb",
+      "home": {
+        "name": "UIC",
+        "score": 83
+      },
+      "away": {
+        "name": "Canisius",
+        "score": 66
+      },
+      "attendance": 670,
+      "capturedAt": "2026-11-30T21:05:14.778Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "13:32"
+    },
+    {
+      "eventId": "2026-11-29-ht-chicago-wolves-1029412",
+      "metroId": "chicago",
+      "date": "2026-11-29",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "allstate-arena",
+      "homeTeamId": "chicago-wolves",
+      "home": {
+        "name": "Wolves",
+        "score": 4
+      },
+      "away": {
+        "name": "Stars",
+        "score": 1
+      },
+      "attendance": 5218,
+      "capturedAt": "2026-11-30T21:05:14.781Z"
+    }
+  ]
+}

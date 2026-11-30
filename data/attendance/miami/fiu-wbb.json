@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "miami",
   "teamId": "fiu-wbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-30",
   "games": [
     {
       "teamId": "fiu-wbb",
@@ -628,6 +628,17 @@
       "opponent": "North Dakota",
       "venueId": "ocean-bank-convocation-center",
       "attendance": 78,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fiu-wbb",
+      "season": 2027,
+      "date": "2026-11-29",
+      "start": null,
+      "opponent": "Manhattan",
+      "venueId": "ocean-bank-convocation-center",
+      "attendance": 55,
       "kind": "announced",
       "sourceId": "sidearm"
     }

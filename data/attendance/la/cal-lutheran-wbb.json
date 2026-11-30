@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-lutheran-wbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-11-30",
   "games": [
     {
       "teamId": "cal-lutheran-wbb",
@@ -23,6 +23,127 @@
       "opponent": "Bethesda (CA)",
       "venueId": "gilbert-arena",
       "attendance": 100,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2024,
+      "date": "2023-12-28",
+      "start": null,
+      "opponent": "La Sierra",
+      "venueId": "gilbert-arena",
+      "attendance": 75,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2024,
+      "date": "2023-12-30",
+      "start": null,
+      "opponent": "St. Joseph's (ME)",
+      "venueId": "gilbert-arena",
+      "attendance": 150,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2024,
+      "date": "2024-01-06",
+      "start": null,
+      "opponent": "Chapman",
+      "venueId": "gilbert-arena",
+      "attendance": 125,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2024,
+      "date": "2024-01-10",
+      "start": null,
+      "opponent": "La Verne",
+      "venueId": "gilbert-arena",
+      "attendance": 125,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2024,
+      "date": "2024-01-17",
+      "start": null,
+      "opponent": "Whittier",
+      "venueId": "gilbert-arena",
+      "attendance": 100,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2024,
+      "date": "2024-01-20",
+      "start": null,
+      "opponent": "Caltech",
+      "venueId": "gilbert-arena",
+      "attendance": 125,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2024,
+      "date": "2024-02-03",
+      "start": null,
+      "opponent": "Redlands",
+      "venueId": "gilbert-arena",
+      "attendance": 375,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2024,
+      "date": "2024-02-07",
+      "start": null,
+      "opponent": "Occidental",
+      "venueId": "gilbert-arena",
+      "attendance": 450,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2024,
+      "date": "2024-02-17",
+      "start": null,
+      "opponent": "Pomona-Pitzer",
+      "venueId": "gilbert-arena",
+      "attendance": 475,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2024,
+      "date": "2024-02-22",
+      "start": null,
+      "opponent": "Redlands",
+      "venueId": "gilbert-arena",
+      "attendance": 675,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2024,
+      "date": "2024-02-24",
+      "start": null,
+      "opponent": "Occidental",
+      "venueId": "gilbert-arena",
+      "attendance": 1500,
       "kind": "announced",
       "sourceId": "sidearm"
     },

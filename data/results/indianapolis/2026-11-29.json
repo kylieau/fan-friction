@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-colts-401873088",
+      "metroId": "indianapolis",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lucas-oil-stadium",
+      "homeTeamId": "colts",
+      "home": {
+        "name": "Colts",
+        "score": 30
+      },
+      "away": {
+        "name": "Giants",
+        "score": 34
+      },
+      "attendance": 65226,
+      "capturedAt": "2026-11-30T21:05:28.016Z",
+      "duration": {
+        "minutes": 182,
+        "kind": "estimated"
+      },
+      "startedAt": "13:03"
+    }
+  ]
+}

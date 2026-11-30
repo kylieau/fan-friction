@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-antonio",
   "teamId": "uiw-wbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-11-30",
   "games": [
     {
       "teamId": "uiw-wbb",
@@ -12,6 +12,105 @@
       "opponent": "Nelson",
       "venueId": "mcdermott-convocation-center",
       "attendance": 208,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2025,
+      "date": "2024-11-18",
+      "start": null,
+      "opponent": "Prairie View",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 94,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2025,
+      "date": "2024-11-24",
+      "start": null,
+      "opponent": "Abilene Christian",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 123,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2025,
+      "date": "2024-12-14",
+      "start": null,
+      "opponent": "Schreiner",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 100,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2025,
+      "date": "2024-12-20",
+      "start": null,
+      "opponent": "East Texas A&M",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 76,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2025,
+      "date": "2025-01-09",
+      "start": null,
+      "opponent": "Nicholls",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 66,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2025,
+      "date": "2025-01-16",
+      "start": null,
+      "opponent": "UTRGV",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 117,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2025,
+      "date": "2025-01-18",
+      "start": null,
+      "opponent": "A&M-Corpus Christi",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 231,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2025,
+      "date": "2025-02-06",
+      "start": null,
+      "opponent": "New Orleans",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 118,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2025,
+      "date": "2025-02-08",
+      "start": null,
+      "opponent": "Southeastern La.",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 136,
       "kind": "announced",
       "sourceId": "sidearm"
     },
@@ -177,6 +276,17 @@
       "opponent": "Tex. A&M-Kingsville",
       "venueId": "mcdermott-convocation-center",
       "attendance": 216,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2027,
+      "date": "2026-11-29",
+      "start": null,
+      "opponent": "Our Lady of the Lake",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 101,
       "kind": "announced",
       "sourceId": "sidearm"
     }

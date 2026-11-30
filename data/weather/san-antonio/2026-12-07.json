@@ -99,6 +99,18 @@
       "code": 51,
       "precipProbability": 5,
       "precipMm": 1.5
+    },
+    {
+      "metroId": "san-antonio",
+      "venueId": "city",
+      "date": "2026-12-07",
+      "basis": "forecast",
+      "capturedAt": "2026-11-30T20:57:04.121Z",
+      "feelsLikeHighF": 60,
+      "feelsLikeLowF": 42.4,
+      "code": 2,
+      "precipProbability": 5,
+      "precipMm": 0
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "indianapolis",
   "teamId": "uindy-mbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-30",
   "games": [
     {
       "teamId": "uindy-mbb",
@@ -496,6 +496,17 @@
       "opponent": "Saginaw Valley",
       "venueId": "nicoson-hall",
       "attendance": 258,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-mbb",
+      "season": 2027,
+      "date": "2026-11-29",
+      "start": null,
+      "opponent": "Ky. Wesleyan",
+      "venueId": "nicoson-hall",
+      "attendance": 216,
       "kind": "announced",
       "sourceId": "sidearm"
     }

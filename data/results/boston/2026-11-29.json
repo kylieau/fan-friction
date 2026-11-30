@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-bruins-401892824",
+      "metroId": "boston",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "bruins",
+      "home": {
+        "name": "Bruins",
+        "score": 4
+      },
+      "away": {
+        "name": "Canucks",
+        "score": 3
+      },
+      "attendance": 17850,
+      "note": "OT",
+      "capturedAt": "2026-11-30T21:05:17.087Z",
+      "duration": {
+        "minutes": 162,
+        "kind": "estimated"
+      },
+      "startedAt": "17:08"
+    }
+  ]
+}

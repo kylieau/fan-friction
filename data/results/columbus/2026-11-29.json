@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-osu-mbb-401916320",
+      "metroId": "columbus",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "value-city-arena",
+      "homeTeamId": "osu-mbb",
+      "home": {
+        "name": "Ohio State Buckeyes",
+        "score": 93
+      },
+      "away": {
+        "name": "Lipscomb",
+        "score": 71
+      },
+      "attendance": 8397,
+      "capturedAt": "2026-11-30T21:05:20.708Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "17:31"
+    }
+  ]
+}

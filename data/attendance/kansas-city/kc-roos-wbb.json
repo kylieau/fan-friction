@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "kansas-city",
   "teamId": "kc-roos-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-11-30",
   "games": [
     {
       "teamId": "kc-roos-wbb",
@@ -518,6 +518,17 @@
       "opponent": "Southeast Mo. St.",
       "venueId": "swinney-recreation-center",
       "attendance": 388,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "kc-roos-wbb",
+      "season": 2027,
+      "date": "2026-11-29",
+      "start": null,
+      "opponent": "Park (MO)",
+      "venueId": "swinney-recreation-center",
+      "attendance": 222,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-arizona-cardinals-401873092",
+      "metroId": "phoenix",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "state-farm-stadium",
+      "homeTeamId": "arizona-cardinals",
+      "home": {
+        "name": "Cardinals",
+        "score": 17
+      },
+      "away": {
+        "name": "Commanders",
+        "score": 27
+      },
+      "attendance": 55508,
+      "capturedAt": "2026-11-30T21:05:23.734Z",
+      "duration": {
+        "minutes": 175,
+        "kind": "estimated"
+      },
+      "startedAt": "16:25"
+    },
+    {
+      "eventId": "2026-11-29-espn-asu-wbb-401906110",
+      "metroId": "phoenix",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "desert-financial-arena",
+      "homeTeamId": "asu-wbb",
+      "home": {
+        "name": "Arizona St",
+        "score": 82
+      },
+      "away": {
+        "name": "Wake Forest",
+        "score": 55
+      },
+      "attendance": 2276,
+      "capturedAt": "2026-11-30T21:05:23.734Z",
+      "duration": {
+        "minutes": 116,
+        "kind": "estimated"
+      },
+      "startedAt": "14:32"
+    },
+    {
+      "eventId": "2026-11-29-espn-gcu-mbb-401911348",
+      "metroId": "phoenix",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "global-credit-union-arena",
+      "homeTeamId": "gcu-mbb",
+      "home": {
+        "name": "Grand Canyon",
+        "score": 91
+      },
+      "away": {
+        "name": "Incarnate Word",
+        "score": 71
+      },
+      "attendance": 6803,
+      "capturedAt": "2026-11-30T21:05:23.734Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "20:04"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-texans-401873085",
+      "metroId": "houston",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "reliant-stadium",
+      "homeTeamId": "texans",
+      "home": {
+        "name": "Texans",
+        "score": 26
+      },
+      "away": {
+        "name": "Ravens",
+        "score": 23
+      },
+      "attendance": 70730,
+      "note": "OT",
+      "capturedAt": "2026-11-30T21:05:26.280Z",
+      "duration": {
+        "minutes": 197,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-11-29-espn-uh-mbb-401922232",
+      "metroId": "houston",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fertitta-center",
+      "homeTeamId": "uh-mbb",
+      "home": {
+        "name": "Houston",
+        "score": 95
+      },
+      "away": {
+        "name": "Queens",
+        "score": 60
+      },
+      "attendance": 7035,
+      "capturedAt": "2026-11-30T21:05:26.280Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

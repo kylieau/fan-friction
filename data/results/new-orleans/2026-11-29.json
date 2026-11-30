@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-lsuno-mbb-401922213",
+      "metroId": "new-orleans",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lakefront-arena",
+      "homeTeamId": "lsuno-mbb",
+      "home": {
+        "name": "LSU N Orleans",
+        "score": 86
+      },
+      "away": {
+        "name": "FGCU",
+        "score": 95
+      },
+      "attendance": 733,
+      "capturedAt": "2026-11-30T21:05:29.785Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "17:01"
+    },
+    {
+      "eventId": "2026-11-29-espn-lsuno-wbb-401918587",
+      "metroId": "new-orleans",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lakefront-arena",
+      "homeTeamId": "lsuno-wbb",
+      "home": {
+        "name": "LSU N Orleans",
+        "score": 56
+      },
+      "away": {
+        "name": "Bethune",
+        "score": 72
+      },
+      "attendance": 616,
+      "capturedAt": "2026-11-30T21:05:29.785Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "14:01"
+    },
+    {
+      "eventId": "2026-11-29-espn-tulane-mbb-401917984",
+      "metroId": "new-orleans",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "devlin-fieldhouse",
+      "homeTeamId": "tulane-mbb",
+      "home": {
+        "name": "Tulane",
+        "score": 88
+      },
+      "away": {
+        "name": "UL Monroe",
+        "score": 68
+      },
+      "attendance": 877,
+      "capturedAt": "2026-11-30T21:05:29.785Z",
+      "duration": {
+        "minutes": 120,
+        "kind": "estimated"
+      },
+      "startedAt": "14:01"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-sf-49ers-401873091",
+      "metroId": "bay-area",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "levis-stadium",
+      "homeTeamId": "sf-49ers",
+      "home": {
+        "name": "49ers",
+        "score": 20
+      },
+      "away": {
+        "name": "Seahawks",
+        "score": 17
+      },
+      "attendance": 71797,
+      "capturedAt": "2026-11-30T21:05:13.899Z",
+      "duration": {
+        "minutes": 190,
+        "kind": "estimated"
+      },
+      "startedAt": "16:25"
+    },
+    {
+      "eventId": "2026-11-29-espn-stanford-mbb-401917552",
+      "metroId": "bay-area",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "maples-pavilion",
+      "homeTeamId": "stanford-mbb",
+      "home": {
+        "name": "Stanford",
+        "score": 81
+      },
+      "away": {
+        "name": "Portland",
+        "score": 60
+      },
+      "attendance": 2185,
+      "capturedAt": "2026-11-30T21:05:13.899Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "16:01"
+    },
+    {
+      "eventId": "2026-11-29-espn-warriors-401910059",
+      "metroId": "bay-area",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chase-center",
+      "homeTeamId": "warriors",
+      "home": {
+        "name": "Warriors",
+        "score": 105
+      },
+      "away": {
+        "name": "Clippers",
+        "score": 103
+      },
+      "attendance": 18064,
+      "capturedAt": "2026-11-30T21:05:13.899Z",
+      "duration": {
+        "minutes": 124,
+        "kind": "estimated"
+      },
+      "startedAt": "20:41"
+    }
+  ]
+}

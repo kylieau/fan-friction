@@ -2,8 +2,63 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "fordham-wbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-11-30",
   "games": [
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2024-11-04",
+      "start": null,
+      "opponent": "Adelphi",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 161,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2024-11-08",
+      "start": null,
+      "opponent": "Cal St. Fullerton",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 364,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2024-11-15",
+      "start": null,
+      "opponent": "Saint Peter's",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 204,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2024-11-23",
+      "start": null,
+      "opponent": "Siena",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 321,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2025-01-02",
+      "start": null,
+      "opponent": "Richmond",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 278,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
     {
       "teamId": "fordham-wbb",
       "season": 2026,
@@ -105,6 +160,61 @@
     },
     {
       "teamId": "fordham-wbb",
+      "season": 2026,
+      "date": "2026-01-18",
+      "start": null,
+      "opponent": "St. Bonaventure",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 504,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2026,
+      "date": "2026-01-21",
+      "start": null,
+      "opponent": "Saint Louis",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 1800,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2026,
+      "date": "2026-01-31",
+      "start": null,
+      "opponent": "Rhode Island",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 506,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2026,
+      "date": "2026-02-04",
+      "start": null,
+      "opponent": "Loyola Chicago",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 406,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2026,
+      "date": "2026-02-25",
+      "start": null,
+      "opponent": "Davidson",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 376,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
       "season": 2027,
       "date": "2026-11-02",
       "start": null,
@@ -144,6 +254,17 @@
       "opponent": "Buffalo",
       "venueId": "rose-hill-gymnasium",
       "attendance": 239,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2027,
+      "date": "2026-11-29",
+      "start": null,
+      "opponent": "Hofstra",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 279,
       "kind": "announced",
       "sourceId": "sidearm"
     }

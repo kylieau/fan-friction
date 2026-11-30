@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "st-louis",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-slu-mbb-401911255",
+      "metroId": "st-louis",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "nationwide-arena",
+      "homeTeamId": "slu-mbb",
+      "home": {
+        "name": "Saint Louis",
+        "score": 84
+      },
+      "away": {
+        "name": "South Florida",
+        "score": 87
+      },
+      "attendance": 2696,
+      "capturedAt": "2026-11-30T21:05:33.653Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-motor-city-cruise-401914621",
+      "metroId": "detroit",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wayne-state-fieldhouse",
+      "homeTeamId": "motor-city-cruise",
+      "home": {
+        "name": "Cruise",
+        "score": 107
+      },
+      "away": {
+        "name": "Windy City Bulls",
+        "score": 111
+      },
+      "attendance": 761,
+      "note": "OT",
+      "capturedAt": "2026-11-30T21:05:15.819Z",
+      "duration": {
+        "minutes": 142,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-11-29-espn-pistons-401910055",
+      "metroId": "detroit",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "pistons",
+      "home": {
+        "name": "Pistons",
+        "score": 101
+      },
+      "away": {
+        "name": "Magic",
+        "score": 108
+      },
+      "attendance": 19007,
+      "capturedAt": "2026-11-30T21:05:15.819Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "18:10"
+    }
+  ]
+}

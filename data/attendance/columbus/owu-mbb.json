@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "columbus",
   "teamId": "owu-mbb",
-  "collectedOn": "2026-11-25",
+  "collectedOn": "2026-11-30",
   "games": [
     {
       "teamId": "owu-mbb",
@@ -177,6 +177,17 @@
       "opponent": "Johns Hopkins",
       "venueId": "branch-rickey-arena",
       "attendance": 493,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "owu-mbb",
+      "season": 2027,
+      "date": "2026-11-29",
+      "start": null,
+      "opponent": "Otterbein",
+      "venueId": "branch-rickey-arena",
+      "attendance": 764,
       "kind": "announced",
       "sourceId": "sidearm"
     }

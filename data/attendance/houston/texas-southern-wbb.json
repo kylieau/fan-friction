@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "houston",
   "teamId": "texas-southern-wbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-11-30",
   "games": [
     {
       "teamId": "texas-southern-wbb",
@@ -12,6 +12,39 @@
       "opponent": "Tarleton State",
       "venueId": "hpe-arena",
       "attendance": 340,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "texas-southern-wbb",
+      "season": 2024,
+      "date": "2024-01-15",
+      "start": null,
+      "opponent": "Mississippi Valley State",
+      "venueId": "hpe-arena",
+      "attendance": 347,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "texas-southern-wbb",
+      "season": 2024,
+      "date": "2024-03-04",
+      "start": null,
+      "opponent": "Alcorn State",
+      "venueId": "hpe-arena",
+      "attendance": 730,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "texas-southern-wbb",
+      "season": 2024,
+      "date": "2024-03-09",
+      "start": null,
+      "opponent": "Prairie View",
+      "venueId": "hpe-arena",
+      "attendance": 3612,
       "kind": "announced",
       "sourceId": "sidearm"
     }

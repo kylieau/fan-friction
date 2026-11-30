@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-chargers-401873093",
+      "metroId": "la",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "sofi-stadium",
+      "homeTeamId": "chargers",
+      "home": {
+        "name": "Chargers",
+        "score": 10
+      },
+      "away": {
+        "name": "Patriots",
+        "score": 35
+      },
+      "attendance": 68021,
+      "capturedAt": "2026-11-30T21:05:10.279Z",
+      "duration": {
+        "minutes": 182,
+        "kind": "estimated"
+      },
+      "startedAt": "16:05"
+    },
+    {
+      "eventId": "2026-11-29-espn-ucla-wbb-401918899",
+      "metroId": "la",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "pauley-pavilion",
+      "homeTeamId": "ucla-wbb",
+      "home": {
+        "name": "UCLA",
+        "score": 67
+      },
+      "away": {
+        "name": "Penn",
+        "score": 56
+      },
+      "attendance": 2864,
+      "capturedAt": "2026-11-30T21:05:10.279Z",
+      "duration": {
+        "minutes": 110,
+        "kind": "estimated"
+      },
+      "startedAt": "17:01"
+    }
+  ]
+}

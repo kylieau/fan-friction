@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-browns-401873086",
+      "metroId": "cleveland",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "huntington-bank-field",
+      "homeTeamId": "browns",
+      "home": {
+        "name": "Browns",
+        "score": 13
+      },
+      "away": {
+        "name": "Raiders",
+        "score": 16
+      },
+      "attendance": 64675,
+      "capturedAt": "2026-11-30T21:05:21.019Z",
+      "duration": {
+        "minutes": 177,
+        "kind": "estimated"
+      },
+      "startedAt": "20:23"
+    },
+    {
+      "eventId": "2026-11-29-espn-cavaliers-401910054",
+      "metroId": "cleveland",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rocket-arena",
+      "homeTeamId": "cavaliers",
+      "home": {
+        "name": "Cavaliers",
+        "score": 119
+      },
+      "away": {
+        "name": "Heat",
+        "score": 124
+      },
+      "attendance": 19432,
+      "capturedAt": "2026-11-30T21:05:21.019Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "15:42"
+    }
+  ]
+}

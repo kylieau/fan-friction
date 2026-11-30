@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-salt-lake-city-stars-401914625",
+      "metroId": "salt-lake-city",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "maverik-center",
+      "homeTeamId": "salt-lake-city-stars",
+      "home": {
+        "name": "Stars",
+        "score": 108
+      },
+      "away": {
+        "name": "San Diego Clippers",
+        "score": 109
+      },
+      "attendance": 513,
+      "capturedAt": "2026-11-30T21:05:30.146Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "17:06"
+    },
+    {
+      "eventId": "2026-11-29-espn-utah-jazz-401910053",
+      "metroId": "salt-lake-city",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-jazz",
+      "home": {
+        "name": "Jazz",
+        "score": 112
+      },
+      "away": {
+        "name": "Suns",
+        "score": 105
+      },
+      "attendance": 17867,
+      "capturedAt": "2026-11-30T21:05:30.146Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "17:11"
+    }
+  ]
+}

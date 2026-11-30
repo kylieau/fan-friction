@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-raptors-401910057",
+      "metroId": "toronto",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "scotiabank-arena",
+      "homeTeamId": "raptors",
+      "home": {
+        "name": "Raptors",
+        "score": 118
+      },
+      "away": {
+        "name": "Nuggets",
+        "score": 105
+      },
+      "attendance": 19213,
+      "capturedAt": "2026-11-30T21:05:28.554Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "18:12"
+    },
+    {
+      "eventId": "2026-11-29-ht-marlies-1029416",
+      "metroId": "toronto",
+      "date": "2026-11-29",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "coca-cola-coliseum",
+      "homeTeamId": "marlies",
+      "home": {
+        "name": "Marlies",
+        "score": 2
+      },
+      "away": {
+        "name": "Americans",
+        "score": 3
+      },
+      "attendance": 6022,
+      "note": "SO",
+      "capturedAt": "2026-11-30T21:05:28.555Z"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "metroId": "mexico-city",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-cruz-azul-401932000",
+      "metroId": "mexico-city",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "estadio-banorte",
+      "homeTeamId": "cruz-azul",
+      "home": {
+        "name": "Cruz Azul",
+        "score": 2
+      },
+      "away": {
+        "name": "León",
+        "score": 2
+      },
+      "capturedAt": "2026-11-30T21:05:25.265Z"
+    }
+  ]
+}

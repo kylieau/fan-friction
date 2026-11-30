@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "st-louis",
   "teamId": "siue-mbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-11-30",
   "games": [
     {
       "teamId": "siue-mbb",
@@ -529,6 +529,17 @@
       "opponent": "NIU",
       "venueId": "siue-vadalabene-arena",
       "attendance": 1019,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-mbb",
+      "season": 2027,
+      "date": "2026-11-29",
+      "start": null,
+      "opponent": "UTSA",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 1603,
       "kind": "announced",
       "sourceId": "sidearm"
     }

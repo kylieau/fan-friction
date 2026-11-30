@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-vikings-401873084",
+      "metroId": "minneapolis",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "us-bank-stadium",
+      "homeTeamId": "vikings",
+      "home": {
+        "name": "Vikings",
+        "score": 28
+      },
+      "away": {
+        "name": "Falcons",
+        "score": 14
+      },
+      "attendance": 66839,
+      "capturedAt": "2026-11-30T21:05:28.841Z",
+      "duration": {
+        "minutes": 176,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

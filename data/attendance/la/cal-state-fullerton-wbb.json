@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-state-fullerton-wbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-11-30",
   "games": [
     {
       "teamId": "cal-state-fullerton-wbb",
@@ -12,6 +12,138 @@
       "opponent": "Georgetown",
       "venueId": "titan-gym",
       "attendance": 287,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2024,
+      "date": "2023-11-29",
+      "start": null,
+      "opponent": "San Jose St.",
+      "venueId": "titan-gym",
+      "attendance": 231,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2024,
+      "date": "2023-12-21",
+      "start": null,
+      "opponent": "Santa Clara",
+      "venueId": "titan-gym",
+      "attendance": 176,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2024,
+      "date": "2023-12-30",
+      "start": null,
+      "opponent": "Hawaii",
+      "venueId": "titan-gym",
+      "attendance": 209,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2024,
+      "date": "2024-01-04",
+      "start": null,
+      "opponent": "UC Irvine",
+      "venueId": "titan-gym",
+      "attendance": 172,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2024,
+      "date": "2024-01-13",
+      "start": null,
+      "opponent": "CSUN",
+      "venueId": "titan-gym",
+      "attendance": 189,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2024,
+      "date": "2024-01-20",
+      "start": null,
+      "opponent": "UC Santa Barbara",
+      "venueId": "titan-gym",
+      "attendance": 192,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2024,
+      "date": "2024-01-25",
+      "start": null,
+      "opponent": "Cal Poly",
+      "venueId": "titan-gym",
+      "attendance": 283,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2024,
+      "date": "2024-02-08",
+      "start": null,
+      "opponent": "UC Davis",
+      "venueId": "titan-gym",
+      "attendance": 180,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2024,
+      "date": "2024-02-10",
+      "start": null,
+      "opponent": "CSU Bakersfield",
+      "venueId": "titan-gym",
+      "attendance": 116,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2024,
+      "date": "2024-02-17",
+      "start": null,
+      "opponent": "UC San Diego",
+      "venueId": "titan-gym",
+      "attendance": 129,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2024,
+      "date": "2024-02-29",
+      "start": null,
+      "opponent": "Long Beach St.",
+      "venueId": "titan-gym",
+      "attendance": 417,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2024,
+      "date": "2024-03-07",
+      "start": null,
+      "opponent": "UC Riverside",
+      "venueId": "titan-gym",
+      "attendance": 288,
       "kind": "announced",
       "sourceId": "sidearm"
     },

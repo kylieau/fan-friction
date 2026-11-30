@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-11-29",
+  "results": [
+    {
+      "eventId": "2026-11-29-espn-uw-mbb-401925898",
+      "metroId": "seattle",
+      "date": "2026-11-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "alaska-airlines-arena",
+      "homeTeamId": "uw-mbb",
+      "home": {
+        "name": "Washington",
+        "score": 68
+      },
+      "away": {
+        "name": "Norfolk St",
+        "score": 59
+      },
+      "attendance": 6819,
+      "capturedAt": "2026-11-30T21:05:11.451Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "19:34"
+    }
+  ]
+}
