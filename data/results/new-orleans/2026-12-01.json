@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-laketown-squadron-401914629",
+      "metroId": "new-orleans",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "pontchartrain-center",
+      "homeTeamId": "laketown-squadron",
+      "home": {
+        "name": "Squadron",
+        "score": 90
+      },
+      "away": {
+        "name": "Austin Spurs",
+        "score": 99
+      },
+      "attendance": 1392,
+      "capturedAt": "2026-12-02T05:41:40.711Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

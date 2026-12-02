@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-michigan-mbb-401925734",
+      "metroId": "detroit",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crisler-center",
+      "homeTeamId": "michigan-mbb",
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 90
+      },
+      "away": {
+        "name": "Miss Valley St",
+        "score": 67
+      },
+      "attendance": 9643,
+      "capturedAt": "2026-12-02T05:41:35.051Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    },
+    {
+      "eventId": "2026-12-01-espn-red-wings-401892831",
+      "metroId": "detroit",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "red-wings",
+      "home": {
+        "name": "Red Wings",
+        "score": 1
+      },
+      "away": {
+        "name": "Flames",
+        "score": 3
+      },
+      "attendance": 17561,
+      "capturedAt": "2026-12-02T05:41:35.051Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

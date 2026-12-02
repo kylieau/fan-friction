@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "azusa-pacific-wbb",
-  "collectedOn": "2026-11-30",
+  "collectedOn": "2026-12-01",
   "games": [
     {
       "teamId": "azusa-pacific-wbb",
@@ -166,6 +166,28 @@
       "opponent": "CUI",
       "venueId": "felix-event-center",
       "attendance": 356,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2024,
+      "date": "2024-03-15",
+      "start": null,
+      "opponent": "Cal State LA",
+      "venueId": "felix-event-center",
+      "attendance": 232,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2024,
+      "date": "2024-03-16",
+      "start": null,
+      "opponent": "Mont. St. Billings",
+      "venueId": "felix-event-center",
+      "attendance": 208,
       "kind": "announced",
       "sourceId": "sidearm"
     },

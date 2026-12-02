@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-uc-davis-mbb-401911525",
+      "metroId": "sacramento",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "university-credit-union-center",
+      "homeTeamId": "uc-davis-mbb",
+      "home": {
+        "name": "UC Davis",
+        "score": 60
+      },
+      "away": {
+        "name": "Portland",
+        "score": 66
+      },
+      "attendance": 944,
+      "capturedAt": "2026-12-02T05:41:38.505Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "21:05"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-ucla-mbb-401921875",
+      "metroId": "la",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "pauley-pavilion",
+      "homeTeamId": "ucla-mbb",
+      "home": {
+        "name": "UCLA",
+        "score": 88
+      },
+      "away": {
+        "name": "Oregon",
+        "score": 73
+      },
+      "attendance": 2750,
+      "capturedAt": "2026-12-02T05:41:32.122Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "22:10"
+    }
+  ]
+}

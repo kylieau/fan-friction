@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-16",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "minneapolis",
+      "venueId": "city",
+      "date": "2026-12-16",
+      "basis": "forecast",
+      "capturedAt": "2026-12-02T05:31:32.153Z",
+      "feelsLikeHighF": 27.2,
+      "feelsLikeLowF": 24.3,
+      "code": 3,
+      "precipProbability": 25,
+      "precipMm": 0
+    }
+  ]
+}

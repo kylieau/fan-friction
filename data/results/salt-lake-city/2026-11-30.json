@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-11-30",
+  "results": [
+    {
+      "eventId": "2026-11-30-espn-utah-mammoth-401892830",
+      "metroId": "salt-lake-city",
+      "date": "2026-11-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-mammoth",
+      "home": {
+        "name": "Mammoth",
+        "score": 1
+      },
+      "away": {
+        "name": "Canadiens",
+        "score": 0
+      },
+      "attendance": 14111,
+      "note": "OT",
+      "capturedAt": "2026-12-02T05:41:41.042Z",
+      "duration": {
+        "minutes": 156,
+        "kind": "estimated"
+      },
+      "startedAt": "21:38"
+    }
+  ]
+}

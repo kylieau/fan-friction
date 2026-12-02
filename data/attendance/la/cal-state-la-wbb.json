@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-state-la-wbb",
-  "collectedOn": "2026-11-30",
+  "collectedOn": "2026-12-01",
   "games": [
     {
       "teamId": "cal-state-la-wbb",
@@ -441,6 +441,17 @@
       "opponent": "Point Loma",
       "venueId": "cal-state-la-university-gym",
       "attendance": 113,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-la-wbb",
+      "season": 2027,
+      "date": "2026-11-30",
+      "start": null,
+      "opponent": "CUI",
+      "venueId": "cal-state-la-university-gym",
+      "attendance": 164,
       "kind": "announced",
       "sourceId": "sidearm"
     }

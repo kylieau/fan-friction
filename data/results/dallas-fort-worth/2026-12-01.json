@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-smu-mbb-401918973",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-coliseum",
+      "homeTeamId": "smu-mbb",
+      "home": {
+        "name": "SMU",
+        "score": 98
+      },
+      "away": {
+        "name": "SF Austin",
+        "score": 92
+      },
+      "attendance": 4064,
+      "capturedAt": "2026-12-02T05:41:34.733Z",
+      "duration": {
+        "minutes": 142,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-bulls-401910071",
+      "metroId": "chicago",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "united-center",
+      "homeTeamId": "bulls",
+      "home": {
+        "name": "Bulls",
+        "score": 123
+      },
+      "away": {
+        "name": "Knicks",
+        "score": 117
+      },
+      "attendance": 18127,
+      "capturedAt": "2026-12-02T05:41:34.396Z",
+      "duration": {
+        "minutes": 138,
+        "kind": "estimated"
+      },
+      "startedAt": "20:12"
+    },
+    {
+      "eventId": "2026-12-01-espn-depaul-mbb-401909507",
+      "metroId": "chicago",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wintrust-arena",
+      "homeTeamId": "depaul-mbb",
+      "home": {
+        "name": "DePaul",
+        "score": 102
+      },
+      "away": {
+        "name": "North Alabama",
+        "score": 75
+      },
+      "attendance": 2693,
+      "capturedAt": "2026-12-02T05:41:34.396Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "20:06"
+    },
+    {
+      "eventId": "2026-12-01-espn-northwestern-mbb-401921876",
+      "metroId": "chicago",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "welsh-ryan-arena",
+      "homeTeamId": "northwestern-mbb",
+      "home": {
+        "name": "Northwestern",
+        "score": 73
+      },
+      "away": {
+        "name": "Wisconsin",
+        "score": 82
+      },
+      "attendance": 4543,
+      "capturedAt": "2026-12-02T05:41:34.396Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "21:02"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-nc-state-mbb-401918962",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lenovo-center",
+      "homeTeamId": "nc-state-mbb",
+      "home": {
+        "name": "NC State",
+        "score": 68
+      },
+      "away": {
+        "name": "South Carolina",
+        "score": 72
+      },
+      "attendance": 15115,
+      "capturedAt": "2026-12-02T05:41:42.341Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    },
+    {
+      "eventId": "2026-12-01-espn-nccu-mbb-401927354",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mcdougald-mclendon-arena",
+      "homeTeamId": "nccu-mbb",
+      "home": {
+        "name": "NC Central",
+        "score": 85
+      },
+      "away": {
+        "name": "Toccoa Falls",
+        "score": 39
+      },
+      "attendance": 932,
+      "capturedAt": "2026-12-02T05:41:42.341Z",
+      "duration": {
+        "minutes": 102,
+        "kind": "estimated"
+      },
+      "startedAt": "19:32"
+    },
+    {
+      "eventId": "2026-12-01-espn-nccu-wbb-401925626",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mcdougald-mclendon-arena",
+      "homeTeamId": "nccu-wbb",
+      "home": {
+        "name": "NC Central",
+        "score": 96
+      },
+      "away": {
+        "name": "Carolina U",
+        "score": 55
+      },
+      "attendance": 521,
+      "capturedAt": "2026-12-02T05:41:42.341Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "17:02"
+    },
+    {
+      "eventId": "2026-12-01-espn-unc-mbb-401912712",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "dean-smith-center",
+      "homeTeamId": "unc-mbb",
+      "home": {
+        "name": "North Carolina",
+        "score": 82
+      },
+      "away": {
+        "name": "Arkansas",
+        "score": 83
+      },
+      "attendance": 19510,
+      "capturedAt": "2026-12-02T05:41:42.341Z",
+      "duration": {
+        "minutes": 132,
+        "kind": "estimated"
+      },
+      "startedAt": "19:31"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-11-30",
+  "results": [
+    {
+      "eventId": "2026-11-30-espn-penguins-401892827",
+      "metroId": "pittsburgh",
+      "date": "2026-11-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "penguins",
+      "home": {
+        "name": "Penguins",
+        "score": 3
+      },
+      "away": {
+        "name": "Blue Jackets",
+        "score": 5
+      },
+      "attendance": 14720,
+      "capturedAt": "2026-12-02T05:41:36.438Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

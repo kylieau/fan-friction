@@ -2,8 +2,19 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "fordham-wbb",
-  "collectedOn": "2026-11-30",
+  "collectedOn": "2026-12-01",
   "games": [
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2023-11-10",
+      "start": null,
+      "opponent": "UAlbany",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 347,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
     {
       "teamId": "fordham-wbb",
       "season": 2025,
@@ -56,6 +67,94 @@
       "opponent": "Richmond",
       "venueId": "rose-hill-gymnasium",
       "attendance": 278,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2025-01-08",
+      "start": null,
+      "opponent": "George Washington",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 2850,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2025-01-18",
+      "start": null,
+      "opponent": "Dayton",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 628,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2025-01-25",
+      "start": null,
+      "opponent": "St. Bonaventure",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 478,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2025-01-29",
+      "start": null,
+      "opponent": "Rhode Island",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 226,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2025-02-08",
+      "start": null,
+      "opponent": "George Mason",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 610,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2025-02-16",
+      "start": null,
+      "opponent": "VCU",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 454,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2025-02-19",
+      "start": null,
+      "opponent": "Duquesne",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 316,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2025,
+      "date": "2025-02-26",
+      "start": null,
+      "opponent": "La Salle",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 307,
       "kind": "announced",
       "sourceId": "sidearm"
     },

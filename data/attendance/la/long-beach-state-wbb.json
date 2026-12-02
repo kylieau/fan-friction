@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "long-beach-state-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-12-01",
   "games": [
     {
       "teamId": "long-beach-state-wbb",
@@ -507,6 +507,17 @@
       "opponent": "Santa Clara",
       "venueId": "walter-pyramid",
       "attendance": 726,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "long-beach-state-wbb",
+      "season": 2027,
+      "date": "2026-11-30",
+      "start": null,
+      "opponent": "Hope Int'l",
+      "venueId": "walter-pyramid",
+      "attendance": 585,
       "kind": "announced",
       "sourceId": "sidearm"
     }

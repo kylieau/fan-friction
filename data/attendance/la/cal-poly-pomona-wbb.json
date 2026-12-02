@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-poly-pomona-wbb",
-  "collectedOn": "2026-11-30",
+  "collectedOn": "2026-12-01",
   "games": [
     {
       "teamId": "cal-poly-pomona-wbb",
@@ -111,6 +111,17 @@
       "opponent": "Stanislaus St.",
       "venueId": "kellogg-arena",
       "attendance": 230,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-poly-pomona-wbb",
+      "season": 2024,
+      "date": "2024-02-29",
+      "start": null,
+      "opponent": "Cal St. San B'dino",
+      "venueId": "kellogg-arena",
+      "attendance": 290,
       "kind": "announced",
       "sourceId": "sidearm"
     },

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-salt-lake-city-stars-401914631",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "maverik-center",
+      "homeTeamId": "salt-lake-city-stars",
+      "home": {
+        "name": "Stars",
+        "score": 141
+      },
+      "away": {
+        "name": "San Diego Clippers",
+        "score": 121
+      },
+      "attendance": 793,
+      "capturedAt": "2026-12-02T05:41:41.042Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    },
+    {
+      "eventId": "2026-12-01-espn-utah-wbb-401918936",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jon-m-huntsman-center",
+      "homeTeamId": "utah-wbb",
+      "home": {
+        "name": "Utah Utes",
+        "score": 76
+      },
+      "away": {
+        "name": "Utah State",
+        "score": 53
+      },
+      "attendance": 1742,
+      "capturedAt": "2026-12-02T05:41:41.042Z",
+      "duration": {
+        "minutes": 99,
+        "kind": "estimated"
+      },
+      "startedAt": "21:02"
+    }
+  ]
+}

@@ -1,0 +1,2030 @@
+{
+  "schema": 1,
+  "metroId": "kansas-city",
+  "metroName": "Kansas City",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2026-12-01",
+  "capturedAt": "2026-12-02T05:38:44.655Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-01",
+    "through": "2026-12-15"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 57
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 3
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-01-tm-vv1kbZ_4v_G7V3vK",
+      "metroId": "kansas-city",
+      "date": "2026-12-01",
+      "start": "18:00",
+      "kind": "game",
+      "title": "2026-27 Mizzou Men's Basketball v Pitt",
+      "place": {
+        "type": "venue",
+        "venueId": "mizzou-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Mizzou Tigers Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kbZ_4v_G7V3vK"
+    },
+    {
+      "id": "2026-12-02-tm-vvG1bZ_5lZIBw2",
+      "metroId": "kansas-city",
+      "date": "2026-12-02",
+      "start": "19:30",
+      "kind": "special",
+      "title": "A Drag Queen Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "uptown-theater-kc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "A Drag Queen Christmas",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_5lZIBw2"
+    },
+    {
+      "id": "2026-12-02-tm-vvG1bZ_GI9Lq50",
+      "metroId": "kansas-city",
+      "date": "2026-12-02",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9Lq50",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-03-tm-vv17bZ_KGkMa6WCE",
+      "metroId": "kansas-city",
+      "date": "2026-12-03",
+      "start": "11:00",
+      "kind": "game",
+      "title": "DII Women's Volleyball Championship Quarterfinal",
+      "place": {
+        "type": "venue",
+        "venueId": "municipal-auditorium-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "performer": "NCAA Division II Women's Volleyball Championships",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17bZ_KGkMa6WCE",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-03-tm-vvG1bZ_GI9Ou5R",
+      "metroId": "kansas-city",
+      "date": "2026-12-03",
+      "start": "13:30",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9Ou5R",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-03-tm-Z7r9jZ1A7Je-A",
+      "metroId": "kansas-city",
+      "date": "2026-12-03",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Kansas Jayhawks Womens Basketball vs. Missouri State Bears Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Kansas Jayhawks Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Je-A",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-03-tm-Z7r9jZ1AA7eb0",
+      "metroId": "kansas-city",
+      "date": "2026-12-03",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Kansas State Wildcats Womens Basketball vs. Northern Iowa Panthers Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "bramlage-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Kansas State Wildcats Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7eb0",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-03-tm-vvG1bZ_GI9Oc5V",
+      "metroId": "kansas-city",
+      "date": "2026-12-03",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9Oc5V",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-04-tm-vv17bZ_KGkM4Dml-",
+      "metroId": "kansas-city",
+      "date": "2026-12-04",
+      "start": "16:00",
+      "kind": "game",
+      "title": "DII Women's Volleyball Championship Semifinal",
+      "place": {
+        "type": "venue",
+        "venueId": "municipal-auditorium-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "performer": "NCAA Division II Women's Volleyball Championships",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17bZ_KGkM4Dml-",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-04-tm-Z7r9jZ1AAAfpf",
+      "metroId": "kansas-city",
+      "date": "2026-12-04",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Light Up The Pitch",
+      "place": {
+        "type": "venue",
+        "venueId": "cpkc-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Light Up The Pitch",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAfpf",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-04-tm-vv1AkZkoVGkdjkPce",
+      "metroId": "kansas-city",
+      "date": "2026-12-04",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Sam Barber",
+      "officialTitle": "Sam Barber - The American Route Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "cable-dahmer-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Sam Barber",
+      "act": true,
+      "performerIds": [
+        "K8vZ917hb00",
+        "K8vZ917fYhV",
+        "K8vZ9171Xe0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkoVGkdjkPce",
+      "expectedDraw": {
+        "count": 3306,
+        "note": "57% of the building's listed size (no concert figure on file), the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-04-tm-vvG1bZ_GI9-qGZ",
+      "metroId": "kansas-city",
+      "date": "2026-12-04",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9-qGZ",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-04-tm-Z7r9jZ1AAZ_xK",
+      "metroId": "kansas-city",
+      "date": "2026-12-04",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Kansas City Ballet: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "kauffman-center-muriel"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Kansas City Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ_xK",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-05-tm-vv17bZ_KGkM9HCzB",
+      "metroId": "kansas-city",
+      "date": "2026-12-05",
+      "start": "14:00",
+      "kind": "game",
+      "title": "DII Women's Volleyball National Championship",
+      "place": {
+        "type": "venue",
+        "venueId": "municipal-auditorium-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "performer": "NCAA Division II Women's Volleyball Championships",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17bZ_KGkM9HCzB",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-05-tm-vvG1bZ_GI9xuGF",
+      "metroId": "kansas-city",
+      "date": "2026-12-05",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9xuGF",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-05-tm-Z7r9jZ1AAZ_-z",
+      "metroId": "kansas-city",
+      "date": "2026-12-05",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Kansas City Ballet: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "kauffman-center-muriel"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Kansas City Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ_-z",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-05-tm-vv1AkZkoMGkdAjWoU",
+      "metroId": "kansas-city",
+      "date": "2026-12-05",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Dusty Slay: The Neighborhood Guy - Early Show",
+      "place": {
+        "type": "venue",
+        "venueId": "uptown-theater-kc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Dusty Slay",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkoMGkdAjWoU"
+    },
+    {
+      "id": "2026-12-05-tm-vvG1bZ_GI9xcG1",
+      "metroId": "kansas-city",
+      "date": "2026-12-05",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9xcG1",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-05-tm-Z7r9jZ1AAZ_xf",
+      "metroId": "kansas-city",
+      "date": "2026-12-05",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Kansas City Ballet: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "kauffman-center-muriel"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Kansas City Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ_xf",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-06-tm-Z7r9jZ1A7J7fw",
+      "metroId": "kansas-city",
+      "date": "2026-12-06",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Kansas Jayhawks Womens Basketball vs. Kansas City Roos Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Kansas Jayhawks Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J7fw",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-06-tm-vvG1bZ_GI9NqGb",
+      "metroId": "kansas-city",
+      "date": "2026-12-06",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9NqGb",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-06-tm-Z7r9jZ1AA7ebP",
+      "metroId": "kansas-city",
+      "date": "2026-12-06",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Kansas State Wildcats Womens Basketball vs. Stephen F. Austin Lumberjacks Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "bramlage-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Kansas State Wildcats Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7ebP",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-06-tm-Z7r9jZ1AAZ_xa",
+      "metroId": "kansas-city",
+      "date": "2026-12-06",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Kansas City Ballet: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "kauffman-center-muriel"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Kansas City Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ_xa",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-06-tm-Z7r9jZ1AAAfp4",
+      "metroId": "kansas-city",
+      "date": "2026-12-06",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Light Up The Pitch",
+      "place": {
+        "type": "venue",
+        "venueId": "cpkc-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Light Up The Pitch",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAfp4",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-06-tm-Z7r9jZ1AAebG-",
+      "metroId": "kansas-city",
+      "date": "2026-12-06",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Kansas Jayhawks Mens Basketball vs. Missouri Tigers Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "University of Kansas Jayhawks Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAebG-"
+    },
+    {
+      "id": "2026-12-06-tm-Z7r9jZ1AAZ_06",
+      "metroId": "kansas-city",
+      "date": "2026-12-06",
+      "start": "17:30",
+      "kind": "special",
+      "title": "Kansas City Ballet: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "kauffman-center-muriel"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Kansas City Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ_06",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-06-tm-vvG1bZ_GI9NWG0",
+      "metroId": "kansas-city",
+      "date": "2026-12-06",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9NWG0",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-06-tm-vvG1bZ_GnQ9B_N",
+      "metroId": "kansas-city",
+      "date": "2026-12-06",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Imminence",
+      "officialTitle": "Imminence - Axis Mundi Tour: North America 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "uptown-theater-kc"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Metal"
+      },
+      "performer": "Imminence",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GnQ9B_N",
+      "expectedDraw": {
+        "count": 2400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-07-tm-Z7r9jZ1A70d8S",
+      "metroId": "kansas-city",
+      "date": "2026-12-07",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Christmas Together with Amy Grant, Michael W. Smith and CeCe Winans",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171uaV",
+        "K8vZ9171fEV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70d8S",
+      "expectedDraw": {
+        "count": 10974,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-08-sa-kcroos-com-8930",
+      "metroId": "kansas-city",
+      "date": "2026-12-08",
+      "start": "17:30",
+      "kind": "game",
+      "title": "Kansas City vs. Denver",
+      "place": {
+        "type": "venue",
+        "venueId": "municipal-auditorium-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "kc-roos-mbb",
+        "away": "Denver",
+        "awayOpponent": "denver"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-08-tm-vvG1bZ_GI90cGi",
+      "metroId": "kansas-city",
+      "date": "2026-12-08",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI90cGi",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-08-tm-Z7r9jZ1AAZ3oo",
+      "metroId": "kansas-city",
+      "date": "2026-12-08",
+      "start": null,
+      "kind": "game",
+      "title": "Kansas State Wildcats Mens Basketball vs. IUPUI Jaguars Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "bramlage-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Kansas State Wildcats Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ3oo"
+    },
+    {
+      "id": "2026-12-09-sa-kcroos-com-8932",
+      "metroId": "kansas-city",
+      "date": "2026-12-09",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Kansas City vs. Denver vs. Sam Houston",
+      "place": {
+        "type": "venue",
+        "venueId": "municipal-auditorium-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "kc-roos-mbb",
+        "away": "Denver vs. Sam Houston",
+        "awayOpponent": "denver-vs-sam-houston"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-09-sa-kcroos-com-8933",
+      "metroId": "kansas-city",
+      "date": "2026-12-09",
+      "start": "17:30",
+      "kind": "game",
+      "title": "Kansas City vs. Eastern Illinois",
+      "place": {
+        "type": "venue",
+        "venueId": "municipal-auditorium-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "kc-roos-mbb",
+        "away": "Eastern Illinois",
+        "awayOpponent": "eastern-illinois"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-09-tm-vvG1bZ_2ThuEBm",
+      "metroId": "kansas-city",
+      "date": "2026-12-09",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Kansas City Mavericks vs Atlanta Gladiators",
+      "place": {
+        "type": "venue",
+        "venueId": "cable-dahmer-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kansas City Mavericks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_2ThuEBm",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-09-tm-vvG1bZ_GI9PuGw",
+      "metroId": "kansas-city",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9PuGw",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-09-tm-vv17bZ_KGkwRWFLC",
+      "metroId": "kansas-city",
+      "date": "2026-12-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Robert Earl Keen",
+      "place": {
+        "type": "venue",
+        "venueId": "uptown-theater-kc"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Robert Earl Keen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17bZ_KGkwRWFLC",
+      "expectedDraw": {
+        "count": 2400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAAfpp",
+      "metroId": "kansas-city",
+      "date": "2026-12-10",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Light Up The Pitch",
+      "place": {
+        "type": "venue",
+        "venueId": "cpkc-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Light Up The Pitch",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAfpp",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1A7Je-6",
+      "metroId": "kansas-city",
+      "date": "2026-12-10",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Kansas Jayhawks Womens Basketball vs. North Dakota State Bison Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Kansas Jayhawks Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Je-6",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-10-tm-vvG1bZ_GI9PWGU",
+      "metroId": "kansas-city",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9PWGU",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAZ_x4",
+      "metroId": "kansas-city",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Kansas City Ballet: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "kauffman-center-muriel"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Kansas City Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ_x4",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAAfp9",
+      "metroId": "kansas-city",
+      "date": "2026-12-11",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Light Up The Pitch: Elf Weekend",
+      "place": {
+        "type": "venue",
+        "venueId": "cpkc-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Light Up The Pitch",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAfp9",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vvG1bZ_2TxDank",
+      "metroId": "kansas-city",
+      "date": "2026-12-11",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Kansas City Mavericks vs Atlanta Gladiators - Teddy Bear Toss Night",
+      "place": {
+        "type": "venue",
+        "venueId": "cable-dahmer-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kansas City Mavericks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_2TxDank",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vvG1bZ_GI9JqGz",
+      "metroId": "kansas-city",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9JqGz",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAvMob",
+      "metroId": "kansas-city",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Kansas State Wildcats Mens Basketball vs. Wichita State Shockers Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Kansas State Wildcats Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvMob"
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAZ_x9",
+      "metroId": "kansas-city",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Kansas City Ballet: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "kauffman-center-muriel"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Kansas City Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ_x9",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vvG1bZ_GI9EuGH",
+      "metroId": "kansas-city",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9EuGH",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAZ_xZ",
+      "metroId": "kansas-city",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Kansas City Ballet: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "kauffman-center-muriel"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Kansas City Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ_xZ",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAAfpb",
+      "metroId": "kansas-city",
+      "date": "2026-12-12",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Light Up The Pitch: Elf Weekend",
+      "place": {
+        "type": "venue",
+        "venueId": "cpkc-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Light Up The Pitch",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAfpb",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7PKf9",
+      "metroId": "kansas-city",
+      "date": "2026-12-12",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Nebraska Cornhuskers Mens Basketball vs. Missouri Tigers Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Nebraska Cornhuskers Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PKf9"
+    },
+    {
+      "id": "2026-12-12-tm-vv1AkZk46Gkdm9vXi",
+      "metroId": "kansas-city",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "FAC MMA 37",
+      "place": {
+        "type": "venue",
+        "venueId": "cable-dahmer-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "other"
+      },
+      "performer": "MMA - Mixed Martial Arts",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZk46Gkdm9vXi"
+    },
+    {
+      "id": "2026-12-12-tm-vvG1bZ_GI9Ecuv",
+      "metroId": "kansas-city",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9Ecuv",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAZ_x_",
+      "metroId": "kansas-city",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Kansas City Ballet: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "kauffman-center-muriel"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Kansas City Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ_x_",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vvG1bZ_GI9Iqu5",
+      "metroId": "kansas-city",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9Iqu5",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAZ_xF",
+      "metroId": "kansas-city",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Kansas City Ballet: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "kauffman-center-muriel"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Kansas City Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ_xF",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7Je-7",
+      "metroId": "kansas-city",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Kansas Jayhawks Womens Basketball vs. Northwestern Wildcats Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Kansas Jayhawks Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Je-7",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAAfp_",
+      "metroId": "kansas-city",
+      "date": "2026-12-13",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Light Up The Pitch: Elf Weekend",
+      "place": {
+        "type": "venue",
+        "venueId": "cpkc-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Light Up The Pitch",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAfp_",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vvG1bZ_2ThC9BX",
+      "metroId": "kansas-city",
+      "date": "2026-12-13",
+      "start": "16:05",
+      "kind": "game",
+      "title": "Kansas City Mavericks vs Atlanta Gladiators",
+      "place": {
+        "type": "venue",
+        "venueId": "cable-dahmer-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kansas City Mavericks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_2ThC9BX",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAZ_0k",
+      "metroId": "kansas-city",
+      "date": "2026-12-13",
+      "start": "17:30",
+      "kind": "special",
+      "title": "Kansas City Ballet: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "kauffman-center-muriel"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Kansas City Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ_0k",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vvG1bZ_GI9IWu2",
+      "metroId": "kansas-city",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "kansas-city-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_GI9IWu2",
+      "occasionFacts": {
+        "run": 7
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-01-tm-vv1kbZ_4v_G7V3vK",
+      "date": "2026-12-01",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-02-tm-vvG1bZ_5lZIBw2",
+      "date": "2026-12-02",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-02-tm-vvG1bZ_GI9Lq50",
+      "date": "2026-12-02",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-03-tm-vv17bZ_KGkMa6WCE",
+      "date": "2026-12-03",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-03-tm-vvG1bZ_GI9Ou5R",
+      "date": "2026-12-03",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-03-tm-Z7r9jZ1A7Je-A",
+      "date": "2026-12-03",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-03-tm-Z7r9jZ1AA7eb0",
+      "date": "2026-12-03",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2026-12-03-tm-vvG1bZ_GI9Oc5V",
+      "date": "2026-12-03",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-04-tm-vv17bZ_KGkM4Dml-",
+      "date": "2026-12-04",
+      "start": "16:00",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-04-tm-Z7r9jZ1AAAfpf",
+      "date": "2026-12-04",
+      "start": "16:00",
+      "read": {
+        "rating": 1.3,
+        "friction": "Low",
+        "why": "Sam Barber 12 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-04-tm-vv1AkZkoVGkdjkPce",
+      "date": "2026-12-04",
+      "start": "19:00",
+      "read": {
+        "rating": 1.3,
+        "friction": "Low",
+        "why": "Light Up The Pitch 12 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 3306
+      }
+    },
+    {
+      "eventId": "2026-12-04-tm-vvG1bZ_GI9-qGZ",
+      "date": "2026-12-04",
+      "start": "19:30",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-04-tm-Z7r9jZ1AAZ_xK",
+      "date": "2026-12-04",
+      "start": "19:30",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-05-tm-vv17bZ_KGkM9HCzB",
+      "date": "2026-12-05",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-05-tm-vvG1bZ_GI9xuGF",
+      "date": "2026-12-05",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-05-tm-Z7r9jZ1AAZ_-z",
+      "date": "2026-12-05",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-05-tm-vv1AkZkoMGkdAjWoU",
+      "date": "2026-12-05",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-05-tm-vvG1bZ_GI9xcG1",
+      "date": "2026-12-05",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-05-tm-Z7r9jZ1AAZ_xf",
+      "date": "2026-12-05",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-06-tm-Z7r9jZ1A7J7fw",
+      "date": "2026-12-06",
+      "start": "12:00",
+      "read": {
+        "rating": 3.3,
+        "friction": "Moderate",
+        "why": "Missouri Tigers Mens Basketball at Kansas Jayhawks Mens Basketball 37 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-06-tm-vvG1bZ_GI9NqGb",
+      "date": "2026-12-06",
+      "start": "13:00",
+      "read": {
+        "rating": 3.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-06-tm-Z7r9jZ1AA7ebP",
+      "date": "2026-12-06",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-06-tm-Z7r9jZ1AAZ_xa",
+      "date": "2026-12-06",
+      "start": "13:00",
+      "read": {
+        "rating": 3.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-06-tm-Z7r9jZ1AAAfp4",
+      "date": "2026-12-06",
+      "start": "16:00",
+      "read": {
+        "rating": 3.3,
+        "friction": "Moderate",
+        "why": "Missouri Tigers Mens Basketball at Kansas Jayhawks Mens Basketball and Kansas City Roos Womens Basketball at Kansas Jayhawks Womens Basketball 1.7 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-06-tm-Z7r9jZ1AAebG-",
+      "date": "2026-12-06",
+      "start": "16:00",
+      "read": {
+        "rating": 3.3,
+        "friction": "Moderate",
+        "why": "Kansas City Roos Womens Basketball at Kansas Jayhawks Womens Basketball 37 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-06-tm-Z7r9jZ1AAZ_06",
+      "date": "2026-12-06",
+      "start": "17:30",
+      "read": {
+        "rating": 3.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-06-tm-vvG1bZ_GI9NWG0",
+      "date": "2026-12-06",
+      "start": "18:30",
+      "read": {
+        "rating": 3.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-06-tm-vvG1bZ_GnQ9B_N",
+      "date": "2026-12-06",
+      "start": "19:00",
+      "read": {
+        "rating": 3.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2400
+      }
+    },
+    {
+      "eventId": "2026-12-07-tm-Z7r9jZ1A70d8S",
+      "date": "2026-12-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10974
+      }
+    },
+    {
+      "eventId": "2026-12-08-sa-kcroos-com-8930",
+      "date": "2026-12-08",
+      "start": "17:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-08-tm-vvG1bZ_GI90cGi",
+      "date": "2026-12-08",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-08-tm-Z7r9jZ1AAZ3oo",
+      "date": "2026-12-08",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-09-sa-kcroos-com-8932",
+      "date": "2026-12-09",
+      "start": "15:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Moderate",
+        "why": "Eastern Illinois at Kansas City (MBB) next door, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-09-sa-kcroos-com-8933",
+      "date": "2026-12-09",
+      "start": "17:30",
+      "read": {
+        "rating": 1.8,
+        "friction": "Moderate",
+        "why": "Denver vs. Sam Houston at Kansas City (MBB) next door, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-vvG1bZ_2ThuEBm",
+      "date": "2026-12-09",
+      "start": "19:05",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-vvG1bZ_GI9PuGw",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-vv17bZ_KGkwRWFLC",
+      "date": "2026-12-09",
+      "start": "20:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2400
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAAfpp",
+      "date": "2026-12-10",
+      "start": "16:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "North Dakota State Bison Womens Basketball at Kansas Jayhawks Womens Basketball 39 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1A7Je-6",
+      "date": "2026-12-10",
+      "start": "18:30",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "Light Up The Pitch 39 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-vvG1bZ_GI9PWGU",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAZ_x4",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAAfp9",
+      "date": "2026-12-11",
+      "start": "16:00",
+      "read": {
+        "rating": 2,
+        "friction": "Low",
+        "why": "Wichita State Shockers Mens Basketball at Kansas State Wildcats Mens Basketball 1.7 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vvG1bZ_2TxDank",
+      "date": "2026-12-11",
+      "start": "19:05",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vvG1bZ_GI9JqGz",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAvMob",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 2,
+        "friction": "Low",
+        "why": "Light Up The Pitch · Elf Weekend 1.7 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAZ_x9",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1bZ_GI9EuGH",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAZ_xZ",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAAfpb",
+      "date": "2026-12-12",
+      "start": "16:00",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Missouri Tigers Mens Basketball at Nebraska Cornhuskers Mens Basketball 1.7 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7PKf9",
+      "date": "2026-12-12",
+      "start": "18:00",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Light Up The Pitch · Elf Weekend 1.7 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vv1AkZk46Gkdm9vXi",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1bZ_GI9Ecuv",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAZ_x_",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vvG1bZ_GI9Iqu5",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAZ_xF",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7Je-7",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "Light Up The Pitch · Elf Weekend 39 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAAfp_",
+      "date": "2026-12-13",
+      "start": "16:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "Northwestern Wildcats Womens Basketball at Kansas Jayhawks Womens Basketball 39 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vvG1bZ_2ThC9BX",
+      "date": "2026-12-13",
+      "start": "16:05",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAZ_0k",
+      "date": "2026-12-13",
+      "start": "17:30",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vvG1bZ_GI9IWu2",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    }
+  ]
+}

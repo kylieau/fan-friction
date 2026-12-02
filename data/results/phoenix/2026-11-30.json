@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-11-30",
+  "results": [
+    {
+      "eventId": "2026-11-30-espn-asu-mbb-401921735",
+      "metroId": "phoenix",
+      "date": "2026-11-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "desert-financial-arena",
+      "homeTeamId": "asu-mbb",
+      "home": {
+        "name": "Arizona St",
+        "score": 72
+      },
+      "away": {
+        "name": "Montana",
+        "score": 57
+      },
+      "attendance": 5011,
+      "capturedAt": "2026-12-02T05:41:38.034Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "21:02"
+    }
+  ]
+}

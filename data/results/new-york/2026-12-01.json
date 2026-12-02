@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-devils-401892832",
+      "metroId": "new-york",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "prudential-center",
+      "homeTeamId": "devils",
+      "home": {
+        "name": "Devils",
+        "score": 5
+      },
+      "away": {
+        "name": "Sharks",
+        "score": 2
+      },
+      "attendance": 16514,
+      "capturedAt": "2026-12-02T05:41:33.479Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "19:38"
+    },
+    {
+      "eventId": "2026-12-01-espn-islanders-401892833",
+      "metroId": "new-york",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ubs-arena",
+      "homeTeamId": "islanders",
+      "home": {
+        "name": "Islanders",
+        "score": 3
+      },
+      "away": {
+        "name": "Panthers",
+        "score": 6
+      },
+      "attendance": 13476,
+      "capturedAt": "2026-12-02T05:41:33.479Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-01-espn-stjohns-mbb-401920683",
+      "metroId": "new-york",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carnesecca-arena",
+      "homeTeamId": "stjohns-mbb",
+      "home": {
+        "name": "St John's",
+        "score": 92
+      },
+      "away": {
+        "name": "Columbia",
+        "score": 57
+      },
+      "attendance": 5260,
+      "capturedAt": "2026-12-02T05:41:33.479Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "18:32"
+    }
+  ]
+}

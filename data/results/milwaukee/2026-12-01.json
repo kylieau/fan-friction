@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-marquette-mbb-401909528",
+      "metroId": "milwaukee",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fiserv-forum",
+      "homeTeamId": "marquette-mbb",
+      "home": {
+        "name": "Marquette",
+        "score": 73
+      },
+      "away": {
+        "name": "Wagner",
+        "score": 47
+      },
+      "attendance": 11909,
+      "capturedAt": "2026-12-02T05:41:35.521Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "19:32"
+    },
+    {
+      "eventId": "2026-12-01-ht-milwaukee-admirals-1029421",
+      "metroId": "milwaukee",
+      "date": "2026-12-01",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "uwm-panther-arena",
+      "homeTeamId": "milwaukee-admirals",
+      "home": {
+        "name": "Admirals",
+        "score": 1
+      },
+      "away": {
+        "name": "Stars",
+        "score": 0
+      },
+      "attendance": 4145,
+      "capturedAt": "2026-12-02T05:41:35.521Z"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-usf-wbb-401913868",
+      "metroId": "tampa",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "yuengling-center",
+      "homeTeamId": "usf-wbb",
+      "home": {
+        "name": "South Florida",
+        "score": 86
+      },
+      "away": {
+        "name": "AR-Pine Bluff",
+        "score": 55
+      },
+      "attendance": 1787,
+      "capturedAt": "2026-12-02T05:41:36.653Z",
+      "duration": {
+        "minutes": 106,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

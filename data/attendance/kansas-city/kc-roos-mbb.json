@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "kansas-city",
   "teamId": "kc-roos-mbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-01",
   "games": [
     {
       "teamId": "kc-roos-mbb",
@@ -485,6 +485,28 @@
       "opponent": "Green Bay",
       "venueId": "swinney-recreation-center",
       "attendance": 2207,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "kc-roos-mbb",
+      "season": 2027,
+      "date": "2026-11-28",
+      "start": null,
+      "opponent": "Southeast Mo. St.",
+      "venueId": "municipal-auditorium-arena",
+      "attendance": 2484,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "kc-roos-mbb",
+      "season": 2027,
+      "date": "2026-11-30",
+      "start": null,
+      "opponent": "Peru St.",
+      "venueId": "municipal-auditorium-arena",
+      "attendance": 809,
       "kind": "announced",
       "sourceId": "sidearm"
     }

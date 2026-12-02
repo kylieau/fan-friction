@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-penn-mbb-401921187",
+      "metroId": "philadelphia",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "the-palestra",
+      "homeTeamId": "penn-mbb",
+      "home": {
+        "name": "Penn",
+        "score": 107
+      },
+      "away": {
+        "name": "Kutztown",
+        "score": 67
+      },
+      "attendance": 878,
+      "capturedAt": "2026-12-02T05:41:36.033Z",
+      "duration": {
+        "minutes": 104,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    },
+    {
+      "eventId": "2026-12-01-espn-sixers-401910069",
+      "metroId": "philadelphia",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "sixers",
+      "home": {
+        "name": "76ers",
+        "score": 103
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "score": 97
+      },
+      "attendance": 21022,
+      "capturedAt": "2026-12-02T05:41:36.033Z",
+      "duration": {
+        "minutes": 130,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    },
+    {
+      "eventId": "2026-12-01-espn-temple-mbb-401921778",
+      "metroId": "philadelphia",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "liacouras-center",
+      "homeTeamId": "temple-mbb",
+      "home": {
+        "name": "Temple",
+        "score": 76
+      },
+      "away": {
+        "name": "Villanova",
+        "score": 82
+      },
+      "attendance": 4195,
+      "capturedAt": "2026-12-02T05:41:36.033Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "18:32"
+    },
+    {
+      "eventId": "2026-12-01-espn-temple-wbb-401923472",
+      "metroId": "philadelphia",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "liacouras-center",
+      "homeTeamId": "temple-wbb",
+      "home": {
+        "name": "Temple",
+        "score": 72
+      },
+      "away": {
+        "name": "Villanova",
+        "score": 66
+      },
+      "attendance": 3546,
+      "capturedAt": "2026-12-02T05:41:36.033Z",
+      "duration": {
+        "minutes": 130,
+        "kind": "estimated"
+      },
+      "startedAt": "11:02"
+    }
+  ]
+}

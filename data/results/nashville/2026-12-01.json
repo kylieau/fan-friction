@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-mtsu-mbb-401926219",
+      "metroId": "nashville",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "murphy-center",
+      "homeTeamId": "mtsu-mbb",
+      "home": {
+        "name": "MTSU",
+        "score": 73
+      },
+      "away": {
+        "name": "Tennessee Tech",
+        "score": 81
+      },
+      "attendance": 3650,
+      "capturedAt": "2026-12-02T05:41:37.506Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "19:32"
+    }
+  ]
+}

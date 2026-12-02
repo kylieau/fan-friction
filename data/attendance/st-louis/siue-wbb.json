@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "st-louis",
   "teamId": "siue-wbb",
-  "collectedOn": "2026-11-30",
+  "collectedOn": "2026-12-01",
   "games": [
     {
       "teamId": "siue-wbb",
@@ -133,6 +133,28 @@
       "opponent": "UT Martin",
       "venueId": "siue-vadalabene-arena",
       "attendance": 546,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2024,
+      "date": "2024-02-15",
+      "start": null,
+      "opponent": "Lindenwood",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 762,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2024,
+      "date": "2024-02-17",
+      "start": null,
+      "opponent": "Southeast Mo. St.",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 719,
       "kind": "announced",
       "sourceId": "sidearm"
     },

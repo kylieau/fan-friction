@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "edmonton",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-oilers-401892836",
+      "metroId": "edmonton",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rogers-place",
+      "homeTeamId": "oilers",
+      "home": {
+        "name": "Oilers",
+        "score": 3
+      },
+      "away": {
+        "name": "Sabres",
+        "score": 2
+      },
+      "attendance": 18079,
+      "note": "SO",
+      "capturedAt": "2026-12-02T05:41:41.440Z",
+      "duration": {
+        "minutes": 161,
+        "kind": "estimated"
+      },
+      "startedAt": "20:09"
+    }
+  ]
+}

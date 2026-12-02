@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-11-30",
+  "results": [
+    {
+      "eventId": "2026-11-30-espn-michigan-wbb-401927071",
+      "metroId": "detroit",
+      "date": "2026-11-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crisler-center",
+      "homeTeamId": "michigan-wbb",
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 96
+      },
+      "away": {
+        "name": "S Indiana",
+        "score": 48
+      },
+      "attendance": 3193,
+      "capturedAt": "2026-12-02T05:41:35.051Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "19:00"
+    },
+    {
+      "eventId": "2026-11-30-espn-pistons-401910062",
+      "metroId": "detroit",
+      "date": "2026-11-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "pistons",
+      "home": {
+        "name": "Pistons",
+        "score": 112
+      },
+      "away": {
+        "name": "Nuggets",
+        "score": 99
+      },
+      "attendance": 18988,
+      "capturedAt": "2026-12-02T05:41:35.051Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "19:11"
+    }
+  ]
+}

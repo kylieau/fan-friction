@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-suns-401910073",
+      "metroId": "phoenix",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mortgage-matchup-center",
+      "homeTeamId": "suns",
+      "home": {
+        "name": "Suns",
+        "score": 94
+      },
+      "away": {
+        "name": "Clippers",
+        "score": 104
+      },
+      "attendance": 17071,
+      "capturedAt": "2026-12-02T05:41:38.034Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    }
+  ]
+}

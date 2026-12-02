@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-rockets-401910072",
+      "metroId": "houston",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "toyota-center",
+      "homeTeamId": "rockets",
+      "home": {
+        "name": "Rockets",
+        "score": 119
+      },
+      "away": {
+        "name": "Raptors",
+        "score": 114
+      },
+      "capturedAt": "2026-12-02T05:41:39.500Z",
+      "duration": {
+        "minutes": 138,
+        "kind": "estimated"
+      },
+      "startedAt": "20:42"
+    }
+  ]
+}

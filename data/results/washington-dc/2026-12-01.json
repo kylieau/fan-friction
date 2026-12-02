@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-capitals-401892834",
+      "metroId": "washington-dc",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "capital-one-arena",
+      "homeTeamId": "capitals",
+      "home": {
+        "name": "Capitals",
+        "score": 3
+      },
+      "away": {
+        "name": "Canucks",
+        "score": 0
+      },
+      "attendance": 17844,
+      "capturedAt": "2026-12-02T05:41:41.599Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "19:12"
+    },
+    {
+      "eventId": "2026-12-01-espn-gw-mbb-401911213",
+      "metroId": "washington-dc",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "charles-e-smith-center",
+      "homeTeamId": "gw-mbb",
+      "home": {
+        "name": "G Washington",
+        "score": 78
+      },
+      "away": {
+        "name": "SE Louisiana",
+        "score": 61
+      },
+      "attendance": 1544,
+      "capturedAt": "2026-12-02T05:41:41.599Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    },
+    {
+      "eventId": "2026-12-01-espn-maryland-wbb-401918921",
+      "metroId": "washington-dc",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "umd-xfinity-center",
+      "homeTeamId": "maryland-wbb",
+      "home": {
+        "name": "Maryland",
+        "score": 77
+      },
+      "away": {
+        "name": "Ball State",
+        "score": 65
+      },
+      "attendance": 4425,
+      "capturedAt": "2026-12-02T05:41:41.599Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "18:31"
+    }
+  ]
+}

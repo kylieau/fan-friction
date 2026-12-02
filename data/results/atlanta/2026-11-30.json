@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-11-30",
+  "results": [
+    {
+      "eventId": "2026-11-30-espn-ksu-mbb-401926789",
+      "metroId": "atlanta",
+      "date": "2026-11-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ksu-convocation-center",
+      "homeTeamId": "ksu-mbb",
+      "home": {
+        "name": "Kennesaw St",
+        "score": 70
+      },
+      "away": {
+        "name": "Florida A&M",
+        "score": 54
+      },
+      "attendance": 1816,
+      "capturedAt": "2026-12-02T05:41:33.887Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}
