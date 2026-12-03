@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-earthquakes-401933715",
+      "metroId": "bay-area",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "paypal-park",
+      "homeTeamId": "earthquakes",
+      "home": {
+        "name": "Earthquakes",
+        "score": 3
+      },
+      "away": {
+        "name": "Dynamo",
+        "score": 1
+      },
+      "capturedAt": "2026-12-03T10:05:21.548Z"
+    },
+    {
+      "eventId": "2026-12-02-espn-sjsu-wbb-401923191",
+      "metroId": "bay-area",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "provident-event-center",
+      "homeTeamId": "sjsu-wbb",
+      "home": {
+        "name": "San José St",
+        "score": 52
+      },
+      "away": {
+        "name": "Pepperdine",
+        "score": 66
+      },
+      "attendance": 424,
+      "capturedAt": "2026-12-03T10:05:21.548Z",
+      "duration": {
+        "minutes": 111,
+        "kind": "estimated"
+      },
+      "startedAt": "22:05"
+    }
+  ]
+}

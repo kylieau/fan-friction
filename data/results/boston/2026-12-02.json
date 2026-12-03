@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-celtics-401910078",
+      "metroId": "boston",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "celtics",
+      "home": {
+        "name": "Celtics",
+        "score": 105
+      },
+      "away": {
+        "name": "Hornets",
+        "score": 99
+      },
+      "attendance": 19156,
+      "capturedAt": "2026-12-03T10:05:23.129Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "19:40"
+    },
+    {
+      "eventId": "2026-12-02-espn-revolution-401933719",
+      "metroId": "boston",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gillette-stadium",
+      "homeTeamId": "revolution",
+      "home": {
+        "name": "Revolution",
+        "score": 2
+      },
+      "away": {
+        "name": "Union",
+        "score": 1
+      },
+      "capturedAt": "2026-12-03T10:05:23.129Z"
+    }
+  ]
+}

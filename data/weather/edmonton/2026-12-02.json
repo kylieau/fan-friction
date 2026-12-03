@@ -195,6 +195,17 @@
       "code": 3,
       "precipProbability": 0,
       "precipMm": 0
+    },
+    {
+      "metroId": "edmonton",
+      "venueId": "city",
+      "date": "2026-12-02",
+      "basis": "observed",
+      "capturedAt": "2026-12-03T09:57:03.820Z",
+      "feelsLikeHighF": 26.4,
+      "feelsLikeLowF": 12.8,
+      "code": 3,
+      "precipMm": 0
     }
   ]
 }

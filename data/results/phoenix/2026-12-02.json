@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-suns-401910083",
+      "metroId": "phoenix",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mortgage-matchup-center",
+      "homeTeamId": "suns",
+      "home": {
+        "name": "Suns",
+        "score": 116
+      },
+      "away": {
+        "name": "Sac Kings",
+        "score": 101
+      },
+      "attendance": 17071,
+      "capturedAt": "2026-12-03T10:05:25.204Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    }
+  ]
+}

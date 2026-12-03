@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "stony-brook-mbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "stony-brook-mbb",
@@ -551,6 +551,17 @@
       "opponent": "Delaware",
       "venueId": "island-federal-arena",
       "attendance": 1232,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-mbb",
+      "season": 2027,
+      "date": "2026-12-02",
+      "start": null,
+      "opponent": "UMES",
+      "venueId": "island-federal-arena",
+      "attendance": 1142,
       "kind": "announced",
       "sourceId": "sidearm"
     }

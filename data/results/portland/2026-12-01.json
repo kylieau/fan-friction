@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-espn-blazers-401910074",
+      "metroId": "portland",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moda-center",
+      "homeTeamId": "blazers",
+      "home": {
+        "name": "Blazers",
+        "score": 104
+      },
+      "away": {
+        "name": "Timberwolves",
+        "score": 113
+      },
+      "attendance": 19599,
+      "capturedAt": "2026-12-03T10:05:28.589Z",
+      "duration": {
+        "minutes": 142,
+        "kind": "estimated"
+      },
+      "startedAt": "23:13"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "fordham-mbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "fordham-mbb",
@@ -606,6 +606,17 @@
       "opponent": "Mercy",
       "venueId": "rose-hill-gymnasium",
       "attendance": 1800,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-mbb",
+      "season": 2027,
+      "date": "2026-12-01",
+      "start": null,
+      "opponent": "Boston U.",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 1157,
       "kind": "announced",
       "sourceId": "sidearm"
     }

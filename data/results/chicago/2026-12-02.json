@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-uic-mbb-401922510",
+      "metroId": "chicago",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "credit-union-1-arena",
+      "homeTeamId": "uic-mbb",
+      "home": {
+        "name": "UIC",
+        "score": 79
+      },
+      "away": {
+        "name": "Valparaiso",
+        "score": 70
+      },
+      "attendance": 1614,
+      "capturedAt": "2026-12-03T10:05:21.797Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "19:03"
+    }
+  ]
+}

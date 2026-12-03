@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-12-01",
+  "results": [
+    {
+      "eventId": "2026-12-01-ht-henderson-silver-knights-1029419",
+      "metroId": "las-vegas",
+      "date": "2026-12-01",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "lees-family-forum",
+      "homeTeamId": "henderson-silver-knights",
+      "home": {
+        "name": "Silver Knights",
+        "score": 7
+      },
+      "away": {
+        "name": "Gulls",
+        "score": 4
+      },
+      "attendance": 1625,
+      "capturedAt": "2026-12-03T10:05:25.940Z"
+    }
+  ]
+}

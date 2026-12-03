@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "washington-dc",
   "teamId": "georgetown-wbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "georgetown-wbb",
@@ -452,6 +452,17 @@
       "opponent": "Saint Peter's",
       "venueId": "mcdonough-arena",
       "attendance": 347,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "georgetown-wbb",
+      "season": 2027,
+      "date": "2026-12-02",
+      "start": null,
+      "opponent": "Morgan St.",
+      "venueId": "mcdonough-arena",
+      "attendance": 201,
       "kind": "announced",
       "sourceId": "sidearm"
     }

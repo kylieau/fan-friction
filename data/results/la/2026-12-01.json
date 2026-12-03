@@ -4,6 +4,56 @@
   "date": "2026-12-01",
   "results": [
     {
+      "eventId": "2026-12-01-espn-ducks-401892838",
+      "metroId": "la",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "honda-center",
+      "homeTeamId": "ducks",
+      "home": {
+        "name": "Ducks",
+        "score": 4
+      },
+      "away": {
+        "name": "Wild",
+        "score": 5
+      },
+      "attendance": 15293,
+      "note": "OT",
+      "capturedAt": "2026-12-03T10:05:19.445Z",
+      "duration": {
+        "minutes": 153,
+        "kind": "estimated"
+      },
+      "startedAt": "22:09"
+    },
+    {
+      "eventId": "2026-12-01-espn-kings-401892839",
+      "metroId": "la",
+      "date": "2026-12-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crypto-com-arena",
+      "homeTeamId": "kings",
+      "home": {
+        "name": "Kings",
+        "score": 4
+      },
+      "away": {
+        "name": "Golden Knights",
+        "score": 3
+      },
+      "attendance": 13014,
+      "note": "SO",
+      "capturedAt": "2026-12-03T10:05:19.445Z",
+      "duration": {
+        "minutes": 172,
+        "kind": "estimated"
+      },
+      "startedAt": "22:09"
+    },
+    {
       "eventId": "2026-12-01-espn-ucla-mbb-401921875",
       "metroId": "la",
       "date": "2026-12-01",
@@ -20,7 +70,7 @@
         "score": 73
       },
       "attendance": 2750,
-      "capturedAt": "2026-12-02T05:41:32.122Z",
+      "capturedAt": "2026-12-03T10:05:19.445Z",
       "duration": {
         "minutes": 121,
         "kind": "estimated"

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-usf-mbb-401918997",
+      "metroId": "tampa",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "yuengling-center",
+      "homeTeamId": "usf-mbb",
+      "home": {
+        "name": "South Florida",
+        "score": 94
+      },
+      "away": {
+        "name": "West Florida",
+        "score": 60
+      },
+      "attendance": 2715,
+      "capturedAt": "2026-12-03T10:05:23.834Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

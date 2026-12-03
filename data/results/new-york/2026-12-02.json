@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-rutgers-wbb-401913011",
+      "metroId": "new-york",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jersey-mikes-arena",
+      "homeTeamId": "rutgers-wbb",
+      "home": {
+        "name": "Rutgers",
+        "score": 82
+      },
+      "away": {
+        "name": "Saint Peter's",
+        "score": 31
+      },
+      "attendance": 1454,
+      "capturedAt": "2026-12-03T10:05:20.886Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "19:00"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-delaware-mbb-401920907",
+      "metroId": "philadelphia",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bob-carpenter-center",
+      "homeTeamId": "delaware-mbb",
+      "home": {
+        "name": "Delaware",
+        "score": 79
+      },
+      "away": {
+        "name": "Bucknell",
+        "score": 54
+      },
+      "attendance": 1693,
+      "capturedAt": "2026-12-03T10:05:23.362Z",
+      "duration": {
+        "minutes": 99,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    },
+    {
+      "eventId": "2026-12-02-espn-sixers-401910077",
+      "metroId": "philadelphia",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "sixers",
+      "home": {
+        "name": "76ers",
+        "score": 119
+      },
+      "away": {
+        "name": "Nuggets",
+        "score": 103
+      },
+      "attendance": 20712,
+      "capturedAt": "2026-12-03T10:05:23.362Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    }
+  ]
+}

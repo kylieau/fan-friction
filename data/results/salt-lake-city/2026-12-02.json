@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-utah-mammoth-401892842",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-mammoth",
+      "home": {
+        "name": "Mammoth",
+        "score": 6
+      },
+      "away": {
+        "name": "Winnipeg Jets",
+        "score": 5
+      },
+      "attendance": 14111,
+      "note": "SO",
+      "capturedAt": "2026-12-03T10:05:27.433Z",
+      "duration": {
+        "minutes": 165,
+        "kind": "estimated"
+      },
+      "startedAt": "21:38"
+    },
+    {
+      "eventId": "2026-12-02-espn-utah-mbb-401918058",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jon-m-huntsman-center",
+      "homeTeamId": "utah-mbb",
+      "home": {
+        "name": "Utah Utes",
+        "score": 74
+      },
+      "away": {
+        "name": "California",
+        "score": 78
+      },
+      "attendance": 5562,
+      "capturedAt": "2026-12-03T10:05:27.433Z",
+      "duration": {
+        "minutes": 130,
+        "kind": "estimated"
+      },
+      "startedAt": "21:03"
+    }
+  ]
+}

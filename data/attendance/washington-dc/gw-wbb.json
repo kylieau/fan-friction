@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "washington-dc",
   "teamId": "gw-wbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "gw-wbb",
@@ -573,6 +573,17 @@
       "opponent": "Temple",
       "venueId": "charles-e-smith-center",
       "attendance": 1235,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gw-wbb",
+      "season": 2027,
+      "date": "2026-12-02",
+      "start": null,
+      "opponent": "Duquesne",
+      "venueId": "charles-e-smith-center",
+      "attendance": 828,
       "kind": "announced",
       "sourceId": "sidearm"
     }

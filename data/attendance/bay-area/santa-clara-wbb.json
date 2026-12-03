@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "santa-clara-wbb",
-  "collectedOn": "2026-12-01",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "santa-clara-wbb",
@@ -133,6 +133,28 @@
       "opponent": "Portland",
       "venueId": "leavey-center",
       "attendance": 594,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2024,
+      "date": "2024-02-29",
+      "start": null,
+      "opponent": "LMU (CA)",
+      "venueId": "leavey-center",
+      "attendance": 551,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2024,
+      "date": "2024-03-21",
+      "start": null,
+      "opponent": "BYU",
+      "venueId": "leavey-center",
+      "attendance": 357,
       "kind": "announced",
       "sourceId": "sidearm"
     },

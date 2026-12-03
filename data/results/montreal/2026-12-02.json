@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "montreal",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-canadiens-401892840",
+      "metroId": "montreal",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bell-centre",
+      "homeTeamId": "canadiens",
+      "home": {
+        "name": "Canadiens",
+        "score": 1
+      },
+      "away": {
+        "name": "Lightning",
+        "score": 2
+      },
+      "attendance": 20962,
+      "capturedAt": "2026-12-03T10:05:22.648Z",
+      "duration": {
+        "minutes": 164,
+        "kind": "estimated"
+      },
+      "startedAt": "19:45"
+    },
+    {
+      "eventId": "2026-12-02-ht-laval-rocket-1029427",
+      "metroId": "montreal",
+      "date": "2026-12-02",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "place-bell",
+      "homeTeamId": "laval-rocket",
+      "home": {
+        "name": "Rocket",
+        "score": 3
+      },
+      "away": {
+        "name": "Marlies",
+        "score": 5
+      },
+      "attendance": 9519,
+      "capturedAt": "2026-12-03T10:05:22.649Z"
+    }
+  ]
+}

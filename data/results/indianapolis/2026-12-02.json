@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-butler-mbb-401902283",
+      "metroId": "indianapolis",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hinkle-fieldhouse",
+      "homeTeamId": "butler-mbb",
+      "home": {
+        "name": "Butler",
+        "score": 74
+      },
+      "away": {
+        "name": "Presbyterian",
+        "score": 70
+      },
+      "attendance": 5344,
+      "capturedAt": "2026-12-03T10:05:26.680Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    }
+  ]
+}

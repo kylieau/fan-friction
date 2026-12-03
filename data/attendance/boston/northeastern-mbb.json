@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "northeastern-mbb",
-  "collectedOn": "2026-11-25",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "northeastern-mbb",
@@ -122,6 +122,17 @@
       "opponent": "Yale",
       "venueId": "cabot-center",
       "attendance": 812,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-mbb",
+      "season": 2027,
+      "date": "2026-12-02",
+      "start": null,
+      "opponent": "Holy Cross",
+      "venueId": "cabot-center",
+      "attendance": 303,
       "kind": "announced",
       "sourceId": "sidearm"
     }

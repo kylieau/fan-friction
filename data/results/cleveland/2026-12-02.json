@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-cleveland-state-mbb-401919204",
+      "metroId": "cleveland",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wolstein-center",
+      "homeTeamId": "cleveland-state-mbb",
+      "home": {
+        "name": "Cleveland St",
+        "score": 77
+      },
+      "away": {
+        "name": "Youngstown St",
+        "score": 87
+      },
+      "attendance": 1653,
+      "capturedAt": "2026-12-03T10:05:24.479Z",
+      "duration": {
+        "minutes": 139,
+        "kind": "estimated"
+      },
+      "startedAt": "19:03"
+    },
+    {
+      "eventId": "2026-12-02-ht-cleveland-monsters-1029424",
+      "metroId": "cleveland",
+      "date": "2026-12-02",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "rocket-arena",
+      "homeTeamId": "cleveland-monsters",
+      "home": {
+        "name": "Monsters",
+        "score": 2
+      },
+      "away": {
+        "name": "Americans",
+        "score": 4
+      },
+      "attendance": 8280,
+      "capturedAt": "2026-12-03T10:05:24.480Z"
+    }
+  ]
+}

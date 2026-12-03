@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "rutgers-wbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "rutgers-wbb",
@@ -705,6 +705,17 @@
       "opponent": "Delaware St.",
       "venueId": "jersey-mikes-arena",
       "attendance": 1668,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "rutgers-wbb",
+      "season": 2027,
+      "date": "2026-12-02",
+      "start": null,
+      "opponent": "Saint Peter's",
+      "venueId": "jersey-mikes-arena",
+      "attendance": 1454,
       "kind": "announced",
       "sourceId": "sidearm"
     }

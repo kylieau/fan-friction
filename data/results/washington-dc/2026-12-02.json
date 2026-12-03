@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-georgetown-mbb-401909518",
+      "metroId": "washington-dc",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "capital-one-arena",
+      "homeTeamId": "georgetown-mbb",
+      "home": {
+        "name": "Georgetown",
+        "score": 93
+      },
+      "away": {
+        "name": "UMass Lowell",
+        "score": 82
+      },
+      "attendance": 3415,
+      "capturedAt": "2026-12-03T10:05:27.926Z",
+      "duration": {
+        "minutes": 111,
+        "kind": "estimated"
+      },
+      "startedAt": "18:32"
+    },
+    {
+      "eventId": "2026-12-02-espn-maryland-mbb-401912216",
+      "metroId": "washington-dc",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "umd-xfinity-center",
+      "homeTeamId": "maryland-mbb",
+      "home": {
+        "name": "Maryland",
+        "score": 89
+      },
+      "away": {
+        "name": "American",
+        "score": 81
+      },
+      "attendance": 9080,
+      "capturedAt": "2026-12-03T10:05:27.926Z",
+      "duration": {
+        "minutes": 130,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    }
+  ]
+}

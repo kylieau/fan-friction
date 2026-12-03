@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "usd-wbb",
-  "collectedOn": "2026-12-01",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "usd-wbb",
@@ -562,6 +562,17 @@
       "opponent": "UC Irvine",
       "venueId": "jenny-craig-pavilion",
       "attendance": 399,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-wbb",
+      "season": 2027,
+      "date": "2026-12-02",
+      "start": null,
+      "opponent": "Fresno St.",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 257,
       "kind": "announced",
       "sourceId": "sidearm"
     }

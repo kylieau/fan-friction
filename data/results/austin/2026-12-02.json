@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-texas-state-mbb-401928469",
+      "metroId": "austin",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "strahan-arena",
+      "homeTeamId": "texas-state-mbb",
+      "home": {
+        "name": "Texas St",
+        "score": 82
+      },
+      "away": {
+        "name": "Louisiana Tech",
+        "score": 54
+      },
+      "attendance": 1659,
+      "capturedAt": "2026-12-03T10:05:24.875Z",
+      "duration": {
+        "minutes": 111,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    },
+    {
+      "eventId": "2026-12-02-espn-texas-wbb-401906084",
+      "metroId": "austin",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-center",
+      "homeTeamId": "texas-wbb",
+      "home": {
+        "name": "Texas Longhorns",
+        "score": 84
+      },
+      "away": {
+        "name": "Louisville",
+        "score": 72
+      },
+      "attendance": 10344,
+      "capturedAt": "2026-12-03T10:05:24.875Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "21:17"
+    }
+  ]
+}

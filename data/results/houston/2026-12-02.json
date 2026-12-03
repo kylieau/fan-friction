@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-rice-wbb-401913837",
+      "metroId": "houston",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "tudor-fieldhouse",
+      "homeTeamId": "rice-wbb",
+      "home": {
+        "name": "Rice Owls",
+        "score": 82
+      },
+      "away": {
+        "name": "Grambling",
+        "score": 54
+      },
+      "attendance": 630,
+      "capturedAt": "2026-12-03T10:05:26.419Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    },
+    {
+      "eventId": "2026-12-02-espn-uh-mbb-401917921",
+      "metroId": "houston",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fertitta-center",
+      "homeTeamId": "uh-mbb",
+      "home": {
+        "name": "Houston",
+        "score": 77
+      },
+      "away": {
+        "name": "C Arkansas",
+        "score": 38
+      },
+      "attendance": 7035,
+      "capturedAt": "2026-12-03T10:05:26.419Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    }
+  ]
+}

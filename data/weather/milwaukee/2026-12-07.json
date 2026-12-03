@@ -123,6 +123,18 @@
       "code": 71,
       "precipProbability": 56,
       "precipMm": 0.3
+    },
+    {
+      "metroId": "milwaukee",
+      "venueId": "city",
+      "date": "2026-12-07",
+      "basis": "forecast",
+      "capturedAt": "2026-12-03T09:52:29.237Z",
+      "feelsLikeHighF": 35.2,
+      "feelsLikeLowF": 26.3,
+      "code": 3,
+      "precipProbability": 68,
+      "precipMm": 0
     }
   ]
 }

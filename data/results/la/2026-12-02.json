@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-clippers-401910084",
+      "metroId": "la",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "intuit-dome",
+      "homeTeamId": "clippers",
+      "home": {
+        "name": "Clippers",
+        "score": 122
+      },
+      "away": {
+        "name": "Timberwolves",
+        "score": 124
+      },
+      "attendance": 17927,
+      "capturedAt": "2026-12-03T10:05:19.445Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "22:40"
+    },
+    {
+      "eventId": "2026-12-02-espn-usc-mbb-401921879",
+      "metroId": "la",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "galen-center",
+      "homeTeamId": "usc-mbb",
+      "home": {
+        "name": "USC",
+        "score": 77
+      },
+      "away": {
+        "name": "Washington",
+        "score": 72
+      },
+      "attendance": 4570,
+      "capturedAt": "2026-12-03T10:05:19.445Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "22:41"
+    }
+  ]
+}

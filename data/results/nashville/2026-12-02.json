@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-lipscomb-mbb-401920710",
+      "metroId": "nashville",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "allen-arena",
+      "homeTeamId": "lipscomb-mbb",
+      "home": {
+        "name": "Lipscomb",
+        "score": 60
+      },
+      "away": {
+        "name": "UNC Asheville",
+        "score": 75
+      },
+      "attendance": 937,
+      "capturedAt": "2026-12-03T10:05:24.620Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "20:03"
+    }
+  ]
+}

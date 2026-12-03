@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "fordham-wbb",
-  "collectedOn": "2026-12-01",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "fordham-wbb",
@@ -12,6 +12,116 @@
       "opponent": "UAlbany",
       "venueId": "rose-hill-gymnasium",
       "attendance": 347,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2023-11-20",
+      "start": null,
+      "opponent": "Georgian Court",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 127,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2023-11-25",
+      "start": null,
+      "opponent": "UMass Lowell",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 134,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2023-11-28",
+      "start": null,
+      "opponent": "Saint Peter's",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 187,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2023-12-02",
+      "start": null,
+      "opponent": "Maine",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 264,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2023-12-30",
+      "start": null,
+      "opponent": "Saint Joseph's",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 1969,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2024-01-03",
+      "start": null,
+      "opponent": "St. Bonaventure",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 2800,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2024-01-14",
+      "start": null,
+      "opponent": "Davidson",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 678,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2024-01-24",
+      "start": null,
+      "opponent": "Loyola Chicago",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 351,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2024-01-27",
+      "start": null,
+      "opponent": "George Washington",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 288,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2024-02-07",
+      "start": null,
+      "opponent": "Dayton",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 579,
       "kind": "announced",
       "sourceId": "sidearm"
     },
@@ -364,6 +474,17 @@
       "opponent": "Hofstra",
       "venueId": "rose-hill-gymnasium",
       "attendance": 279,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2027,
+      "date": "2026-12-02",
+      "start": null,
+      "opponent": "Davidson",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 430,
       "kind": "announced",
       "sourceId": "sidearm"
     }

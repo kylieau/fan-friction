@@ -123,6 +123,18 @@
       "code": 81,
       "precipProbability": 92,
       "precipMm": 26.3
+    },
+    {
+      "metroId": "philadelphia",
+      "venueId": "city",
+      "date": "2026-12-07",
+      "basis": "forecast",
+      "capturedAt": "2026-12-03T09:53:03.610Z",
+      "feelsLikeHighF": 61.9,
+      "feelsLikeLowF": 39.3,
+      "code": 81,
+      "precipProbability": 98,
+      "precipMm": 15.1
     }
   ]
 }

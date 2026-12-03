@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "usd-mbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "usd-mbb",
@@ -639,6 +639,17 @@
       "opponent": "Northern Colo.",
       "venueId": "jenny-craig-pavilion",
       "attendance": 1519,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-mbb",
+      "season": 2027,
+      "date": "2026-12-01",
+      "start": null,
+      "opponent": "Hawaii",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 951,
       "kind": "announced",
       "sourceId": "sidearm"
     }

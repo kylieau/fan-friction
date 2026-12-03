@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-mavericks-401910079",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "american-airlines-center",
+      "homeTeamId": "mavericks",
+      "home": {
+        "name": "Mavericks",
+        "score": 96
+      },
+      "away": {
+        "name": "Magic",
+        "score": 104
+      },
+      "attendance": 19088,
+      "capturedAt": "2026-12-03T10:05:22.070Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    },
+    {
+      "eventId": "2026-12-02-espn-smu-wbb-401912983",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-coliseum",
+      "homeTeamId": "smu-wbb",
+      "home": {
+        "name": "SMU",
+        "score": 47
+      },
+      "away": {
+        "name": "Georgia",
+        "score": 53
+      },
+      "attendance": 1002,
+      "capturedAt": "2026-12-03T10:05:22.070Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "21:20"
+    }
+  ]
+}

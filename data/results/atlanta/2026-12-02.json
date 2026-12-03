@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-hawks-401910085",
+      "metroId": "atlanta",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "state-farm-arena",
+      "homeTeamId": "hawks",
+      "home": {
+        "name": "Hawks",
+        "score": 119
+      },
+      "away": {
+        "name": "Pacers",
+        "score": 127
+      },
+      "attendance": 15541,
+      "capturedAt": "2026-12-03T10:05:21.321Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

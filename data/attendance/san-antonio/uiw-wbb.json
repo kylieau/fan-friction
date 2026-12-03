@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-antonio",
   "teamId": "uiw-wbb",
-  "collectedOn": "2026-12-01",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "uiw-wbb",
@@ -78,6 +78,72 @@
       "opponent": "Nicholls",
       "venueId": "mcdermott-convocation-center",
       "attendance": 120,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2024,
+      "date": "2024-01-27",
+      "start": null,
+      "opponent": "Houston Christian",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 181,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2024,
+      "date": "2024-02-08",
+      "start": null,
+      "opponent": "Lamar University",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 192,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2024,
+      "date": "2024-02-15",
+      "start": null,
+      "opponent": "Tex. A&M-Commerce",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 104,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2024,
+      "date": "2024-02-17",
+      "start": null,
+      "opponent": "Northwestern St.",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 110,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2024,
+      "date": "2024-02-29",
+      "start": null,
+      "opponent": "Southeastern La.",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 169,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2024,
+      "date": "2024-03-02",
+      "start": null,
+      "opponent": "New Orleans",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 319,
       "kind": "announced",
       "sourceId": "sidearm"
     },

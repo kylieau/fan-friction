@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "santa-clara-mbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "santa-clara-mbb",
@@ -584,6 +584,17 @@
       "opponent": "Utah Tech",
       "venueId": "leavey-center",
       "attendance": 1394,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-mbb",
+      "season": 2027,
+      "date": "2026-12-02",
+      "start": null,
+      "opponent": "Fresno St.",
+      "venueId": "leavey-center",
+      "attendance": 1166,
       "kind": "announced",
       "sourceId": "sidearm"
     }

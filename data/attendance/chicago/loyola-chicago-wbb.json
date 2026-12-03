@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "chicago",
   "teamId": "loyola-chicago-wbb",
-  "collectedOn": "2026-12-01",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "loyola-chicago-wbb",
@@ -78,6 +78,94 @@
       "opponent": "Saint Louis",
       "venueId": "gentile-arena",
       "attendance": 613,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2024,
+      "date": "2024-01-10",
+      "start": null,
+      "opponent": "Rhode Island",
+      "venueId": "gentile-arena",
+      "attendance": 306,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2024,
+      "date": "2024-01-13",
+      "start": null,
+      "opponent": "VCU",
+      "venueId": "gentile-arena",
+      "attendance": 325,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2024,
+      "date": "2024-01-20",
+      "start": null,
+      "opponent": "St. Bonaventure",
+      "venueId": "gentile-arena",
+      "attendance": 384,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2024,
+      "date": "2024-01-31",
+      "start": null,
+      "opponent": "Saint Joseph's",
+      "venueId": "gentile-arena",
+      "attendance": 579,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2024,
+      "date": "2024-02-03",
+      "start": null,
+      "opponent": "George Mason",
+      "venueId": "gentile-arena",
+      "attendance": 492,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2024,
+      "date": "2024-02-11",
+      "start": null,
+      "opponent": "Davidson",
+      "venueId": "gentile-arena",
+      "attendance": 819,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2024,
+      "date": "2024-02-21",
+      "start": null,
+      "opponent": "Massachusetts",
+      "venueId": "gentile-arena",
+      "attendance": 522,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2024,
+      "date": "2024-02-25",
+      "start": null,
+      "opponent": "Dayton",
+      "venueId": "gentile-arena",
+      "attendance": 813,
       "kind": "announced",
       "sourceId": "sidearm"
     },
@@ -485,6 +573,17 @@
       "opponent": "Valparaiso",
       "venueId": "gentile-arena",
       "attendance": 196,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2027,
+      "date": "2026-12-02",
+      "start": null,
+      "opponent": "Richmond",
+      "venueId": "gentile-arena",
+      "attendance": 307,
       "kind": "announced",
       "sourceId": "sidearm"
     }

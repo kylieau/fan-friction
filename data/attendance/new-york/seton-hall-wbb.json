@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "seton-hall-wbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-03",
   "games": [
     {
       "teamId": "seton-hall-wbb",
@@ -584,6 +584,17 @@
       "opponent": "NC State",
       "venueId": "walsh-gymnasium",
       "attendance": 709,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "seton-hall-wbb",
+      "season": 2027,
+      "date": "2026-12-02",
+      "start": null,
+      "opponent": "Princeton",
+      "venueId": "walsh-gymnasium",
+      "attendance": 717,
       "kind": "announced",
       "sourceId": "sidearm"
     }

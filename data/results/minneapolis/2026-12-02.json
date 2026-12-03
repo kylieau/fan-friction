@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-gophers-wbb-401918730",
+      "metroId": "minneapolis",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "williams-arena",
+      "homeTeamId": "gophers-wbb",
+      "home": {
+        "name": "Minnesota",
+        "score": 55
+      },
+      "away": {
+        "name": "St Thomas",
+        "score": 47
+      },
+      "attendance": 4477,
+      "capturedAt": "2026-12-03T10:05:27.048Z",
+      "duration": {
+        "minutes": 94,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    }
+  ]
+}

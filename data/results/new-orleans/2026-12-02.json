@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-02",
+  "results": [
+    {
+      "eventId": "2026-12-02-espn-laketown-squadron-401914634",
+      "metroId": "new-orleans",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "pontchartrain-center",
+      "homeTeamId": "laketown-squadron",
+      "home": {
+        "name": "Squadron",
+        "score": 97
+      },
+      "away": {
+        "name": "Mexico City Capitanes",
+        "score": 114
+      },
+      "attendance": 1408,
+      "capturedAt": "2026-12-03T10:05:27.240Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    },
+    {
+      "eventId": "2026-12-02-espn-pelicans-401910081",
+      "metroId": "new-orleans",
+      "date": "2026-12-02",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "smoothie-king-center",
+      "homeTeamId": "pelicans",
+      "home": {
+        "name": "Pelicans",
+        "score": 123
+      },
+      "away": {
+        "name": "Lakers",
+        "score": 129
+      },
+      "attendance": 16762,
+      "capturedAt": "2026-12-03T10:05:27.240Z",
+      "duration": {
+        "minutes": 140,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}
