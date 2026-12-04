@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-capital-city-go-go-401914638",
+      "metroId": "washington-dc",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carefirst-arena",
+      "homeTeamId": "capital-city-go-go",
+      "home": {
+        "name": "Go-Go",
+        "score": 113
+      },
+      "away": {
+        "name": "Long Island Nets",
+        "score": 117
+      },
+      "attendance": 186,
+      "capturedAt": "2026-12-04T16:56:20.599Z",
+      "duration": {
+        "minutes": 124,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

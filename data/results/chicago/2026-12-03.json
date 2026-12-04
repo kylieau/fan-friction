@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-bulls-401910087",
+      "metroId": "chicago",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "united-center",
+      "homeTeamId": "bulls",
+      "home": {
+        "name": "Bulls",
+        "score": 104
+      },
+      "away": {
+        "name": "Cavaliers",
+        "score": 116
+      },
+      "attendance": 18568,
+      "capturedAt": "2026-12-04T16:56:12.259Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

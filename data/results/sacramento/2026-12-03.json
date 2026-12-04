@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-sac-state-wbb-401921524",
+      "metroId": "sacramento",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hornet-pavilion",
+      "homeTeamId": "sac-state-wbb",
+      "home": {
+        "name": "Sacramento St",
+        "score": 61
+      },
+      "away": {
+        "name": "Fullerton",
+        "score": 69
+      },
+      "attendance": 476,
+      "capturedAt": "2026-12-04T16:56:16.868Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "21:32"
+    }
+  ]
+}

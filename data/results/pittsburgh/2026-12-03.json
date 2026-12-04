@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-robert-morris-wbb-401919082",
+      "metroId": "pittsburgh",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-events-center",
+      "homeTeamId": "robert-morris-wbb",
+      "home": {
+        "name": "Robert Morris",
+        "score": 53
+      },
+      "away": {
+        "name": "Green Bay",
+        "score": 64
+      },
+      "attendance": 123,
+      "capturedAt": "2026-12-04T16:56:14.576Z",
+      "duration": {
+        "minutes": 116,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    }
+  ]
+}

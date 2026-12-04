@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-maple-leafs-401892843",
+      "metroId": "toronto",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "scotiabank-arena",
+      "homeTeamId": "maple-leafs",
+      "home": {
+        "name": "Maple Leafs",
+        "score": 1
+      },
+      "away": {
+        "name": "Panthers",
+        "score": 2
+      },
+      "attendance": 18772,
+      "capturedAt": "2026-12-04T16:56:18.838Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "19:09"
+    }
+  ]
+}

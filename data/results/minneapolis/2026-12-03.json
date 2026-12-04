@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-st-thomas-mbb-401920850",
+      "metroId": "minneapolis",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "anderson-arena",
+      "homeTeamId": "st-thomas-mbb",
+      "home": {
+        "name": "St Thomas",
+        "score": 106
+      },
+      "away": {
+        "name": "N Central (MN)",
+        "score": 44
+      },
+      "attendance": 1090,
+      "capturedAt": "2026-12-04T16:56:19.081Z",
+      "duration": {
+        "minutes": 90,
+        "kind": "estimated"
+      },
+      "startedAt": "20:06"
+    }
+  ]
+}

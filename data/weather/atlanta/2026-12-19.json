@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-19",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "atlanta",
+      "venueId": "city",
+      "date": "2026-12-19",
+      "basis": "forecast",
+      "capturedAt": "2026-12-04T16:40:59.510Z",
+      "feelsLikeHighF": 37.8,
+      "feelsLikeLowF": 20.9,
+      "code": 0,
+      "precipProbability": 13,
+      "precipMm": 0
+    }
+  ]
+}

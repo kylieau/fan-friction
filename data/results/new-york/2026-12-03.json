@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-ny-rangers-401892846",
+      "metroId": "new-york",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "ny-rangers",
+      "home": {
+        "name": "Rangers",
+        "score": 10
+      },
+      "away": {
+        "name": "Sharks",
+        "score": 3
+      },
+      "attendance": 18006,
+      "capturedAt": "2026-12-04T16:56:11.124Z",
+      "duration": {
+        "minutes": 157,
+        "kind": "estimated"
+      },
+      "startedAt": "19:09"
+    }
+  ]
+}

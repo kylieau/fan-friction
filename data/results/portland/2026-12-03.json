@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-blazers-401910089",
+      "metroId": "portland",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moda-center",
+      "homeTeamId": "blazers",
+      "home": {
+        "name": "Blazers",
+        "score": 118
+      },
+      "away": {
+        "name": "Jazz",
+        "score": 109
+      },
+      "attendance": 19367,
+      "capturedAt": "2026-12-04T16:56:21.262Z",
+      "duration": {
+        "minutes": 138,
+        "kind": "estimated"
+      },
+      "startedAt": "22:11"
+    },
+    {
+      "eventId": "2026-12-03-espn-psu-mbb-401913416",
+      "metroId": "portland",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "viking-pavilion",
+      "homeTeamId": "psu-mbb",
+      "home": {
+        "name": "Portland St",
+        "score": 86
+      },
+      "away": {
+        "name": "E Washington",
+        "score": 71
+      },
+      "attendance": 504,
+      "capturedAt": "2026-12-04T16:56:21.262Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "22:02"
+    },
+    {
+      "eventId": "2026-12-03-espn-rip-city-remix-401914639",
+      "metroId": "portland",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chiles-center",
+      "homeTeamId": "rip-city-remix",
+      "home": {
+        "name": "Remix",
+        "score": 137
+      },
+      "away": {
+        "name": "Valley Suns",
+        "score": 136
+      },
+      "attendance": 287,
+      "note": "OT",
+      "capturedAt": "2026-12-04T16:56:21.262Z",
+      "duration": {
+        "minutes": 151,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    }
+  ]
+}

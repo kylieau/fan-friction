@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-19",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "houston",
+      "venueId": "city",
+      "date": "2026-12-19",
+      "basis": "forecast",
+      "capturedAt": "2026-12-04T16:45:58.330Z",
+      "feelsLikeHighF": 49.7,
+      "feelsLikeLowF": 34.9,
+      "code": 3,
+      "precipProbability": 29,
+      "precipMm": 0
+    }
+  ]
+}

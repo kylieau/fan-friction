@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-uh-wbb-401923344",
+      "metroId": "houston",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fertitta-center",
+      "homeTeamId": "uh-wbb",
+      "home": {
+        "name": "Houston",
+        "score": 78
+      },
+      "away": {
+        "name": "Texas Southern Tigers",
+        "score": 49
+      },
+      "attendance": 3191,
+      "capturedAt": "2026-12-04T16:56:18.314Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

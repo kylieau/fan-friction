@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "columbia-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-12-04",
   "games": [
     {
       "teamId": "columbia-wbb",
@@ -463,6 +463,17 @@
       "opponent": "Duke",
       "venueId": "levien-gymnasium",
       "attendance": 2557,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "columbia-wbb",
+      "season": 2027,
+      "date": "2026-12-03",
+      "start": null,
+      "opponent": "Old Dominion",
+      "venueId": "levien-gymnasium",
+      "attendance": 723,
       "kind": "announced",
       "sourceId": "sidearm"
     }

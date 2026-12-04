@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-lipscomb-wbb-401916074",
+      "metroId": "nashville",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "allen-arena",
+      "homeTeamId": "lipscomb-wbb",
+      "home": {
+        "name": "Lipscomb",
+        "score": 60
+      },
+      "away": {
+        "name": "Belmont",
+        "score": 68
+      },
+      "attendance": 2435,
+      "capturedAt": "2026-12-04T16:56:15.758Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "12:03"
+    },
+    {
+      "eventId": "2026-12-03-espn-mtsu-wbb-401928010",
+      "metroId": "nashville",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "murphy-center",
+      "homeTeamId": "mtsu-wbb",
+      "home": {
+        "name": "MTSU",
+        "score": 65
+      },
+      "away": {
+        "name": "S Indiana",
+        "score": 58
+      },
+      "attendance": 7080,
+      "capturedAt": "2026-12-04T16:56:15.758Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "11:32"
+    },
+    {
+      "eventId": "2026-12-03-espn-predators-401892849",
+      "metroId": "nashville",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bridgestone-arena",
+      "homeTeamId": "predators",
+      "home": {
+        "name": "Predators",
+        "score": 6
+      },
+      "away": {
+        "name": "Blackhawks",
+        "score": 0
+      },
+      "attendance": 17159,
+      "capturedAt": "2026-12-04T16:56:15.758Z",
+      "duration": {
+        "minutes": 151,
+        "kind": "estimated"
+      },
+      "startedAt": "20:09"
+    },
+    {
+      "eventId": "2026-12-03-espn-vanderbilt-wbb-401918834",
+      "metroId": "nashville",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "vanderbilt-memorial-gymnasium",
+      "homeTeamId": "vanderbilt-wbb",
+      "home": {
+        "name": "Vanderbilt",
+        "score": 67
+      },
+      "away": {
+        "name": "Notre Dame",
+        "score": 82
+      },
+      "attendance": 8056,
+      "capturedAt": "2026-12-04T16:56:15.758Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "21:05"
+    }
+  ]
+}

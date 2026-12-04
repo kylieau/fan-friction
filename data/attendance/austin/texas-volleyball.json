@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "austin",
   "teamId": "texas-volleyball",
-  "collectedOn": "2026-12-03",
+  "collectedOn": "2026-12-04",
   "games": [
     {
       "teamId": "texas-volleyball",
@@ -144,6 +144,39 @@
       "opponent": "Iowa St.",
       "venueId": "gregory-gym",
       "attendance": 4649,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "texas-volleyball",
+      "season": 2023,
+      "date": "2023-11-25",
+      "start": null,
+      "opponent": "Texas Tech",
+      "venueId": "gregory-gym",
+      "attendance": 4725,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "texas-volleyball",
+      "season": 2023,
+      "date": "2023-11-30",
+      "start": null,
+      "opponent": "Texas A&M",
+      "venueId": "gregory-gym",
+      "attendance": 4122,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "texas-volleyball",
+      "season": 2023,
+      "date": "2023-12-01",
+      "start": null,
+      "opponent": "SMU",
+      "venueId": "gregory-gym",
+      "attendance": 3978,
       "kind": "announced",
       "sourceId": "sidearm"
     },

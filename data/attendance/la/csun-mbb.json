@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "csun-mbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-04",
   "games": [
     {
       "teamId": "csun-mbb",
@@ -496,6 +496,17 @@
       "opponent": "Delaware",
       "venueId": "premier-america-credit-union-arena",
       "attendance": 550,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "csun-mbb",
+      "season": 2027,
+      "date": "2026-12-03",
+      "start": null,
+      "opponent": "Cal Poly",
+      "venueId": "premier-america-credit-union-arena",
+      "attendance": 923,
       "kind": "announced",
       "sourceId": "sidearm"
     }

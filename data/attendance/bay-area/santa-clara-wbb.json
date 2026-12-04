@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "santa-clara-wbb",
-  "collectedOn": "2026-12-03",
+  "collectedOn": "2026-12-04",
   "games": [
     {
       "teamId": "santa-clara-wbb",
@@ -496,6 +496,17 @@
       "opponent": "Grand Canyon",
       "venueId": "leavey-center",
       "attendance": 322,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2027,
+      "date": "2026-12-03",
+      "start": null,
+      "opponent": "San Diego St.",
+      "venueId": "leavey-center",
+      "attendance": 308,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "long-beach-state-mbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-04",
   "games": [
     {
       "teamId": "long-beach-state-mbb",
@@ -485,6 +485,17 @@
       "opponent": "Pacific",
       "venueId": "walter-pyramid",
       "attendance": 1470,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "long-beach-state-mbb",
+      "season": 2027,
+      "date": "2026-12-03",
+      "start": null,
+      "opponent": "Utah Valley",
+      "venueId": "walter-pyramid",
+      "attendance": 1302,
       "kind": "announced",
       "sourceId": "sidearm"
     }

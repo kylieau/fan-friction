@@ -1,0 +1,1499 @@
+{
+  "schema": 1,
+  "metroId": "st-louis",
+  "metroName": "St. Louis",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2026-12-04",
+  "capturedAt": "2026-12-04T16:55:49.989Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-04",
+    "through": "2026-12-18"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 10
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 23
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 17
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-04-sa-lindenwoodlions-com-28000",
+      "metroId": "st-louis",
+      "date": "2026-12-04",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Lindenwood vs. University of South Dakota",
+      "place": {
+        "type": "venue",
+        "venueId": "hyland-performance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "lindenwood-wbb",
+        "away": "University of South Dakota",
+        "awayOpponent": "university-of-south-dakota"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-04-espn-blues-401892856",
+      "metroId": "st-louis",
+      "date": "2026-12-04",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blues vs. Blackhawks",
+      "broadcast": "NHL Net",
+      "place": {
+        "type": "venue",
+        "venueId": "enterprise-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "blues",
+        "away": "blackhawks",
+        "awayOpponent": "blackhawks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18114,
+        "low": 18114,
+        "high": 18114,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-04-tm-vv1kvOvP36GACySEq",
+      "metroId": "st-louis",
+      "date": "2026-12-04",
+      "start": "19:00",
+      "kind": "show",
+      "title": "The Bull's Santa Jam",
+      "officialTitle": "93.7 The Bull's Santa Jam",
+      "place": {
+        "type": "venue",
+        "venueId": "stifel-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "The Bull's Santa Jam",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kvOvP36GACySEq",
+      "expectedDraw": {
+        "count": 3100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-05-sa-lindenwoodlions-com-28019",
+      "metroId": "st-louis",
+      "date": "2026-12-05",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Lindenwood vs. University of Nebraska at Omaha",
+      "place": {
+        "type": "venue",
+        "venueId": "hyland-performance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "lindenwood-mbb",
+        "away": "University of Nebraska at Omaha",
+        "awayOpponent": "university-of-nebraska-at-omaha"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 678,
+        "low": 610,
+        "high": 1001,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-05-espn-slu-wbb-401921237",
+      "metroId": "st-louis",
+      "date": "2026-12-05",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Saint Louis vs. AR-Pine Bluff",
+      "place": {
+        "type": "venue",
+        "venueId": "chaifetz-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "slu-wbb",
+        "away": "ar-pine-bluff",
+        "awayOpponent": "ar-pine-bluff"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 602,
+        "low": 459,
+        "high": 828,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-05-sa-siuecougars-com-17466",
+      "metroId": "st-louis",
+      "date": "2026-12-05",
+      "start": "15:00",
+      "kind": "game",
+      "title": "SIU Edwardsville vs. Denver",
+      "place": {
+        "type": "venue",
+        "venueId": "siue-vadalabene-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "siue-mbb",
+        "away": "Denver",
+        "awayOpponent": "denver"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1221,
+        "low": 1058,
+        "high": 1459,
+        "fromCrowds": true,
+        "games": 18,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 18 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-06-sa-siuecougars-com-17479",
+      "metroId": "st-louis",
+      "date": "2026-12-06",
+      "start": "10:00",
+      "kind": "game",
+      "title": "SIU Edwardsville vs. Cougar Clash",
+      "place": {
+        "type": "venue",
+        "venueId": "siue-vadalabene-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "wrestling",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-06-espn-slu-mbb-401911257",
+      "metroId": "st-louis",
+      "date": "2026-12-06",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Saint Louis vs. SE Missouri",
+      "broadcast": "USA Net",
+      "place": {
+        "type": "venue",
+        "venueId": "chaifetz-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "slu-mbb",
+        "away": "se-missouri",
+        "awayOpponent": "se-missouri"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5045,
+        "low": 4723,
+        "high": 5433,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-06-espn-blues-401892872",
+      "metroId": "st-louis",
+      "date": "2026-12-06",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Blues vs. Predators",
+      "place": {
+        "type": "venue",
+        "venueId": "enterprise-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "blues",
+        "away": "predators",
+        "awayOpponent": "predators"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18096,
+        "low": 17788,
+        "high": 18096,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 8 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-06-tm-17F8v0G6u9MkkWr",
+      "metroId": "st-louis",
+      "date": "2026-12-06",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Unauthorized Hallmark(ish) Parody Musical",
+      "place": {
+        "type": "venue",
+        "venueId": "the-factory-stl"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Unauthorized Hallmark(ish) Parody Musical",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17F8v0G6u9MkkWr"
+    },
+    {
+      "id": "2026-12-07-sa-siuecougars-com-17450",
+      "metroId": "st-louis",
+      "date": "2026-12-07",
+      "start": "18:00",
+      "kind": "game",
+      "title": "SIU Edwardsville vs. SIU Carbondale",
+      "place": {
+        "type": "venue",
+        "venueId": "siue-vadalabene-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "siue-wbb",
+        "away": "SIU Carbondale",
+        "awayOpponent": "siu-carbondale"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 861,
+        "low": 730,
+        "high": 1232,
+        "fromCrowds": true,
+        "games": 14,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 14 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-08-sa-lindenwoodlions-com-28038",
+      "metroId": "st-louis",
+      "date": "2026-12-08",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Lindenwood vs. Mission University",
+      "place": {
+        "type": "venue",
+        "venueId": "hyland-performance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "lindenwood-mbb",
+        "away": "Mission University",
+        "awayOpponent": "mission-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 462,
+        "low": 453,
+        "high": 624,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-08-espn-blues-401892886",
+      "metroId": "st-louis",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blues vs. Avalanche",
+      "place": {
+        "type": "venue",
+        "venueId": "enterprise-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "blues",
+        "away": "avalanche",
+        "awayOpponent": "avalanche"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18060,
+        "low": 18060,
+        "high": 18060,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 12 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-09-sa-siuecougars-com-17468",
+      "metroId": "st-louis",
+      "date": "2026-12-09",
+      "start": "18:00",
+      "kind": "game",
+      "title": "SIU Edwardsville vs. North Dakota",
+      "place": {
+        "type": "venue",
+        "venueId": "siue-vadalabene-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "siue-mbb",
+        "away": "North Dakota",
+        "awayOpponent": "north-dakota"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1060,
+        "low": 885,
+        "high": 1437,
+        "fromCrowds": true,
+        "games": 17,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 17 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAv74k",
+      "metroId": "st-louis",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Lindsey Stirling",
+      "officialTitle": "Lindsey Stirling - The Snow Waltz Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "fabulous-fox-theatre-stl"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Lindsey Stirling",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAv74k",
+      "expectedDraw": {
+        "count": 4500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-sa-lindenwoodlions-com-27964",
+      "metroId": "st-louis",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Lindenwood vs. Maryville University (Exhib.)",
+      "preseason": true,
+      "place": {
+        "type": "venue",
+        "venueId": "centene-community-ice-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "lindenwood-mhockey",
+        "away": "Maryville University (Exhib.)",
+        "awayOpponent": "maryville-university-exhib-"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-11-tm-1A-Zk4AGkeXeviK",
+      "metroId": "st-louis",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Mitchell Tenpenny",
+      "place": {
+        "type": "venue",
+        "venueId": "the-factory-stl"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Mitchell Tenpenny",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A-Zk4AGkeXeviK",
+      "expectedDraw": {
+        "count": 3000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-sa-lindenwoodlions-com-28020",
+      "metroId": "st-louis",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Lindenwood vs. Northern Illinois University",
+      "place": {
+        "type": "venue",
+        "venueId": "hyland-performance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "lindenwood-mbb",
+        "away": "Northern Illinois University",
+        "awayOpponent": "northern-illinois-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 678,
+        "low": 610,
+        "high": 1001,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-espn-slu-mbb-401909510",
+      "metroId": "st-louis",
+      "date": "2026-12-12",
+      "start": "17:30",
+      "kind": "game",
+      "title": "Saint Louis vs. DePaul",
+      "broadcast": "USA Net",
+      "place": {
+        "type": "venue",
+        "venueId": "chaifetz-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "slu-mbb",
+        "away": "depaul-mbb",
+        "awayOpponent": "depaul"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5139,
+        "low": 5127,
+        "high": 5814,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vv17bZ_fGktACQVM",
+      "metroId": "st-louis",
+      "date": "2026-12-12",
+      "start": "18:05",
+      "kind": "game",
+      "title": "St. Louis Ambush vs Baltimore Blast",
+      "place": {
+        "type": "venue",
+        "venueId": "family-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "soccer"
+      },
+      "performer": "St. Louis Ambush",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17bZ_fGktACQVM"
+    },
+    {
+      "id": "2026-12-12-tm-vvG1bZ_275i1iZ",
+      "metroId": "st-louis",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "show",
+      "title": "for KING & COUNTRY",
+      "officialTitle": "for KING + COUNTRY'S A DRUMMER BOY CHRISTMAS",
+      "place": {
+        "type": "venue",
+        "venueId": "enterprise-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "for KING & COUNTRY",
+      "act": true,
+      "performerIds": [
+        "K8vZ9172rR0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_275i1iZ",
+      "expectedDraw": {
+        "count": 10315,
+        "note": "57% of the building's listed size (no concert figure on file), the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-1kF8vPevGAGilu8",
+      "metroId": "st-louis",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Corey Kent",
+      "place": {
+        "type": "venue",
+        "venueId": "the-factory-stl"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Corey Kent",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kF8vPevGAGilu8",
+      "expectedDraw": {
+        "count": 3000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAZkGN",
+      "metroId": "st-louis",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Brett Eldredge",
+      "officialTitle": "Brett Eldredge: Glow 10 Year Anniversary Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "fabulous-fox-theatre-stl"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Brett Eldredge",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZkGN",
+      "expectedDraw": {
+        "count": 4500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-sa-siuecougars-com-17469",
+      "metroId": "st-louis",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "kind": "game",
+      "title": "SIU Edwardsville vs. Missouri Baptist",
+      "place": {
+        "type": "venue",
+        "venueId": "siue-vadalabene-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "siue-mbb",
+        "away": "Missouri Baptist",
+        "awayOpponent": "missouri-baptist"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 711,
+        "low": 710,
+        "high": 714,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-espn-blues-401892925",
+      "metroId": "st-louis",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blues vs. Lightning",
+      "broadcast": "The Spot - MTN",
+      "place": {
+        "type": "venue",
+        "venueId": "enterprise-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "blues",
+        "away": "lightning",
+        "awayOpponent": "lightning"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17933,
+        "low": 17628,
+        "high": 17933,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 8 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-14-sa-lindenwoodlions-com-28001",
+      "metroId": "st-louis",
+      "date": "2026-12-14",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Lindenwood vs. Missouri Baptist University",
+      "place": {
+        "type": "venue",
+        "venueId": "hyland-performance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "lindenwood-wbb",
+        "away": "Missouri Baptist University",
+        "awayOpponent": "missouri-baptist-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-15-sa-lindenwoodlions-com-28017",
+      "metroId": "st-louis",
+      "date": "2026-12-15",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Lindenwood vs. Westminster College",
+      "place": {
+        "type": "venue",
+        "venueId": "hyland-performance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "lindenwood-mbb",
+        "away": "Westminster College",
+        "awayOpponent": "westminster-college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 462,
+        "low": 453,
+        "high": 624,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-espn-blues-401892937",
+      "metroId": "st-louis",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blues vs. Winnipeg Jets",
+      "place": {
+        "type": "venue",
+        "venueId": "enterprise-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "blues",
+        "away": "jets",
+        "awayOpponent": "jets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17843,
+        "low": 17843,
+        "high": 17843,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 12 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-espn-slu-mbb-401911258",
+      "metroId": "st-louis",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Saint Louis vs. Florida A&M",
+      "place": {
+        "type": "venue",
+        "venueId": "chaifetz-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "slu-mbb",
+        "away": "florida-a-m",
+        "awayOpponent": "florida-a-m"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3810,
+        "low": 3745,
+        "high": 3954,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-espn-slu-wbb-401921239",
+      "metroId": "st-louis",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Saint Louis vs. Ohio",
+      "place": {
+        "type": "venue",
+        "venueId": "chaifetz-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "slu-wbb",
+        "away": "ohio",
+        "awayOpponent": "ohio"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 175,
+        "low": 146,
+        "high": 195,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-1Ae7Z_3GkVbn6PP",
+      "metroId": "st-louis",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Rene Vaca & That Mexican OT",
+      "place": {
+        "type": "venue",
+        "venueId": "the-factory-stl"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Rene Vaca",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1Ae7Z_3GkVbn6PP"
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1A70tuk",
+      "metroId": "st-louis",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Straight No Chaser",
+      "place": {
+        "type": "venue",
+        "venueId": "fabulous-fox-theatre-stl"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Straight No Chaser",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70tuk",
+      "expectedDraw": {
+        "count": 4500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-vvG1bZ_5hmI0dL",
+      "metroId": "st-louis",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Gatlin Brothers",
+      "officialTitle": "Country & Christmas - Gatlin Brothers Farewell Tour with Crystal Gayle",
+      "place": {
+        "type": "venue",
+        "venueId": "family-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Gatlin Brothers",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171Tvf",
+        "K8vZ9171Grf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_5hmI0dL",
+      "expectedDraw": {
+        "count": 11522,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vv1AkZk4bGkd0iCwp",
+      "metroId": "st-louis",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "show",
+      "title": "4&20: A Tribute to Crosby, Stills, Nash and Young",
+      "place": {
+        "type": "venue",
+        "venueId": "family-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "4&20: A Tribute to Crosby, Stills, Nash and Young",
+      "act": true,
+      "performerIds": [
+        "K8vZ917QPq0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZk4bGkd0iCwp",
+      "expectedDraw": {
+        "count": 11522,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-1A-ZkfxGkegFVFo",
+      "metroId": "st-louis",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Stella Lefty",
+      "place": {
+        "type": "venue",
+        "venueId": "the-factory-stl"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Stella Lefty",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A-ZkfxGkegFVFo",
+      "expectedDraw": {
+        "count": 3000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-04-sa-lindenwoodlions-com-28000",
+      "date": "2026-12-04",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-04-espn-blues-401892856",
+      "date": "2026-12-04",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18114,
+        "low": 18114,
+        "high": 18114
+      }
+    },
+    {
+      "eventId": "2026-12-04-tm-vv1kvOvP36GACySEq",
+      "date": "2026-12-04",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3100
+      }
+    },
+    {
+      "eventId": "2026-12-05-sa-lindenwoodlions-com-28019",
+      "date": "2026-12-05",
+      "start": "13:00",
+      "draw": {
+        "count": 678,
+        "low": 610,
+        "high": 1001
+      }
+    },
+    {
+      "eventId": "2026-12-05-espn-slu-wbb-401921237",
+      "date": "2026-12-05",
+      "start": "14:00",
+      "draw": {
+        "count": 602,
+        "low": 459,
+        "high": 828
+      }
+    },
+    {
+      "eventId": "2026-12-05-sa-siuecougars-com-17466",
+      "date": "2026-12-05",
+      "start": "15:00",
+      "draw": {
+        "count": 1221,
+        "low": 1058,
+        "high": 1459
+      }
+    },
+    {
+      "eventId": "2026-12-06-sa-siuecougars-com-17479",
+      "date": "2026-12-06",
+      "start": "10:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-06-espn-slu-mbb-401911257",
+      "date": "2026-12-06",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 5045,
+        "low": 4723,
+        "high": 5433
+      }
+    },
+    {
+      "eventId": "2026-12-06-espn-blues-401892872",
+      "date": "2026-12-06",
+      "start": "16:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18096,
+        "low": 17788,
+        "high": 18096
+      }
+    },
+    {
+      "eventId": "2026-12-06-tm-17F8v0G6u9MkkWr",
+      "date": "2026-12-06",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-07-sa-siuecougars-com-17450",
+      "date": "2026-12-07",
+      "start": "18:00",
+      "draw": {
+        "count": 861,
+        "low": 730,
+        "high": 1232
+      }
+    },
+    {
+      "eventId": "2026-12-08-sa-lindenwoodlions-com-28038",
+      "date": "2026-12-08",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 462,
+        "low": 453,
+        "high": 624
+      }
+    },
+    {
+      "eventId": "2026-12-08-espn-blues-401892886",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18060,
+        "low": 18060,
+        "high": 18060
+      }
+    },
+    {
+      "eventId": "2026-12-09-sa-siuecougars-com-17468",
+      "date": "2026-12-09",
+      "start": "18:00",
+      "draw": {
+        "count": 1060,
+        "low": 885,
+        "high": 1437
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAv74k",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "draw": {
+        "count": 4500
+      }
+    },
+    {
+      "eventId": "2026-12-11-sa-lindenwoodlions-com-27964",
+      "date": "2026-12-11",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-11-tm-1A-Zk4AGkeXeviK",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "draw": {
+        "count": 3000
+      }
+    },
+    {
+      "eventId": "2026-12-12-sa-lindenwoodlions-com-28020",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 678,
+        "low": 610,
+        "high": 1001
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-slu-mbb-401909510",
+      "date": "2026-12-12",
+      "start": "17:30",
+      "read": {
+        "rating": 2.1,
+        "friction": "Moderate",
+        "why": "for KING + COUNTRY'S A DRUMMER… and Baltimore Blast at St. Louis Ambush 1.4 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5139,
+        "low": 5127,
+        "high": 5814
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vv17bZ_fGktACQVM",
+      "date": "2026-12-12",
+      "start": "18:05",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "for KING + COUNTRY'S A DRUMMER… 19 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1bZ_275i1iZ",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "Baltimore Blast at St. Louis Ambush 19 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10315
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-1kF8vPevGAGilu8",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3000
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAZkGN",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4500
+      }
+    },
+    {
+      "eventId": "2026-12-13-sa-siuecougars-com-17469",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 711,
+        "low": 710,
+        "high": 714
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-blues-401892925",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17933,
+        "low": 17628,
+        "high": 17933
+      }
+    },
+    {
+      "eventId": "2026-12-14-sa-lindenwoodlions-com-28001",
+      "date": "2026-12-14",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-15-sa-lindenwoodlions-com-28017",
+      "date": "2026-12-15",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 462,
+        "low": 453,
+        "high": 624
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-blues-401892937",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17843,
+        "low": 17843,
+        "high": 17843
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-slu-mbb-401911258",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3810,
+        "low": 3745,
+        "high": 3954
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-slu-wbb-401921239",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "draw": {
+        "count": 175,
+        "low": 146,
+        "high": 195
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-1Ae7Z_3GkVbn6PP",
+      "date": "2026-12-16",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1A70tuk",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "draw": {
+        "count": 4500
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-vvG1bZ_5hmI0dL",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11522
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv1AkZk4bGkd0iCwp",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11522
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-1A-ZkfxGkegFVFo",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3000
+      }
+    }
+  ]
+}

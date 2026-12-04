@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "uc-irvine-mbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-04",
   "games": [
     {
       "teamId": "uc-irvine-mbb",
@@ -529,6 +529,17 @@
       "opponent": "Lincoln (CA)",
       "venueId": "bren-events-center",
       "attendance": 2258,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uc-irvine-mbb",
+      "season": 2027,
+      "date": "2026-12-03",
+      "start": null,
+      "opponent": "UC Riverside",
+      "venueId": "bren-events-center",
+      "attendance": 1634,
       "kind": "announced",
       "sourceId": "sidearm"
     }

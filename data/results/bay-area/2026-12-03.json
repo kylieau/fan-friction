@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-cal-wbb-401906069",
+      "metroId": "bay-area",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "haas-pavilion",
+      "homeTeamId": "cal-wbb",
+      "home": {
+        "name": "California",
+        "score": 77
+      },
+      "away": {
+        "name": "Texas A&M",
+        "score": 70
+      },
+      "attendance": 2474,
+      "note": "OT",
+      "capturedAt": "2026-12-04T16:56:11.915Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "21:03"
+    }
+  ]
+}

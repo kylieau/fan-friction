@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "edmonton",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-oilers-401892851",
+      "metroId": "edmonton",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rogers-place",
+      "homeTeamId": "oilers",
+      "home": {
+        "name": "Oilers",
+        "score": 4
+      },
+      "away": {
+        "name": "Capitals",
+        "score": 2
+      },
+      "attendance": 18347,
+      "capturedAt": "2026-12-04T16:56:20.380Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "20:08"
+    }
+  ]
+}

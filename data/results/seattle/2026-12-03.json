@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-kraken-401892852",
+      "metroId": "seattle",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "climate-pledge-arena",
+      "homeTeamId": "kraken",
+      "home": {
+        "name": "Kraken",
+        "score": 4
+      },
+      "away": {
+        "name": "Stars",
+        "score": 3
+      },
+      "attendance": 17151,
+      "capturedAt": "2026-12-04T16:56:10.706Z",
+      "duration": {
+        "minutes": 153,
+        "kind": "estimated"
+      },
+      "startedAt": "22:08"
+    }
+  ]
+}

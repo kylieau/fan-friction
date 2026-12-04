@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-duke-wbb-401915911",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "cameron-indoor-stadium",
+      "homeTeamId": "duke-wbb",
+      "home": {
+        "name": "Duke",
+        "score": 65
+      },
+      "away": {
+        "name": "South Carolina",
+        "score": 77
+      },
+      "attendance": 9314,
+      "capturedAt": "2026-12-04T16:56:21.478Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "19:03"
+    },
+    {
+      "eventId": "2026-12-03-espn-hurricanes-401892848",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lenovo-center",
+      "homeTeamId": "hurricanes",
+      "home": {
+        "name": "Hurricanes",
+        "score": 2
+      },
+      "away": {
+        "name": "Blue Jackets",
+        "score": 3
+      },
+      "attendance": 18800,
+      "capturedAt": "2026-12-04T16:56:21.478Z",
+      "duration": {
+        "minutes": 156,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

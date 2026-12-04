@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-lsuno-wbb-401920213",
+      "metroId": "new-orleans",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lakefront-arena",
+      "homeTeamId": "lsuno-wbb",
+      "home": {
+        "name": "LSU N Orleans",
+        "score": 41
+      },
+      "away": {
+        "name": "Texas A&M-CC",
+        "score": 45
+      },
+      "attendance": 598,
+      "capturedAt": "2026-12-04T16:56:19.309Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "19:30"
+    }
+  ]
+}

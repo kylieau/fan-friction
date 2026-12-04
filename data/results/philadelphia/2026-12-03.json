@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-delaware-wbb-401926018",
+      "metroId": "philadelphia",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bob-carpenter-center",
+      "homeTeamId": "delaware-wbb",
+      "home": {
+        "name": "Delaware",
+        "score": 48
+      },
+      "away": {
+        "name": "Loyola MD",
+        "score": 55
+      },
+      "attendance": 930,
+      "capturedAt": "2026-12-04T16:56:14.218Z",
+      "duration": {
+        "minutes": 138,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    },
+    {
+      "eventId": "2026-12-03-espn-flyers-401892847",
+      "metroId": "philadelphia",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "flyers",
+      "home": {
+        "name": "Flyers",
+        "score": 2
+      },
+      "away": {
+        "name": "Islanders",
+        "score": 3
+      },
+      "attendance": 18268,
+      "capturedAt": "2026-12-04T16:56:14.218Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "19:38"
+    },
+    {
+      "eventId": "2026-12-03-espn-villanova-wbb-401923013",
+      "metroId": "philadelphia",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "finneran-pavilion",
+      "homeTeamId": "villanova-wbb",
+      "home": {
+        "name": "Villanova",
+        "score": 89
+      },
+      "away": {
+        "name": "DePaul",
+        "score": 78
+      },
+      "attendance": 1879,
+      "capturedAt": "2026-12-04T16:56:14.218Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

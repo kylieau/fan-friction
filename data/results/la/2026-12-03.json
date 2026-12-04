@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-kings-401892854",
+      "metroId": "la",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crypto-com-arena",
+      "homeTeamId": "kings",
+      "home": {
+        "name": "Kings",
+        "score": 3
+      },
+      "away": {
+        "name": "Wild",
+        "score": 5
+      },
+      "attendance": 14012,
+      "capturedAt": "2026-12-04T16:56:09.721Z",
+      "duration": {
+        "minutes": 163,
+        "kind": "estimated"
+      },
+      "startedAt": "22:08"
+    },
+    {
+      "eventId": "2026-12-03-espn-rams-401873096",
+      "metroId": "la",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "sofi-stadium",
+      "homeTeamId": "rams",
+      "home": {
+        "name": "Rams",
+        "score": 10
+      },
+      "away": {
+        "name": "Chiefs",
+        "score": 17
+      },
+      "attendance": 72662,
+      "capturedAt": "2026-12-04T16:56:09.721Z",
+      "duration": {
+        "minutes": 167,
+        "kind": "estimated"
+      },
+      "startedAt": "20:16"
+    },
+    {
+      "eventId": "2026-12-03-espn-ucla-wvb-401933293",
+      "metroId": "la",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "desert-financial-arena",
+      "homeTeamId": "ucla-wvb",
+      "home": {
+        "name": "UCLA",
+        "score": 3
+      },
+      "away": {
+        "name": "Colorado St",
+        "score": 1
+      },
+      "capturedAt": "2026-12-04T16:56:09.721Z"
+    }
+  ]
+}

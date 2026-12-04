@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "smc-mbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-04",
   "games": [
     {
       "teamId": "smc-mbb",
@@ -639,6 +639,17 @@
       "opponent": "Menlo",
       "venueId": "university-credit-union-pavilion",
       "attendance": 2388,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "smc-mbb",
+      "season": 2027,
+      "date": "2026-12-01",
+      "start": null,
+      "opponent": "Hofstra",
+      "venueId": "university-credit-union-pavilion",
+      "attendance": 2857,
       "kind": "announced",
       "sourceId": "sidearm"
     }

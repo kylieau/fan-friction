@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "fordham-wbb",
-  "collectedOn": "2026-12-03",
+  "collectedOn": "2026-12-04",
   "games": [
     {
       "teamId": "fordham-wbb",
@@ -122,6 +122,39 @@
       "opponent": "Dayton",
       "venueId": "rose-hill-gymnasium",
       "attendance": 579,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2024-02-10",
+      "start": null,
+      "opponent": "Massachusetts",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 1168,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2024-02-21",
+      "start": null,
+      "opponent": "Saint Louis",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 321,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2024,
+      "date": "2024-03-02",
+      "start": null,
+      "opponent": "La Salle",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 422,
       "kind": "announced",
       "sourceId": "sidearm"
     },

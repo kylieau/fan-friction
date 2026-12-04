@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-gcu-wbb-401920262",
+      "metroId": "phoenix",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "global-credit-union-arena",
+      "homeTeamId": "gcu-wbb",
+      "home": {
+        "name": "Grand Canyon",
+        "score": 72
+      },
+      "away": {
+        "name": "Georgia St",
+        "score": 57
+      },
+      "attendance": 510,
+      "capturedAt": "2026-12-04T16:56:16.344Z",
+      "duration": {
+        "minutes": 110,
+        "kind": "estimated"
+      },
+      "startedAt": "19:05"
+    }
+  ]
+}

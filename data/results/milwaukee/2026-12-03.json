@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "eventId": "2026-12-03-espn-uwm-mbb-401919207",
+      "metroId": "milwaukee",
+      "date": "2026-12-03",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "uwm-panther-arena",
+      "homeTeamId": "uwm-mbb",
+      "home": {
+        "name": "Milwaukee",
+        "score": 67
+      },
+      "away": {
+        "name": "Wright St",
+        "score": 86
+      },
+      "attendance": 2151,
+      "capturedAt": "2026-12-04T16:56:13.689Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    }
+  ]
+}
