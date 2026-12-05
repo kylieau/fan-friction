@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "washington-dc",
   "teamId": "howard-wbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-12-05",
   "games": [
     {
       "teamId": "howard-wbb",
@@ -441,6 +441,17 @@
       "opponent": "George Washington",
       "venueId": "burr-gymnasium",
       "attendance": 628,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "howard-wbb",
+      "season": 2027,
+      "date": "2026-12-04",
+      "start": null,
+      "opponent": "Hampton",
+      "venueId": "burr-gymnasium",
+      "attendance": 1268,
       "kind": "announced",
       "sourceId": "sidearm"
     }

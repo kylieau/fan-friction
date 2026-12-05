@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-espn-asu-hockey-401904902",
+      "metroId": "phoenix",
+      "date": "2026-12-04",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mullett-arena",
+      "homeTeamId": "asu-hockey",
+      "home": {
+        "name": "Arizona State",
+        "score": 3
+      },
+      "away": {
+        "name": "Colorado College",
+        "score": 5
+      },
+      "capturedAt": "2026-12-05T17:06:17.716Z"
+    }
+  ]
+}

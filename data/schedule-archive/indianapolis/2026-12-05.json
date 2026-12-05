@@ -1,0 +1,2211 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "metroName": "Indianapolis",
+  "timeZone": "America/Indiana/Indianapolis",
+  "capturedOn": "2026-12-05",
+  "capturedAt": "2026-12-05T17:04:29.616Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-05",
+    "through": "2026-12-19"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 7
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 60
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 9
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-05-sa-iuindyjags-com-17466",
+      "metroId": "indianapolis",
+      "date": "2026-12-05",
+      "start": "14:00",
+      "kind": "game",
+      "title": "IU Indy vs. Oakland",
+      "place": {
+        "type": "venue",
+        "venueId": "james-t-morris-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "iu-indy-mbb",
+        "away": "Oakland",
+        "awayOpponent": "oakland"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-05-tm-vv1AAZkf4Gkeceld5",
+      "metroId": "indianapolis",
+      "date": "2026-12-05",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Butler Ballet Presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "clowes-memorial-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Butler Ballet Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkf4Gkeceld5",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-05-tm-vv1AAZkfsGkdFVX1B",
+      "metroId": "indianapolis",
+      "date": "2026-12-05",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Purdue Fort Wayne Mastodons vs. Cleveland State Vikings Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-county-war-memorial-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Purdue Fort Wayne Mastodons",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfsGkdFVX1B"
+    },
+    {
+      "id": "2026-12-05-tm-vvG1fZ_G3HAXS5",
+      "metroId": "indianapolis",
+      "date": "2026-12-05",
+      "start": "18:30",
+      "kind": "show",
+      "title": "UNDERØATH",
+      "officialTitle": "Underoath - Define the Great Line 20th Anniversary Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "UNDERØATH",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1fZ_G3HAXS5",
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-05-tm-vv1AAZkf4Gkecvlde",
+      "metroId": "indianapolis",
+      "date": "2026-12-05",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Butler Ballet Presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "clowes-memorial-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Butler Ballet Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkf4Gkecvlde",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-06-tm-vv1AAZkf4GkecdhdK",
+      "metroId": "indianapolis",
+      "date": "2026-12-06",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Butler Ballet Presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "clowes-memorial-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Butler Ballet Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkf4GkecdhdK",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-06-tm-vv1kv8vPo9GA2xebH",
+      "metroId": "indianapolis",
+      "date": "2026-12-06",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Indiana State University Sycamores Mens Basketball vs. Southern Indiana Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "hulman-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Indiana State University Sycamores Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kv8vPo9GA2xebH"
+    },
+    {
+      "id": "2026-12-06-tm-vv1AAZkfwGkdYKbDy",
+      "metroId": "indianapolis",
+      "date": "2026-12-06",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Noblesville Boom vs. Cleveland Charge",
+      "place": {
+        "type": "venue",
+        "venueId": "riverview-health-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Noblesville Boom",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfwGkdYKbDy",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-06-tm-1ApZk46GkdpAl9r",
+      "metroId": "indianapolis",
+      "date": "2026-12-06",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Louisville Cardinals Womens Basketball vs. Eastern Kentucky Colonels Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "kfc-yum-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Louisville Cardinals Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1ApZk46GkdpAl9r",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-06-tm-vv17fZ_8Gkm3mfgj",
+      "metroId": "indianapolis",
+      "date": "2026-12-06",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Indy Fuel vs Toledo Walleye",
+      "place": {
+        "type": "venue",
+        "venueId": "fishers-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Indy Fuel",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17fZ_8Gkm3mfgj",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-06-tm-vv1AAZkf4Gkec75dr",
+      "metroId": "indianapolis",
+      "date": "2026-12-06",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Butler Ballet Presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "clowes-memorial-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Butler Ballet Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkf4Gkec75dr",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-06-tm-vvG1fZ_udFLCWD",
+      "metroId": "indianapolis",
+      "date": "2026-12-06",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Pouya",
+      "officialTitle": "Pouya - The Forever Glades Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Pouya",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1fZ_udFLCWD",
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-07-espn-pacers-401937103",
+      "metroId": "indianapolis",
+      "date": "2026-12-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pacers vs. Heat",
+      "broadcast": "NBCSN",
+      "place": {
+        "type": "venue",
+        "venueId": "gainbridge-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pacers",
+        "away": "heat",
+        "awayOpponent": "heat"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-08-tm-vv1AAZkfKGkeTDDJw",
+      "metroId": "indianapolis",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfKGkeTDDJw",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-09-sa-athletics-uindy-edu-15058",
+      "metroId": "indianapolis",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "UIndy vs. Franklin",
+      "place": {
+        "type": "venue",
+        "venueId": "nicoson-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "uindy-mbb",
+        "away": "Franklin",
+        "awayOpponent": "franklin"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 191,
+        "low": 139,
+        "high": 228,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-vv1AAZkfKGkeTWhJB",
+      "metroId": "indianapolis",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfKGkeTWhJB",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1AAvFoV",
+      "metroId": "indianapolis",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Indiana Hoosiers Womens Basketball vs. Northern Kentucky Norse Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "simon-skjodt-assembly-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Indiana University Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvFoV",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-09-tm-vvG1fZ_CLoNpll",
+      "metroId": "indianapolis",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Mannheim Steamroller Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "clowes-memorial-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "New Age"
+      },
+      "performer": "Mannheim Steamroller Christmas",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1fZ_CLoNpll",
+      "expectedDraw": {
+        "count": 2148,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-vv1AAZk4yGkeWj9w1",
+      "metroId": "indianapolis",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Crispus Attucks vs George Washington High School",
+      "place": {
+        "type": "venue",
+        "venueId": "hinkle-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Emirates NBA Cup",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZk4yGkeWj9w1"
+    },
+    {
+      "id": "2026-12-10-tm-vv1AAZkfKGkeTXlEk",
+      "metroId": "indianapolis",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfKGkeTXlEk",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-10-tm-vv1AAZkfwGkdYfbHq",
+      "metroId": "indianapolis",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Noblesville Boom vs. Sioux Falls Skyforce",
+      "place": {
+        "type": "venue",
+        "venueId": "riverview-health-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Noblesville Boom",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfwGkdYfbHq",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-10-tm-vvG1fZ_CDhCTqh",
+      "metroId": "indianapolis",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "show",
+      "title": "for KING & COUNTRY",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-county-war-memorial-coliseum"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "for KING & COUNTRY",
+      "act": true,
+      "performerIds": [
+        "K8vZ9172rR0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1fZ_CDhCTqh",
+      "expectedDraw": {
+        "count": 13000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vv1AAZkfKGkeTTDEQ",
+      "metroId": "indianapolis",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfKGkeTTDEQ",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vv1AAZkf7Gkdn7E0M",
+      "metroId": "indianapolis",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Fort Wayne Komets vs. Bloomington Bison",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-county-war-memorial-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Fort Wayne Komets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkf7Gkdn7E0M",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vv1AAZkf0GkdQvx4o",
+      "metroId": "indianapolis",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Kip Moore",
+      "officialTitle": "Kip Moore: Reason To Believe Acoustic Tour 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Kip Moore",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkf0GkdQvx4o",
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A7J7qZ",
+      "metroId": "indianapolis",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Purdue Boilermakers Mens Basketball vs. Tennessee Vols Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "mackey-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Purdue University Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J7qZ"
+    },
+    {
+      "id": "2026-12-12-tm-vv1AAZkfKGkdZehES",
+      "metroId": "indianapolis",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfKGkdZehES",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-12-sa-athletics-uindy-edu-15059",
+      "metroId": "indianapolis",
+      "date": "2026-12-12",
+      "start": "15:00",
+      "kind": "game",
+      "title": "UIndy vs. Parkside",
+      "place": {
+        "type": "venue",
+        "venueId": "nicoson-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "uindy-mbb",
+        "away": "Parkside",
+        "awayOpponent": "parkside"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 324,
+        "low": 315,
+        "high": 431,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vv17fZ_8GkmKy0BI",
+      "metroId": "indianapolis",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Indy Fuel vs Bloomington Bison",
+      "place": {
+        "type": "venue",
+        "venueId": "fishers-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Indy Fuel",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17fZ_8GkmKy0BI",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vv1AAZkf7GkdnAMPv",
+      "metroId": "indianapolis",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Fort Wayne Komets vs. Wheeling Nailers",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-county-war-memorial-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Fort Wayne Komets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkf7GkdnAMPv",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vv1AAZkfKGkdZv5Ec",
+      "metroId": "indianapolis",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfKGkdZv5Ec",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAvt0s",
+      "metroId": "indianapolis",
+      "date": "2026-12-12",
+      "start": null,
+      "kind": "game",
+      "title": "Indiana Hoosiers Mens Basketball vs. UCF Knights Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "simon-skjodt-assembly-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Indiana University Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvt0s",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vv1AAZkfKGkdZA5IC",
+      "metroId": "indianapolis",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfKGkdZA5IC",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-13-espn-butler-wbb-401919707",
+      "metroId": "indianapolis",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Butler vs. Indiana St",
+      "place": {
+        "type": "venue",
+        "venueId": "hinkle-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "butler-wbb",
+        "away": "indiana-st",
+        "awayOpponent": "indiana-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1232,
+        "low": 792,
+        "high": 2482,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-1ApZk46Gkdpkh9J",
+      "metroId": "indianapolis",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Louisville Cardinals Womens Basketball vs. Miami Hurricanes Women's Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "kfc-yum-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Louisville Cardinals Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1ApZk46Gkdpkh9J",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAvFog",
+      "metroId": "indianapolis",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Indiana Hoosiers Womens Basketball vs. ISU Redbirds Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "simon-skjodt-assembly-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Indiana University Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvFog",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-13-espn-pacers-401910100",
+      "metroId": "indianapolis",
+      "date": "2026-12-13",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Pacers vs. Pistons",
+      "place": {
+        "type": "venue",
+        "venueId": "gainbridge-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pacers",
+        "away": "pistons",
+        "awayOpponent": "pistons"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-13-sa-butlersports-com-15639",
+      "metroId": "indianapolis",
+      "date": "2026-12-13",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Butler vs. Indiana State",
+      "place": {
+        "type": "venue",
+        "venueId": "hinkle-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "butler-wbb",
+        "away": "Indiana State",
+        "awayOpponent": "indiana-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1232,
+        "low": 792,
+        "high": 2482,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vv1AAZkfKGkdZdlIe",
+      "metroId": "indianapolis",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfKGkdZdlIe",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-15-tm-vv1AAZkoyGkdQciMf",
+      "metroId": "indianapolis",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "special",
+      "title": "NUTCRACKER! Magical Christmas Ballet",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "NUTCRACKER! Magical Christmas Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkoyGkdQciMf"
+    },
+    {
+      "id": "2026-12-16-sa-athletics-uindy-edu-14959",
+      "metroId": "indianapolis",
+      "date": "2026-12-16",
+      "start": "17:30",
+      "kind": "game",
+      "title": "UIndy vs. Lewis",
+      "place": {
+        "type": "venue",
+        "venueId": "nicoson-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uindy-wbb",
+        "away": "Lewis",
+        "awayOpponent": "lewis"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 93,
+        "low": 70,
+        "high": 103,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-espn-butler-mbb-401902285",
+      "metroId": "indianapolis",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Butler vs. SC Upstate",
+      "place": {
+        "type": "venue",
+        "venueId": "hinkle-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "butler-mbb",
+        "away": "sc-upstate",
+        "awayOpponent": "sc-upstate"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-16-espn-pacers-401910120",
+      "metroId": "indianapolis",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pacers vs. Warriors",
+      "place": {
+        "type": "venue",
+        "venueId": "gainbridge-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pacers",
+        "away": "warriors",
+        "awayOpponent": "warriors"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-16-tm-vv17fZ_oGkmOjkIL",
+      "metroId": "indianapolis",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Chris Tomlin",
+      "officialTitle": "Christmas with Chris Tomlin",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Religious"
+      },
+      "performer": "Chris Tomlin",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17fZ_oGkmOjkIL",
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-1ApZkfYGkd63IJV",
+      "metroId": "indianapolis",
+      "date": "2026-12-16",
+      "start": "21:00",
+      "kind": "game",
+      "title": "Louisville Cardinals Men's Basketball vs. Long Island University Sharks Men's Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "kfc-yum-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Louisville Cardinals Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1ApZkfYGkd63IJV",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-17-sa-iuindyjags-com-17469",
+      "metroId": "indianapolis",
+      "date": "2026-12-17",
+      "start": "14:00",
+      "kind": "game",
+      "title": "IU Indy vs. Judson University",
+      "place": {
+        "type": "venue",
+        "venueId": "james-t-morris-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "iu-indy-mbb",
+        "away": "Judson University",
+        "awayOpponent": "judson-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-17-espn-pacers-401910130",
+      "metroId": "indianapolis",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pacers vs. Blazers",
+      "place": {
+        "type": "venue",
+        "venueId": "gainbridge-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pacers",
+        "away": "blazers",
+        "awayOpponent": "trail-blazers"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-17-tm-1ApZk46Gkdp659c",
+      "metroId": "indianapolis",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Louisville Cardinals Womens Basketball vs. Northern Kentucky Norse Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "kfc-yum-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Louisville Cardinals Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1ApZk46Gkdp659c",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-17-tm-vvG1fZ_26ZKvu3",
+      "metroId": "indianapolis",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Indy Ballet & ISO: The Nutcracker (Sensory Performance-Taped Music)",
+      "place": {
+        "type": "venue",
+        "venueId": "clowes-memorial-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Indianapolis Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1fZ_26ZKvu3",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vv1AAZk4AGkdfn1ZH",
+      "metroId": "indianapolis",
+      "date": "2026-12-18",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Indiana State Sycamores Womens Basketball vs. Murray State Racers Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "hulman-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Indiana State Sycamores Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZk4AGkdfn1ZH"
+    },
+    {
+      "id": "2026-12-18-tm-vvG1fZ_26ZKsuj",
+      "metroId": "indianapolis",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Indy Ballet & ISO: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "clowes-memorial-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Indianapolis Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1fZ_26ZKsuj",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vvG1fZ_1M8Ejfy",
+      "metroId": "indianapolis",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Straight No Chaser",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Straight No Chaser",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1fZ_1M8Ejfy",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAvt0w",
+      "metroId": "indianapolis",
+      "date": "2026-12-18",
+      "start": null,
+      "kind": "game",
+      "title": "Indiana Hoosiers Mens Basketball vs. Missouri Tigers Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "simon-skjodt-assembly-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Indiana University Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvt0w",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-19-espn-butler-wbb-401920256",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Butler vs. Wright St",
+      "place": {
+        "type": "venue",
+        "venueId": "hinkle-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "butler-wbb",
+        "away": "wright-st",
+        "awayOpponent": "wright-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 823,
+        "low": 708,
+        "high": 1202,
+        "fromCrowds": true,
+        "games": 32,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 32 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vv1AAZk4tGkd2Vzes",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Indy Ballet Nutcracker Tea",
+      "place": {
+        "type": "venue",
+        "venueId": "clowes-memorial-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Indy Ballet Nutcracker Tea",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZk4tGkd2Vzes",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vv1kv8vPo9GA2Ne_k",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Indiana State University Sycamores Mens Basketball vs. Murray State Racers Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "hulman-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Indiana State University Sycamores Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kv8vPo9GA2Ne_k"
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAZtF9",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Miami of Ohio Redhawks Mens Basketball vs. Ball State Cardinals Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "millett-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Miami of Ohio Redhawks Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZtF9",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-1ApZkfYGkd6KIEv",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "kind": "game",
+      "title": "Louisville Cardinals Men's Basketball vs. Eastern Michigan Eagles Men's Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "kfc-yum-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Louisville Cardinals Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1ApZkfYGkd6KIEv",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1fZ_26Z4ouD",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Indy Ballet & ISO: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "clowes-memorial-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Indianapolis Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1fZ_26Z4ouD",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-19-sa-butlersports-com-15619",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Butler vs. Georgia Tech",
+      "place": {
+        "type": "venue",
+        "venueId": "gainbridge-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "butler-mbb",
+        "away": "Georgia Tech",
+        "awayOpponent": "georgia-tech"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-19-tm-vvG1fZ_1M8ti43",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Straight No Chaser",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Straight No Chaser",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1fZ_1M8ti43",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vv1AAZkfgGkeUETF2",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Arrival",
+      "place": {
+        "type": "venue",
+        "venueId": "fishers-event-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous Theatre"
+      },
+      "performer": "The Arrival - A Christmas Experience",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfgGkeUETF2"
+    },
+    {
+      "id": "2026-12-19-tm-vv1AAZkf7GkdnkMPC",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Fort Wayne Komets vs. Indy Fuel",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-county-war-memorial-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Fort Wayne Komets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkf7GkdnkMPC",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1fZ_26Zf-ux",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Indy Ballet & ISO: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "clowes-memorial-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Indianapolis Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1fZ_26Zf-ux",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1fZ_1M8Ii4Z",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Straight No Chaser",
+      "place": {
+        "type": "venue",
+        "venueId": "murat-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Straight No Chaser",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1fZ_1M8Ii4Z",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-05-sa-iuindyjags-com-17466",
+      "date": "2026-12-05",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-05-tm-vv1AAZkf4Gkeceld5",
+      "date": "2026-12-05",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-05-tm-vv1AAZkfsGkdFVX1B",
+      "date": "2026-12-05",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-05-tm-vvG1fZ_G3HAXS5",
+      "date": "2026-12-05",
+      "start": "18:30",
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2026-12-05-tm-vv1AAZkf4Gkecvlde",
+      "date": "2026-12-05",
+      "start": "20:00"
+    },
+    {
+      "eventId": "2026-12-06-tm-vv1AAZkf4GkecdhdK",
+      "date": "2026-12-06",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-06-tm-vv1kv8vPo9GA2xebH",
+      "date": "2026-12-06",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-06-tm-vv1AAZkfwGkdYKbDy",
+      "date": "2026-12-06",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-06-tm-1ApZk46GkdpAl9r",
+      "date": "2026-12-06",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2026-12-06-tm-vv17fZ_8Gkm3mfgj",
+      "date": "2026-12-06",
+      "start": "16:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-06-tm-vv1AAZkf4Gkec75dr",
+      "date": "2026-12-06",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-06-tm-vvG1fZ_udFLCWD",
+      "date": "2026-12-06",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2026-12-07-espn-pacers-401937103",
+      "date": "2026-12-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-08-tm-vv1AAZkfKGkeTDDJw",
+      "date": "2026-12-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-09-sa-athletics-uindy-edu-15058",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "draw": {
+        "count": 191,
+        "low": 139,
+        "high": 228
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-vv1AAZkfKGkeTWhJB",
+      "date": "2026-12-09",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1AAvFoV",
+      "date": "2026-12-09",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-09-tm-vvG1fZ_CLoNpll",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "draw": {
+        "count": 2148
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-vv1AAZk4yGkeWj9w1",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-vv1AAZkfKGkeTXlEk",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-vv1AAZkfwGkdYfbHq",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-vvG1fZ_CDhCTqh",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "draw": {
+        "count": 13000
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vv1AAZkfKGkeTTDEQ",
+      "date": "2026-12-11",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-11-tm-vv1AAZkf7Gkdn7E0M",
+      "date": "2026-12-11",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-11-tm-vv1AAZkf0GkdQvx4o",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A7J7qZ",
+      "date": "2026-12-11",
+      "start": "20:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-vv1AAZkfKGkdZehES",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-sa-athletics-uindy-edu-15059",
+      "date": "2026-12-12",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 324,
+        "low": 315,
+        "high": 431
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vv17fZ_8GkmKy0BI",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vv1AAZkf7GkdnAMPv",
+      "date": "2026-12-12",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-12-tm-vv1AAZkfKGkdZv5Ec",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAvt0s",
+      "date": "2026-12-12",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-13-tm-vv1AAZkfKGkdZA5IC",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-butler-wbb-401919707",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1232,
+        "low": 792,
+        "high": 2482
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-1ApZk46Gkdpkh9J",
+      "date": "2026-12-13",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAvFog",
+      "date": "2026-12-13",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-13-espn-pacers-401910100",
+      "date": "2026-12-13",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-sa-butlersports-com-15639",
+      "date": "2026-12-13",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1232,
+        "low": 792,
+        "high": 2482
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vv1AAZkfKGkdZdlIe",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-vv1AAZkoyGkdQciMf",
+      "date": "2026-12-15",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-16-sa-athletics-uindy-edu-14959",
+      "date": "2026-12-16",
+      "start": "17:30",
+      "read": {
+        "rating": 2.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 93,
+        "low": 70,
+        "high": 103
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-butler-mbb-401902285",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Moderate",
+        "why": "Warriors at Pacers 5.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-pacers-401910120",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "SC Upstate at Butler (MBB) 5.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-vv17fZ_oGkmOjkIL",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-1ApZkfYGkd63IJV",
+      "date": "2026-12-16",
+      "start": "21:00"
+    },
+    {
+      "eventId": "2026-12-17-sa-iuindyjags-com-17469",
+      "date": "2026-12-17",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-espn-pacers-401910130",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-1ApZk46Gkdp659c",
+      "date": "2026-12-17",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-17-tm-vvG1fZ_26ZKvu3",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv1AAZk4AGkdfn1ZH",
+      "date": "2026-12-18",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1fZ_26ZKsuj",
+      "date": "2026-12-18",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1fZ_1M8Ejfy",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAvt0w",
+      "date": "2026-12-18",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-19-espn-butler-wbb-401920256",
+      "date": "2026-12-19",
+      "start": "12:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 823,
+        "low": 708,
+        "high": 1202
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vv1AAZk4tGkd2Vzes",
+      "date": "2026-12-19",
+      "start": "12:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vv1kv8vPo9GA2Ne_k",
+      "date": "2026-12-19",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAZtF9",
+      "date": "2026-12-19",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-1ApZkfYGkd6KIEv",
+      "date": "2026-12-19",
+      "start": "13:30"
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1fZ_26Z4ouD",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-sa-butlersports-com-15619",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "The Arrival 15 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1fZ_1M8ti43",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vv1AAZkfgGkeUETF2",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Georgia Tech at Butler (MBB) 15 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vv1AAZkf7GkdnkMPC",
+      "date": "2026-12-19",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1fZ_26Zf-ux",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1fZ_1M8Ii4Z",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2500
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "san-diego",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-ht-san-diego-gulls-1029435",
+      "metroId": "san-diego",
+      "date": "2026-12-04",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "pechanga-arena",
+      "homeTeamId": "san-diego-gulls",
+      "home": {
+        "name": "Gulls",
+        "score": 4
+      },
+      "away": {
+        "name": "Roadrunners",
+        "score": 2
+      },
+      "attendance": 5919,
+      "capturedAt": "2026-12-05T17:06:10.428Z"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-espn-mavericks-401909451",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-04",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "american-airlines-center",
+      "homeTeamId": "mavericks",
+      "home": {
+        "name": "Mavericks",
+        "score": 122
+      },
+      "away": {
+        "name": "Spurs",
+        "score": 129
+      },
+      "attendance": 20077,
+      "capturedAt": "2026-12-05T17:06:13.079Z",
+      "duration": {
+        "minutes": 154,
+        "kind": "estimated"
+      },
+      "startedAt": "21:46"
+    },
+    {
+      "eventId": "2026-12-04-espn-unt-mbb-401925832",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-04",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "unt-coliseum",
+      "homeTeamId": "unt-mbb",
+      "home": {
+        "name": "North Texas",
+        "score": 76
+      },
+      "away": {
+        "name": "Bradley",
+        "score": 49
+      },
+      "attendance": 2807,
+      "capturedAt": "2026-12-05T17:06:13.079Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    }
+  ]
+}

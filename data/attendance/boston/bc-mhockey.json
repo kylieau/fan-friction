@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "bc-mhockey",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-05",
   "games": [
     {
       "teamId": "bc-mhockey",
@@ -650,6 +650,17 @@
       "opponent": "Massachusetts",
       "venueId": "conte-forum",
       "attendance": 5804,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bc-mhockey",
+      "season": 2027,
+      "date": "2026-12-04",
+      "start": null,
+      "opponent": "UMass Lowell",
+      "venueId": "conte-forum",
+      "attendance": 4746,
       "kind": "announced",
       "sourceId": "sidearm"
     }

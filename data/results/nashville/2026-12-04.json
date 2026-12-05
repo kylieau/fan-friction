@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-espn-tsu-mbb-401911708",
+      "metroId": "nashville",
+      "date": "2026-12-04",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carefirst-arena",
+      "homeTeamId": "tsu-mbb",
+      "home": {
+        "name": "Tennessee St",
+        "score": 64
+      },
+      "away": {
+        "name": "Grambling",
+        "score": 56
+      },
+      "capturedAt": "2026-12-05T17:06:16.743Z",
+      "duration": {
+        "minutes": 120,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    }
+  ]
+}

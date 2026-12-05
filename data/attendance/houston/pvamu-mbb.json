@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "houston",
   "teamId": "pvamu-mbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-12-05",
   "games": [
     {
       "teamId": "pvamu-mbb",
@@ -375,6 +375,17 @@
       "opponent": "Paul Quinn",
       "venueId": "william-j-nicks-building",
       "attendance": 623,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "pvamu-mbb",
+      "season": 2027,
+      "date": "2026-12-04",
+      "start": null,
+      "opponent": "Jarvis Christian",
+      "venueId": "william-j-nicks-building",
+      "attendance": 246,
       "kind": "announced",
       "sourceId": "sidearm"
     }

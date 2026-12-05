@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-ht-portland-winterhawks-1023373",
+      "metroId": "portland",
+      "date": "2026-12-04",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "veterans-memorial-coliseum",
+      "homeTeamId": "portland-winterhawks",
+      "home": {
+        "name": "Winterhawks",
+        "score": 2
+      },
+      "away": {
+        "name": "Royals",
+        "score": 5
+      },
+      "attendance": 3676,
+      "capturedAt": "2026-12-05T17:06:22.379Z"
+    }
+  ]
+}

@@ -31,7 +31,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -144,7 +144,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -358,9 +358,10 @@
             "27016": "kept",
             "27017": "kept",
             "27018": "kept",
-            "27020": "kept"
+            "27020": "kept",
+            "27023": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2024-25": {
           "boxes": {
@@ -415,9 +416,10 @@
             "27135": "kept",
             "27136": "kept",
             "27137": "kept",
-            "27139": "kept"
+            "27139": "kept",
+            "27143": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -538,7 +540,7 @@
             "33299": "kept",
             "33300": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -609,7 +611,7 @@
             "33117": "kept",
             "33118": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -712,7 +714,7 @@
             "33351": "kept",
             "33352": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -796,9 +798,10 @@
             "33151": "kept",
             "33152": "kept",
             "33154": "kept",
-            "33156": "kept"
+            "33156": "kept",
+            "33157": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -887,6 +890,203 @@
         "boston|": "walter-brown-arena",
         "boston|ma": "walter-brown-arena"
       }
+    },
+    "butler-mbb": {
+      "site": "https://butlersports.com",
+      "seasons": {
+        "2026-27": {
+          "boxes": {
+            "15617": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2026-11-02",
+              "opponent": "Lafayette",
+              "attendance": 6555,
+              "flagsKnown": false
+            },
+            "15618": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2026-11-27",
+              "opponent": "Bellarmine",
+              "attendance": 6973,
+              "flagsKnown": false
+            },
+            "15622": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2026-11-04",
+              "opponent": "FDU",
+              "attendance": 5833,
+              "flagsKnown": false
+            },
+            "15623": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2026-11-17",
+              "opponent": "Western Caro.",
+              "attendance": 5339,
+              "flagsKnown": false
+            },
+            "15683": {
+              "status": "no-room",
+              "places": [
+                "Credit Union 1 Arena, Chicago, IL"
+              ],
+              "date": "2026-11-22",
+              "opponent": "Nebraska",
+              "attendance": 1138,
+              "flagsKnown": false
+            },
+            "15705": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2026-11-13",
+              "opponent": "Pittsburgh",
+              "attendance": 7345,
+              "flagsKnown": false
+            },
+            "15722": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2026-12-02",
+              "opponent": "Presbyterian",
+              "attendance": 5344,
+              "flagsKnown": false
+            },
+            "15748": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2026-11-19",
+              "opponent": "Northeastern",
+              "attendance": 5866,
+              "flagsKnown": false
+            }
+          },
+          "readOn": "2026-12-05"
+        },
+        "2025-26": {
+          "boxes": {
+            "15083": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2025-11-05",
+              "opponent": "Southern Ind.",
+              "attendance": 6855,
+              "flagsKnown": false
+            },
+            "15084": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2025-11-08",
+              "opponent": "IU Indy",
+              "attendance": 7132,
+              "flagsKnown": false
+            },
+            "15085": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2025-11-11",
+              "opponent": "Chicago St.",
+              "attendance": 6159,
+              "flagsKnown": false
+            },
+            "15087": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2025-12-02",
+              "opponent": "Eastern Mich.",
+              "attendance": 6423,
+              "flagsKnown": false
+            },
+            "15093": "kept",
+            "15193": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2025-12-06",
+              "opponent": "Boise St.",
+              "attendance": 7422,
+              "flagsKnown": false
+            },
+            "15194": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2025-11-28",
+              "opponent": "Wright St.",
+              "attendance": 7277,
+              "flagsKnown": false
+            },
+            "15277": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2025-12-22",
+              "opponent": "NJIT",
+              "attendance": 6304,
+              "flagsKnown": false
+            },
+            "15281": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2026-01-03",
+              "opponent": "Villanova",
+              "attendance": 8034,
+              "flagsKnown": false
+            },
+            "15282": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2026-01-06",
+              "opponent": "St. John's (NY)",
+              "attendance": 6523,
+              "flagsKnown": false
+            },
+            "15298": {
+              "status": "no-room",
+              "places": [
+                "Hinkle Fieldhouse, Indianapolis, IN"
+              ],
+              "date": "2025-12-13",
+              "opponent": "Providence",
+              "attendance": 7321,
+              "flagsKnown": false
+            }
+          },
+          "readOn": "2026-12-05"
+        }
+      },
+      "path": "mens-basketball"
     },
     "butler-wbb": {
       "site": "https://butlersports.com",
@@ -1016,7 +1216,7 @@
             "17355": "neutral",
             "17356": "neutral"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -1104,7 +1304,7 @@
             "17248": "kept",
             "17249": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -1182,7 +1382,7 @@
           "boxes": {
             "12390": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -1289,7 +1489,7 @@
             "12439": "kept",
             "12442": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -1418,7 +1618,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -1520,7 +1720,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -1675,7 +1875,7 @@
             "7925": "kept",
             "7926": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -1785,7 +1985,7 @@
             "8002": "kept",
             "8003": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -1865,7 +2065,7 @@
             "6483": "kept",
             "6484": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -1953,7 +2153,7 @@
             "6549": "kept",
             "6550": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -2054,7 +2254,7 @@
     "chicago-state-wbb": {
       "site": "https://gocsucougars.com",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "columbia-mbb": {
       "site": "https://gocolumbialions.com",
@@ -2067,7 +2267,7 @@
             "15493": "kept",
             "15494": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -2146,7 +2346,7 @@
             "15599": "neutral",
             "15602": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -2226,7 +2426,7 @@
             "17661": "kept",
             "17663": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -2316,7 +2516,7 @@
             "17608": "neutral",
             "17609": "neutral"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -2387,12 +2587,12 @@
     "delaware-football": {
       "site": "https://bluehens.com",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "delaware-whockey": {
       "site": "https://bluehens.com",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "detroit-mercy-wbb": {
       "site": "https://detroittitans.com",
@@ -2414,7 +2614,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -2500,7 +2700,7 @@
             "12646": "kept",
             "12647": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -2614,7 +2814,7 @@
               "attendance": 294
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -3040,7 +3240,7 @@
             "15616": "kept",
             "15619": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -3169,7 +3369,7 @@
             "21202": "kept",
             "21203": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -3310,7 +3510,7 @@
             "21227": "kept",
             "21302": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -3576,7 +3776,7 @@
             "21048": "neutral",
             "21049": "neutral"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         }
       },
       "path": "baseball"
@@ -3606,7 +3806,7 @@
             },
             "22218": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -3747,7 +3947,7 @@
               "last": "2026-12-01"
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -3962,9 +4162,10 @@
             "22943": "kept",
             "22944": "kept",
             "22949": "neutral",
+            "22950": "neutral",
             "22952": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         }
       },
       "path": "womens-volleyball"
@@ -3992,6 +4193,7 @@
               "opponent": "Ohio St.",
               "attendance": 2373
             },
+            "22986": "kept",
             "23007": {
               "status": "no-room",
               "places": [
@@ -4015,7 +4217,7 @@
             "23012": "neutral",
             "23461": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -4585,7 +4787,7 @@
             "15773": "kept",
             "15814": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -4679,9 +4881,10 @@
               "opponent": "Texas Southern",
               "attendance": 100,
               "flagsKnown": false
-            }
+            },
+            "12667": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -4860,9 +5063,19 @@
               "opponent": "FDU",
               "attendance": 1050,
               "flagsKnown": false
+            },
+            "17691": {
+              "status": "no-room",
+              "places": [
+                "Hynes Center, New Rochelle, NY"
+              ],
+              "date": "2026-12-04",
+              "opponent": "Quinnipiac",
+              "attendance": 1467,
+              "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -5416,7 +5629,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -5542,7 +5755,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -6001,7 +6214,7 @@
             "8927": "kept",
             "8928": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -6080,7 +6293,7 @@
             "8943": "kept",
             "8948": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -6152,7 +6365,7 @@
     "kennesaw-state-baseball": {
       "site": "https://ksuowls.com",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "lindenwood-mbb": {
       "site": "https://lindenwoodlions.com",
@@ -6167,7 +6380,7 @@
               "last": "2026-11-27"
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -6274,22 +6487,22 @@
     "liu-mbb": {
       "site": "https://liuathletics.com",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "liu-mhockey": {
       "site": "https://liuathletics.com",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "liu-wbb": {
       "site": "https://liuathletics.com",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "liu-whockey": {
       "site": "https://liuathletics.com",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "lmu-mbb": {
       "site": "https://lmulions.com",
@@ -6330,9 +6543,19 @@
               "opponent": "Eastern Wash.",
               "attendance": 776,
               "flagsKnown": false
+            },
+            "17975": {
+              "status": "no-room",
+              "places": [
+                "Albert Gersten Pavilion, Los Angeles, CA"
+              ],
+              "date": "2026-12-04",
+              "opponent": "Hawaii",
+              "attendance": 971,
+              "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -6951,7 +7174,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -7408,7 +7631,7 @@
             "10557": "neutral",
             "10559": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -7487,7 +7710,7 @@
             "10534": "kept",
             "10538": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -7573,9 +7796,10 @@
           "boxes": {
             "7291": "kept",
             "7292": "kept",
-            "7307": "kept"
+            "7307": "kept",
+            "7331": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -7731,7 +7955,7 @@
             "7301": "kept",
             "7350": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -7801,11 +8025,12 @@
             "6367": "kept",
             "6369": {
               "status": "no-crowd",
-              "tries": 2,
-              "last": "2026-12-04"
+              "tries": 3,
+              "last": "2026-12-05"
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05",
+          "done": true
         }
       },
       "path": "womens-basketball"
@@ -7911,7 +8136,7 @@
             "14355": "neutral",
             "14356": "neutral"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         }
       },
       "path": "womens-volleyball"
@@ -8885,7 +9110,7 @@
               "attendance": 217
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         }
       },
       "path": "baseball"
@@ -8899,7 +9124,7 @@
             "14305": "kept",
             "14306": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -9254,7 +9479,7 @@
             "14310": "kept",
             "14312": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -9350,10 +9575,11 @@
             "22446": "kept",
             "22447": "kept",
             "22448": "kept",
+            "22452": "kept",
             "22530": "kept",
             "22531": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -9453,7 +9679,7 @@
     "owu-football": {
       "site": "https://battlingbishops.com",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "owu-mbb": {
       "site": "https://battlingbishops.com",
@@ -9465,7 +9691,7 @@
             "10278": "kept",
             "10280": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -9774,7 +10000,7 @@
             "16855": "neutral",
             "17827": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -9872,7 +10098,7 @@
             "16752": "kept",
             "16753": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -9966,9 +10192,10 @@
               "status": "no-crowd",
               "tries": 3,
               "last": "2026-11-27"
-            }
+            },
+            "10908": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -10108,9 +10335,19 @@
               "opponent": "UNT Dallas",
               "attendance": 342,
               "flagsKnown": false
+            },
+            "11226": {
+              "status": "no-room",
+              "places": [
+                "William Nicks Building, Prairie View, TX"
+              ],
+              "date": "2026-12-04",
+              "opponent": "Hofstra",
+              "attendance": 224,
+              "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -10759,7 +10996,7 @@
             "28787": "kept",
             "28871": "neutral"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         }
       },
       "path": "baseball"
@@ -10783,7 +11020,7 @@
             "16575": "kept",
             "16581": "neutral"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -10881,7 +11118,7 @@
             "11097": "kept",
             "11098": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -11060,7 +11297,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -11165,12 +11402,13 @@
             "8585": "kept",
             "9023": {
               "status": "no-crowd",
-              "tries": 2,
-              "last": "2026-12-04"
+              "tries": 3,
+              "last": "2026-12-05"
             },
             "9027": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05",
+          "done": true
         }
       },
       "path": "womens-basketball"
@@ -11205,7 +11443,7 @@
             },
             "11638": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -11299,7 +11537,7 @@
             "17463": "kept",
             "17464": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -11417,7 +11655,7 @@
             "17444": "kept",
             "17446": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -11545,7 +11783,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -11879,7 +12117,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -12140,7 +12378,7 @@
             "12834": "kept",
             "12932": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -12236,7 +12474,7 @@
             "12843": "neutral",
             "12844": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -12310,7 +12548,7 @@
     "st-thomas-whockey": {
       "site": "https://tommiesports.com",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "stony-brook-mbb": {
       "site": "https://stonybrookathletics.com",
@@ -12323,7 +12561,7 @@
             "12733": "kept",
             "12742": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -12416,7 +12654,7 @@
             "12718": "kept",
             "12720": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -12618,7 +12856,7 @@
             "22747": "kept",
             "23864": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         }
       },
       "path": "womens-soccer"
@@ -13929,7 +14167,7 @@
             "22688": "neutral",
             "22712": "neutral"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         }
       },
       "path": "softball"
@@ -13970,7 +14208,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -14416,7 +14654,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -14836,7 +15074,7 @@
     "texas-state-softball": {
       "site": "https://txstatebobcats.com",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "texas-volleyball": {
       "site": "https://texaslonghorns.com",
@@ -14940,9 +15178,10 @@
             "22706": "kept",
             "22709": "kept",
             "22710": "kept",
-            "22711": "neutral"
+            "22711": "neutral",
+            "24007": "neutral"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         }
       },
       "path": "womens-volleyball"
@@ -14958,7 +15197,7 @@
     "ubc-football": {
       "site": "https://gothunderbirds.ca",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "ubc-hockey": {
       "site": "https://gothunderbirds.ca",
@@ -14976,7 +15215,7 @@
             "14789": "kept",
             "14790": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -15064,7 +15303,7 @@
             "14658": "kept",
             "14661": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -15149,7 +15388,7 @@
             "12415": "kept",
             "12416": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -15275,8 +15514,8 @@
           "boxes": {
             "12236": {
               "status": "no-crowd",
-              "tries": 1,
-              "last": "2026-12-04"
+              "tries": 2,
+              "last": "2026-12-05"
             },
             "12421": {
               "status": "no-room",
@@ -15292,7 +15531,7 @@
             "12423": "kept",
             "12424": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -15597,7 +15836,7 @@
             },
             "16111": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         }
       },
       "path": "baseball"
@@ -15639,8 +15878,8 @@
             },
             "12096": {
               "status": "no-crowd",
-              "tries": 1,
-              "last": "2026-12-04"
+              "tries": 2,
+              "last": "2026-12-05"
             },
             "12097": {
               "status": "no-room",
@@ -15786,8 +16025,8 @@
             },
             "12128": {
               "status": "no-crowd",
-              "tries": 1,
-              "last": "2026-12-04"
+              "tries": 2,
+              "last": "2026-12-05"
             },
             "12129": {
               "status": "no-room",
@@ -15831,8 +16070,8 @@
             },
             "12136": {
               "status": "no-crowd",
-              "tries": 1,
-              "last": "2026-12-04"
+              "tries": 2,
+              "last": "2026-12-05"
             },
             "12140": {
               "status": "no-room",
@@ -15865,7 +16104,7 @@
               "attendance": 395
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2024": {
           "boxes": {
@@ -16479,7 +16718,7 @@
             "16237": "kept",
             "16238": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         }
       },
       "path": "softball"
@@ -16494,7 +16733,7 @@
             "21623": "kept",
             "21624": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -16584,7 +16823,7 @@
     "uindy-football": {
       "site": "https://athletics.uindy.edu",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "uindy-mbb": {
       "site": "https://athletics.uindy.edu",
@@ -16595,7 +16834,7 @@
             "15055": "kept",
             "15061": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -16695,7 +16934,7 @@
             "15049": "kept",
             "15050": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -16770,7 +17009,7 @@
             "8039": "kept",
             "8051": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -16890,7 +17129,7 @@
             "7957": "kept",
             "7958": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -16995,11 +17234,12 @@
             "6514": "kept",
             "6516": {
               "status": "no-crowd",
-              "tries": 2,
-              "last": "2026-12-04"
+              "tries": 3,
+              "last": "2026-12-05"
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05",
+          "done": true
         }
       },
       "path": "womens-basketball"
@@ -17075,7 +17315,7 @@
             "9752": "kept",
             "9753": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2024-25": {
           "boxes": {
@@ -17183,7 +17423,7 @@
               "attendance": 3003
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -17656,7 +17896,7 @@
               "last": "2026-12-01"
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -17872,7 +18112,7 @@
             "35384": "kept",
             "35385": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         }
       },
       "path": "womens-volleyball"
@@ -17894,7 +18134,7 @@
             "15583": "kept",
             "15605": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -18000,7 +18240,7 @@
             "15594": "kept",
             "15597": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -18104,7 +18344,7 @@
             "9088": "kept",
             "9089": "kept"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -18223,9 +18463,14 @@
             "9033": "kept",
             "9034": "kept",
             "9035": "kept",
-            "9036": "kept"
+            "9036": "kept",
+            "9037": {
+              "status": "no-crowd",
+              "tries": 1,
+              "last": "2026-12-05"
+            }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -18363,7 +18608,7 @@
             "21361": "kept",
             "21365": "neutral"
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -19119,7 +19364,7 @@
               "attendance": 1298
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         }
       },
       "path": "baseball"
@@ -19153,7 +19398,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -19607,7 +19852,7 @@
               "flagsKnown": false
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {
@@ -20028,7 +20273,7 @@
     "york-lions-football": {
       "site": "https://yorkulions.ca",
       "seasons": {},
-      "unreadable": "2026-12-04"
+      "unreadable": "2026-12-05"
     },
     "york-lions-mbb": {
       "site": "https://yorkulions.ca",
@@ -20071,7 +20316,7 @@
               "last": "2026-11-27"
             }
           },
-          "readOn": "2026-12-04"
+          "readOn": "2026-12-05"
         },
         "2025-26": {
           "boxes": {

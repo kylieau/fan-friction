@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "chicago",
   "teamId": "loyola-chicago-mbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-12-05",
   "games": [
     {
       "teamId": "loyola-chicago-mbb",
@@ -595,6 +595,17 @@
       "opponent": "Wichita St.",
       "venueId": "gentile-arena",
       "attendance": 2493,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-mbb",
+      "season": 2027,
+      "date": "2026-12-04",
+      "start": null,
+      "opponent": "Augustana (IL)",
+      "venueId": "gentile-arena",
+      "attendance": 1716,
       "kind": "announced",
       "sourceId": "sidearm"
     }

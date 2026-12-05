@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-ht-seattle-thunderbirds-1023376",
+      "metroId": "seattle",
+      "date": "2026-12-04",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "accesso-showare-center",
+      "homeTeamId": "seattle-thunderbirds",
+      "home": {
+        "name": "Thunderbirds",
+        "score": 4
+      },
+      "away": {
+        "name": "Rockets",
+        "score": 2
+      },
+      "attendance": 5635,
+      "capturedAt": "2026-12-05T17:06:10.636Z"
+    }
+  ]
+}

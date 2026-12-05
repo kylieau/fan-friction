@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-espn-butler-wbb-401923115",
+      "metroId": "indianapolis",
+      "date": "2026-12-04",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hinkle-fieldhouse",
+      "homeTeamId": "butler-wbb",
+      "home": {
+        "name": "Butler",
+        "score": 59
+      },
+      "away": {
+        "name": "Seton Hall",
+        "score": 50
+      },
+      "attendance": 1949,
+      "capturedAt": "2026-12-05T17:06:19.910Z",
+      "duration": {
+        "minutes": 116,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-espn-ducks-401892858",
+      "metroId": "la",
+      "date": "2026-12-04",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "honda-center",
+      "homeTeamId": "ducks",
+      "home": {
+        "name": "Ducks",
+        "score": 7
+      },
+      "away": {
+        "name": "Kraken",
+        "score": 4
+      },
+      "attendance": 16578,
+      "capturedAt": "2026-12-05T17:06:09.775Z",
+      "duration": {
+        "minutes": 151,
+        "kind": "estimated"
+      },
+      "startedAt": "22:08"
+    }
+  ]
+}

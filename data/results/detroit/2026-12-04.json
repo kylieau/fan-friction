@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-espn-michigan-mhockey-401923166",
+      "metroId": "detroit",
+      "date": "2026-12-04",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "yost-ice-arena",
+      "homeTeamId": "michigan-mhockey",
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 1
+      },
+      "away": {
+        "name": "Wisconsin",
+        "score": 3
+      },
+      "capturedAt": "2026-12-05T17:06:13.402Z"
+    }
+  ]
+}

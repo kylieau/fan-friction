@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-espn-windy-city-bulls-401914647",
+      "metroId": "chicago",
+      "date": "2026-12-04",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "now-arena",
+      "homeTeamId": "windy-city-bulls",
+      "home": {
+        "name": "Windy City Bulls",
+        "score": 137
+      },
+      "away": {
+        "name": "Iowa Wolves",
+        "score": 84
+      },
+      "attendance": 2612,
+      "capturedAt": "2026-12-05T17:06:12.747Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    }
+  ]
+}

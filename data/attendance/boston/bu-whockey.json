@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "bu-whockey",
-  "collectedOn": "2026-12-01",
+  "collectedOn": "2026-12-05",
   "games": [
     {
       "teamId": "bu-whockey",
@@ -661,6 +661,17 @@
       "opponent": "Providence",
       "venueId": "walter-brown-arena",
       "attendance": 657,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-whockey",
+      "season": 2027,
+      "date": "2026-12-04",
+      "start": null,
+      "opponent": "UConn",
+      "venueId": "walter-brown-arena",
+      "attendance": 602,
       "kind": "announced",
       "sourceId": "sidearm"
     }

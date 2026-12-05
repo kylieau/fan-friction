@@ -2,6 +2,18 @@
   "schema": 1,
   "metroId": "indianapolis",
   "teamId": "butler-mbb",
-  "collectedOn": "2026-10-13",
-  "games": []
+  "collectedOn": "2026-12-05",
+  "games": [
+    {
+      "teamId": "butler-mbb",
+      "season": 2026,
+      "date": "2025-12-20",
+      "start": null,
+      "opponent": "Northwestern",
+      "venueId": "gainbridge-fieldhouse",
+      "attendance": 16912,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
 }

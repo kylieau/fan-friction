@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-espn-osu-mhockey-401923168",
+      "metroId": "columbus",
+      "date": "2026-12-04",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "value-city-arena",
+      "homeTeamId": "osu-mhockey",
+      "home": {
+        "name": "Ohio State Buckeyes",
+        "score": 4
+      },
+      "away": {
+        "name": "Michigan State",
+        "score": 5
+      },
+      "note": "OT",
+      "capturedAt": "2026-12-05T17:06:16.365Z"
+    }
+  ]
+}

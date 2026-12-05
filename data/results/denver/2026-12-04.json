@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-espn-du-mhockey-401904872",
+      "metroId": "denver",
+      "date": "2026-12-04",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "magness-arena",
+      "homeTeamId": "du-mhockey",
+      "home": {
+        "name": "Denver",
+        "score": 2
+      },
+      "away": {
+        "name": "North Dakota",
+        "score": 3
+      },
+      "note": "OT",
+      "capturedAt": "2026-12-05T17:06:23.024Z"
+    }
+  ]
+}

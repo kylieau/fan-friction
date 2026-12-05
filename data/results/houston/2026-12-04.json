@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-04",
+  "results": [
+    {
+      "eventId": "2026-12-04-espn-rice-mbb-401921099",
+      "metroId": "houston",
+      "date": "2026-12-04",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "tudor-fieldhouse",
+      "homeTeamId": "rice-mbb",
+      "home": {
+        "name": "Rice Owls",
+        "score": 79
+      },
+      "away": {
+        "name": "Sam Houston",
+        "score": 71
+      },
+      "attendance": 1053,
+      "capturedAt": "2026-12-05T17:06:19.150Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "20:03"
+    }
+  ]
+}
