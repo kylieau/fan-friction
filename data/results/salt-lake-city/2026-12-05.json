@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-utah-mbb-401921760",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jon-m-huntsman-center",
+      "homeTeamId": "utah-mbb",
+      "home": {
+        "name": "Utah Utes",
+        "score": 76
+      },
+      "away": {
+        "name": "Washington",
+        "score": 67
+      },
+      "attendance": 5234,
+      "capturedAt": "2026-12-06T17:05:59.720Z",
+      "duration": {
+        "minutes": 134,
+        "kind": "estimated"
+      },
+      "startedAt": "15:01"
+    }
+  ]
+}

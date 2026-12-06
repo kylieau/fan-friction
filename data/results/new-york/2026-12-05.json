@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-ny-rangers-401892865",
+      "metroId": "new-york",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "ny-rangers",
+      "home": {
+        "name": "Rangers",
+        "score": 3
+      },
+      "away": {
+        "name": "Avalanche",
+        "score": 4
+      },
+      "attendance": 18006,
+      "note": "OT",
+      "capturedAt": "2026-12-06T17:05:47.935Z",
+      "duration": {
+        "minutes": 154,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-05-espn-rutgers-wbb-401921849",
+      "metroId": "new-york",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jersey-mikes-arena",
+      "homeTeamId": "rutgers-wbb",
+      "home": {
+        "name": "Rutgers",
+        "score": 49
+      },
+      "away": {
+        "name": "Ohio State Buckeyes",
+        "score": 54
+      },
+      "attendance": 2747,
+      "capturedAt": "2026-12-06T17:05:47.935Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "12:04"
+    },
+    {
+      "eventId": "2026-12-05-espn-stjohns-mbb-401909745",
+      "metroId": "new-york",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "stjohns-mbb",
+      "home": {
+        "name": "St John's",
+        "score": 64
+      },
+      "away": {
+        "name": "Arizona",
+        "score": 62
+      },
+      "attendance": 16358,
+      "capturedAt": "2026-12-06T17:05:47.935Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "12:03"
+    }
+  ]
+}

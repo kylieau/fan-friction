@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "metroId": "san-diego",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-sdsu-mbb-401924914",
+      "metroId": "san-diego",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "viejas-arena",
+      "homeTeamId": "sdsu-mbb",
+      "home": {
+        "name": "San Diego St",
+        "score": 87
+      },
+      "away": {
+        "name": "UNLV",
+        "score": 62
+      },
+      "attendance": 11231,
+      "capturedAt": "2026-12-06T17:05:47.354Z",
+      "duration": {
+        "minutes": 124,
+        "kind": "estimated"
+      },
+      "startedAt": "16:41"
+    },
+    {
+      "eventId": "2026-12-05-ht-san-diego-gulls-1029449",
+      "metroId": "san-diego",
+      "date": "2026-12-05",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "pechanga-arena",
+      "homeTeamId": "san-diego-gulls",
+      "home": {
+        "name": "Gulls",
+        "score": 2
+      },
+      "away": {
+        "name": "Roadrunners",
+        "score": 1
+      },
+      "attendance": 5991,
+      "note": "OT",
+      "capturedAt": "2026-12-06T17:05:47.356Z"
+    }
+  ]
+}

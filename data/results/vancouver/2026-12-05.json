@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-vancouver-canucks-401892870",
+      "metroId": "vancouver",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rogers-arena",
+      "homeTeamId": "vancouver-canucks",
+      "home": {
+        "name": "Canucks",
+        "score": 2
+      },
+      "away": {
+        "name": "Stars",
+        "score": 5
+      },
+      "attendance": 17045,
+      "capturedAt": "2026-12-06T17:05:53.954Z",
+      "duration": {
+        "minutes": 142,
+        "kind": "estimated"
+      },
+      "startedAt": "22:10"
+    },
+    {
+      "eventId": "2026-12-05-ht-vancouver-goldeneyes-365",
+      "metroId": "vancouver",
+      "date": "2026-12-05",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "pacific-coliseum",
+      "homeTeamId": "vancouver-goldeneyes",
+      "home": {
+        "name": "Goldeneyes",
+        "score": 3
+      },
+      "away": {
+        "name": "Torrent",
+        "score": 2
+      },
+      "attendance": 15004,
+      "capturedAt": "2026-12-06T17:05:53.954Z"
+    }
+  ]
+}

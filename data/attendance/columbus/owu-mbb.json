@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "columbus",
   "teamId": "owu-mbb",
-  "collectedOn": "2026-11-30",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "owu-mbb",
@@ -188,6 +188,17 @@
       "opponent": "Otterbein",
       "venueId": "branch-rickey-arena",
       "attendance": 764,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "owu-mbb",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "Wooster",
+      "venueId": "branch-rickey-arena",
+      "attendance": 349,
       "kind": "announced",
       "sourceId": "sidearm"
     }

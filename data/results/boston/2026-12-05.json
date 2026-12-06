@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-bc-mbb-401909557",
+      "metroId": "boston",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "conte-forum",
+      "homeTeamId": "bc-mbb",
+      "home": {
+        "name": "Boston College",
+        "score": 75
+      },
+      "away": {
+        "name": "UMass Lowell",
+        "score": 59
+      },
+      "attendance": 3367,
+      "capturedAt": "2026-12-06T17:05:51.312Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "19:06"
+    },
+    {
+      "eventId": "2026-12-05-espn-bruins-401892859",
+      "metroId": "boston",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "bruins",
+      "home": {
+        "name": "Bruins",
+        "score": 6
+      },
+      "away": {
+        "name": "Red Wings",
+        "score": 3
+      },
+      "attendance": 17850,
+      "capturedAt": "2026-12-06T17:05:51.312Z",
+      "duration": {
+        "minutes": 155,
+        "kind": "estimated"
+      },
+      "startedAt": "13:08"
+    },
+    {
+      "eventId": "2026-12-05-espn-revolution-401937601",
+      "metroId": "boston",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gillette-stadium",
+      "homeTeamId": "revolution",
+      "home": {
+        "name": "Revolution",
+        "score": 2
+      },
+      "away": {
+        "name": "Crew",
+        "score": 1
+      },
+      "capturedAt": "2026-12-06T17:05:51.312Z"
+    }
+  ]
+}

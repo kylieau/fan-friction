@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-st-thomas-hockey-401904682",
+      "metroId": "minneapolis",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "anderson-arena",
+      "homeTeamId": "st-thomas-hockey",
+      "home": {
+        "name": "St Thomas",
+        "score": 2
+      },
+      "away": {
+        "name": "Omaha",
+        "score": 3
+      },
+      "capturedAt": "2026-12-06T17:05:58.945Z"
+    },
+    {
+      "eventId": "2026-12-05-espn-wild-401892868",
+      "metroId": "minneapolis",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "grand-casino-arena",
+      "homeTeamId": "wild",
+      "home": {
+        "name": "Wild",
+        "score": 2
+      },
+      "away": {
+        "name": "Flyers",
+        "score": 1
+      },
+      "attendance": 18379,
+      "capturedAt": "2026-12-06T17:05:58.945Z",
+      "duration": {
+        "minutes": 144,
+        "kind": "estimated"
+      },
+      "startedAt": "20:08"
+    }
+  ]
+}

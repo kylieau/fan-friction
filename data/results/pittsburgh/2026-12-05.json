@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-penguins-401892862",
+      "metroId": "pittsburgh",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "penguins",
+      "home": {
+        "name": "Penguins",
+        "score": 4
+      },
+      "away": {
+        "name": "Devils",
+        "score": 7
+      },
+      "attendance": 16364,
+      "capturedAt": "2026-12-06T17:05:51.885Z",
+      "duration": {
+        "minutes": 161,
+        "kind": "estimated"
+      },
+      "startedAt": "15:08"
+    },
+    {
+      "eventId": "2026-12-05-espn-pitt-mbb-401909711",
+      "metroId": "pittsburgh",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "petersen-events-center",
+      "homeTeamId": "pitt-mbb",
+      "home": {
+        "name": "Pitt",
+        "score": 70
+      },
+      "away": {
+        "name": "Tarleton St",
+        "score": 50
+      },
+      "attendance": 6397,
+      "capturedAt": "2026-12-06T17:05:51.885Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "15:01"
+    },
+    {
+      "eventId": "2026-12-05-espn-robert-morris-mbb-401919213",
+      "metroId": "pittsburgh",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-events-center",
+      "homeTeamId": "robert-morris-mbb",
+      "home": {
+        "name": "Robert Morris",
+        "score": 59
+      },
+      "away": {
+        "name": "Youngstown St",
+        "score": 69
+      },
+      "attendance": 1185,
+      "capturedAt": "2026-12-06T17:05:51.885Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "13:04"
+    },
+    {
+      "eventId": "2026-12-05-espn-robert-morris-wbb-401919089",
+      "metroId": "pittsburgh",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-events-center",
+      "homeTeamId": "robert-morris-wbb",
+      "home": {
+        "name": "Robert Morris",
+        "score": 77
+      },
+      "away": {
+        "name": "Milwaukee",
+        "score": 73
+      },
+      "attendance": 211,
+      "note": "OT",
+      "capturedAt": "2026-12-06T17:05:51.885Z",
+      "duration": {
+        "minutes": 139,
+        "kind": "estimated"
+      },
+      "startedAt": "16:13"
+    }
+  ]
+}

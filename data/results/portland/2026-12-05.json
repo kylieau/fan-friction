@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-blazers-401909453",
+      "metroId": "portland",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moda-center",
+      "homeTeamId": "blazers",
+      "home": {
+        "name": "Blazers",
+        "score": 88
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "score": 102
+      },
+      "attendance": 20096,
+      "capturedAt": "2026-12-06T17:06:00.672Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "22:13"
+    },
+    {
+      "eventId": "2026-12-05-espn-psu-mbb-401913422",
+      "metroId": "portland",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "viking-pavilion",
+      "homeTeamId": "psu-mbb",
+      "home": {
+        "name": "Portland St",
+        "score": 78
+      },
+      "away": {
+        "name": "Idaho",
+        "score": 71
+      },
+      "attendance": 823,
+      "capturedAt": "2026-12-06T17:06:00.672Z",
+      "duration": {
+        "minutes": 106,
+        "kind": "estimated"
+      },
+      "startedAt": "17:02"
+    },
+    {
+      "eventId": "2026-12-05-espn-rip-city-remix-401914648",
+      "metroId": "portland",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chiles-center",
+      "homeTeamId": "rip-city-remix",
+      "home": {
+        "name": "Remix",
+        "score": 138
+      },
+      "away": {
+        "name": "Valley Suns",
+        "score": 140
+      },
+      "attendance": 604,
+      "note": "OT",
+      "capturedAt": "2026-12-06T17:06:00.672Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "16:33"
+    },
+    {
+      "eventId": "2026-12-05-ht-portland-winterhawks-1023384",
+      "metroId": "portland",
+      "date": "2026-12-05",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "veterans-memorial-coliseum",
+      "homeTeamId": "portland-winterhawks",
+      "home": {
+        "name": "Winterhawks",
+        "score": 1
+      },
+      "away": {
+        "name": "Royals",
+        "score": 3
+      },
+      "attendance": 4188,
+      "capturedAt": "2026-12-06T17:06:00.673Z"
+    }
+  ]
+}

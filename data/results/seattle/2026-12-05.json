@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-uw-wbb-401921850",
+      "metroId": "seattle",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "alaska-airlines-arena",
+      "homeTeamId": "uw-wbb",
+      "home": {
+        "name": "Washington",
+        "score": 63
+      },
+      "away": {
+        "name": "USC",
+        "score": 82
+      },
+      "attendance": 8125,
+      "capturedAt": "2026-12-06T17:05:47.663Z",
+      "duration": {
+        "minutes": 102,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    },
+    {
+      "eventId": "2026-12-05-ht-everett-silvertips-1023381",
+      "metroId": "seattle",
+      "date": "2026-12-05",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "angel-of-the-winds-arena",
+      "homeTeamId": "everett-silvertips",
+      "home": {
+        "name": "Silvertips",
+        "score": 1
+      },
+      "away": {
+        "name": "Rockets",
+        "score": 2
+      },
+      "attendance": 7917,
+      "note": "SO",
+      "capturedAt": "2026-12-06T17:05:47.665Z"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-belmont-mbb-401920763",
+      "metroId": "nashville",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "curb-event-center",
+      "homeTeamId": "belmont-mbb",
+      "home": {
+        "name": "Belmont",
+        "score": 71
+      },
+      "away": {
+        "name": "MTSU",
+        "score": 65
+      },
+      "attendance": 1559,
+      "capturedAt": "2026-12-06T17:05:53.314Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "20:04"
+    },
+    {
+      "eventId": "2026-12-05-espn-lipscomb-mbb-401920711",
+      "metroId": "nashville",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "allen-arena",
+      "homeTeamId": "lipscomb-mbb",
+      "home": {
+        "name": "Lipscomb",
+        "score": 85
+      },
+      "away": {
+        "name": "Rhodes",
+        "score": 63
+      },
+      "attendance": 897,
+      "capturedAt": "2026-12-06T17:05:53.314Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "17:02"
+    },
+    {
+      "eventId": "2026-12-05-espn-predators-401892861",
+      "metroId": "nashville",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bridgestone-arena",
+      "homeTeamId": "predators",
+      "home": {
+        "name": "Predators",
+        "score": 1
+      },
+      "away": {
+        "name": "Blue Jackets",
+        "score": 2
+      },
+      "attendance": 17159,
+      "capturedAt": "2026-12-06T17:05:53.314Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "14:08"
+    }
+  ]
+}

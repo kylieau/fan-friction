@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "metroId": "mexico-city",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-cruz-azul-401931985",
+      "metroId": "mexico-city",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "estadio-banorte",
+      "homeTeamId": "cruz-azul",
+      "home": {
+        "name": "Cruz Azul",
+        "score": 2
+      },
+      "away": {
+        "name": "Toluca",
+        "score": 0
+      },
+      "capturedAt": "2026-12-06T17:05:54.323Z"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "fordham-wbb",
-  "collectedOn": "2026-12-04",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "fordham-wbb",
@@ -518,6 +518,17 @@
       "opponent": "Davidson",
       "venueId": "rose-hill-gymnasium",
       "attendance": 430,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-wbb",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "Central Conn. St.",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 379,
       "kind": "announced",
       "sourceId": "sidearm"
     }

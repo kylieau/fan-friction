@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-gw-mbb-401919811",
+      "metroId": "washington-dc",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "charles-e-smith-center",
+      "homeTeamId": "gw-mbb",
+      "home": {
+        "name": "G Washington",
+        "score": 88
+      },
+      "away": {
+        "name": "Long Island",
+        "score": 57
+      },
+      "attendance": 1997,
+      "capturedAt": "2026-12-06T17:06:00.244Z",
+      "duration": {
+        "minutes": 106,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

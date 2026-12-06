@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "uml-mhockey",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "uml-mhockey",
@@ -617,6 +617,17 @@
       "opponent": "Vermont",
       "venueId": "tsongas-center",
       "attendance": 3921,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uml-mhockey",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "Boston College",
+      "venueId": "tsongas-center",
+      "attendance": 4867,
       "kind": "announced",
       "sourceId": "sidearm"
     }

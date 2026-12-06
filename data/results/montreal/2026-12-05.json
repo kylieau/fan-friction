@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "montreal",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-canadiens-401892860",
+      "metroId": "montreal",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bell-centre",
+      "homeTeamId": "canadiens",
+      "home": {
+        "name": "Canadiens",
+        "score": 4
+      },
+      "away": {
+        "name": "Panthers",
+        "score": 2
+      },
+      "attendance": 20962,
+      "capturedAt": "2026-12-06T17:05:51.014Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "13:08"
+    },
+    {
+      "eventId": "2026-12-05-ht-victoire-366",
+      "metroId": "montreal",
+      "date": "2026-12-05",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "place-bell",
+      "homeTeamId": "victoire",
+      "home": {
+        "name": "Victoire",
+        "score": 1
+      },
+      "away": {
+        "name": "Havoc",
+        "score": 0
+      },
+      "attendance": 10172,
+      "capturedAt": "2026-12-06T17:05:51.015Z"
+    }
+  ]
+}

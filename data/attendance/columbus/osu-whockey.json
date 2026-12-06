@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "columbus",
   "teamId": "osu-whockey",
-  "collectedOn": "2026-12-05",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "osu-whockey",
@@ -705,6 +705,17 @@
       "opponent": "Minnesota St.",
       "venueId": "ohio-state-ice-rink",
       "attendance": 708,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "osu-whockey",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "Minnesota St.",
+      "venueId": "ohio-state-ice-rink",
+      "attendance": 748,
       "kind": "announced",
       "sourceId": "sidearm"
     }

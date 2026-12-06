@@ -2,8 +2,19 @@
   "schema": 1,
   "metroId": "indianapolis",
   "teamId": "butler-mbb",
-  "collectedOn": "2026-12-05",
+  "collectedOn": "2026-12-06",
   "games": [
+    {
+      "teamId": "butler-mbb",
+      "season": 2025,
+      "date": "2024-12-14",
+      "start": null,
+      "opponent": "Wisconsin",
+      "venueId": "gainbridge-fieldhouse",
+      "attendance": 15045,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
     {
       "teamId": "butler-mbb",
       "season": 2026,

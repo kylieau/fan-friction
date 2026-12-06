@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-detroit-mercy-mbb-401919210",
+      "metroId": "detroit",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "calihan-hall",
+      "homeTeamId": "detroit-mercy-mbb",
+      "home": {
+        "name": "Detroit Mercy",
+        "score": 63
+      },
+      "away": {
+        "name": "N Kentucky",
+        "score": 69
+      },
+      "attendance": 897,
+      "capturedAt": "2026-12-06T17:05:50.776Z",
+      "duration": {
+        "minutes": 126,
+        "kind": "estimated"
+      },
+      "startedAt": "13:03"
+    },
+    {
+      "eventId": "2026-12-05-espn-michigan-mbb-401918951",
+      "metroId": "detroit",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "michigan-mbb",
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 91
+      },
+      "away": {
+        "name": "Louisville",
+        "score": 74
+      },
+      "attendance": 3667,
+      "capturedAt": "2026-12-06T17:05:50.776Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "12:03"
+    },
+    {
+      "eventId": "2026-12-05-espn-michigan-mhockey-401923169",
+      "metroId": "detroit",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "yost-ice-arena",
+      "homeTeamId": "michigan-mhockey",
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 4
+      },
+      "away": {
+        "name": "Wisconsin",
+        "score": 5
+      },
+      "note": "OT",
+      "capturedAt": "2026-12-06T17:05:50.776Z"
+    },
+    {
+      "eventId": "2026-12-05-espn-michigan-wbb-401927072",
+      "metroId": "detroit",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "barclays-center",
+      "homeTeamId": "michigan-wbb",
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 105
+      },
+      "away": {
+        "name": "Oklahoma",
+        "score": 70
+      },
+      "capturedAt": "2026-12-06T17:05:50.776Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "14:07"
+    },
+    {
+      "eventId": "2026-12-05-espn-pistons-401909452",
+      "metroId": "detroit",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "pistons",
+      "home": {
+        "name": "Pistons",
+        "score": 103
+      },
+      "away": {
+        "name": "Celtics",
+        "score": 117
+      },
+      "attendance": 19033,
+      "capturedAt": "2026-12-06T17:05:50.776Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "19:43"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-state-fullerton-mbb",
-  "collectedOn": "2026-12-04",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "cal-state-fullerton-mbb",
@@ -496,6 +496,17 @@
       "opponent": "Sacramento St.",
       "venueId": "titan-gym",
       "attendance": 715,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-mbb",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "Long Beach St.",
+      "venueId": "titan-gym",
+      "attendance": 935,
       "kind": "announced",
       "sourceId": "sidearm"
     }

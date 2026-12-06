@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "usd-wbb",
-  "collectedOn": "2026-12-03",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "usd-wbb",
@@ -573,6 +573,17 @@
       "opponent": "Fresno St.",
       "venueId": "jenny-craig-pavilion",
       "attendance": 257,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-wbb",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "Grambling",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 286,
       "kind": "announced",
       "sourceId": "sidearm"
     }

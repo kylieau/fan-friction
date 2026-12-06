@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-sac-state-wbb-401921600",
+      "metroId": "sacramento",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hornet-pavilion",
+      "homeTeamId": "sac-state-wbb",
+      "home": {
+        "name": "Sacramento St",
+        "score": 57
+      },
+      "away": {
+        "name": "Utah Valley",
+        "score": 45
+      },
+      "attendance": 406,
+      "capturedAt": "2026-12-06T17:05:54.145Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    }
+  ]
+}

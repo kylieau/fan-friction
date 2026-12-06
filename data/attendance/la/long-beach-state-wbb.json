@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "long-beach-state-wbb",
-  "collectedOn": "2026-12-01",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "long-beach-state-wbb",
@@ -518,6 +518,17 @@
       "opponent": "Hope Int'l",
       "venueId": "walter-pyramid",
       "attendance": 585,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "long-beach-state-wbb",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "Cal St. Fullerton",
+      "venueId": "walter-pyramid",
+      "attendance": 723,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-delaware-mbb-401920908",
+      "metroId": "philadelphia",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bob-carpenter-center",
+      "homeTeamId": "delaware-mbb",
+      "home": {
+        "name": "Delaware",
+        "score": 76
+      },
+      "away": {
+        "name": "Yale",
+        "score": 58
+      },
+      "attendance": 1497,
+      "capturedAt": "2026-12-06T17:05:51.578Z",
+      "duration": {
+        "minutes": 107,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-12-05-espn-penn-mbb-401929279",
+      "metroId": "philadelphia",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "penn-mbb",
+      "home": {
+        "name": "Penn",
+        "score": 94
+      },
+      "away": {
+        "name": "Temple",
+        "score": 88
+      },
+      "capturedAt": "2026-12-06T17:05:51.578Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "16:51"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "bu-mbb",
-  "collectedOn": "2026-11-25",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "bu-mbb",
@@ -529,6 +529,17 @@
       "opponent": "Columbia",
       "venueId": "case-gym",
       "attendance": 682,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-mbb",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "New Hampshire",
+      "venueId": "case-gym",
+      "attendance": 1202,
       "kind": "announced",
       "sourceId": "sidearm"
     }

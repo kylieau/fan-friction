@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-poly-pomona-mbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "cal-poly-pomona-mbb",
@@ -408,6 +408,17 @@
       "opponent": "Biola",
       "venueId": "kellogg-arena",
       "attendance": 112,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-poly-pomona-mbb",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "CSUSB",
+      "venueId": "kellogg-arena",
+      "attendance": 150,
       "kind": "announced",
       "sourceId": "sidearm"
     }

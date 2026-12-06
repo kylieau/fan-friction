@@ -1,0 +1,1176 @@
+{
+  "schema": 1,
+  "metroId": "san-antonio",
+  "metroName": "San Antonio",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2026-12-06",
+  "capturedAt": "2026-12-06T17:05:02.120Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-06",
+    "through": "2026-12-20"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 4
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 27
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 3
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-06-tm-Z7r9jZ1A7-J3F",
+      "metroId": "san-antonio",
+      "date": "2026-12-06",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Bluey's Big Play - The Stage Show",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre-sa"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "Bluey's Big Play",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-J3F"
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1AA7pZ3",
+      "metroId": "san-antonio",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "kind": "special",
+      "title": "A Magical Cirque Christmas (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre-sa"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Magical Cirque Christmas (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7pZ3"
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAvVA4",
+      "metroId": "san-antonio",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Chevy Chase",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre-sa"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "Chevy Chase",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvVA4"
+    },
+    {
+      "id": "2026-12-11-espn-utsa-mbb-401926231",
+      "metroId": "san-antonio",
+      "date": "2026-12-11",
+      "start": "11:00",
+      "kind": "game",
+      "title": "UTSA vs. Denver",
+      "place": {
+        "type": "venue",
+        "venueId": "utsa-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "utsa-mbb",
+        "away": "du-mbb",
+        "awayOpponent": "denver"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 833,
+        "low": 777,
+        "high": 864,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5dIZ_43hb6Nx",
+      "metroId": "san-antonio",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Nutcracker: A Texas Folklorico Story",
+      "place": {
+        "type": "venue",
+        "venueId": "lila-cockrell-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "San Antonio Youth Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_43hb6Nx",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5dIZ_5pUCqS_",
+      "metroId": "san-antonio",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Whitechapel",
+      "officialTitle": "Whitechapel - 20th Anniversary Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "aztec-theatre-sa"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Metal"
+      },
+      "performer": "Whitechapel",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_5pUCqS_",
+      "expectedDraw": {
+        "count": 1477,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAA4JK",
+      "metroId": "san-antonio",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "special",
+      "title": "A Christmas Story: The Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre-sa"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Christmas Story: The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA4JK",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5dIZ_43hjE0q",
+      "metroId": "san-antonio",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Nutcracker: A Texas Folklorico Story",
+      "place": {
+        "type": "venue",
+        "venueId": "lila-cockrell-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "San Antonio Youth Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_43hjE0q",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAA4Jf",
+      "metroId": "san-antonio",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "A Christmas Story: The Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre-sa"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Christmas Story: The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA4Jf",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5dIZ_8Q4vky5",
+      "metroId": "san-antonio",
+      "date": "2026-12-12",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "frost-bank-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_8Q4vky5",
+      "expectedDraw": {
+        "count": 10830,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5dIZ_8Q4eky4",
+      "metroId": "san-antonio",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "frost-bank-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_8Q4eky4",
+      "expectedDraw": {
+        "count": 10830,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAA4J4",
+      "metroId": "san-antonio",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "A Christmas Story: The Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre-sa"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Christmas Story: The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA4J4",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5dIZ_4ffgKkG",
+      "metroId": "san-antonio",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Key Glock",
+      "place": {
+        "type": "venue",
+        "venueId": "aztec-theatre-sa"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Key Glock",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_4ffgKkG",
+      "expectedDraw": {
+        "count": 1477,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5dIZ_6LO3jjl",
+      "metroId": "san-antonio",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Blue October",
+      "officialTitle": "Blue October- Foiled 20th Anniversary Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "boeing-center-tech-port"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Blue October",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_6LO3jjl",
+      "expectedDraw": {
+        "count": 3100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAA4Jp",
+      "metroId": "san-antonio",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "special",
+      "title": "A Christmas Story: The Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre-sa"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Christmas Story: The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA4Jp",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5dIZ_43hrMP7",
+      "metroId": "san-antonio",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Nutcracker: A Texas Folklorico Story",
+      "place": {
+        "type": "venue",
+        "venueId": "lila-cockrell-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "San Antonio Youth Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_43hrMP7",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-13-espn-spurs-401910102",
+      "metroId": "san-antonio",
+      "date": "2026-12-13",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Spurs vs. Clippers",
+      "place": {
+        "type": "venue",
+        "venueId": "frost-bank-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "spurs",
+        "away": "clippers",
+        "awayOpponent": "clippers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18858,
+        "low": 18383,
+        "high": 19151,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAA4J9",
+      "metroId": "san-antonio",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "kind": "special",
+      "title": "A Christmas Story: The Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre-sa"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Christmas Story: The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA4J9",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-15-espn-utsa-mbb-401929622",
+      "metroId": "san-antonio",
+      "date": "2026-12-15",
+      "start": "18:30",
+      "kind": "game",
+      "title": "UTSA vs. Lady of Lake",
+      "place": {
+        "type": "venue",
+        "venueId": "utsa-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "utsa-mbb",
+        "away": "lady-of-lake",
+        "awayOpponent": "lady-of-lake"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1073,
+        "low": 945,
+        "high": 1181,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-G5dIZ_3I9UDkZ",
+      "metroId": "san-antonio",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "LOVB Austin Volleyball vs. LOVB Nebraska Volleyball",
+      "place": {
+        "type": "venue",
+        "venueId": "frost-bank-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "performer": "LOVB Austin Volleyball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_3I9UDkZ"
+    },
+    {
+      "id": "2026-12-17-sa-uiwcardinals-com-7961",
+      "metroId": "san-antonio",
+      "date": "2026-12-17",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Incarnate Word vs. LSU New Orleans",
+      "place": {
+        "type": "venue",
+        "venueId": "mcdermott-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uiw-wbb",
+        "away": "LSU New Orleans",
+        "awayOpponent": "lsu-new-orleans"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 118,
+        "low": 100,
+        "high": 150,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 9 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A7P444",
+      "metroId": "san-antonio",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Rocky In Concert",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre-sa"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Rocky In Concert",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7P444",
+      "expectedDraw": {
+        "count": 2264,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-espn-spurs-401910144",
+      "metroId": "san-antonio",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Spurs vs. Bulls",
+      "place": {
+        "type": "venue",
+        "venueId": "frost-bank-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "spurs",
+        "away": "bulls",
+        "awayOpponent": "bulls"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18676,
+        "low": 17972,
+        "high": 18983,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 11 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAApu3",
+      "metroId": "san-antonio",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Doc Watkins and His Orchestra - Christmas at the Majestic",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre-sa"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Doc Watkins",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAApu3"
+    },
+    {
+      "id": "2026-12-19-sa-uiwcardinals-com-7962",
+      "metroId": "san-antonio",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Incarnate Word vs. Nicholls",
+      "place": {
+        "type": "venue",
+        "venueId": "mcdermott-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uiw-wbb",
+        "away": "Nicholls",
+        "awayOpponent": "nicholls"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 124,
+        "low": 92,
+        "high": 167,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 11 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5dIZ_oRfcJrC",
+      "metroId": "san-antonio",
+      "date": "2026-12-19",
+      "start": "15:30",
+      "kind": "game",
+      "title": "TAMUCC Islanders Men's Basketball vs. Lamar at 3:30pm",
+      "place": {
+        "type": "venue",
+        "venueId": "hilliard-center-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Texas A&M Corpus Christi Islanders Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_oRfcJrC",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-sa-uiwcardinals-com-7911",
+      "metroId": "san-antonio",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Incarnate Word vs. Nicholls",
+      "place": {
+        "type": "venue",
+        "venueId": "mcdermott-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "uiw-mbb",
+        "away": "Nicholls",
+        "awayOpponent": "nicholls"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 184,
+        "low": 144,
+        "high": 215,
+        "fromCrowds": true,
+        "games": 18,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 18 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5dIZ_2B0XFUX",
+      "metroId": "san-antonio",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "kind": "special",
+      "title": "The Nutcracker: Act II",
+      "place": {
+        "type": "venue",
+        "venueId": "lila-cockrell-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "The Nutcracker: Act II",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_2B0XFUX"
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AA78ZN",
+      "metroId": "san-antonio",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "William Beckmann",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre-sa"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "William Beckmann",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA78ZN",
+      "expectedDraw": {
+        "count": 2264,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5dIZ_fNrdyxp",
+      "metroId": "san-antonio",
+      "date": "2026-12-20",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Children's Ballet Of San Antonio Presents The Children's Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "lila-cockrell-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Children's Ballet Of San Antonio Presents The Children's Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_fNrdyxp",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AA7pZ8",
+      "metroId": "san-antonio",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Mannheim Steamroller",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre-sa"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Mannheim Steamroller",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7pZ8",
+      "expectedDraw": {
+        "count": 2264,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5dIZ_4e-JBkJ",
+      "metroId": "san-antonio",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Robert Earl Keen",
+      "officialTitle": "Robert Earl Keen - I Will Survive...Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "aztec-theatre-sa"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Robert Earl Keen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_4e-JBkJ",
+      "expectedDraw": {
+        "count": 1477,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-06-tm-Z7r9jZ1A7-J3F",
+      "date": "2026-12-06",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1AA7pZ3",
+      "date": "2026-12-09",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAvVA4",
+      "date": "2026-12-10",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-11-espn-utsa-mbb-401926231",
+      "date": "2026-12-11",
+      "start": "11:00",
+      "draw": {
+        "count": 833,
+        "low": 777,
+        "high": 864
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5dIZ_43hb6Nx",
+      "date": "2026-12-11",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-11-tm-G5dIZ_5pUCqS_",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "draw": {
+        "count": 1477
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAA4JK",
+      "date": "2026-12-11",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-12-tm-G5dIZ_43hjE0q",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAA4Jf",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5dIZ_8Q4vky5",
+      "date": "2026-12-12",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10830
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5dIZ_8Q4eky4",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10830
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAA4J4",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5dIZ_4ffgKkG",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1477
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5dIZ_6LO3jjl",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3100
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAA4Jp",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5dIZ_43hrMP7",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-spurs-401910102",
+      "date": "2026-12-13",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18858,
+        "low": 18383,
+        "high": 19151
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAA4J9",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-utsa-mbb-401929622",
+      "date": "2026-12-15",
+      "start": "18:30",
+      "draw": {
+        "count": 1073,
+        "low": 945,
+        "high": 1181
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-G5dIZ_3I9UDkZ",
+      "date": "2026-12-16",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-17-sa-uiwcardinals-com-7961",
+      "date": "2026-12-17",
+      "start": "18:00",
+      "draw": {
+        "count": 118,
+        "low": 100,
+        "high": 150
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A7P444",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "draw": {
+        "count": 2264
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-spurs-401910144",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18676,
+        "low": 17972,
+        "high": 18983
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAApu3",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-sa-uiwcardinals-com-7962",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "draw": {
+        "count": 124,
+        "low": 92,
+        "high": 167
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5dIZ_oRfcJrC",
+      "date": "2026-12-19",
+      "start": "15:30"
+    },
+    {
+      "eventId": "2026-12-19-sa-uiwcardinals-com-7911",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "draw": {
+        "count": 184,
+        "low": 144,
+        "high": 215
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5dIZ_2B0XFUX",
+      "date": "2026-12-19",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AA78ZN",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "draw": {
+        "count": 2264
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5dIZ_fNrdyxp",
+      "date": "2026-12-20",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AA7pZ8",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "draw": {
+        "count": 2264
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5dIZ_4e-JBkJ",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "draw": {
+        "count": 1477
+      }
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-lutheran-wbb",
-  "collectedOn": "2026-12-03",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "cal-lutheran-wbb",
@@ -485,6 +485,17 @@
       "opponent": "Whittier",
       "venueId": "gilbert-arena",
       "attendance": 180,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "Caltech",
+      "venueId": "gilbert-arena",
+      "attendance": 62,
       "kind": "announced",
       "sourceId": "sidearm"
     }

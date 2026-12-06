@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-kings-401892869",
+      "metroId": "la",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crypto-com-arena",
+      "homeTeamId": "kings",
+      "home": {
+        "name": "Kings",
+        "score": 4
+      },
+      "away": {
+        "name": "Mammoth",
+        "score": 1
+      },
+      "attendance": 18145,
+      "capturedAt": "2026-12-06T17:05:46.481Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "22:09"
+    },
+    {
+      "eventId": "2026-12-05-espn-ucla-mbb-401926138",
+      "metroId": "la",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "honda-center",
+      "homeTeamId": "ucla-mbb",
+      "home": {
+        "name": "UCLA",
+        "score": 89
+      },
+      "away": {
+        "name": "Gonzaga",
+        "score": 81
+      },
+      "attendance": 8245,
+      "note": "OT",
+      "capturedAt": "2026-12-06T17:05:46.481Z",
+      "duration": {
+        "minutes": 142,
+        "kind": "estimated"
+      },
+      "startedAt": "23:45"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "pepperdine-mbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "pepperdine-mbb",
@@ -584,6 +584,17 @@
       "opponent": "CSU Bakersfield",
       "venueId": "firestone-fieldhouse",
       "attendance": 701,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "pepperdine-mbb",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "FGCU",
+      "venueId": "the-mountain-at-mullin-park",
+      "attendance": 3742,
       "kind": "announced",
       "sourceId": "sidearm"
     }

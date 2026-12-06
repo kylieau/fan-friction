@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-asu-hockey-401904903",
+      "metroId": "phoenix",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mullett-arena",
+      "homeTeamId": "asu-hockey",
+      "home": {
+        "name": "Arizona State",
+        "score": 2
+      },
+      "away": {
+        "name": "Colorado College",
+        "score": 5
+      },
+      "capturedAt": "2026-12-06T17:05:53.731Z"
+    },
+    {
+      "eventId": "2026-12-05-espn-gcu-mbb-401911350",
+      "metroId": "phoenix",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "global-credit-union-arena",
+      "homeTeamId": "gcu-mbb",
+      "home": {
+        "name": "Grand Canyon",
+        "score": 83
+      },
+      "away": {
+        "name": "Santa Clara",
+        "score": 78
+      },
+      "attendance": 7242,
+      "capturedAt": "2026-12-06T17:05:53.731Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "20:04"
+    }
+  ]
+}

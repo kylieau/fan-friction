@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-golden-knights-401892867",
+      "metroId": "las-vegas",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "t-mobile-arena",
+      "homeTeamId": "golden-knights",
+      "home": {
+        "name": "Golden Knights",
+        "score": 3
+      },
+      "away": {
+        "name": "Winnipeg Jets",
+        "score": 2
+      },
+      "attendance": 16462,
+      "capturedAt": "2026-12-06T17:05:54.953Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "19:15"
+    }
+  ]
+}

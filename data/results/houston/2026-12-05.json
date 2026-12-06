@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-pvamu-football-401872642",
+      "metroId": "houston",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "pvamu-panther-stadium",
+      "homeTeamId": "pvamu-football",
+      "home": {
+        "name": "Prairie View",
+        "score": 59
+      },
+      "away": {
+        "name": "Alabama A&M",
+        "score": 57
+      },
+      "attendance": 14485,
+      "note": "3OT",
+      "capturedAt": "2026-12-06T17:05:58.166Z",
+      "duration": {
+        "minutes": 261,
+        "kind": "estimated"
+      },
+      "startedAt": "14:10"
+    },
+    {
+      "eventId": "2026-12-05-espn-rice-wbb-401913838",
+      "metroId": "houston",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "tudor-fieldhouse",
+      "homeTeamId": "rice-wbb",
+      "home": {
+        "name": "Rice Owls",
+        "score": 56
+      },
+      "away": {
+        "name": "Princeton",
+        "score": 70
+      },
+      "attendance": 1130,
+      "capturedAt": "2026-12-06T17:05:58.166Z",
+      "duration": {
+        "minutes": 102,
+        "kind": "estimated"
+      },
+      "startedAt": "16:05"
+    },
+    {
+      "eventId": "2026-12-05-espn-uh-mbb-401925704",
+      "metroId": "houston",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fertitta-center",
+      "homeTeamId": "uh-mbb",
+      "home": {
+        "name": "Houston",
+        "score": 73
+      },
+      "away": {
+        "name": "Texas St",
+        "score": 51
+      },
+      "attendance": 7035,
+      "capturedAt": "2026-12-06T17:05:58.166Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "17:41"
+    }
+  ]
+}

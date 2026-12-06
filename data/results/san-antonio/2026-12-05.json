@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "san-antonio",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-utsa-football-401869532",
+      "metroId": "san-antonio",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "alamodome",
+      "homeTeamId": "utsa-football",
+      "home": {
+        "name": "UTSA",
+        "score": 39
+      },
+      "away": {
+        "name": "North Texas",
+        "score": 38
+      },
+      "attendance": 27725,
+      "note": "OT",
+      "capturedAt": "2026-12-06T17:06:00.524Z",
+      "duration": {
+        "minutes": 233,
+        "kind": "estimated"
+      },
+      "startedAt": "20:13"
+    }
+  ]
+}

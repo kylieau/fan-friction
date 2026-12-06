@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-hurricanes-401892866",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lenovo-center",
+      "homeTeamId": "hurricanes",
+      "home": {
+        "name": "Hurricanes",
+        "score": 4
+      },
+      "away": {
+        "name": "Maple Leafs",
+        "score": 3
+      },
+      "attendance": 18800,
+      "note": "OT",
+      "capturedAt": "2026-12-06T17:06:01.002Z",
+      "duration": {
+        "minutes": 156,
+        "kind": "estimated"
+      },
+      "startedAt": "19:15"
+    },
+    {
+      "eventId": "2026-12-05-espn-nccu-mbb-401922286",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mcdougald-mclendon-arena",
+      "homeTeamId": "nccu-mbb",
+      "home": {
+        "name": "NC Central",
+        "score": 53
+      },
+      "away": {
+        "name": "SC Upstate",
+        "score": 56
+      },
+      "attendance": 518,
+      "capturedAt": "2026-12-06T17:06:01.002Z",
+      "duration": {
+        "minutes": 107,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

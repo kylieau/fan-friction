@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-lsuno-mbb-401925051",
+      "metroId": "new-orleans",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lakefront-arena",
+      "homeTeamId": "lsuno-mbb",
+      "home": {
+        "name": "LSU N Orleans",
+        "score": 73
+      },
+      "away": {
+        "name": "UT Rio Grande",
+        "score": 78
+      },
+      "attendance": 673,
+      "capturedAt": "2026-12-06T17:05:59.334Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "18:00"
+    },
+    {
+      "eventId": "2026-12-05-espn-lsuno-wbb-401920214",
+      "metroId": "new-orleans",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lakefront-arena",
+      "homeTeamId": "lsuno-wbb",
+      "home": {
+        "name": "LSU N Orleans",
+        "score": 70
+      },
+      "away": {
+        "name": "UT Rio Grande",
+        "score": 88
+      },
+      "attendance": 614,
+      "capturedAt": "2026-12-06T17:05:59.334Z",
+      "duration": {
+        "minutes": 110,
+        "kind": "estimated"
+      },
+      "startedAt": "15:01"
+    }
+  ]
+}

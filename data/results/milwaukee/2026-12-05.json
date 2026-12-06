@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-marquette-mbb-401909529",
+      "metroId": "milwaukee",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fiserv-forum",
+      "homeTeamId": "marquette-mbb",
+      "home": {
+        "name": "Marquette",
+        "score": 85
+      },
+      "away": {
+        "name": "Wisconsin",
+        "score": 52
+      },
+      "attendance": 17573,
+      "capturedAt": "2026-12-06T17:05:51.156Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-12-05-ht-milwaukee-admirals-1029446",
+      "metroId": "milwaukee",
+      "date": "2026-12-05",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "uwm-panther-arena",
+      "homeTeamId": "milwaukee-admirals",
+      "home": {
+        "name": "Admirals",
+        "score": 6
+      },
+      "away": {
+        "name": "Moose",
+        "score": 4
+      },
+      "attendance": 5040,
+      "capturedAt": "2026-12-06T17:05:51.157Z"
+    }
+  ]
+}

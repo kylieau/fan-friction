@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "csun-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "csun-wbb",
@@ -518,6 +518,17 @@
       "opponent": "San Diego St.",
       "venueId": "premier-america-credit-union-arena",
       "attendance": 180,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "csun-wbb",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "CSU Bakersfield",
+      "venueId": "premier-america-credit-union-arena",
+      "attendance": 252,
       "kind": "announced",
       "sourceId": "sidearm"
     }

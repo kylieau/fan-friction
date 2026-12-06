@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-miami-hurricanes-mbb-401921724",
+      "metroId": "miami",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "watsco-center",
+      "homeTeamId": "miami-hurricanes-mbb",
+      "home": {
+        "name": "Miami",
+        "score": 102
+      },
+      "away": {
+        "name": "Stetson",
+        "score": 61
+      },
+      "attendance": 4361,
+      "capturedAt": "2026-12-06T17:05:52.678Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "17:02"
+    }
+  ]
+}

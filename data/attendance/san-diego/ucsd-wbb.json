@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "ucsd-wbb",
-  "collectedOn": "2026-12-03",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "ucsd-wbb",
@@ -562,6 +562,17 @@
       "opponent": "Whittier",
       "venueId": "liontree-arena",
       "attendance": 1154,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-wbb",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "UC Irvine",
+      "venueId": "liontree-arena",
+      "attendance": 1228,
       "kind": "announced",
       "sourceId": "sidearm"
     }

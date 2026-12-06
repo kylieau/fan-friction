@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-lutheran-mbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-12-06",
   "games": [
     {
       "teamId": "cal-lutheran-mbb",
@@ -518,6 +518,17 @@
       "opponent": "Stevens",
       "venueId": "gilbert-arena",
       "attendance": 155,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-mbb",
+      "season": 2027,
+      "date": "2026-12-05",
+      "start": null,
+      "opponent": "Caltech",
+      "venueId": "gilbert-arena",
+      "attendance": 56,
       "kind": "announced",
       "sourceId": "sidearm"
     }

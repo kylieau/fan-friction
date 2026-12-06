@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "ottawa-gatineau",
+  "date": "2026-12-05",
+  "results": [
+    {
+      "eventId": "2026-12-05-espn-ottawa-senators-401892864",
+      "metroId": "ottawa-gatineau",
+      "date": "2026-12-05",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "canadian-tire-centre",
+      "homeTeamId": "ottawa-senators",
+      "home": {
+        "name": "Senators",
+        "score": 4
+      },
+      "away": {
+        "name": "Lightning",
+        "score": 0
+      },
+      "attendance": 15719,
+      "capturedAt": "2026-12-06T17:05:59.947Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "19:15"
+    }
+  ]
+}
