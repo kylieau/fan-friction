@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "st-louis",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-blues-401892872",
+      "metroId": "st-louis",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "enterprise-center",
+      "homeTeamId": "blues",
+      "home": {
+        "name": "Blues",
+        "score": 5
+      },
+      "away": {
+        "name": "Predators",
+        "score": 4
+      },
+      "attendance": 16449,
+      "note": "OT",
+      "capturedAt": "2026-12-07T21:40:29.816Z",
+      "duration": {
+        "minutes": 163,
+        "kind": "estimated"
+      },
+      "startedAt": "17:08"
+    },
+    {
+      "eventId": "2026-12-06-espn-slu-mbb-401911257",
+      "metroId": "st-louis",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chaifetz-arena",
+      "homeTeamId": "slu-mbb",
+      "home": {
+        "name": "Saint Louis",
+        "score": 98
+      },
+      "away": {
+        "name": "SE Missouri",
+        "score": 73
+      },
+      "attendance": 5278,
+      "capturedAt": "2026-12-07T21:40:29.816Z",
+      "duration": {
+        "minutes": 126,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

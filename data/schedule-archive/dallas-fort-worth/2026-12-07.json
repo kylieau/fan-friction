@@ -1,0 +1,4852 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "metroName": "Dallas–Fort Worth",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2026-12-07",
+  "capturedAt": "2026-12-07T21:35:47.082Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-07",
+    "through": "2026-12-21"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 20
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 116
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 17
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-08-tm-Z7r9jZ1AAZzCf",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-08",
+      "start": "12:30",
+      "kind": "special",
+      "title": "Legacy of the Longhorn",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Legacy of the Longhorn",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZzCf",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-08-espn-smu-mbb-401918974",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "SMU vs. UTSA",
+      "place": {
+        "type": "venue",
+        "venueId": "moody-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "smu-mbb",
+        "away": "utsa-mbb",
+        "awayOpponent": "utsa"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4281,
+        "low": 3777,
+        "high": 4891,
+        "fromCrowds": true,
+        "games": 26,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 26 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-08-espn-tcu-mbb-401919052",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "TCU vs. Alabama St",
+      "place": {
+        "type": "venue",
+        "venueId": "schollmaier-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tcu-mbb",
+        "away": "alabama-st",
+        "awayOpponent": "alabama-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4332,
+        "low": 4247,
+        "high": 4400,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-08-tm-vvG1YZ_4jqMgcV",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Key Glock",
+      "officialTitle": "Key Glock - Big5 Live!",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-dallas"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Key Glock",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_4jqMgcV",
+      "expectedDraw": {
+        "count": 1625,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1AAvg-4",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-09",
+      "start": "11:00",
+      "kind": "game",
+      "title": "Baylor Bears Womens Basketball vs. Texas Southern Tigers Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "foster-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Baylor Bears Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvg-4"
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1AAZzC_",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-09",
+      "start": "12:30",
+      "kind": "special",
+      "title": "Legacy of the Longhorn",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Legacy of the Longhorn",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZzC_",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-09-espn-dallas-stars-401892892",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-09",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Stars vs. Maple Leafs",
+      "broadcast": "KDFI",
+      "place": {
+        "type": "venue",
+        "venueId": "american-airlines-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "dallas-stars",
+        "away": "maple-leafs",
+        "awayOpponent": "maple-leafs"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18532,
+        "low": 18532,
+        "high": 18532,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-vvG1YZ_FQUXa74",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "special",
+      "title": "World Ballet Company: The Nutcracker with a Live Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "World Ballet Company: The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_FQUXa74"
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1AAea80",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Baylor Bears Mens Basketball vs. Queens Royals Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "foster-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Baylor University Bears Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAea80"
+    },
+    {
+      "id": "2026-12-09-tm-vvG1YZ_2hhoQXX",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Tyla",
+      "officialTitle": "TYLA - THE A*POP WORLD TOUR",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-music-factory"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Tyla",
+      "act": true,
+      "performerIds": [
+        "K8vZ917h2v0",
+        "K8vZ917qBbV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_2hhoQXX",
+      "expectedDraw": {
+        "count": 8000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1AA7evf",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-09",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Koe Wetzel",
+      "officialTitle": "Koe Wetzel w/ Parker McCollum",
+      "place": {
+        "type": "venue",
+        "venueId": "billy-bobs-texas"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Koe Wetzel",
+      "act": true,
+      "performerIds": [
+        "K8vZ917pldV",
+        "K8vZ9174n5V"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7evf",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 6000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAed8K",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-10",
+      "start": "12:30",
+      "kind": "special",
+      "title": "Legacy of the Longhorn",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Legacy of the Longhorn",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAed8K",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-10-espn-tcu-wbb-401918008",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-10",
+      "start": "18:30",
+      "kind": "game",
+      "title": "TCU vs. UTSA",
+      "place": {
+        "type": "venue",
+        "venueId": "schollmaier-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tcu-wbb",
+        "away": "utsa-wbb",
+        "awayOpponent": "utsa"
+      },
+      "rank": {
+        "home": 12
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1818,
+        "low": 1769,
+        "high": 1890,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-vvG1YZ_1MMkrmI",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-10",
+      "start": "18:30",
+      "kind": "show",
+      "title": "Beartooth",
+      "officialTitle": "Beartooth: Pure Ecstasy World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "south-side-ballroom"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Metal"
+      },
+      "performer": "Beartooth",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_1MMkrmI",
+      "expectedDraw": {
+        "count": 3200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-espn-mavericks-401938765",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Mavericks vs. Blazers",
+      "broadcast": "KFAA-TV",
+      "place": {
+        "type": "venue",
+        "venueId": "american-airlines-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "mavericks",
+        "away": "blazers",
+        "awayOpponent": "trail-blazers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19022,
+        "low": 18609,
+        "high": 19132,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 11 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-vvG1YZ_oN2YyUU",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Charles Wesley Godwin",
+      "officialTitle": "2026 Dallas Stars Hall Of Fame Induction Gala",
+      "place": {
+        "type": "venue",
+        "venueId": "comerica-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Charles Wesley Godwin",
+      "act": true,
+      "performerIds": [
+        "K8vZ917b3lf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_oN2YyUU",
+      "expectedDraw": {
+        "count": 3420,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1A7Opqy",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "special",
+      "title": "PBR Stockyards Showcase",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "PBR Stockyards Showcase",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Opqy"
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AA7vfE",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-10",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Koe Wetzel",
+      "officialTitle": "Koe Wetzel w/ Parker McCollum",
+      "place": {
+        "type": "venue",
+        "venueId": "billy-bobs-texas"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Koe Wetzel",
+      "act": true,
+      "performerIds": [
+        "K8vZ917pldV",
+        "K8vZ9174n5V"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7vfE",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 6000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vvG1YZ_3UlPVjZ",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "show",
+      "title": "DJ Meredith Marks",
+      "officialTitle": "DJ Meredith Marks - YOU. CAN. DANCE. Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "the-echo-lounge-music-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "DJ Meredith Marks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_3UlPVjZ",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vvG1YZ_on_S4jy",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Texas Legends vs. Birmingham Squadron",
+      "place": {
+        "type": "venue",
+        "venueId": "comerica-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Texas Legends",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_on_S4jy",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vvG1YZ_6mc3yqf",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Billy Strings",
+      "place": {
+        "type": "venue",
+        "venueId": "dickies-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Billy Strings",
+      "act": true,
+      "performerIds": [
+        "K8vZ9174G2V"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_6mc3yqf",
+      "expectedDraw": {
+        "count": 7980,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A7x90K",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Dallas Symphony Orchestra",
+      "officialTitle": "Holidays with the Dallas Symphony Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "morton-h-meyerson-symphony-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Dallas Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7x90K",
+      "occasionFacts": {
+        "run": 6
+      },
+      "expectedDraw": {
+        "count": 2062,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAAfbt",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Stockyards Championship Rodeo",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "rodeo"
+      },
+      "performer": "Stockyards Championship Rodeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAfbt",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vvG1YZ_8ECubX4",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "show",
+      "title": "The Mavericks",
+      "place": {
+        "type": "venue",
+        "venueId": "tannahills-music-hall-and-lounge"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "The Mavericks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_8ECubX4",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A7PIav",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PIav",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A7Po8S",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Basement Yard",
+      "place": {
+        "type": "venue",
+        "venueId": "texas-trust-cu-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "The Basement Yard",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Po8S"
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAvKq3",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-11",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Stoney LaRue",
+      "place": {
+        "type": "venue",
+        "venueId": "billy-bobs-texas"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Stoney LaRue",
+      "act": true,
+      "performerIds": [
+        "K8vZ917GEJ0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvKq3",
+      "expectedDraw": {
+        "count": 6000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7J3b8",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "11:00",
+      "kind": "show",
+      "title": "Dallas Symphony Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "morton-h-meyerson-symphony-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Dallas Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J3b8",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 2062,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vvG1YZ_KBZOSQK",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "12:30",
+      "kind": "game",
+      "title": "Dallas Duel: Minnesota v SMU",
+      "place": {
+        "type": "venue",
+        "venueId": "comerica-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "SMU Mustangs Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_KBZOSQK"
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7OpPY",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "13:30",
+      "kind": "game",
+      "title": "Stockyards Championship Rodeo",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "rodeo"
+      },
+      "performer": "Stockyards Championship Rodeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OpPY",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-sa-utamavs-com-21366",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UT Arlington vs. Stetson",
+      "place": {
+        "type": "venue",
+        "venueId": "college-park-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uta-wbb",
+        "away": "Stetson",
+        "awayOpponent": "stetson"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 867,
+        "low": 721,
+        "high": 1041,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 9 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7JeoY",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Texas Ballet Theater: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Texas Ballet Theater",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7JeoY",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vvG1YZ_6qVDdde",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "15:00",
+      "kind": "special",
+      "title": "NUTCRACKER! Magical Christmas Ballet",
+      "place": {
+        "type": "venue",
+        "venueId": "music-hall-at-fair-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "NUTCRACKER! Magical Christmas Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_6qVDdde"
+    },
+    {
+      "id": "2026-12-12-espn-tcu-mbb-401918079",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "15:30",
+      "kind": "game",
+      "title": "TCU vs. Clemson",
+      "broadcast": "ESPN2",
+      "place": {
+        "type": "venue",
+        "venueId": "schollmaier-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tcu-mbb",
+        "away": "clemson",
+        "awayOpponent": "clemson"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5554,
+        "low": 5153,
+        "high": 6101,
+        "fromCrowds": true,
+        "games": 14,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 14 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-espn-dallas-stars-401892918",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Stars vs. Blues",
+      "place": {
+        "type": "venue",
+        "venueId": "american-airlines-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "dallas-stars",
+        "away": "blues",
+        "awayOpponent": "blues"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18532,
+        "low": 18532,
+        "high": 18532,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vvG1YZ_2S61Gkw",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Allen Americans vs Wichita Thunder - White Out Night",
+      "place": {
+        "type": "venue",
+        "venueId": "cutx-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Allen Americans",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_2S61Gkw",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vvG1YZ_6qVHKdF",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "special",
+      "title": "NUTCRACKER! Magical Christmas Ballet",
+      "place": {
+        "type": "venue",
+        "venueId": "music-hall-at-fair-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "NUTCRACKER! Magical Christmas Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_6qVHKdF"
+    },
+    {
+      "id": "2026-12-12-tm-vvG1YZ_on_V4qZ",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Texas Legends vs. Birmingham Squadron",
+      "place": {
+        "type": "venue",
+        "venueId": "comerica-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Texas Legends",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_on_V4qZ",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7J8oa",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Dallas Symphony Orchestra",
+      "officialTitle": "Holidays with the Dallas Symphony Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "morton-h-meyerson-symphony-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Dallas Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J8oa",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 2062,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAAfbY",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Stockyards Championship Rodeo",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "rodeo"
+      },
+      "performer": "Stockyards Championship Rodeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAfbY",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-tm-LvZ18Q-bW5BT6oZZJIKmp",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Teddy Bear Party 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "the-echo-lounge-music-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Teddy Bear Party 2026",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-bW5BT6oZZJIKmp"
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A704pK",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Scott Bradlee's Postmodern Jukebox",
+      "place": {
+        "type": "venue",
+        "venueId": "texas-trust-cu-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Scott Bradlee's Postmodern Jukebox",
+      "act": true,
+      "performerIds": [
+        "K8vZ917KQQV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A704pK",
+      "expectedDraw": {
+        "count": 6350,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7J7aa",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Palomazo Norteno",
+      "place": {
+        "type": "venue",
+        "venueId": "lucas-oil-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Latin"
+      },
+      "performer": "Palomazo Norteno",
+      "act": true,
+      "performerIds": [
+        "K8vZ917j_s0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J7aa",
+      "expectedDraw": {
+        "count": 6500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7Jeos",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Texas Ballet Theater: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Texas Ballet Theater",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Jeos",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AA7O37",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Mike Ryan",
+      "officialTitle": "Mike Ryan (18 and Over)",
+      "place": {
+        "type": "venue",
+        "venueId": "billy-bobs-texas"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Mike Ryan",
+      "act": true,
+      "performerIds": [
+        "K8vZ917p6uV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7O37",
+      "expectedDraw": {
+        "count": 6000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vvG1YZ_2UYSy0p",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "game",
+      "title": "USLBM Coast to Coast Challenge",
+      "place": {
+        "type": "venue",
+        "venueId": "dickies-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "US LBM Coast-to-Coast Challenge",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_2UYSy0p"
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7OpPs",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-13",
+      "start": "13:30",
+      "kind": "game",
+      "title": "Stockyards Championship Rodeo",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "rodeo"
+      },
+      "performer": "Stockyards Championship Rodeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OpPs",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-13-espn-tcu-wbb-401918009",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "game",
+      "title": "TCU vs. Penn State",
+      "place": {
+        "type": "venue",
+        "venueId": "schollmaier-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tcu-wbb",
+        "away": "penn-state",
+        "awayOpponent": "penn-state"
+      },
+      "rank": {
+        "home": 12
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2291,
+        "low": 2087,
+        "high": 2504,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7J8o8",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "show",
+      "title": "Dallas Symphony Orchestra",
+      "officialTitle": "Holidays with the Dallas Symphony Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "morton-h-meyerson-symphony-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Dallas Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J8o8",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2062,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7PIaZ",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PIaZ",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vvG1YZ_8BGbA0q",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "american-airlines-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_8BGbA0q",
+      "expectedDraw": {
+        "count": 11970,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7Jeow",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Texas Ballet Theater: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Texas Ballet Theater",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Jeow",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-13-tm-rZ7HnEZ1Af1ojV",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-13",
+      "start": "19:30",
+      "kind": "show",
+      "title": "2026 ONEUS World Tour: Full Moon",
+      "place": {
+        "type": "venue",
+        "venueId": "the-bomb-factory"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "2026 ONEUS World Tour: Full Moon",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Af1ojV",
+      "expectedDraw": {
+        "count": 4300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vvG1YZ_8BGaPN7",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-13",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "american-airlines-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_8BGaPN7",
+      "expectedDraw": {
+        "count": 11970,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-14-tm-Z7r9jZ1AAZz8v",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-14",
+      "start": "12:30",
+      "kind": "special",
+      "title": "Legacy of the Longhorn",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Legacy of the Longhorn",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZz8v",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-14-tm-vvG1YZ_GK9dnBG",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-14",
+      "start": "18:00",
+      "kind": "show",
+      "title": "Whitechapel",
+      "officialTitle": "Whitechapel - 20th Anniversary Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-dallas"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Metal"
+      },
+      "performer": "Whitechapel",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_GK9dnBG",
+      "expectedDraw": {
+        "count": 1625,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-14-espn-mavericks-401910109",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Mavericks vs. Bucks",
+      "broadcast": "KFAA-TV",
+      "place": {
+        "type": "venue",
+        "venueId": "american-airlines-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "mavericks",
+        "away": "bucks",
+        "awayOpponent": "bucks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19177,
+        "low": 18761,
+        "high": 19289,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 11 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-espn-uta-mbb-401929361",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-15",
+      "start": "11:00",
+      "kind": "game",
+      "title": "UT Arlington vs. LeTourneau",
+      "place": {
+        "type": "venue",
+        "venueId": "college-park-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uta-mbb",
+        "away": "letourneau",
+        "awayOpponent": "letourneau"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1482,
+        "low": 1369,
+        "high": 1589,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-vvG1YZ_5VVBR_U",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "show",
+      "title": "David Bisbal",
+      "officialTitle": "David Bisbal - Tour Eternos 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-dallas"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "David Bisbal",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_5VVBR_U",
+      "expectedDraw": {
+        "count": 1625,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1A70wpK",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Dallas Symphony Orchestra",
+      "officialTitle": "Dallas Symphony Orchestra Presets Brassy Holidays",
+      "place": {
+        "type": "venue",
+        "venueId": "morton-h-meyerson-symphony-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Dallas Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70wpK",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2062,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1AAed1a",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "show",
+      "title": "The Temptations",
+      "officialTitle": "Temptations",
+      "place": {
+        "type": "venue",
+        "venueId": "margot-and-bill-winspear-opera-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "The Temptations",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAed1a",
+      "expectedDraw": {
+        "count": 2200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-espn-dallas-stars-401892941",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-15",
+      "start": "20:30",
+      "kind": "game",
+      "title": "Stars vs. Capitals",
+      "broadcast": "TNT",
+      "place": {
+        "type": "venue",
+        "venueId": "american-airlines-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "dallas-stars",
+        "away": "capitals",
+        "awayOpponent": "capitals"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18532,
+        "low": 18532,
+        "high": 18532,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-vvG1YZ_2S65jkM",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-16",
+      "start": "10:00",
+      "kind": "game",
+      "title": "Allen Americans vs Rapid City Rush - School Day Game",
+      "place": {
+        "type": "venue",
+        "venueId": "cutx-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Allen Americans",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_2S65jkM",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-16-tm-vvG1YZ_3EBV7FK",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-16",
+      "start": "18:30",
+      "kind": "show",
+      "title": "Smith & Myers",
+      "officialTitle": "ALT 103.7 Presents Smith & Myers",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-dallas"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Folk"
+      },
+      "performer": "Smith & Myers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_3EBV7FK",
+      "expectedDraw": {
+        "count": 1625,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-16-espn-unt-mbb-401925834",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "North Texas vs. Winthrop",
+      "place": {
+        "type": "venue",
+        "venueId": "unt-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unt-mbb",
+        "away": "winthrop",
+        "awayOpponent": "winthrop"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2208,
+        "low": 2095,
+        "high": 2215,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-vvG1YZ_Cn4lA0M",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Pentatonix",
+      "officialTitle": "Pentatonix: Christmas in the City Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "dickies-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Pentatonix",
+      "act": true,
+      "performerIds": [
+        "K8vZ9172Wtf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_Cn4lA0M",
+      "expectedDraw": {
+        "count": 7980,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-vvG1YZ_5wXO597",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "music-hall-at-fair-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_5wXO597",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-16-tm-vvG1YZ_K09Uuao",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "kind": "show",
+      "title": "William Beckmann",
+      "officialTitle": "William Beckmann - Las Posadas Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "William Beckmann",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_K09Uuao",
+      "expectedDraw": {
+        "count": 1704,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-vvG1YZ_93yaziJ",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-16",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Smoked Honey",
+      "officialTitle": "Smoked Honey &  Down Hazy",
+      "place": {
+        "type": "venue",
+        "venueId": "tannahills-music-hall-and-lounge"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Smoked Honey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_93yaziJ",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-vvG1YZ_5wXxl9K",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-17",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "music-hall-at-fair-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_5wXxl9K",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A7OprZ",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Premier Womens Rodeo",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Premier Womens Rodeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OprZ",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A7PzJa",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PzJa",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-17-tm-vvG1YZ_5wX-h9G",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "music-hall-at-fair-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_5wX-h9G",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A7J3b3",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Dallas Symphony Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "morton-h-meyerson-symphony-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Dallas Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J3b3",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2062,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-vvG1YZ_3NdGa9-",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "kind": "show",
+      "title": "112",
+      "place": {
+        "type": "venue",
+        "venueId": "majestic-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "112",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_3NdGa9-",
+      "expectedDraw": {
+        "count": 1704,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAe_Gy",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-17",
+      "start": "21:00",
+      "kind": "special",
+      "title": "Wade Forster (18 and Over)",
+      "place": {
+        "type": "venue",
+        "venueId": "billy-bobs-texas"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Wade Forster",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAe_Gy"
+    },
+    {
+      "id": "2026-12-18-tm-vvG1YZ_8C8kVZl",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-18",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Texas Legends College Classic FRIDAY",
+      "place": {
+        "type": "venue",
+        "venueId": "comerica-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Texas Legends College Classic",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_8C8kVZl",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-18-espn-smu-wbb-401915969",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "kind": "game",
+      "title": "SMU vs. Coppin St",
+      "place": {
+        "type": "venue",
+        "venueId": "moody-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "smu-wbb",
+        "away": "coppin-st",
+        "awayOpponent": "coppin-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 960,
+        "low": 907,
+        "high": 1141,
+        "fromCrowds": true,
+        "games": 30,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 30 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-sa-meangreensports-com-7431",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "kind": "game",
+      "title": "North Texas vs. Alcorn State",
+      "place": {
+        "type": "venue",
+        "venueId": "unt-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "unt-wbb",
+        "away": "Alcorn State",
+        "awayOpponent": "alcorn-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-18-tm-vvG1YZ_2S6Gi6v",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Allen Americans vs Rapid City Rush",
+      "place": {
+        "type": "venue",
+        "venueId": "cutx-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Allen Americans",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_2S6Gi6v",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vvG1YZ_KD6R5mg",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Robert Earl Keen",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-dallas"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Robert Earl Keen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_KD6R5mg",
+      "expectedDraw": {
+        "count": 1625,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A7OYp7",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Premier Womens Rodeo",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Premier Womens Rodeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OYp7",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vvG1YZ_5wXNl9q",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "music-hall-at-fair-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_5wXNl9q",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A7J3bK",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Dallas Symphony Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "morton-h-meyerson-symphony-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Dallas Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J3bK",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2062,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vvG1YZ_2NGNegJ",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Matt Rife: Stay Golden World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "dickies-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Matt Rife",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_2NGNegJ",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A7PyfK",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PyfK",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAebf6",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-18",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Kaitlin Butts",
+      "officialTitle": "Kaitlin Butts (18 and Over)",
+      "place": {
+        "type": "venue",
+        "venueId": "billy-bobs-texas"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Kaitlin Butts",
+      "act": true,
+      "performerIds": [
+        "Z7r9jZa8Em"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAebf6",
+      "expectedDraw": {
+        "count": 6000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1YZ_5wXJ59g",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "music-hall-at-fair-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_5wXJ59g",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-19-sa-utamavs-com-21368",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UT Arlington vs. FGCU",
+      "place": {
+        "type": "venue",
+        "venueId": "college-park-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uta-wbb",
+        "away": "FGCU",
+        "awayOpponent": "fgcu"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 867,
+        "low": 721,
+        "high": 1041,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 9 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7J3bf",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "show",
+      "title": "Dallas Symphony Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "morton-h-meyerson-symphony-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Dallas Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J3bf",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 2062,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7PzJo",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PzJo",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-19-espn-tcu-mbb-401919053",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "kind": "game",
+      "title": "TCU vs. Holy Cross",
+      "place": {
+        "type": "venue",
+        "venueId": "schollmaier-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tcu-mbb",
+        "away": "holy-cross",
+        "awayOpponent": "holy-cross"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5554,
+        "low": 5153,
+        "high": 6101,
+        "fromCrowds": true,
+        "games": 14,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 14 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-espn-uta-mbb-401922228",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "kind": "game",
+      "title": "UT Arlington vs. North Florida",
+      "place": {
+        "type": "venue",
+        "venueId": "college-park-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uta-mbb",
+        "away": "north-florida",
+        "awayOpponent": "north-florida"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1555,
+        "low": 1278,
+        "high": 2453,
+        "fromCrowds": true,
+        "games": 19,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 19 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1YZ_8C8FfZR",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Texas Legends College Classic SATURDAY",
+      "place": {
+        "type": "venue",
+        "venueId": "comerica-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Texas Legends College Classic",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_8C8FfZR",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1YZ_2bV7vI9",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Grief Sucks: A One Man Show By KevOnStage",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-dallas"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "KevOnStage",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_2bV7vI9"
+    },
+    {
+      "id": "2026-12-19-espn-mavericks-401910147",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Mavericks vs. Bulls",
+      "broadcast": "KFAA-TV",
+      "place": {
+        "type": "venue",
+        "venueId": "american-airlines-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "mavericks",
+        "away": "bulls",
+        "awayOpponent": "bulls"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19506,
+        "low": 19338,
+        "high": 19568,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1YZ_2S6CG6k",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Allen Americans vs Rapid City Rush - Teddy Toss",
+      "place": {
+        "type": "venue",
+        "venueId": "cutx-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Allen Americans",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_2S6CG6k",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1YZ_GWS73cE",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Yaelokre",
+      "place": {
+        "type": "venue",
+        "venueId": "the-echo-lounge-music-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Folk"
+      },
+      "performer": "Yaelokre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_GWS73cE",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7OYpA",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Premier Womens Rodeo",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Premier Womens Rodeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OYpA",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1YZ_5wX0D9n",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "music-hall-at-fair-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_5wX0D9n",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7J3b4",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Dallas Symphony Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "morton-h-meyerson-symphony-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Dallas Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J3b4",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 2062,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAZyb0",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Whiplash",
+      "place": {
+        "type": "venue",
+        "venueId": "texas-trust-cu-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Whiplash",
+      "act": true,
+      "performerIds": [
+        "Z7r9jZaCir"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZyb0",
+      "expectedDraw": {
+        "count": 6350,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1YZ_KSiIGnW",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Robert Earl Keen",
+      "place": {
+        "type": "venue",
+        "venueId": "tannahills-music-hall-and-lounge"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Robert Earl Keen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_KSiIGnW",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1YZbU9vubxV",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Matt Rife: Stay Golden World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "dickies-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Matt Rife",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZbU9vubxV",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7PwOw",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "The Wooten Brothers",
+      "place": {
+        "type": "venue",
+        "venueId": "granada-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Jazz"
+      },
+      "performer": "The Wooten Brothers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PwOw",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7PzJ8",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PzJ8",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1YZ_3toF3UP",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "22:00",
+      "kind": "special",
+      "title": "Grief Sucks: A One Man Show By KevOnStage",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-dallas"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "KevOnStage",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_3toF3UP"
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAvNxK",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-19",
+      "start": "22:00",
+      "kind": "special",
+      "title": "Randy Rogers Band",
+      "place": {
+        "type": "venue",
+        "venueId": "billy-bobs-texas"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Randy Rogers Band",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvNxK"
+    },
+    {
+      "id": "2026-12-20-tm-vvG1YZ_5wXIlbG",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "special",
+      "title": "The Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "music-hall-at-fair-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_5wXIlbG",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-20-espn-tcu-wbb-401922858",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "game",
+      "title": "TCU vs. Cincinnati",
+      "place": {
+        "type": "venue",
+        "venueId": "schollmaier-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tcu-wbb",
+        "away": "cincinnati",
+        "awayOpponent": "cincinnati"
+      },
+      "rank": {
+        "home": 12
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2291,
+        "low": 2087,
+        "high": 2504,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7J3bp",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "show",
+      "title": "Dallas Symphony Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "morton-h-meyerson-symphony-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Dallas Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J3bp",
+      "occasionFacts": {
+        "run": 6
+      },
+      "expectedDraw": {
+        "count": 2062,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7PzJ3",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PzJ3",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-20-espn-smu-wbb-401915970",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "kind": "game",
+      "title": "SMU vs. UTSA",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "moody-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "smu-wbb",
+        "away": "utsa-wbb",
+        "awayOpponent": "utsa"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1100,
+        "low": 972,
+        "high": 1240,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-espn-unt-mbb-401925835",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "kind": "game",
+      "title": "North Texas vs. Bethune",
+      "place": {
+        "type": "venue",
+        "venueId": "unt-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unt-mbb",
+        "away": "bethune",
+        "awayOpponent": "bethune"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2602,
+        "low": 2405,
+        "high": 2989,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 7 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1YZ_8C8aVZM",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Texas Legends College Classic SUNDAY",
+      "place": {
+        "type": "venue",
+        "venueId": "comerica-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Texas Legends College Classic",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_8C8aVZM",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1YZ_5wXEhbA",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "music-hall-at-fair-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_5wXEhbA",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7JeoS",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Texas Ballet Theater: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Texas Ballet Theater",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7JeoS",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A70g86",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Premier Womens Rodeo",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Premier Womens Rodeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70g86",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7P7ad",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "kind": "special",
+      "title": "A Drag Queen Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "margot-and-bill-winspear-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "A Drag Queen Christmas",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7P7ad"
+    },
+    {
+      "id": "2026-12-21-espn-uta-mbb-401929363",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-21",
+      "start": "12:00",
+      "kind": "game",
+      "title": "UT Arlington vs. Arlington Bapt",
+      "place": {
+        "type": "venue",
+        "venueId": "college-park-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uta-mbb",
+        "away": "arlington-bapt",
+        "awayOpponent": "arlington-bapt"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1482,
+        "low": 1369,
+        "high": 1589,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1AAZzC9",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-21",
+      "start": "12:30",
+      "kind": "special",
+      "title": "Legacy of the Longhorn",
+      "place": {
+        "type": "venue",
+        "venueId": "cowtown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Legacy of the Longhorn",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZzC9",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1A7Pyf3",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-21",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Pyf3",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1AAea8P",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-21",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Baylor Bears Mens Basketball vs. College of the Ozarks Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "foster-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Baylor University Bears Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAea8P"
+    },
+    {
+      "id": "2026-12-21-tm-vvG1YZ_8C85fvZ",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-21",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Texas Legends College Classic MONDAY",
+      "place": {
+        "type": "venue",
+        "venueId": "comerica-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Texas Legends College Classic",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_8C85fvZ",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1A7Pyfo",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "bass-performance-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Pyfo",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-21-tm-vvG1YZ_5wXtDbL",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Phantom of the Opera (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "music-hall-at-fair-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Phantom of the Opera (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_5wXtDbL",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1AAZ8u0",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Cirque Musica",
+      "place": {
+        "type": "venue",
+        "venueId": "margot-and-bill-winspear-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Cirque Musica Holiday Wonderland",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ8u0",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1AAZFj6",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Mannheim Steamroller Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "texas-trust-cu-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "New Age"
+      },
+      "performer": "Mannheim Steamroller Christmas",
+      "act": true,
+      "performerIds": [
+        "K8vZ9175nZV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZFj6",
+      "expectedDraw": {
+        "count": 6350,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-21-tm-vvG1YZ_8hceWdL",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-21",
+      "start": "23:59",
+      "kind": "special",
+      "title": "Donate to American Heart Association - Texas Legends College Classic",
+      "place": {
+        "type": "venue",
+        "venueId": "comerica-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Donate to American Heart Association - Texas Legends College Classic",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1YZ_8hceWdL"
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-08-tm-Z7r9jZ1AAZzCf",
+      "date": "2026-12-08",
+      "start": "12:30"
+    },
+    {
+      "eventId": "2026-12-08-espn-smu-mbb-401918974",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "draw": {
+        "count": 4281,
+        "low": 3777,
+        "high": 4891
+      }
+    },
+    {
+      "eventId": "2026-12-08-espn-tcu-mbb-401919052",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "draw": {
+        "count": 4332,
+        "low": 4247,
+        "high": 4400
+      }
+    },
+    {
+      "eventId": "2026-12-08-tm-vvG1YZ_4jqMgcV",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "draw": {
+        "count": 1625
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1AAvg-4",
+      "date": "2026-12-09",
+      "start": "11:00"
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1AAZzC_",
+      "date": "2026-12-09",
+      "start": "12:30",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-09-espn-dallas-stars-401892892",
+      "date": "2026-12-09",
+      "start": "18:30",
+      "read": {
+        "rating": 3,
+        "friction": "Low",
+        "why": "Tyla · The A*Pop World Tour and Koe Wetzel w/ Parker McCollum 9.7 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18532,
+        "low": 18532,
+        "high": 18532
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-vvG1YZ_FQUXa74",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1AAea80",
+      "date": "2026-12-09",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-09-tm-vvG1YZ_2hhoQXX",
+      "date": "2026-12-09",
+      "start": "20:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Maple Leafs at Stars 9.7 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8000
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1AA7evf",
+      "date": "2026-12-09",
+      "start": "21:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Maple Leafs at Stars 31 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6000
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAed8K",
+      "date": "2026-12-10",
+      "start": "12:30",
+      "read": {
+        "rating": 1.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-espn-tcu-wbb-401918008",
+      "date": "2026-12-10",
+      "start": "18:30",
+      "read": {
+        "rating": 1.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1818,
+        "low": 1769,
+        "high": 1890
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-vvG1YZ_1MMkrmI",
+      "date": "2026-12-10",
+      "start": "18:30",
+      "read": {
+        "rating": 1.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3200
+      }
+    },
+    {
+      "eventId": "2026-12-10-espn-mavericks-401938765",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1.9,
+        "friction": "Low",
+        "why": "Koe Wetzel w/ Parker McCollum 31 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19022,
+        "low": 18609,
+        "high": 19132
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-vvG1YZ_oN2YyUU",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1.9,
+        "friction": "Moderate",
+        "why": "Blazers at Mavericks 21 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 3420
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1A7Opqy",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "read": {
+        "rating": 1.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AA7vfE",
+      "date": "2026-12-10",
+      "start": "21:00",
+      "read": {
+        "rating": 1.9,
+        "friction": "Moderate",
+        "why": "Blazers at Mavericks 31 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6000
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vvG1YZ_3UlPVjZ",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vvG1YZ_on_S4jy",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vvG1YZ_6mc3yqf",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "friction": "Moderate",
+        "why": "Stoney LaRue 3.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7980
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A7x90K",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2062
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAAfbt",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vvG1YZ_8ECubX4",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A7PIav",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A7Po8S",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Moderate",
+        "why": "Billy Strings and Stoney LaRue 23 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAvKq3",
+      "date": "2026-12-11",
+      "start": "22:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Moderate",
+        "why": "Billy Strings 3.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6000
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7J3b8",
+      "date": "2026-12-12",
+      "start": "11:00",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2062
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1YZ_KBZOSQK",
+      "date": "2026-12-12",
+      "start": "12:30",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7OpPY",
+      "date": "2026-12-12",
+      "start": "13:30",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-sa-utamavs-com-21366",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 867,
+        "low": 721,
+        "high": 1041
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7JeoY",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1YZ_6qVDdde",
+      "date": "2026-12-12",
+      "start": "15:00",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-tcu-mbb-401918079",
+      "date": "2026-12-12",
+      "start": "15:30",
+      "read": {
+        "rating": 3.6,
+        "friction": "Moderate",
+        "why": "Blues at Stars 33 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5554,
+        "low": 5153,
+        "high": 6101
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-dallas-stars-401892918",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 3.6,
+        "friction": "Moderate",
+        "why": "Wichita Thunder - White Out Night at Allen Americans 25 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18532,
+        "low": 18532,
+        "high": 18532
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1YZ_2S61Gkw",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 3.6,
+        "friction": "Heavy",
+        "why": "Blues at Stars 25 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1YZ_6qVHKdF",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1YZ_on_V4qZ",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7J8oa",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2062
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAAfbY",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-LvZ18Q-bW5BT6oZZJIKmp",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A704pK",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 3.6,
+        "friction": "Moderate",
+        "why": "Blues at Stars 10 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6350
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7J7aa",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "draw": {
+        "count": 6500
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7Jeos",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AA7O37",
+      "date": "2026-12-12",
+      "start": "22:00",
+      "read": {
+        "rating": 3.6,
+        "friction": "Moderate",
+        "why": "Blues at Stars 31 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6000
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vvG1YZ_2UYSy0p",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "Trans-Siberian Orchestra 33 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7OpPs",
+      "date": "2026-12-13",
+      "start": "13:30",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-tcu-wbb-401918009",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2291,
+        "low": 2087,
+        "high": 2504
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7J8o8",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2062
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7PIaZ",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vvG1YZ_8BGbA0q",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "USLBM Coast to Coast Challenge 33 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11970
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7Jeow",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-rZ7HnEZ1Af1ojV",
+      "date": "2026-12-13",
+      "start": "19:30",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4300
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vvG1YZ_8BGaPN7",
+      "date": "2026-12-13",
+      "start": "19:30",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11970
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-Z7r9jZ1AAZz8v",
+      "date": "2026-12-14",
+      "start": "12:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-vvG1YZ_GK9dnBG",
+      "date": "2026-12-14",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1625
+      }
+    },
+    {
+      "eventId": "2026-12-14-espn-mavericks-401910109",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19177,
+        "low": 18761,
+        "high": 19289
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-uta-mbb-401929361",
+      "date": "2026-12-15",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1482,
+        "low": 1369,
+        "high": 1589
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-vvG1YZ_5VVBR_U",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1625
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1A70wpK",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2062
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1AAed1a",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2200
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-dallas-stars-401892941",
+      "date": "2026-12-15",
+      "start": "20:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18532,
+        "low": 18532,
+        "high": 18532
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-vvG1YZ_2S65jkM",
+      "date": "2026-12-16",
+      "start": "10:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-vvG1YZ_3EBV7FK",
+      "date": "2026-12-16",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1625
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-unt-mbb-401925834",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2208,
+        "low": 2095,
+        "high": 2215
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-vvG1YZ_Cn4lA0M",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7980
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-vvG1YZ_5wXO597",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-vvG1YZ_K09Uuao",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1704
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-vvG1YZ_93yaziJ",
+      "date": "2026-12-16",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-vvG1YZ_5wXxl9K",
+      "date": "2026-12-17",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A7OprZ",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A7PzJa",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-vvG1YZ_5wX-h9G",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A7J3b3",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2062
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-vvG1YZ_3NdGa9-",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1704
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAe_Gy",
+      "date": "2026-12-17",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1YZ_8C8kVZl",
+      "date": "2026-12-18",
+      "start": "13:00",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-smu-wbb-401915969",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 960,
+        "low": 907,
+        "high": 1141
+      }
+    },
+    {
+      "eventId": "2026-12-18-sa-meangreensports-com-7431",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "read": {
+        "rating": 2.9,
+        "friction": "Moderate",
+        "why": "Matt Rife 35 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1YZ_2S6Gi6v",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 2.9,
+        "friction": "Moderate",
+        "why": "Matt Rife and Alcorn State at North Texas (WBB) 49 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1YZ_KD6R5mg",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1625
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A7OYp7",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1YZ_5wXNl9q",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A7J3bK",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2062
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1YZ_2NGNegJ",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 2.9,
+        "friction": "Moderate",
+        "why": "Alcorn State at North Texas (WBB) 35 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A7PyfK",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAebf6",
+      "date": "2026-12-18",
+      "start": "22:00",
+      "read": {
+        "rating": 2.9,
+        "friction": "Moderate",
+        "why": "Matt Rife and Alcorn State at North Texas (WBB) 3.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1YZ_5wXJ59g",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-sa-utamavs-com-21368",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 867,
+        "low": 721,
+        "high": 1041
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7J3bf",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2062
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7PzJo",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-tcu-mbb-401919053",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "read": {
+        "rating": 4.8,
+        "friction": "Heavy",
+        "why": "Bulls at Mavericks 33 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5554,
+        "low": 5153,
+        "high": 6101
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-uta-mbb-401922228",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1555,
+        "low": 1278,
+        "high": 2453
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1YZ_8C8FfZR",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1YZ_2bV7vI9",
+      "date": "2026-12-19",
+      "start": "18:30",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-mavericks-401910147",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 4.8,
+        "friction": "Moderate",
+        "why": "Rapid City Rush - Teddy Toss at Allen Americans and Holy Cross at TCU (MBB) 25 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19506,
+        "low": 19338,
+        "high": 19568
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1YZ_2S6CG6k",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 4.8,
+        "friction": "Heavy",
+        "why": "Bulls at Mavericks 25 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1YZ_GWS73cE",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7OYpA",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1YZ_5wX0D9n",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7J3b4",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2062
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAZyb0",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 4.8,
+        "friction": "Heavy",
+        "why": "Bulls at Mavericks and Matt Rife 10 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6350
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1YZ_KSiIGnW",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1YZbU9vubxV",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 4.8,
+        "friction": "Moderate",
+        "why": "Bulls at Mavericks 33 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7PwOw",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7PzJ8",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1YZ_3toF3UP",
+      "date": "2026-12-19",
+      "start": "22:00",
+      "read": {
+        "rating": 4.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAvNxK",
+      "date": "2026-12-19",
+      "start": "22:00",
+      "read": {
+        "rating": 4.8,
+        "friction": "Heavy",
+        "why": "Bulls at Mavericks and Matt Rife 31 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1YZ_5wXIlbG",
+      "date": "2026-12-20",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-20-espn-tcu-wbb-401922858",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "draw": {
+        "count": 2291,
+        "low": 2087,
+        "high": 2504
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7J3bp",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "draw": {
+        "count": 2062
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7PzJ3",
+      "date": "2026-12-20",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-20-espn-smu-wbb-401915970",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "draw": {
+        "count": 1100,
+        "low": 972,
+        "high": 1240
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-unt-mbb-401925835",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "draw": {
+        "count": 2602,
+        "low": 2405,
+        "high": 2989
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1YZ_8C8aVZM",
+      "date": "2026-12-20",
+      "start": "17:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1YZ_5wXEhbA",
+      "date": "2026-12-20",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7JeoS",
+      "date": "2026-12-20",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A70g86",
+      "date": "2026-12-20",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7P7ad",
+      "date": "2026-12-20",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-21-espn-uta-mbb-401929363",
+      "date": "2026-12-21",
+      "start": "12:00",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1482,
+        "low": 1369,
+        "high": 1589
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1AAZzC9",
+      "date": "2026-12-21",
+      "start": "12:30",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1A7Pyf3",
+      "date": "2026-12-21",
+      "start": "14:00",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1AAea8P",
+      "date": "2026-12-21",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-21-tm-vvG1YZ_8C85fvZ",
+      "date": "2026-12-21",
+      "start": "15:00",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1A7Pyfo",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-vvG1YZ_5wXtDbL",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1AAZ8u0",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1AAZFj6",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "read": {
+        "rating": 1.3,
+        "friction": "Low",
+        "why": "Donate to American Heart Associ… 25 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6350
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-vvG1YZ_8hceWdL",
+      "date": "2026-12-21",
+      "start": "23:59",
+      "read": {
+        "rating": 1.3,
+        "friction": "Low",
+        "why": "Mannheim Steamroller Christmas 25 mi away, back to back.",
+        "method": "formula"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "metroId": "ottawa-gatineau",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-ht-ottawa-charge-368",
+      "metroId": "ottawa-gatineau",
+      "date": "2026-12-06",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "canadian-tire-centre",
+      "homeTeamId": "ottawa-charge",
+      "home": {
+        "name": "Charge",
+        "score": 2
+      },
+      "away": {
+        "name": "Sceptres",
+        "score": 3
+      },
+      "attendance": 10608,
+      "note": "OT",
+      "capturedAt": "2026-12-07T21:40:27.724Z"
+    }
+  ]
+}

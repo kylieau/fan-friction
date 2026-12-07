@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-bears-401873100",
+      "metroId": "chicago",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "soldier-field",
+      "homeTeamId": "bears",
+      "home": {
+        "name": "Bears",
+        "score": 27
+      },
+      "away": {
+        "name": "Jaguars",
+        "score": 9
+      },
+      "attendance": 59077,
+      "capturedAt": "2026-12-07T21:40:16.567Z",
+      "duration": {
+        "minutes": 191,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-06-espn-blackhawks-401892874",
+      "metroId": "chicago",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "united-center",
+      "homeTeamId": "blackhawks",
+      "home": {
+        "name": "Blackhawks",
+        "score": 2
+      },
+      "away": {
+        "name": "Oilers",
+        "score": 4
+      },
+      "attendance": 19589,
+      "capturedAt": "2026-12-07T21:40:16.567Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-06-espn-uic-mbb-401928860",
+      "metroId": "chicago",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "credit-union-1-arena",
+      "homeTeamId": "uic-mbb",
+      "home": {
+        "name": "UIC",
+        "score": 131
+      },
+      "away": {
+        "name": "Calumet",
+        "score": 47
+      },
+      "attendance": 631,
+      "capturedAt": "2026-12-07T21:40:16.567Z",
+      "duration": {
+        "minutes": 97,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-12-06-espn-windy-city-bulls-401914658",
+      "metroId": "chicago",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "now-arena",
+      "homeTeamId": "windy-city-bulls",
+      "home": {
+        "name": "Windy City Bulls",
+        "score": 137
+      },
+      "away": {
+        "name": "Iowa Wolves",
+        "score": 130
+      },
+      "attendance": 2819,
+      "note": "OT",
+      "capturedAt": "2026-12-07T21:40:16.567Z",
+      "duration": {
+        "minutes": 138,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-12-06-ht-chicago-wolves-1029454",
+      "metroId": "chicago",
+      "date": "2026-12-06",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "allstate-arena",
+      "homeTeamId": "chicago-wolves",
+      "home": {
+        "name": "Wolves",
+        "score": 3
+      },
+      "away": {
+        "name": "Monsters",
+        "score": 5
+      },
+      "attendance": 4120,
+      "capturedAt": "2026-12-07T21:40:16.569Z"
+    }
+  ]
+}

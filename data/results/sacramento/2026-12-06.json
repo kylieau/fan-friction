@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-uc-davis-wbb-401920470",
+      "metroId": "sacramento",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "university-credit-union-center",
+      "homeTeamId": "uc-davis-wbb",
+      "home": {
+        "name": "UC Davis",
+        "score": 81
+      },
+      "away": {
+        "name": "Chico St",
+        "score": 58
+      },
+      "attendance": 550,
+      "capturedAt": "2026-12-07T21:40:22.922Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "17:06"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-ducks-401892875",
+      "metroId": "la",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "honda-center",
+      "homeTeamId": "ducks",
+      "home": {
+        "name": "Ducks",
+        "score": 4
+      },
+      "away": {
+        "name": "Winnipeg Jets",
+        "score": 3
+      },
+      "attendance": 16148,
+      "capturedAt": "2026-12-07T21:40:13.328Z",
+      "duration": {
+        "minutes": 145,
+        "kind": "estimated"
+      },
+      "startedAt": "20:08"
+    }
+  ]
+}

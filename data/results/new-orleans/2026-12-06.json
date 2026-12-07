@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-saints-401873099",
+      "metroId": "new-orleans",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "caesars-superdome",
+      "homeTeamId": "saints",
+      "home": {
+        "name": "Saints",
+        "score": 20
+      },
+      "away": {
+        "name": "Packers",
+        "score": 33
+      },
+      "attendance": 70018,
+      "capturedAt": "2026-12-07T21:40:26.809Z",
+      "duration": {
+        "minutes": 191,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-06-espn-tulane-mbb-401919009",
+      "metroId": "new-orleans",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "devlin-fieldhouse",
+      "homeTeamId": "tulane-mbb",
+      "home": {
+        "name": "Tulane",
+        "score": 73
+      },
+      "away": {
+        "name": "Louisiana",
+        "score": 78
+      },
+      "attendance": 1087,
+      "capturedAt": "2026-12-07T21:40:26.809Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

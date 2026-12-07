@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-fc-dallas-401937600",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "toyota-stadium",
+      "homeTeamId": "fc-dallas",
+      "home": {
+        "name": "FC Dallas",
+        "score": 0
+      },
+      "away": {
+        "name": "CITY SC",
+        "score": 2
+      },
+      "capturedAt": "2026-12-07T21:40:17.081Z"
+    },
+    {
+      "eventId": "2026-12-06-espn-unt-mbb-401925833",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "unt-coliseum",
+      "homeTeamId": "unt-mbb",
+      "home": {
+        "name": "North Texas",
+        "score": 67
+      },
+      "away": {
+        "name": "Miss Valley St",
+        "score": 60
+      },
+      "attendance": 2441,
+      "capturedAt": "2026-12-07T21:40:17.081Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

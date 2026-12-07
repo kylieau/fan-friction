@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-osu-mbb-401921881",
+      "metroId": "columbus",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "value-city-arena",
+      "homeTeamId": "osu-mbb",
+      "home": {
+        "name": "Ohio State Buckeyes",
+        "score": 65
+      },
+      "away": {
+        "name": "Maryland",
+        "score": 66
+      },
+      "attendance": 9094,
+      "capturedAt": "2026-12-07T21:40:20.145Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "12:01"
+    }
+  ]
+}

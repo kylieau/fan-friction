@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-22",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "seattle",
+      "venueId": "city",
+      "date": "2026-12-22",
+      "basis": "forecast",
+      "capturedAt": "2026-12-07T21:25:16.699Z",
+      "feelsLikeHighF": 37,
+      "feelsLikeLowF": 31.8,
+      "code": 61,
+      "precipProbability": 32,
+      "precipMm": 8.8
+    }
+  ]
+}

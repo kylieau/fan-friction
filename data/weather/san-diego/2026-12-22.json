@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "san-diego",
+  "date": "2026-12-22",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "san-diego",
+      "venueId": "city",
+      "date": "2026-12-22",
+      "basis": "forecast",
+      "capturedAt": "2026-12-07T21:25:09.456Z",
+      "feelsLikeHighF": 57,
+      "feelsLikeLowF": 46,
+      "code": 0,
+      "precipProbability": 35,
+      "precipMm": 0
+    }
+  ]
+}

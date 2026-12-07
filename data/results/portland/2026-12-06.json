@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-rip-city-remix-401914660",
+      "metroId": "portland",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chiles-center",
+      "homeTeamId": "rip-city-remix",
+      "home": {
+        "name": "Remix",
+        "score": 118
+      },
+      "away": {
+        "name": "Coachella Valley Lakers",
+        "score": 116
+      },
+      "capturedAt": "2026-12-07T21:40:29.113Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    }
+  ]
+}

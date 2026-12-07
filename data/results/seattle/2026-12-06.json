@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-kraken-401892876",
+      "metroId": "seattle",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "climate-pledge-arena",
+      "homeTeamId": "kraken",
+      "home": {
+        "name": "Kraken",
+        "score": 5
+      },
+      "away": {
+        "name": "Sabres",
+        "score": 3
+      },
+      "attendance": 17151,
+      "capturedAt": "2026-12-07T21:40:14.516Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "20:08"
+    },
+    {
+      "eventId": "2026-12-06-ht-everett-silvertips-1023391",
+      "metroId": "seattle",
+      "date": "2026-12-06",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "angel-of-the-winds-arena",
+      "homeTeamId": "everett-silvertips",
+      "home": {
+        "name": "Silvertips",
+        "score": 3
+      },
+      "away": {
+        "name": "Americans",
+        "score": 6
+      },
+      "attendance": 5649,
+      "capturedAt": "2026-12-07T21:40:14.517Z"
+    },
+    {
+      "eventId": "2026-12-06-ht-seattle-thunderbirds-1023393",
+      "metroId": "seattle",
+      "date": "2026-12-06",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "accesso-showare-center",
+      "homeTeamId": "seattle-thunderbirds",
+      "home": {
+        "name": "Thunderbirds",
+        "score": 5
+      },
+      "away": {
+        "name": "Royals",
+        "score": 4
+      },
+      "attendance": 5667,
+      "note": "OT",
+      "capturedAt": "2026-12-07T21:40:14.517Z"
+    }
+  ]
+}

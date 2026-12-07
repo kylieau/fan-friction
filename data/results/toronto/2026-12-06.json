@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-raptors-905-401914653",
+      "metroId": "toronto",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mississauga-sports-centre",
+      "homeTeamId": "raptors-905",
+      "home": {
+        "name": "Raptors 905",
+        "score": 119
+      },
+      "away": {
+        "name": "Maine Celtics",
+        "score": 114
+      },
+      "attendance": 2427,
+      "capturedAt": "2026-12-07T21:40:26.113Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

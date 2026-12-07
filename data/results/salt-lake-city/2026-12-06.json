@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-utah-jazz-401937097",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-jazz",
+      "home": {
+        "name": "Jazz",
+        "score": 136
+      },
+      "away": {
+        "name": "Bucks",
+        "score": 109
+      },
+      "attendance": 17867,
+      "capturedAt": "2026-12-07T21:40:27.084Z",
+      "duration": {
+        "minutes": 134,
+        "kind": "estimated"
+      },
+      "startedAt": "17:11"
+    },
+    {
+      "eventId": "2026-12-06-espn-utah-wbb-401918937",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jon-m-huntsman-center",
+      "homeTeamId": "utah-wbb",
+      "home": {
+        "name": "Utah Utes",
+        "score": 82
+      },
+      "away": {
+        "name": "Denver",
+        "score": 54
+      },
+      "attendance": 1287,
+      "capturedAt": "2026-12-07T21:40:27.084Z",
+      "duration": {
+        "minutes": 98,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

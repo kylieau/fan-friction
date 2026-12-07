@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-texas-state-wbb-401920272",
+      "metroId": "austin",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "strahan-arena",
+      "homeTeamId": "texas-state-wbb",
+      "home": {
+        "name": "Texas St",
+        "score": 67
+      },
+      "away": {
+        "name": "Nevada",
+        "score": 62
+      },
+      "attendance": 939,
+      "capturedAt": "2026-12-07T21:40:21.411Z",
+      "duration": {
+        "minutes": 106,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    }
+  ]
+}

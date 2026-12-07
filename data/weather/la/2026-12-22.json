@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-22",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "la",
+      "venueId": "city",
+      "date": "2026-12-22",
+      "basis": "forecast",
+      "capturedAt": "2026-12-07T21:24:31.523Z",
+      "feelsLikeHighF": 54.6,
+      "feelsLikeLowF": 43.8,
+      "code": 0,
+      "precipProbability": 35,
+      "precipMm": 0
+    }
+  ]
+}

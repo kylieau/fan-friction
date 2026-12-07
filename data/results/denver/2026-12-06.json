@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-broncos-401873103",
+      "metroId": "denver",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "empower-field",
+      "homeTeamId": "broncos",
+      "home": {
+        "name": "Broncos",
+        "score": 41
+      },
+      "away": {
+        "name": "Dolphins",
+        "score": 10
+      },
+      "attendance": 76830,
+      "capturedAt": "2026-12-07T21:40:30.167Z",
+      "duration": {
+        "minutes": 175,
+        "kind": "estimated"
+      },
+      "startedAt": "16:05"
+    },
+    {
+      "eventId": "2026-12-06-espn-nuggets-401937102",
+      "metroId": "denver",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ball-arena",
+      "homeTeamId": "nuggets",
+      "home": {
+        "name": "Nuggets",
+        "score": 115
+      },
+      "away": {
+        "name": "Sac Kings",
+        "score": 102
+      },
+      "attendance": 19520,
+      "capturedAt": "2026-12-07T21:40:30.167Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    }
+  ]
+}

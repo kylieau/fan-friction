@@ -1,0 +1,1792 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "metroName": "Cleveland",
+  "timeZone": "America/New_York",
+  "capturedOn": "2026-12-07",
+  "capturedAt": "2026-12-07T21:37:32.866Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-07",
+    "through": "2026-12-21"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 7
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 4
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 47
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 2
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-09-tm-vv1AAZk4AGkdCU_pA",
+      "metroId": "cleveland",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Phil Vassar",
+      "officialTitle": "Phil Vassar - 25 Years of Paradise",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-cleveland"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Phil Vassar",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZk4AGkdCU_pA",
+      "expectedDraw": {
+        "count": 1240,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1AAA0-A",
+      "metroId": "cleveland",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-A",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAA0-k",
+      "metroId": "cleveland",
+      "date": "2026-12-10",
+      "start": "13:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-k",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAA0-6",
+      "metroId": "cleveland",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-6",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A7J6xa",
+      "metroId": "cleveland",
+      "date": "2026-12-11",
+      "start": "10:30",
+      "kind": "special",
+      "title": "Cleveland Ballet presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "connor-palace"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Cleveland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6xa",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-11-espn-cleveland-state-wbb-401919945",
+      "metroId": "cleveland",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Cleveland St vs. Mercyhurst",
+      "place": {
+        "type": "venue",
+        "venueId": "woodling-gymnasium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "cleveland-state-wbb",
+        "away": "mercyhurst",
+        "awayOpponent": "mercyhurst"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-11-ht-cleveland-monsters-1029474",
+      "metroId": "cleveland",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Monsters vs. Rocket",
+      "place": {
+        "type": "venue",
+        "venueId": "rocket-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "cleveland-monsters",
+        "away": "rocket"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 7342,
+        "low": 6887,
+        "high": 7928,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in December: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A7J6xp",
+      "metroId": "cleveland",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Cleveland Ballet presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "connor-palace"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Cleveland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6xp",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAA0-F",
+      "metroId": "cleveland",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-F",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vv1AAZk4PGkdTMXft",
+      "metroId": "cleveland",
+      "date": "2026-12-11",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Blade Rave",
+      "officialTitle": "Blade Rave (18 + Over, Valid Id Required)",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-cleveland"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Blade Rave",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZk4PGkdTMXft",
+      "expectedDraw": {
+        "count": 1240,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-ht-cleveland-monsters-1029488",
+      "metroId": "cleveland",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Monsters vs. Rocket",
+      "place": {
+        "type": "venue",
+        "venueId": "rocket-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "cleveland-monsters",
+        "away": "rocket"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 14194,
+        "low": 11654,
+        "high": 15013,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7J6xo",
+      "metroId": "cleveland",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Cleveland Ballet presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "connor-palace"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Cleveland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6xo",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAA0-a",
+      "metroId": "cleveland",
+      "date": "2026-12-12",
+      "start": "13:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-a",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7PzGb",
+      "metroId": "cleveland",
+      "date": "2026-12-12",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Erie Otters vs. Saginaw Spirit",
+      "place": {
+        "type": "venue",
+        "venueId": "erie-insurance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Erie Otters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PzGb",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7J6x3",
+      "metroId": "cleveland",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Cleveland Ballet presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "connor-palace"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Cleveland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6x3",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AA78vv",
+      "metroId": "cleveland",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Jordan Jensen",
+      "place": {
+        "type": "venue",
+        "venueId": "agora-theatre-cleveland"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Jordan Jensen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA78vv"
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAAO7a",
+      "metroId": "cleveland",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAO7a",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-12-espn-cavaliers-401910093",
+      "metroId": "cleveland",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Cavaliers vs. Warriors",
+      "place": {
+        "type": "venue",
+        "venueId": "rocket-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "cavaliers",
+        "away": "warriors",
+        "awayOpponent": "warriors"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19432,
+        "low": 19432,
+        "high": 19432,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-espn-browns-401873110",
+      "metroId": "cleveland",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Browns vs. Falcons",
+      "broadcast": "CBS",
+      "place": {
+        "type": "venue",
+        "venueId": "huntington-bank-field"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "browns",
+        "away": "falcons",
+        "awayOpponent": "falcons"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 66026,
+        "low": 65649,
+        "high": 66379,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 5 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AA73qK",
+      "metroId": "cleveland",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Cleveland Ballet presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "connor-palace"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Cleveland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA73qK",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAA0-8",
+      "metroId": "cleveland",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-8",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-13-espn-cleveland-state-mbb-401921171",
+      "metroId": "cleveland",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Cleveland St vs. PSU Altoona",
+      "place": {
+        "type": "venue",
+        "venueId": "woodling-gymnasium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "cleveland-state-mbb",
+        "away": "psu-altoona",
+        "awayOpponent": "psu-altoona"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7PzG_",
+      "metroId": "cleveland",
+      "date": "2026-12-13",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Erie Otters vs. London Knights",
+      "place": {
+        "type": "venue",
+        "venueId": "erie-insurance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Erie Otters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PzG_",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAA0-o",
+      "metroId": "cleveland",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-o",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1AAA0-3",
+      "metroId": "cleveland",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-3",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-15-espn-cavaliers-401910115",
+      "metroId": "cleveland",
+      "date": "2026-12-15",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Cavaliers vs. Spurs",
+      "broadcast": "NBC",
+      "place": {
+        "type": "venue",
+        "venueId": "rocket-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "cavaliers",
+        "away": "spurs",
+        "awayOpponent": "spurs"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19432,
+        "low": 19432,
+        "high": 19432,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1AAA0-K",
+      "metroId": "cleveland",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-K",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1A7000y",
+      "metroId": "cleveland",
+      "date": "2026-12-16",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Shakey Graves",
+      "officialTitle": "Shakey Graves w/ Jobi Riccio",
+      "place": {
+        "type": "venue",
+        "venueId": "agora-theatre-cleveland"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Shakey Graves",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7000y",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A7J6x9",
+      "metroId": "cleveland",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Cleveland Ballet presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "connor-palace"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Cleveland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6x9",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAA0-f",
+      "metroId": "cleveland",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-f",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-18-ht-cleveland-monsters-1029524",
+      "metroId": "cleveland",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Monsters vs. Crunch",
+      "place": {
+        "type": "venue",
+        "venueId": "rocket-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "cleveland-monsters",
+        "away": "crunch"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 6376,
+        "low": 5981,
+        "high": 6884,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in December: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vv1AAZkfYGkdUGQpO",
+      "metroId": "cleveland",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Bruce in the USA",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-cleveland"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Bruce in the USA",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AAZkfYGkdUGQpO",
+      "expectedDraw": {
+        "count": 1240,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A7J6x8",
+      "metroId": "cleveland",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Cleveland Ballet presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "connor-palace"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Cleveland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6x8",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A7PzGO",
+      "metroId": "cleveland",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Erie Otters vs. Kingston Frontenacs",
+      "place": {
+        "type": "venue",
+        "venueId": "erie-insurance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Erie Otters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PzGO",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAA0-4",
+      "metroId": "cleveland",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-4",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAAZ78",
+      "metroId": "cleveland",
+      "date": "2026-12-18",
+      "start": "21:00",
+      "kind": "show",
+      "title": "SubZero",
+      "officialTitle": "Sub:Zero - Ages 18+",
+      "place": {
+        "type": "venue",
+        "venueId": "agora-theatre-cleveland"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "SubZero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAZ78",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7J6x6",
+      "metroId": "cleveland",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Cleveland Ballet presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "connor-palace"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Cleveland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6x6",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAA0-p",
+      "metroId": "cleveland",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-p",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7PzG-",
+      "metroId": "cleveland",
+      "date": "2026-12-19",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Erie Otters vs. Sarnia Sting",
+      "place": {
+        "type": "venue",
+        "venueId": "erie-insurance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Erie Otters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PzG-",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-19-ht-cleveland-monsters-1029534",
+      "metroId": "cleveland",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Monsters vs. Crunch",
+      "place": {
+        "type": "venue",
+        "venueId": "rocket-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "cleveland-monsters",
+        "away": "crunch"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 12326,
+        "low": 10120,
+        "high": 13037,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7J6x4",
+      "metroId": "cleveland",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Cleveland Ballet presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "connor-palace"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Cleveland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6x4",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAA0-9",
+      "metroId": "cleveland",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-9",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAvNPt",
+      "metroId": "cleveland",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Kip Moore",
+      "officialTitle": "Kip Moore w/ Alyssa Flaherty",
+      "place": {
+        "type": "venue",
+        "venueId": "agora-theatre-cleveland"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Kip Moore",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvNPt",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7J6xf",
+      "metroId": "cleveland",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Cleveland Ballet presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "connor-palace"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Cleveland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6xf",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAA0-b",
+      "metroId": "cleveland",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-b",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-20-espn-cavaliers-401910152",
+      "metroId": "cleveland",
+      "date": "2026-12-20",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Cavaliers vs. Jazz",
+      "broadcast": "KJZZ-TV",
+      "place": {
+        "type": "venue",
+        "venueId": "rocket-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "cavaliers",
+        "away": "utah-jazz",
+        "awayOpponent": "jazz"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19432,
+        "low": 19432,
+        "high": 19432,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7J6xK",
+      "metroId": "cleveland",
+      "date": "2026-12-20",
+      "start": "18:00",
+      "kind": "special",
+      "title": "Cleveland Ballet presents The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "connor-palace"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Cleveland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6xK",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAA0-_",
+      "metroId": "cleveland",
+      "date": "2026-12-20",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Wicked (Touring) - Recommeded for children ages 8 and older",
+      "place": {
+        "type": "venue",
+        "venueId": "keybank-state-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Wicked (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0-_",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-21-espn-cavaliers-401910160",
+      "metroId": "cleveland",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Cavaliers vs. Knicks",
+      "broadcast": "NBCSN",
+      "place": {
+        "type": "venue",
+        "venueId": "rocket-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "cavaliers",
+        "away": "knicks",
+        "awayOpponent": "knicks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19432,
+        "low": 19432,
+        "high": 19432,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-09-tm-vv1AAZk4AGkdCU_pA",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "draw": {
+        "count": 1240
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1AAA0-A",
+      "date": "2026-12-09",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAA0-k",
+      "date": "2026-12-10",
+      "start": "13:30"
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAA0-6",
+      "date": "2026-12-10",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A7J6xa",
+      "date": "2026-12-11",
+      "start": "10:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-espn-cleveland-state-wbb-401919945",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-ht-cleveland-monsters-1029474",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7342,
+        "low": 6887,
+        "high": 7928
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A7J6xp",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAA0-F",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vv1AAZk4PGkdTMXft",
+      "date": "2026-12-11",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1240
+      }
+    },
+    {
+      "eventId": "2026-12-12-ht-cleveland-monsters-1029488",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "read": {
+        "rating": 1.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14194,
+        "low": 11654,
+        "high": 15013
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7J6xo",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAA0-a",
+      "date": "2026-12-12",
+      "start": "13:30",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7PzGb",
+      "date": "2026-12-12",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7J6x3",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AA78vv",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAAO7a",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-cavaliers-401910093",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19432,
+        "low": 19432,
+        "high": 19432
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-browns-401873110",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 66026,
+        "low": 65649,
+        "high": 66379
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AA73qK",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAA0-8",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-cleveland-state-mbb-401921171",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7PzG_",
+      "date": "2026-12-13",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAA0-o",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1AAA0-3",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-cavaliers-401910115",
+      "date": "2026-12-15",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19432,
+        "low": 19432,
+        "high": 19432
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1AAA0-K",
+      "date": "2026-12-16",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1A7000y",
+      "date": "2026-12-16",
+      "start": "20:00",
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A7J6x9",
+      "date": "2026-12-17",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAA0-f",
+      "date": "2026-12-17",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-18-ht-cleveland-monsters-1029524",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6376,
+        "low": 5981,
+        "high": 6884
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv1AAZkfYGkdUGQpO",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1240
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A7J6x8",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A7PzGO",
+      "date": "2026-12-18",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAA0-4",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAAZ78",
+      "date": "2026-12-18",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7J6x6",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAA0-p",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7PzG-",
+      "date": "2026-12-19",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-19-ht-cleveland-monsters-1029534",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 12326,
+        "low": 10120,
+        "high": 13037
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7J6x4",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAA0-9",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAvNPt",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7J6xf",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAA0-b",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-cavaliers-401910152",
+      "date": "2026-12-20",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19432,
+        "low": 19432,
+        "high": 19432
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7J6xK",
+      "date": "2026-12-20",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAA0-_",
+      "date": "2026-12-20",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-cavaliers-401910160",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19432,
+        "low": 19432,
+        "high": 19432
+      }
+    }
+  ]
+}

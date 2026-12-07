@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-ht-pwhl-las-vegas-370",
+      "metroId": "las-vegas",
+      "date": "2026-12-06",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "t-mobile-arena",
+      "homeTeamId": "pwhl-las-vegas",
+      "home": {
+        "name": "Vanguards",
+        "score": 5
+      },
+      "away": {
+        "name": "Clutch",
+        "score": 4
+      },
+      "attendance": 8448,
+      "note": "OT",
+      "capturedAt": "2026-12-07T21:40:23.599Z"
+    }
+  ]
+}

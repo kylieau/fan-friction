@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-marquette-wbb-401923015",
+      "metroId": "milwaukee",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "al-mcguire-center",
+      "homeTeamId": "marquette-wbb",
+      "home": {
+        "name": "Marquette",
+        "score": 68
+      },
+      "away": {
+        "name": "Butler",
+        "score": 75
+      },
+      "attendance": 1010,
+      "capturedAt": "2026-12-07T21:40:18.256Z",
+      "duration": {
+        "minutes": 110,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    }
+  ]
+}

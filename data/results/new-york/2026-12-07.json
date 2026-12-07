@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-07",
+  "results": [
+    {
+      "eventId": "2026-12-07-espn-islanders-401892877",
+      "metroId": "new-york",
+      "date": "2026-12-07",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ubs-arena",
+      "homeTeamId": "islanders",
+      "home": {
+        "name": "Islanders",
+        "score": 1
+      },
+      "away": {
+        "name": "Avalanche",
+        "score": 2
+      },
+      "attendance": 17167,
+      "note": "SO",
+      "capturedAt": "2026-12-07T21:40:15.197Z",
+      "duration": {
+        "minutes": 168,
+        "kind": "estimated"
+      },
+      "startedAt": "13:08"
+    }
+  ]
+}

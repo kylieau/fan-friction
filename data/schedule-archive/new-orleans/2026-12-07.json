@@ -1,0 +1,2278 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "metroName": "New Orleans",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2026-12-07",
+  "capturedAt": "2026-12-07T21:39:03.670Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-07",
+    "through": "2026-12-21"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 13
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 56
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 8
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-07-tm-G5viZ_pR0a0xi",
+      "metroId": "new-orleans",
+      "date": "2026-12-07",
+      "start": "17:30",
+      "kind": "show",
+      "title": "Beartooth",
+      "officialTitle": "Beartooth: Pure Ecstasy World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-new-orleans"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Metal"
+      },
+      "performer": "Beartooth",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_pR0a0xi",
+      "expectedDraw": {
+        "count": 1010,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-07-espn-lsuno-mbb-401925052",
+      "metroId": "new-orleans",
+      "date": "2026-12-07",
+      "start": "18:30",
+      "kind": "game",
+      "title": "LSU N Orleans vs. Texas A&M-CC",
+      "place": {
+        "type": "venue",
+        "venueId": "lakefront-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "lsuno-mbb",
+        "away": "texas-a-m-cc",
+        "awayOpponent": "texas-a-m-cc"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 630,
+        "low": 479,
+        "high": 638,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-07-espn-pelicans-401937106",
+      "metroId": "new-orleans",
+      "date": "2026-12-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pelicans vs. Warriors",
+      "place": {
+        "type": "venue",
+        "venueId": "smoothie-king-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pelicans",
+        "away": "warriors",
+        "awayOpponent": "warriors"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17203,
+        "low": 16610,
+        "high": 17918,
+        "fromCrowds": true,
+        "games": 15,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 15 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-08-tm-Z7r9jZ1A7-P-d",
+      "metroId": "new-orleans",
+      "date": "2026-12-08",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring) - Recommended for ages 8 and up",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-d",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-09-espn-tulane-mbb-401919010",
+      "metroId": "new-orleans",
+      "date": "2026-12-09",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Tulane vs. Dillard",
+      "place": {
+        "type": "venue",
+        "venueId": "devlin-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tulane-mbb",
+        "away": "dillard",
+        "awayOpponent": "dillard"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1179,
+        "low": 968,
+        "high": 1180,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-09-espn-tulane-wbb-401916062",
+      "metroId": "new-orleans",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Tulane vs. SE Louisiana",
+      "place": {
+        "type": "venue",
+        "venueId": "devlin-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tulane-wbb",
+        "away": "se-louisiana",
+        "awayOpponent": "se-louisiana"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 771,
+        "low": 665,
+        "high": 889,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 11 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1A7-P-7",
+      "metroId": "new-orleans",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring) - Recommended for ages 8 and up",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-7",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-10-tm-G5viZ_5S9cl6g",
+      "metroId": "new-orleans",
+      "date": "2026-12-10",
+      "start": "18:00",
+      "kind": "show",
+      "title": "Chris Mitchell",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-new-orleans"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Jazz"
+      },
+      "performer": "Chris Mitchell",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_5S9cl6g",
+      "expectedDraw": {
+        "count": 1010,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1A7-P-A",
+      "metroId": "new-orleans",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring) - Recommended for ages 8 and up",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-A",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5viZ_oeGs4kn",
+      "metroId": "new-orleans",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Atsuko Okatsuka: The Big Bowl Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "civic-theatre-new-orleans"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Atsuko Okatsuka",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_oeGs4kn"
+    },
+    {
+      "id": "2026-12-11-tm-G5viZ_3EjjgEM",
+      "metroId": "new-orleans",
+      "date": "2026-12-11",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Baton Rouge Kingfish vs. Oceanside Shock",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Baton Rouge Kingfish",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_3EjjgEM",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A7-P-k",
+      "metroId": "new-orleans",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring) - Recommended for ages 8 and up",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-k",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-12-espn-tulane-mbb-401919011",
+      "metroId": "new-orleans",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Tulane vs. Rhode Island",
+      "place": {
+        "type": "venue",
+        "venueId": "devlin-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tulane-mbb",
+        "away": "rhode-island",
+        "awayOpponent": "rhode-island"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1243,
+        "low": 1073,
+        "high": 1325,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5viZ_8ljPHV7",
+      "metroId": "new-orleans",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "New Orleans Ballet Theatre: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theater-new-orleans"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "New Orleans Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_8ljPHV7",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7-P-6",
+      "metroId": "new-orleans",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring) - Recommended for ages 8 and up",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-6",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5viZ_35K_rrY",
+      "metroId": "new-orleans",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Zebra",
+      "officialTitle": "An Evening with Zebra",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-new-orleans"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Zebra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_35K_rrY",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5viZ_8lj0HSM",
+      "metroId": "new-orleans",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "special",
+      "title": "New Orleans Ballet Theatre: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theater-new-orleans"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "New Orleans Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_8lj0HSM",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5viZ_3Ejr4Ik",
+      "metroId": "new-orleans",
+      "date": "2026-12-12",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Baton Rouge Kingfish vs. Oceanside Shock",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Baton Rouge Kingfish",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_3Ejr4Ik",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7-P-F",
+      "metroId": "new-orleans",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring) - Recommended for ages 8 and up",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-F",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7-P-a",
+      "metroId": "new-orleans",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring) - Recommended for ages 8 and up",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-a",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-13-espn-tulane-wbb-401916063",
+      "metroId": "new-orleans",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Tulane vs. Louisiana",
+      "place": {
+        "type": "venue",
+        "venueId": "devlin-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tulane-wbb",
+        "away": "louisiana",
+        "awayOpponent": "louisiana"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 681,
+        "low": 648,
+        "high": 708,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5viZ_8ljJHV5",
+      "metroId": "new-orleans",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "special",
+      "title": "New Orleans Ballet Theatre: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theater-new-orleans"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "New Orleans Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_8ljJHV5",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7-P-8",
+      "metroId": "new-orleans",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring) - Recommended for ages 8 and up",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-8",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5viZ_8UVuqe5",
+      "metroId": "new-orleans",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "kind": "show",
+      "title": "A.J. Croce",
+      "officialTitle": "A.J. Croce Presents CROCE PLAYS CROCE",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-new-orleans"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "A.J. Croce",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_8UVuqe5",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5viZ_4ROBJre",
+      "metroId": "new-orleans",
+      "date": "2026-12-13",
+      "start": null,
+      "kind": "special",
+      "title": "Skating On the River",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Skating On the River",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_4ROBJre",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-14-tm-G5viZ_4RODUrp",
+      "metroId": "new-orleans",
+      "date": "2026-12-14",
+      "start": null,
+      "kind": "special",
+      "title": "Skating On the River",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Skating On the River",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_4RODUrp",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-15-espn-laketown-squadron-401914706",
+      "metroId": "new-orleans",
+      "date": "2026-12-15",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Squadron vs. Blue",
+      "place": {
+        "type": "venue",
+        "venueId": "pontchartrain-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "laketown-squadron",
+        "away": "blue",
+        "awayOpponent": "blue"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1A7-P-f",
+      "metroId": "new-orleans",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "special",
+      "title": "How the Grinch Stole Christmas (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas! The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-f",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-15-tm-G5viZ_4ROWkri",
+      "metroId": "new-orleans",
+      "date": "2026-12-15",
+      "start": null,
+      "kind": "special",
+      "title": "Skating On the River",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Skating On the River",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_4ROWkri",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-16-espn-pelicans-401910126",
+      "metroId": "new-orleans",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pelicans vs. Knicks",
+      "place": {
+        "type": "venue",
+        "venueId": "smoothie-king-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pelicans",
+        "away": "knicks",
+        "awayOpponent": "knicks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16868,
+        "low": 16286,
+        "high": 17569,
+        "fromCrowds": true,
+        "games": 15,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 15 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1A7-P-4",
+      "metroId": "new-orleans",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "kind": "special",
+      "title": "How the Grinch Stole Christmas (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas! The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-4",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-16-tm-G5viZ_KUESrer",
+      "metroId": "new-orleans",
+      "date": "2026-12-16",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Judith Owen",
+      "officialTitle": "Harry Shearer and Judith Owen's Christmas Without Tears",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theater-new-orleans"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Jazz"
+      },
+      "performer": "Judith Owen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_KUESrer"
+    },
+    {
+      "id": "2026-12-16-tm-G5viZ_4ROXprU",
+      "metroId": "new-orleans",
+      "date": "2026-12-16",
+      "start": null,
+      "kind": "special",
+      "title": "Skating On the River",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Skating On the River",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_4ROXprU",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5viZ_ubnyxL_",
+      "metroId": "new-orleans",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Will Downing",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-new-orleans"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Will Downing",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_ubnyxL_",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5viZ_3EjCgPk",
+      "metroId": "new-orleans",
+      "date": "2026-12-17",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Baton Rouge Kingfish vs. Columbus River Dragons",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Baton Rouge Kingfish",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_3EjCgPk",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A7-P-p",
+      "metroId": "new-orleans",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "special",
+      "title": "How the Grinch Stole Christmas (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas! The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-p",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5viZ_4ROTJLA",
+      "metroId": "new-orleans",
+      "date": "2026-12-17",
+      "start": null,
+      "kind": "special",
+      "title": "Skating On the River",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Skating On the River",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_4ROTJLA",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-18-espn-tulane-mbb-401919012",
+      "metroId": "new-orleans",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Tulane vs. Miss Valley St",
+      "place": {
+        "type": "venue",
+        "venueId": "devlin-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tulane-mbb",
+        "away": "miss-valley-st",
+        "awayOpponent": "miss-valley-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1103,
+        "low": 989,
+        "high": 1374,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5viZ_2wD9hF0",
+      "metroId": "new-orleans",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "kind": "show",
+      "title": "The Allman Betts Family Revival",
+      "officialTitle": "Allman Betts Family Revival: A DECADE OF REVIVAL",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-new-orleans"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "The Allman Betts Family Revival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_2wD9hF0",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-espn-pelicans-401910143",
+      "metroId": "new-orleans",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pelicans vs. Sac Kings",
+      "place": {
+        "type": "venue",
+        "venueId": "smoothie-king-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pelicans",
+        "away": "sacramento-kings",
+        "awayOpponent": "kings"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17231,
+        "low": 17037,
+        "high": 17383,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5viZ_3EjOAI8",
+      "metroId": "new-orleans",
+      "date": "2026-12-18",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Baton Rouge Kingfish vs. Columbus River Dragons",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Baton Rouge Kingfish",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_3EjOAI8",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A7-P-9",
+      "metroId": "new-orleans",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "special",
+      "title": "How the Grinch Stole Christmas (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas! The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-9",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5viZ_8BUJNeu",
+      "metroId": "new-orleans",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Queen Nation",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-new-orleans"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Queen Nation",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_8BUJNeu",
+      "expectedDraw": {
+        "count": 1010,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5viZ_p2f3cFF",
+      "metroId": "new-orleans",
+      "date": "2026-12-18",
+      "start": "21:00",
+      "kind": "special",
+      "title": "Nutcracker Erotique",
+      "place": {
+        "type": "venue",
+        "venueId": "joy-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Variety"
+      },
+      "performer": "Vivacious Miss Audacious",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_p2f3cFF"
+    },
+    {
+      "id": "2026-12-18-tm-G5viZ_4R-ZUL3",
+      "metroId": "new-orleans",
+      "date": "2026-12-18",
+      "start": null,
+      "kind": "special",
+      "title": "Skating On the River",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Skating On the River",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_4R-ZUL3",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7-P-b",
+      "metroId": "new-orleans",
+      "date": "2026-12-19",
+      "start": "11:00",
+      "kind": "special",
+      "title": "How the Grinch Stole Christmas (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas! The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-b",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-espn-tulane-wbb-401916064",
+      "metroId": "new-orleans",
+      "date": "2026-12-19",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Tulane vs. Stonehill",
+      "place": {
+        "type": "venue",
+        "venueId": "devlin-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tulane-wbb",
+        "away": "stonehill",
+        "awayOpponent": "stonehill"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 726,
+        "low": 695,
+        "high": 748,
+        "fromCrowds": true,
+        "games": 13,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 13 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5viZ_8ljIiVQ",
+      "metroId": "new-orleans",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "New Orleans Ballet Theatre: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theater-new-orleans"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "New Orleans Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_8ljIiVQ",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7-P-_",
+      "metroId": "new-orleans",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "kind": "special",
+      "title": "How the Grinch Stole Christmas (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas! The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-_",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5viZ_8ljEiV3",
+      "metroId": "new-orleans",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "New Orleans Ballet Theatre: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theater-new-orleans"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "New Orleans Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_8ljEiV3",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5viZ_3Ej-PIL",
+      "metroId": "new-orleans",
+      "date": "2026-12-19",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Baton Rouge Kingfish vs. Columbus River Dragons",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Baton Rouge Kingfish",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_3Ej-PIL",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7-P-O",
+      "metroId": "new-orleans",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "How the Grinch Stole Christmas (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas! The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-O",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5viZ_fQDjRI7",
+      "metroId": "new-orleans",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Autumn!",
+      "officialTitle": "Autumn! Midnight Club Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "joy-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Autumn!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_fQDjRI7",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5viZ_Kh2kKTb",
+      "metroId": "new-orleans",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Hunxho",
+      "officialTitle": "Hunxho - 2Night Only",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-new-orleans"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Hunxho",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_Kh2kKTb",
+      "expectedDraw": {
+        "count": 1010,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5viZ_4R-ekLb",
+      "metroId": "new-orleans",
+      "date": "2026-12-19",
+      "start": null,
+      "kind": "special",
+      "title": "Skating On the River",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Skating On the River",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_4R-ekLb",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7-P--",
+      "metroId": "new-orleans",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "special",
+      "title": "How the Grinch Stole Christmas (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas! The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P--",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5viZ_8ljtiVI",
+      "metroId": "new-orleans",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "special",
+      "title": "New Orleans Ballet Theatre: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theater-new-orleans"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "New Orleans Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_8ljtiVI",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7-P-x",
+      "metroId": "new-orleans",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "kind": "special",
+      "title": "How the Grinch Stole Christmas (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "saenger-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas! The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-P-x",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-20-espn-pelicans-401910155",
+      "metroId": "new-orleans",
+      "date": "2026-12-20",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Pelicans vs. Spurs",
+      "place": {
+        "type": "venue",
+        "venueId": "smoothie-king-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pelicans",
+        "away": "spurs",
+        "awayOpponent": "spurs"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17805,
+        "low": 17048,
+        "high": 18066,
+        "fromCrowds": true,
+        "games": 14,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 14 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5viZ_aDonaWF",
+      "metroId": "new-orleans",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Scott Bradlee's Postmodern Jukebox",
+      "officialTitle": "Scott Bradlees Postmodern Jukebox - The Future Is Vintage World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-new-orleans"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Jazz"
+      },
+      "performer": "Scott Bradlee's Postmodern Jukebox",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_aDonaWF",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5viZ_9DoyRgQ",
+      "metroId": "new-orleans",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "kind": "special",
+      "title": "UCA - Louisiana Regional",
+      "place": {
+        "type": "venue",
+        "venueId": "cajundome"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "UCA - Louisiana Regional",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_9DoyRgQ"
+    },
+    {
+      "id": "2026-12-20-sa-tulanegreenwave-com-23586",
+      "metroId": "new-orleans",
+      "date": "2026-12-20",
+      "start": null,
+      "kind": "game",
+      "title": "Tulane vs. UAPB / Texas State",
+      "place": {
+        "type": "venue",
+        "venueId": "devlin-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "tulane-wbb",
+        "away": "UAPB / Texas State",
+        "awayOpponent": "uapb-texas-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 681,
+        "low": 648,
+        "high": 708,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5viZ_4R-dpL0",
+      "metroId": "new-orleans",
+      "date": "2026-12-20",
+      "start": null,
+      "kind": "special",
+      "title": "Skating On the River",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Skating On the River",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_4R-dpL0",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-21-tm-G5viZ_8ljnHVB",
+      "metroId": "new-orleans",
+      "date": "2026-12-21",
+      "start": "14:00",
+      "kind": "special",
+      "title": "New Orleans Ballet Theatre: The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theater-new-orleans"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "New Orleans Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_8ljnHVB",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-21-espn-pelicans-401910165",
+      "metroId": "new-orleans",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pelicans vs. Memphis Grizzlies",
+      "place": {
+        "type": "venue",
+        "venueId": "smoothie-king-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pelicans",
+        "away": "grizzlies",
+        "awayOpponent": "grizzlies"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17002,
+        "low": 16415,
+        "high": 17708,
+        "fromCrowds": true,
+        "games": 15,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 15 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-21-tm-G5viZ_4R-7pLM",
+      "metroId": "new-orleans",
+      "date": "2026-12-21",
+      "start": null,
+      "kind": "special",
+      "title": "Skating On the River",
+      "place": {
+        "type": "venue",
+        "venueId": "raising-cane-s-river-center-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Skating On the River",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_4R-7pLM",
+      "occasionFacts": {
+        "run": 14
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-07-tm-G5viZ_pR0a0xi",
+      "date": "2026-12-07",
+      "start": "17:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1010
+      }
+    },
+    {
+      "eventId": "2026-12-07-espn-lsuno-mbb-401925052",
+      "date": "2026-12-07",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 630,
+        "low": 479,
+        "high": 638
+      }
+    },
+    {
+      "eventId": "2026-12-07-espn-pelicans-401937106",
+      "date": "2026-12-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17203,
+        "low": 16610,
+        "high": 17918
+      }
+    },
+    {
+      "eventId": "2026-12-08-tm-Z7r9jZ1A7-P-d",
+      "date": "2026-12-08",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-09-espn-tulane-mbb-401919010",
+      "date": "2026-12-09",
+      "start": "16:00",
+      "draw": {
+        "count": 1179,
+        "low": 968,
+        "high": 1180
+      }
+    },
+    {
+      "eventId": "2026-12-09-espn-tulane-wbb-401916062",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "draw": {
+        "count": 771,
+        "low": 665,
+        "high": 889
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1A7-P-7",
+      "date": "2026-12-09",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-10-tm-G5viZ_5S9cl6g",
+      "date": "2026-12-10",
+      "start": "18:00",
+      "draw": {
+        "count": 1010
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1A7-P-A",
+      "date": "2026-12-10",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-11-tm-G5viZ_oeGs4kn",
+      "date": "2026-12-11",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-11-tm-G5viZ_3EjjgEM",
+      "date": "2026-12-11",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A7-P-k",
+      "date": "2026-12-11",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-12-espn-tulane-mbb-401919011",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "draw": {
+        "count": 1243,
+        "low": 1073,
+        "high": 1325
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5viZ_8ljPHV7",
+      "date": "2026-12-12",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7-P-6",
+      "date": "2026-12-12",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-G5viZ_35K_rrY",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5viZ_8lj0HSM",
+      "date": "2026-12-12",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-G5viZ_3Ejr4Ik",
+      "date": "2026-12-12",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7-P-F",
+      "date": "2026-12-12",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7-P-a",
+      "date": "2026-12-13",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-13-espn-tulane-wbb-401916063",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "draw": {
+        "count": 681,
+        "low": 648,
+        "high": 708
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5viZ_8ljJHV5",
+      "date": "2026-12-13",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7-P-8",
+      "date": "2026-12-13",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2026-12-13-tm-G5viZ_8UVuqe5",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5viZ_4ROBJre",
+      "date": "2026-12-13",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-14-tm-G5viZ_4RODUrp",
+      "date": "2026-12-14",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-15-espn-laketown-squadron-401914706",
+      "date": "2026-12-15",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1A7-P-f",
+      "date": "2026-12-15",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-15-tm-G5viZ_4ROWkri",
+      "date": "2026-12-15",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-16-espn-pelicans-401910126",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16868,
+        "low": 16286,
+        "high": 17569
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1A7-P-4",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-G5viZ_KUESrer",
+      "date": "2026-12-16",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-G5viZ_4ROXprU",
+      "date": "2026-12-16",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-17-tm-G5viZ_ubnyxL_",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-G5viZ_3EjCgPk",
+      "date": "2026-12-17",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A7-P-p",
+      "date": "2026-12-17",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-17-tm-G5viZ_4ROTJLA",
+      "date": "2026-12-17",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-18-espn-tulane-mbb-401919012",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1103,
+        "low": 989,
+        "high": 1374
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5viZ_2wD9hF0",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-pelicans-401910143",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17231,
+        "low": 17037,
+        "high": 17383
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5viZ_3EjOAI8",
+      "date": "2026-12-18",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A7-P-9",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5viZ_8BUJNeu",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1010
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5viZ_p2f3cFF",
+      "date": "2026-12-18",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5viZ_4R-ZUL3",
+      "date": "2026-12-18",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7-P-b",
+      "date": "2026-12-19",
+      "start": "11:00"
+    },
+    {
+      "eventId": "2026-12-19-espn-tulane-wbb-401916064",
+      "date": "2026-12-19",
+      "start": "12:00",
+      "draw": {
+        "count": 726,
+        "low": 695,
+        "high": 748
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5viZ_8ljIiVQ",
+      "date": "2026-12-19",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7-P-_",
+      "date": "2026-12-19",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-G5viZ_8ljEiV3",
+      "date": "2026-12-19",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-G5viZ_3Ej-PIL",
+      "date": "2026-12-19",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7-P-O",
+      "date": "2026-12-19",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-19-tm-G5viZ_fQDjRI7",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5viZ_Kh2kKTb",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "draw": {
+        "count": 1010
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5viZ_4R-ekLb",
+      "date": "2026-12-19",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7-P--",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5viZ_8ljtiVI",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7-P-x",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-pelicans-401910155",
+      "date": "2026-12-20",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17805,
+        "low": 17048,
+        "high": 18066
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5viZ_aDonaWF",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5viZ_9DoyRgQ",
+      "date": "2026-12-20",
+      "start": "20:00"
+    },
+    {
+      "eventId": "2026-12-20-sa-tulanegreenwave-com-23586",
+      "date": "2026-12-20",
+      "start": null,
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 681,
+        "low": 648,
+        "high": 708
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5viZ_4R-dpL0",
+      "date": "2026-12-20",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-21-tm-G5viZ_8ljnHVB",
+      "date": "2026-12-21",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-pelicans-401910165",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17002,
+        "low": 16415,
+        "high": 17708
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-G5viZ_4R-7pLM",
+      "date": "2026-12-21",
+      "start": null
+    }
+  ]
+}

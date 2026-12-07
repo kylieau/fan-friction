@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-arizona-cardinals-401873104",
+      "metroId": "phoenix",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "state-farm-stadium",
+      "homeTeamId": "arizona-cardinals",
+      "home": {
+        "name": "Cardinals",
+        "score": 39
+      },
+      "away": {
+        "name": "Eagles",
+        "score": 38
+      },
+      "attendance": 55200,
+      "capturedAt": "2026-12-07T21:40:21.574Z",
+      "duration": {
+        "minutes": 183,
+        "kind": "estimated"
+      },
+      "startedAt": "16:05"
+    },
+    {
+      "eventId": "2026-12-06-espn-asu-wbb-401916088",
+      "metroId": "phoenix",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mullett-arena",
+      "homeTeamId": "asu-wbb",
+      "home": {
+        "name": "Arizona St",
+        "score": 82
+      },
+      "away": {
+        "name": "Gonzaga",
+        "score": 54
+      },
+      "attendance": 2265,
+      "capturedAt": "2026-12-07T21:40:21.574Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

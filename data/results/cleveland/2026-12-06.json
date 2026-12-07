@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-browns-401873097",
+      "metroId": "cleveland",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "huntington-bank-field",
+      "homeTeamId": "browns",
+      "home": {
+        "name": "Browns",
+        "score": 27
+      },
+      "away": {
+        "name": "Bengals",
+        "score": 10
+      },
+      "attendance": 57550,
+      "capturedAt": "2026-12-07T21:40:20.616Z",
+      "duration": {
+        "minutes": 197,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-06-espn-cavaliers-401937098",
+      "metroId": "cleveland",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rocket-arena",
+      "homeTeamId": "cavaliers",
+      "home": {
+        "name": "Cavaliers",
+        "score": 105
+      },
+      "away": {
+        "name": "Magic",
+        "score": 118
+      },
+      "attendance": 19432,
+      "capturedAt": "2026-12-07T21:40:20.616Z",
+      "duration": {
+        "minutes": 139,
+        "kind": "estimated"
+      },
+      "startedAt": "18:10"
+    },
+    {
+      "eventId": "2026-12-06-espn-cleveland-state-wbb-401919090",
+      "metroId": "cleveland",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wolstein-center",
+      "homeTeamId": "cleveland-state-wbb",
+      "home": {
+        "name": "Cleveland St",
+        "score": 79
+      },
+      "away": {
+        "name": "N Illinois",
+        "score": 70
+      },
+      "attendance": 447,
+      "capturedAt": "2026-12-07T21:40:20.616Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "14:03"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-timberwolves-401937100",
+      "metroId": "minneapolis",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "target-center",
+      "homeTeamId": "timberwolves",
+      "home": {
+        "name": "Timberwolves",
+        "score": 105
+      },
+      "away": {
+        "name": "Clippers",
+        "score": 104
+      },
+      "attendance": 14115,
+      "capturedAt": "2026-12-07T21:40:26.447Z",
+      "duration": {
+        "minutes": 145,
+        "kind": "estimated"
+      },
+      "startedAt": "19:11"
+    },
+    {
+      "eventId": "2026-12-06-espn-vikings-401873106",
+      "metroId": "minneapolis",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "us-bank-stadium",
+      "homeTeamId": "vikings",
+      "home": {
+        "name": "Vikings",
+        "score": 30
+      },
+      "away": {
+        "name": "Carolina Panthers",
+        "score": 17
+      },
+      "attendance": 66877,
+      "capturedAt": "2026-12-07T21:40:26.447Z",
+      "duration": {
+        "minutes": 185,
+        "kind": "estimated"
+      },
+      "startedAt": "16:25"
+    }
+  ]
+}

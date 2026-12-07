@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-mtsu-wbb-401913880",
+      "metroId": "nashville",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "murphy-center",
+      "homeTeamId": "mtsu-wbb",
+      "home": {
+        "name": "MTSU",
+        "score": 75
+      },
+      "away": {
+        "name": "Wichita St",
+        "score": 50
+      },
+      "capturedAt": "2026-12-07T21:40:20.855Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-12-06-espn-titans-401873102",
+      "metroId": "nashville",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "nissan-stadium",
+      "homeTeamId": "titans",
+      "home": {
+        "name": "Titans",
+        "score": 27
+      },
+      "away": {
+        "name": "Commanders",
+        "score": 20
+      },
+      "attendance": 53470,
+      "capturedAt": "2026-12-07T21:40:20.855Z",
+      "duration": {
+        "minutes": 173,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-06-espn-vanderbilt-wbb-401918835",
+      "metroId": "nashville",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "vanderbilt-memorial-gymnasium",
+      "homeTeamId": "vanderbilt-wbb",
+      "home": {
+        "name": "Vanderbilt",
+        "score": 83
+      },
+      "away": {
+        "name": "South Alabama",
+        "score": 39
+      },
+      "attendance": 3048,
+      "capturedAt": "2026-12-07T21:40:20.855Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "14:05"
+    }
+  ]
+}

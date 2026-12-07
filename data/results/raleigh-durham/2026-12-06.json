@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-duke-wbb-401918258",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "cameron-indoor-stadium",
+      "homeTeamId": "duke-wbb",
+      "home": {
+        "name": "Duke",
+        "score": 64
+      },
+      "away": {
+        "name": "Virginia Tech",
+        "score": 69
+      },
+      "attendance": 3711,
+      "capturedAt": "2026-12-07T21:40:29.591Z",
+      "duration": {
+        "minutes": 116,
+        "kind": "estimated"
+      },
+      "startedAt": "14:06"
+    },
+    {
+      "eventId": "2026-12-06-espn-nc-state-wbb-401913741",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "reynolds-coliseum",
+      "homeTeamId": "nc-state-wbb",
+      "home": {
+        "name": "NC State",
+        "score": 59
+      },
+      "away": {
+        "name": "Davidson",
+        "score": 52
+      },
+      "attendance": 4681,
+      "capturedAt": "2026-12-07T21:40:29.591Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    },
+    {
+      "eventId": "2026-12-06-espn-unc-mbb-401902284",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "dean-smith-center",
+      "homeTeamId": "unc-mbb",
+      "home": {
+        "name": "North Carolina",
+        "score": 84
+      },
+      "away": {
+        "name": "Butler",
+        "score": 80
+      },
+      "attendance": 17904,
+      "capturedAt": "2026-12-07T21:40:29.591Z",
+      "duration": {
+        "minutes": 126,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-12-06-espn-unc-wbb-401906098",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carmichael-arena",
+      "homeTeamId": "unc-wbb",
+      "home": {
+        "name": "North Carolina",
+        "score": 78
+      },
+      "away": {
+        "name": "Elon",
+        "score": 75
+      },
+      "attendance": 2111,
+      "capturedAt": "2026-12-07T21:40:29.591Z",
+      "duration": {
+        "minutes": 124,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

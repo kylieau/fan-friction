@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-penguins-401892871",
+      "metroId": "pittsburgh",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "penguins",
+      "home": {
+        "name": "Penguins",
+        "score": 3
+      },
+      "away": {
+        "name": "Sharks",
+        "score": 2
+      },
+      "attendance": 16246,
+      "note": "OT",
+      "capturedAt": "2026-12-07T21:40:19.126Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "15:08"
+    },
+    {
+      "eventId": "2026-12-06-espn-pitt-wbb-401913751",
+      "metroId": "pittsburgh",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "petersen-events-center",
+      "homeTeamId": "pitt-wbb",
+      "home": {
+        "name": "Pitt",
+        "score": 74
+      },
+      "away": {
+        "name": "Sacred Heart",
+        "score": 62
+      },
+      "attendance": 621,
+      "capturedAt": "2026-12-07T21:40:19.126Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-12-06-espn-steelers-401873107",
+      "metroId": "pittsburgh",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "acrisure-stadium",
+      "homeTeamId": "steelers",
+      "home": {
+        "name": "Steelers",
+        "score": 13
+      },
+      "away": {
+        "name": "Texans",
+        "score": 10
+      },
+      "attendance": 65838,
+      "capturedAt": "2026-12-07T21:40:19.126Z",
+      "duration": {
+        "minutes": 166,
+        "kind": "estimated"
+      },
+      "startedAt": "20:22"
+    }
+  ]
+}

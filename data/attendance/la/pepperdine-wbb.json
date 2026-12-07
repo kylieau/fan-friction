@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "pepperdine-wbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-12-07",
   "games": [
     {
       "teamId": "pepperdine-wbb",
@@ -529,6 +529,17 @@
       "opponent": "Princeton",
       "venueId": "firestone-fieldhouse",
       "attendance": 526,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "pepperdine-wbb",
+      "season": 2027,
+      "date": "2026-12-06",
+      "start": null,
+      "opponent": "Boise St.",
+      "venueId": "the-mountain-at-mullin-park",
+      "attendance": 1561,
       "kind": "announced",
       "sourceId": "sidearm"
     }

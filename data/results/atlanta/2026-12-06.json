@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-falcons-401873098",
+      "metroId": "atlanta",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mercedes-benz-stadium",
+      "homeTeamId": "falcons",
+      "home": {
+        "name": "Falcons",
+        "score": 12
+      },
+      "away": {
+        "name": "Lions",
+        "score": 20
+      },
+      "attendance": 71845,
+      "capturedAt": "2026-12-07T21:40:15.668Z",
+      "duration": {
+        "minutes": 190,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-06-espn-gt-mbb-401920311",
+      "metroId": "atlanta",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bridgestone-arena",
+      "homeTeamId": "gt-mbb",
+      "home": {
+        "name": "Georgia Tech",
+        "score": 77
+      },
+      "away": {
+        "name": "Murray St",
+        "score": 88
+      },
+      "attendance": 4530,
+      "capturedAt": "2026-12-07T21:40:15.668Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "16:01"
+    },
+    {
+      "eventId": "2026-12-06-espn-gt-wbb-401913721",
+      "metroId": "atlanta",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mccamish-pavilion",
+      "homeTeamId": "gt-wbb",
+      "home": {
+        "name": "Georgia Tech",
+        "score": 78
+      },
+      "away": {
+        "name": "Lipscomb",
+        "score": 55
+      },
+      "attendance": 3214,
+      "capturedAt": "2026-12-07T21:40:15.668Z",
+      "duration": {
+        "minutes": 102,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

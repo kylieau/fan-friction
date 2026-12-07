@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-knicks-401937099",
+      "metroId": "new-york",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "knicks",
+      "home": {
+        "name": "Knicks",
+        "score": 112
+      },
+      "away": {
+        "name": "Wizards",
+        "score": 115
+      },
+      "attendance": 19812,
+      "capturedAt": "2026-12-07T21:40:15.197Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "18:11"
+    },
+    {
+      "eventId": "2026-12-06-espn-ny-giants-401873095",
+      "metroId": "new-york",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "metlife-stadium",
+      "homeTeamId": "ny-giants",
+      "home": {
+        "name": "Giants",
+        "score": 23
+      },
+      "away": {
+        "name": "49ers",
+        "score": 33
+      },
+      "attendance": 83308,
+      "capturedAt": "2026-12-07T21:40:15.197Z",
+      "duration": {
+        "minutes": 184,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-06-ht-ny-sirens-369",
+      "metroId": "new-york",
+      "date": "2026-12-06",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "prudential-center",
+      "homeTeamId": "ny-sirens",
+      "home": {
+        "name": "Sirens",
+        "score": 3
+      },
+      "away": {
+        "name": "Fleet",
+        "score": 1
+      },
+      "attendance": 8008,
+      "capturedAt": "2026-12-07T21:40:15.201Z"
+    }
+  ]
+}

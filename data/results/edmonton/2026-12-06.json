@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "edmonton",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-ht-oil-kings-1023390",
+      "metroId": "edmonton",
+      "date": "2026-12-06",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "rogers-place",
+      "homeTeamId": "oil-kings",
+      "home": {
+        "name": "Oil Kings",
+        "score": 3
+      },
+      "away": {
+        "name": "Raiders",
+        "score": 6
+      },
+      "attendance": 18103,
+      "capturedAt": "2026-12-07T21:40:27.955Z"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-cal-mbb-401918059",
+      "metroId": "bay-area",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "haas-pavilion",
+      "homeTeamId": "cal-mbb",
+      "home": {
+        "name": "California",
+        "score": 70
+      },
+      "away": {
+        "name": "Vanderbilt",
+        "score": 87
+      },
+      "attendance": 5413,
+      "capturedAt": "2026-12-07T21:40:16.273Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    },
+    {
+      "eventId": "2026-12-06-espn-stanford-mbb-401917561",
+      "metroId": "bay-area",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "maples-pavilion",
+      "homeTeamId": "stanford-mbb",
+      "home": {
+        "name": "Stanford",
+        "score": 62
+      },
+      "away": {
+        "name": "Pacific",
+        "score": 49
+      },
+      "attendance": 3026,
+      "capturedAt": "2026-12-07T21:40:16.273Z",
+      "duration": {
+        "minutes": 124,
+        "kind": "estimated"
+      },
+      "startedAt": "16:01"
+    }
+  ]
+}

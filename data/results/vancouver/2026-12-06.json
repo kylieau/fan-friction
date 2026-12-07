@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-12-06",
+  "results": [
+    {
+      "eventId": "2026-12-06-espn-vancouver-whitecaps-401937447",
+      "metroId": "vancouver",
+      "date": "2026-12-06",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bc-place",
+      "homeTeamId": "vancouver-whitecaps",
+      "home": {
+        "name": "Vancouver",
+        "score": 4
+      },
+      "away": {
+        "name": "Earthquakes",
+        "score": 2
+      },
+      "attendance": 33123,
+      "capturedAt": "2026-12-07T21:40:22.037Z"
+    }
+  ]
+}
