@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-07",
+  "results": [
+    {
+      "eventId": "2026-12-07-espn-raptors-401937104",
+      "metroId": "toronto",
+      "date": "2026-12-07",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "scotiabank-arena",
+      "homeTeamId": "raptors",
+      "home": {
+        "name": "Raptors",
+        "score": 117
+      },
+      "away": {
+        "name": "Hornets",
+        "score": 111
+      },
+      "attendance": 14610,
+      "capturedAt": "2026-12-08T20:26:56.369Z",
+      "duration": {
+        "minutes": 149,
+        "kind": "estimated"
+      },
+      "startedAt": "19:42"
+    }
+  ]
+}

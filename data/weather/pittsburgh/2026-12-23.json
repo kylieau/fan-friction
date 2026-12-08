@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-23",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "pittsburgh",
+      "venueId": "city",
+      "date": "2026-12-23",
+      "basis": "forecast",
+      "capturedAt": "2026-12-08T20:06:48.062Z",
+      "feelsLikeHighF": 41.1,
+      "feelsLikeLowF": 26.2,
+      "code": 61,
+      "precipProbability": 29,
+      "precipMm": 5.8
+    }
+  ]
+}

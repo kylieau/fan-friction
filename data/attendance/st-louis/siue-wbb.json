@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "st-louis",
   "teamId": "siue-wbb",
-  "collectedOn": "2026-12-01",
+  "collectedOn": "2026-12-08",
   "games": [
     {
       "teamId": "siue-wbb",
@@ -540,6 +540,17 @@
       "opponent": "Valparaiso",
       "venueId": "siue-vadalabene-arena",
       "attendance": 881,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2027,
+      "date": "2026-12-07",
+      "start": null,
+      "opponent": "Southern Ill.",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 1104,
       "kind": "announced",
       "sourceId": "sidearm"
     }

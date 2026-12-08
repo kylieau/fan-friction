@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-07",
+  "results": [
+    {
+      "eventId": "2026-12-07-espn-michigan-wbb-401927073",
+      "metroId": "detroit",
+      "date": "2026-12-07",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crisler-center",
+      "homeTeamId": "michigan-wbb",
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 109
+      },
+      "away": {
+        "name": "Kent State",
+        "score": 33
+      },
+      "attendance": 3242,
+      "capturedAt": "2026-12-08T20:26:50.988Z",
+      "duration": {
+        "minutes": 103,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    }
+  ]
+}

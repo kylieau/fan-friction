@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-23",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "sacramento",
+      "venueId": "city",
+      "date": "2026-12-23",
+      "basis": "forecast",
+      "capturedAt": "2026-12-08T20:10:57.380Z",
+      "feelsLikeHighF": 55.3,
+      "feelsLikeLowF": 44.6,
+      "code": 3,
+      "precipProbability": 20,
+      "precipMm": 0
+    }
+  ]
+}

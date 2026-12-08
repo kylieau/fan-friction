@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-07",
+  "results": [
+    {
+      "eventId": "2026-12-07-espn-gcu-wbb-401920263",
+      "metroId": "phoenix",
+      "date": "2026-12-07",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "global-credit-union-arena",
+      "homeTeamId": "gcu-wbb",
+      "home": {
+        "name": "Grand Canyon",
+        "score": 74
+      },
+      "away": {
+        "name": "SE Missouri",
+        "score": 58
+      },
+      "attendance": 607,
+      "capturedAt": "2026-12-08T20:26:54.302Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "20:05"
+    }
+  ]
+}

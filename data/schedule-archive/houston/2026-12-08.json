@@ -1,0 +1,2996 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "metroName": "Houston",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2026-12-08",
+  "capturedAt": "2026-12-08T20:24:45.014Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-08",
+    "through": "2026-12-22"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 12
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 72
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 11
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-08-espn-uh-mbb-401906764",
+      "metroId": "new-york",
+      "date": "2026-12-08",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Houston vs. Alabama",
+      "broadcast": "ESPN",
+      "place": {
+        "type": "venue",
+        "venueId": "madison-square-garden"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uh-mbb",
+        "away": "alabama",
+        "awayOpponent": "alabama"
+      },
+      "neutralSite": true,
+      "rank": {
+        "home": 1
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-08-tm-Z7r9jZ1AAZ3JK",
+      "metroId": "houston",
+      "date": "2026-12-08",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ3JK",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-09-tm-G5dIZ_3VGsinY",
+      "metroId": "houston",
+      "date": "2026-12-09",
+      "start": "18:30",
+      "kind": "show",
+      "title": "DJ Meredith Marks",
+      "officialTitle": "DJ Meredith Marks: YOU. CAN. DANCE. TOUR Season 7 Watch Party",
+      "place": {
+        "type": "venue",
+        "venueId": "white-oak-music-hall-downstairs"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "DJ Meredith Marks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_3VGsinY",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-G5dIZ_4fpDlKO",
+      "metroId": "houston",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Key Glock",
+      "officialTitle": "Key Glock - Big5 Live!",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-houston"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Key Glock",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_4fpDlKO",
+      "expectedDraw": {
+        "count": 1500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-G5dIZ_49maAl4",
+      "metroId": "houston",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Billy Strings",
+      "place": {
+        "type": "venue",
+        "venueId": "smart-financial-centre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Billy Strings",
+      "act": true,
+      "performerIds": [
+        "K8vZ9174G2V"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_49maAl4",
+      "expectedDraw": {
+        "count": 6400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1AAZ3Jp",
+      "metroId": "houston",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ3Jp",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-10-espn-rice-mbb-401921100",
+      "metroId": "houston",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Rice Owls vs. Nicholls",
+      "place": {
+        "type": "venue",
+        "venueId": "tudor-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "rice-mbb",
+        "away": "nicholls",
+        "awayOpponent": "nicholls"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1339,
+        "low": 1224,
+        "high": 1633,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAASo8",
+      "metroId": "houston",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Club 1BD w/ Durand Bernarr",
+      "place": {
+        "type": "venue",
+        "venueId": "warehouse-live-midtown"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Club 1BD",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAASo8"
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAZ3J9",
+      "metroId": "houston",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ3J9",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-10-tm-G5dIZ_2QREWdK",
+      "metroId": "houston",
+      "date": "2026-12-10",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Tyla",
+      "officialTitle": "TYLA - THE A*POP WORLD TOUR",
+      "place": {
+        "type": "venue",
+        "venueId": "713-music-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Tyla",
+      "act": true,
+      "performerIds": [
+        "K8vZ917h2v0",
+        "K8vZ917qBbV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_2QREWdK",
+      "expectedDraw": {
+        "count": 5000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-espn-rice-wbb-401913839",
+      "metroId": "houston",
+      "date": "2026-12-11",
+      "start": "11:15",
+      "kind": "game",
+      "title": "Rice Owls vs. Houston",
+      "place": {
+        "type": "venue",
+        "venueId": "tudor-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "rice-wbb",
+        "away": "uh-wbb",
+        "awayOpponent": "houston"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1061,
+        "low": 1039,
+        "high": 1310,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5dIZ_3Nx9Ruh",
+      "metroId": "houston",
+      "date": "2026-12-11",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_3Nx9Ruh",
+      "expectedDraw": {
+        "count": 10830,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAAV0y",
+      "metroId": "houston",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Rave Jesus",
+      "place": {
+        "type": "venue",
+        "venueId": "warehouse-live-midtown"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Rave Jesus",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAV0y",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5dIZ_3NN_RfG",
+      "metroId": "houston",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_3NN_RfG",
+      "expectedDraw": {
+        "count": 10830,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5dIZ_8SudQDC",
+      "metroId": "houston",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Randy Rogers",
+      "officialTitle": "Randy Rogers Band: Live in Concert",
+      "place": {
+        "type": "venue",
+        "venueId": "713-music-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Randy Rogers",
+      "act": true,
+      "performerIds": [
+        "K8vZ9174gyV",
+        "K8vZ917_plV",
+        "K8vZ917qFz7"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_8SudQDC",
+      "expectedDraw": {
+        "count": 5000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAA41f",
+      "metroId": "houston",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Silvestre Dangond",
+      "place": {
+        "type": "venue",
+        "venueId": "smart-financial-centre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "World"
+      },
+      "performer": "Silvestre Dangond",
+      "act": true,
+      "performerIds": [
+        "K8vZ917uAw7"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA41f",
+      "expectedDraw": {
+        "count": 6400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAZKZv",
+      "metroId": "houston",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZKZv",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5dIZ_GVYbyCS",
+      "metroId": "houston",
+      "date": "2026-12-11",
+      "start": "20:30",
+      "kind": "show",
+      "title": "Tracy Byrd",
+      "place": {
+        "type": "venue",
+        "venueId": "arena-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Tracy Byrd",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_GVYbyCS",
+      "expectedDraw": {
+        "count": 2711,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AA7376",
+      "metroId": "houston",
+      "date": "2026-12-11",
+      "start": "21:00",
+      "kind": "special",
+      "title": "ROAD TO GRIMEFEST - Ages 18+",
+      "place": {
+        "type": "venue",
+        "venueId": "9pm-music-venue"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Road to Grimefest",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7376"
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAZKZe",
+      "metroId": "houston",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZKZe",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAAVPZ",
+      "metroId": "houston",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Saynt Chris",
+      "officialTitle": "PLAYGRND SERIES HOUSTON (21 and Over)",
+      "place": {
+        "type": "venue",
+        "venueId": "warehouse-live-midtown"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Saynt Chris",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAVPZ",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAee-y",
+      "metroId": "houston",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Joey Diaz",
+      "place": {
+        "type": "venue",
+        "venueId": "smart-financial-centre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Joey Diaz",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAee-y"
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAZKZd",
+      "metroId": "houston",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZKZd",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7PFFp",
+      "metroId": "houston",
+      "date": "2026-12-12",
+      "start": null,
+      "kind": "game",
+      "title": "Houston Hoopfest vs. Florida State Seminoles Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Houston Hoopfest",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PFFp",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-13-espn-uh-wbb-401912974",
+      "metroId": "houston",
+      "date": "2026-12-13",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Houston vs. LSU",
+      "broadcast": "ESPN",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uh-wbb",
+        "away": "lsu",
+        "awayOpponent": "lsu"
+      },
+      "neutralSite": true,
+      "rank": {
+        "away": 7
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAZKvv",
+      "metroId": "houston",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZKvv",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-13-espn-uh-mbb-401921705",
+      "metroId": "houston",
+      "date": "2026-12-13",
+      "start": "14:30",
+      "kind": "game",
+      "title": "Houston vs. LSU",
+      "broadcast": "ESPN",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uh-mbb",
+        "away": "lsu",
+        "awayOpponent": "lsu"
+      },
+      "neutralSite": true,
+      "rank": {
+        "home": 1,
+        "away": 14
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-13-sa-tsusports-com-6177",
+      "metroId": "houston",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Texas Southern vs. Tarleton State",
+      "place": {
+        "type": "venue",
+        "venueId": "hpe-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "texas-southern-wbb",
+        "away": "Tarleton State",
+        "awayOpponent": "tarleton-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 730,
+        "low": 539,
+        "high": 2171,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 3 games, 2024."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5dIZ_G5pXuCT",
+      "metroId": "houston",
+      "date": "2026-12-13",
+      "start": "18:00",
+      "kind": "show",
+      "title": "Whitechapel",
+      "officialTitle": "Whitechapel - 20th Anniversary Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-houston"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Metal"
+      },
+      "performer": "Whitechapel",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_G5pXuCT",
+      "expectedDraw": {
+        "count": 1500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5dIZ_16CKFRY",
+      "metroId": "houston",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Scott Bradlee's Postmodern Jukebox",
+      "officialTitle": "Scott Bradlee's Postmodern Jukebox - The Future Is Vintage World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "white-oak-music-hall-downstairs"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Jazz"
+      },
+      "performer": "Scott Bradlee's Postmodern Jukebox",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_16CKFRY",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAZfa0",
+      "metroId": "houston",
+      "date": "2026-12-13",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZfa0",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5dIZ_5Uot6tr",
+      "metroId": "houston",
+      "date": "2026-12-13",
+      "start": "20:00",
+      "kind": "show",
+      "title": "David Bisbal",
+      "officialTitle": "David Bisbal - Tour Eternos 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "713-music-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "David Bisbal",
+      "act": true,
+      "performerIds": [
+        "K8vZ9175Taf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_5Uot6tr",
+      "expectedDraw": {
+        "count": 5000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5dIZ_G5QXWNx",
+      "metroId": "houston",
+      "date": "2026-12-13",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Basement Yard Live",
+      "place": {
+        "type": "venue",
+        "venueId": "bayou-music-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Basement Yard",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_G5QXWNx"
+    },
+    {
+      "id": "2026-12-13-tm-G5dIZ_ppYF-mr",
+      "metroId": "houston",
+      "date": "2026-12-13",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Chuy Vega, Los Impostores y El Compa M",
+      "place": {
+        "type": "venue",
+        "venueId": "arena-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Latin"
+      },
+      "performer": "Chuy Vega, Los Impostores y El Compa M",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_ppYF-mr",
+      "expectedDraw": {
+        "count": 2711,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-14-espn-rockets-401910111",
+      "metroId": "houston",
+      "date": "2026-12-14",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Rockets vs. Knicks",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "rockets",
+        "away": "knicks",
+        "awayOpponent": "knicks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19015,
+        "low": 18361,
+        "high": 19015,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 11 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-sa-pvpanthers-com-10911",
+      "metroId": "houston",
+      "date": "2026-12-15",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Prairie View A&M vs. Texas College",
+      "place": {
+        "type": "venue",
+        "venueId": "william-j-nicks-building"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "pvamu-mbb",
+        "away": "Texas College",
+        "awayOpponent": "texas-college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 626,
+        "low": 306,
+        "high": 817,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 11 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1AA7Aaw",
+      "metroId": "houston",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Texas A&M Aggies Womens Basketball vs. Tarleton State Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "reed-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Texas A & M Aggies Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7Aaw",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-15-tm-G5dIZ_3NPHLia",
+      "metroId": "houston",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Smith & Myers",
+      "place": {
+        "type": "venue",
+        "venueId": "bayou-music-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Folk"
+      },
+      "performer": "Smith & Myers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_3NPHLia",
+      "expectedDraw": {
+        "count": 3200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1A7-MZx",
+      "metroId": "houston",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-MZx",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-16-espn-rice-mbb-401921101",
+      "metroId": "houston",
+      "date": "2026-12-16",
+      "start": "11:00",
+      "kind": "game",
+      "title": "Rice Owls vs. Biblical Stud",
+      "place": {
+        "type": "venue",
+        "venueId": "tudor-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "rice-mbb",
+        "away": "biblical-stud",
+        "awayOpponent": "biblical-stud"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1339,
+        "low": 1224,
+        "high": 1633,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-G5dIZ_G5rZWY-",
+      "metroId": "houston",
+      "date": "2026-12-16",
+      "start": "18:30",
+      "kind": "show",
+      "title": "UNDERØATH",
+      "officialTitle": "Underoath - Define the Great Line 20th Anniversary Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "bayou-music-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "UNDERØATH",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_G5rZWY-",
+      "expectedDraw": {
+        "count": 3200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-G5dIZ_37_wrzj",
+      "metroId": "houston",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "show",
+      "title": "ROA",
+      "officialTitle": "ROA: USA Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "white-oak-music-hall-downstairs"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Latin"
+      },
+      "performer": "ROA",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_37_wrzj",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-G5dIZ_K3XqhtV",
+      "metroId": "houston",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Robert Earl Keen",
+      "officialTitle": "Robert Earl Keen - I Will Survive...Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-houston"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Robert Earl Keen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_K3XqhtV",
+      "expectedDraw": {
+        "count": 1500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-16-espn-rockets-401910128",
+      "metroId": "houston",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Rockets vs. Bucks",
+      "broadcast": "MyMi",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "rockets",
+        "away": "bucks",
+        "awayOpponent": "bucks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18958,
+        "low": 18306,
+        "high": 18958,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 11 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1A7-_rZ",
+      "metroId": "houston",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-_rZ",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AA7AaS",
+      "metroId": "houston",
+      "date": "2026-12-17",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Texas A&M Aggies Womens Basketball vs. Sam Houston State Bearkats Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "reed-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Texas A & M Aggies Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7AaS",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAZz-f",
+      "metroId": "houston",
+      "date": "2026-12-17",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Texas A&M Aggies Mens Basketball vs. Holy Cross Crusaders Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "reed-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Texas A&M Aggies Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZz-f",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5dIZ_CNdjjoX",
+      "metroId": "houston",
+      "date": "2026-12-17",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Grief Sucks: A One Man Show By KevOnStage",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-houston"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "KevOnStage",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_CNdjjoX"
+    },
+    {
+      "id": "2026-12-17-tm-G5dIZ_plbeF6v",
+      "metroId": "houston",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "show",
+      "title": "ROA",
+      "officialTitle": "ROA: USA Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "white-oak-music-hall-downstairs"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Latin"
+      },
+      "performer": "ROA",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_plbeF6v",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAAVPv",
+      "metroId": "houston",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Kapo",
+      "place": {
+        "type": "venue",
+        "venueId": "warehouse-live-midtown"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Latin"
+      },
+      "performer": "Kapo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAVPv",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5dIZ_fjO-n3i",
+      "metroId": "houston",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "show",
+      "title": "William Beckmann",
+      "officialTitle": "William Beckmann - Las Posadas Tour with special guest June & Giles",
+      "place": {
+        "type": "venue",
+        "venueId": "bayou-music-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "William Beckmann",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_fjO-n3i",
+      "expectedDraw": {
+        "count": 3200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAZKAs",
+      "metroId": "houston",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZKAs",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5dIZ_8FimMjA",
+      "metroId": "houston",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Lucy Bedroque",
+      "place": {
+        "type": "venue",
+        "venueId": "white-oak-music-hall-downstairs"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Lucy Bedroque",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_8FimMjA",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5dIZ_uhn2wgr",
+      "metroId": "houston",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Will Downing",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-houston"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Will Downing",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_uhn2wgr",
+      "expectedDraw": {
+        "count": 1500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5dIZ_3NhymqN",
+      "metroId": "houston",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "112",
+      "place": {
+        "type": "venue",
+        "venueId": "bayou-music-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "112",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_3NhymqN",
+      "expectedDraw": {
+        "count": 3200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5dIZ_65lROHi",
+      "metroId": "houston",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Blue October",
+      "officialTitle": "Blue October: The Foiled 20th Anniversary World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "713-music-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Blue October",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171wrV",
+        "K8vZ917-mg0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_65lROHi",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 5000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAZKAS",
+      "metroId": "houston",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZKAS",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-19-sa-tsusports-com-6178",
+      "metroId": "houston",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Texas Southern vs. Oral Roberts",
+      "place": {
+        "type": "venue",
+        "venueId": "hpe-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "texas-southern-wbb",
+        "away": "Oral Roberts",
+        "awayOpponent": "oral-roberts"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 730,
+        "low": 539,
+        "high": 2171,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 3 games, 2024."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAZKAV",
+      "metroId": "houston",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZKAV",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5dIZ_4lyAkWb",
+      "metroId": "houston",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Silverada",
+      "place": {
+        "type": "venue",
+        "venueId": "white-oak-music-hall-downstairs"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Silverada",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_4lyAkWb",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5dIZ_65lYOHs",
+      "metroId": "houston",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Blue October",
+      "officialTitle": "Blue October: The Foiled 20th Anniversary World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "713-music-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Blue October",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171wrV",
+        "K8vZ917-mg0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_65lYOHs",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 5000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7xkft",
+      "metroId": "houston",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "NieR: Orchestra Concert",
+      "place": {
+        "type": "venue",
+        "venueId": "smart-financial-centre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "NieR: Orchestra Concert",
+      "act": true,
+      "performerIds": [
+        "K8vZ917bxlf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xkft",
+      "expectedDraw": {
+        "count": 6400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAZKAg",
+      "metroId": "houston",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZKAg",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AA737-",
+      "metroId": "houston",
+      "date": "2026-12-19",
+      "start": "21:00",
+      "kind": "special",
+      "title": "Lumasi - Nebula Tour - Ages 18+",
+      "place": {
+        "type": "venue",
+        "venueId": "9pm-music-venue"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Lumasi",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA737-"
+    },
+    {
+      "id": "2026-12-20-espn-texans-401873132",
+      "metroId": "houston",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Texans vs. Jaguars",
+      "broadcast": "CBS",
+      "place": {
+        "type": "venue",
+        "venueId": "reliant-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "texans",
+        "away": "jaguars",
+        "awayOpponent": "jaguars"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 71018,
+        "low": 70981,
+        "high": 71049,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-20-espn-rice-wbb-401913841",
+      "metroId": "houston",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Rice Owls vs. Prairie View",
+      "place": {
+        "type": "venue",
+        "venueId": "tudor-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "rice-wbb",
+        "away": "prairie-view",
+        "awayOpponent": "prairie-view"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 729,
+        "low": 723,
+        "high": 805,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAZKAM",
+      "metroId": "houston",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZKAM",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7P_08",
+      "metroId": "houston",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "kind": "special",
+      "title": "SiC w/ Lost In Hollywood - System of a Down Tribute",
+      "place": {
+        "type": "venue",
+        "venueId": "warehouse-live-midtown"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "SiC",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7P_08"
+    },
+    {
+      "id": "2026-12-20-tm-G5dIZ_olflX7v",
+      "metroId": "houston",
+      "date": "2026-12-20",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Grits & Eggs Podcast: Coming Thru America Tour - Ages 18+",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-houston"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Grits and Eggs Podcast",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_olflX7v"
+    },
+    {
+      "id": "2026-12-20-tm-G5dIZ_GSUcpuN",
+      "metroId": "houston",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Yaelokre",
+      "place": {
+        "type": "venue",
+        "venueId": "white-oak-music-hall-downstairs"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Folk"
+      },
+      "performer": "Yaelokre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_GSUcpuN",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAZKAU",
+      "metroId": "houston",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZKAU",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5dIZ_1SA9WEd",
+      "metroId": "houston",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Blue October",
+      "officialTitle": "Blue October: The Foiled 20th Anniversary World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "713-music-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Blue October",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171wrV",
+        "K8vZ917-mg0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_1SA9WEd",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 5000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAA414",
+      "metroId": "houston",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Keith Sweat",
+      "officialTitle": "Keith Sweat w/ Kut Klose",
+      "place": {
+        "type": "venue",
+        "venueId": "smart-financial-centre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Keith Sweat",
+      "act": true,
+      "performerIds": [
+        "K8vZ91711X0",
+        "Z7r9jZa2MT"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA414",
+      "expectedDraw": {
+        "count": 6400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1AAZz-4",
+      "metroId": "houston",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Texas A&M Aggies Mens Basketball vs. North Florida Ospreys Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "reed-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Texas A&M Aggies Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZz-4",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-21-espn-uh-wbb-401922862",
+      "metroId": "houston",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Houston vs. Baylor",
+      "place": {
+        "type": "venue",
+        "venueId": "fertitta-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uh-wbb",
+        "away": "baylor",
+        "awayOpponent": "baylor"
+      },
+      "rank": {
+        "away": 24
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 847,
+        "low": 541,
+        "high": 937,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-sa-pvpanthers-com-11231",
+      "metroId": "houston",
+      "date": "2026-12-22",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Texas A&M vs. Prairie View A&M",
+      "place": {
+        "type": "venue",
+        "venueId": "reed-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-22-espn-rice-mbb-401921103",
+      "metroId": "houston",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Rice Owls vs. Texas Southern Tigers",
+      "place": {
+        "type": "venue",
+        "venueId": "tudor-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "rice-mbb",
+        "away": "texas-southern",
+        "awayOpponent": "texas-southern"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1339,
+        "low": 1224,
+        "high": 1633,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-G5dIZ_GluCTsV",
+      "metroId": "houston",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Grand Ol' Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-houston"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Variety"
+      },
+      "performer": "The Grand Ol’ Christmas Show",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_GluCTsV"
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1AAv00p",
+      "metroId": "houston",
+      "date": "2026-12-22",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Little Mermaid - PRESENTED BY THEATRE UNDER THE STARS",
+      "place": {
+        "type": "venue",
+        "venueId": "sarofim-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Little Mermaid",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAv00p",
+      "occasionFacts": {
+        "run": 9
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-08-espn-uh-mbb-401906764",
+      "date": "2026-12-08",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-08-tm-Z7r9jZ1AAZ3JK",
+      "date": "2026-12-08",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-09-tm-G5dIZ_3VGsinY",
+      "date": "2026-12-09",
+      "start": "18:30",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-G5dIZ_4fpDlKO",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1500
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-G5dIZ_49maAl4",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6400
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1AAZ3Jp",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-espn-rice-mbb-401921100",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1339,
+        "low": 1224,
+        "high": 1633
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAASo8",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAZ3J9",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-G5dIZ_2QREWdK",
+      "date": "2026-12-10",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5000
+      }
+    },
+    {
+      "eventId": "2026-12-11-espn-rice-wbb-401913839",
+      "date": "2026-12-11",
+      "start": "11:15",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1061,
+        "low": 1039,
+        "high": 1310
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5dIZ_3Nx9Ruh",
+      "date": "2026-12-11",
+      "start": "15:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Low",
+        "why": "Silvestre Dangond and Randy Rogers Band: Live in Conc… 21 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10830
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAAV0y",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5dIZ_3NN_RfG",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 2.4,
+        "friction": "Low",
+        "why": "Silvestre Dangond and Randy Rogers Band: Live in Conc… 21 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10830
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5dIZ_8SudQDC",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "Trans-Siberian Orchestra 1.1 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5000
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAA41f",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "Trans-Siberian Orchestra 21 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6400
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAZKZv",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5dIZ_GVYbyCS",
+      "date": "2026-12-11",
+      "start": "20:30",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2711
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AA7376",
+      "date": "2026-12-11",
+      "start": "21:00",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAZKZe",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAAVPZ",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAee-y",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1.2,
+        "friction": "Low",
+        "why": "Florida State Seminoles Mens Basketball at Houston Hoopfest 21 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAZKZd",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7PFFp",
+      "date": "2026-12-12",
+      "start": null,
+      "read": {
+        "rating": 1.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-uh-wbb-401912974",
+      "date": "2026-12-13",
+      "start": "12:00",
+      "read": {
+        "rating": 4,
+        "friction": "Heavy",
+        "why": "LSU vs. Houston · Neutral site (MBB) next door, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAZKvv",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-uh-mbb-401921705",
+      "date": "2026-12-13",
+      "start": "14:30",
+      "read": {
+        "rating": 4,
+        "friction": "Heavy",
+        "why": "LSU vs. Houston · Neutral site (WBB) next door, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-sa-tsusports-com-6177",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "read": {
+        "rating": 4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 730,
+        "low": 539,
+        "high": 2171
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5dIZ_G5pXuCT",
+      "date": "2026-12-13",
+      "start": "18:00",
+      "read": {
+        "rating": 4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1500
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5dIZ_16CKFRY",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "read": {
+        "rating": 4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAZfa0",
+      "date": "2026-12-13",
+      "start": "19:30",
+      "read": {
+        "rating": 4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5dIZ_5Uot6tr",
+      "date": "2026-12-13",
+      "start": "20:00",
+      "read": {
+        "rating": 4,
+        "friction": "Low",
+        "why": "LSU vs. Houston · Neutral site (MBB) 1.1 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5000
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5dIZ_G5QXWNx",
+      "date": "2026-12-13",
+      "start": "20:00",
+      "read": {
+        "rating": 4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5dIZ_ppYF-mr",
+      "date": "2026-12-13",
+      "start": "20:00",
+      "read": {
+        "rating": 4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2711
+      }
+    },
+    {
+      "eventId": "2026-12-14-espn-rockets-401910111",
+      "date": "2026-12-14",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19015,
+        "low": 18361,
+        "high": 19015
+      }
+    },
+    {
+      "eventId": "2026-12-15-sa-pvpanthers-com-10911",
+      "date": "2026-12-15",
+      "start": "16:00",
+      "draw": {
+        "count": 626,
+        "low": 306,
+        "high": 817
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1AA7Aaw",
+      "date": "2026-12-15",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-15-tm-G5dIZ_3NPHLia",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "draw": {
+        "count": 3200
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1A7-MZx",
+      "date": "2026-12-15",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-16-espn-rice-mbb-401921101",
+      "date": "2026-12-16",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1339,
+        "low": 1224,
+        "high": 1633
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-G5dIZ_G5rZWY-",
+      "date": "2026-12-16",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3200
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-G5dIZ_37_wrzj",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-G5dIZ_K3XqhtV",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1500
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-rockets-401910128",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18958,
+        "low": 18306,
+        "high": 18958
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1A7-_rZ",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AA7AaS",
+      "date": "2026-12-17",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAZz-f",
+      "date": "2026-12-17",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-17-tm-G5dIZ_CNdjjoX",
+      "date": "2026-12-17",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2026-12-17-tm-G5dIZ_plbeF6v",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAAVPv",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-G5dIZ_fjO-n3i",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "draw": {
+        "count": 3200
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAZKAs",
+      "date": "2026-12-17",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-18-tm-G5dIZ_8FimMjA",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5dIZ_uhn2wgr",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1500
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5dIZ_3NhymqN",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3200
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5dIZ_65lROHi",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5000
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAZKAS",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-sa-tsusports-com-6178",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 730,
+        "low": 539,
+        "high": 2171
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAZKAV",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5dIZ_4lyAkWb",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5dIZ_65lYOHs",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 1.3,
+        "friction": "Low",
+        "why": "NieR: Orchestra Concert 21 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7xkft",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 1.3,
+        "friction": "Low",
+        "why": "Blue October 21 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6400
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAZKAg",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AA737-",
+      "date": "2026-12-19",
+      "start": "21:00",
+      "read": {
+        "rating": 1.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-texans-401873132",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 71018,
+        "low": 70981,
+        "high": 71049
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-rice-wbb-401913841",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 729,
+        "low": 723,
+        "high": 805
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAZKAM",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7P_08",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5dIZ_olflX7v",
+      "date": "2026-12-20",
+      "start": "18:30",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5dIZ_GSUcpuN",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAZKAU",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5dIZ_1SA9WEd",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "Keith Sweat w/ Kut Klose 21 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5000
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAA414",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "Blue October 21 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6400
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1AAZz-4",
+      "date": "2026-12-21",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-21-espn-uh-wbb-401922862",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "draw": {
+        "count": 847,
+        "low": 541,
+        "high": 937
+      }
+    },
+    {
+      "eventId": "2026-12-22-sa-pvpanthers-com-11231",
+      "date": "2026-12-22",
+      "start": "12:00"
+    },
+    {
+      "eventId": "2026-12-22-espn-rice-mbb-401921103",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "draw": {
+        "count": 1339,
+        "low": 1224,
+        "high": 1633
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-G5dIZ_GluCTsV",
+      "date": "2026-12-22",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1AAv00p",
+      "date": "2026-12-22",
+      "start": "19:30"
+    }
+  ]
+}

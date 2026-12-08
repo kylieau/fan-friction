@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-07",
+  "results": [
+    {
+      "eventId": "2026-12-07-espn-maryland-wbb-401918922",
+      "metroId": "washington-dc",
+      "date": "2026-12-07",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "umd-xfinity-center",
+      "homeTeamId": "maryland-wbb",
+      "home": {
+        "name": "Maryland",
+        "score": 88
+      },
+      "away": {
+        "name": "Lehigh",
+        "score": 39
+      },
+      "attendance": 4611,
+      "capturedAt": "2026-12-08T20:26:57.691Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    }
+  ]
+}

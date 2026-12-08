@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-07",
+  "results": [
+    {
+      "eventId": "2026-12-07-espn-seahawks-401873108",
+      "metroId": "seattle",
+      "date": "2026-12-07",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lumen-field",
+      "homeTeamId": "seahawks",
+      "home": {
+        "name": "Seahawks",
+        "score": 36
+      },
+      "away": {
+        "name": "Cowboys",
+        "score": 10
+      },
+      "attendance": 68680,
+      "capturedAt": "2026-12-08T20:26:48.453Z",
+      "duration": {
+        "minutes": 169,
+        "kind": "estimated"
+      },
+      "startedAt": "20:16"
+    }
+  ]
+}

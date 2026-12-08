@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-12-07",
+  "results": [
+    {
+      "eventId": "2026-12-07-espn-pacers-401937103",
+      "metroId": "indianapolis",
+      "date": "2026-12-07",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gainbridge-fieldhouse",
+      "homeTeamId": "pacers",
+      "home": {
+        "name": "Pacers",
+        "score": 138
+      },
+      "away": {
+        "name": "Heat",
+        "score": 110
+      },
+      "attendance": 16277,
+      "capturedAt": "2026-12-08T20:26:56.198Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    }
+  ]
+}

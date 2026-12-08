@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-12-07",
+  "results": [
+    {
+      "eventId": "2026-12-07-espn-vancouver-canucks-401892880",
+      "metroId": "vancouver",
+      "date": "2026-12-07",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rogers-arena",
+      "homeTeamId": "vancouver-canucks",
+      "home": {
+        "name": "Canucks",
+        "score": 2
+      },
+      "away": {
+        "name": "Capitals",
+        "score": 4
+      },
+      "attendance": 17889,
+      "capturedAt": "2026-12-08T20:26:54.539Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "21:12"
+    }
+  ]
+}

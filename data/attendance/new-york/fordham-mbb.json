@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "fordham-mbb",
-  "collectedOn": "2026-12-04",
+  "collectedOn": "2026-12-08",
   "games": [
     {
       "teamId": "fordham-mbb",
@@ -628,6 +628,17 @@
       "opponent": "St. Francis (IL)",
       "venueId": "rose-hill-gymnasium",
       "attendance": 1067,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-mbb",
+      "season": 2027,
+      "date": "2026-12-07",
+      "start": null,
+      "opponent": "FDU",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 1034,
       "kind": "announced",
       "sourceId": "sidearm"
     }

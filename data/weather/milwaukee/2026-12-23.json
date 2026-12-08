@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-23",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "milwaukee",
+      "venueId": "city",
+      "date": "2026-12-23",
+      "basis": "forecast",
+      "capturedAt": "2026-12-08T20:05:38.948Z",
+      "feelsLikeHighF": 32.8,
+      "feelsLikeLowF": 12.2,
+      "code": 71,
+      "precipProbability": 30,
+      "precipMm": 1
+    }
+  ]
+}

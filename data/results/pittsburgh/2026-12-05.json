@@ -20,7 +20,7 @@
         "score": 7
       },
       "attendance": 16364,
-      "capturedAt": "2026-12-06T17:05:51.885Z",
+      "capturedAt": "2026-12-08T20:26:52.534Z",
       "duration": {
         "minutes": 161,
         "kind": "estimated"
@@ -44,7 +44,7 @@
         "score": 50
       },
       "attendance": 6397,
-      "capturedAt": "2026-12-06T17:05:51.885Z",
+      "capturedAt": "2026-12-08T20:26:52.534Z",
       "duration": {
         "minutes": 125,
         "kind": "estimated"
@@ -61,14 +61,14 @@
       "homeTeamId": "robert-morris-mbb",
       "home": {
         "name": "Robert Morris",
-        "score": 59
+        "score": 57
       },
       "away": {
         "name": "Youngstown St",
         "score": 69
       },
       "attendance": 1185,
-      "capturedAt": "2026-12-06T17:05:51.885Z",
+      "capturedAt": "2026-12-08T20:26:52.534Z",
       "duration": {
         "minutes": 123,
         "kind": "estimated"
@@ -93,7 +93,7 @@
       },
       "attendance": 211,
       "note": "OT",
-      "capturedAt": "2026-12-06T17:05:51.885Z",
+      "capturedAt": "2026-12-08T20:26:52.534Z",
       "duration": {
         "minutes": 139,
         "kind": "estimated"

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-07",
+  "results": [
+    {
+      "eventId": "2026-12-07-espn-bulls-401937105",
+      "metroId": "chicago",
+      "date": "2026-12-07",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "united-center",
+      "homeTeamId": "bulls",
+      "home": {
+        "name": "Bulls",
+        "score": 91
+      },
+      "away": {
+        "name": "Nets",
+        "score": 118
+      },
+      "attendance": 17007,
+      "capturedAt": "2026-12-08T20:26:50.244Z",
+      "duration": {
+        "minutes": 126,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

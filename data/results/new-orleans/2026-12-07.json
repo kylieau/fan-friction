@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-07",
+  "results": [
+    {
+      "eventId": "2026-12-07-espn-lsuno-mbb-401925052",
+      "metroId": "new-orleans",
+      "date": "2026-12-07",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lakefront-arena",
+      "homeTeamId": "lsuno-mbb",
+      "home": {
+        "name": "LSU N Orleans",
+        "score": 77
+      },
+      "away": {
+        "name": "Texas A&M-CC",
+        "score": 86
+      },
+      "attendance": 633,
+      "capturedAt": "2026-12-08T20:26:56.936Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "19:30"
+    },
+    {
+      "eventId": "2026-12-07-espn-pelicans-401937106",
+      "metroId": "new-orleans",
+      "date": "2026-12-07",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "smoothie-king-center",
+      "homeTeamId": "pelicans",
+      "home": {
+        "name": "Pelicans",
+        "score": 119
+      },
+      "away": {
+        "name": "Warriors",
+        "score": 120
+      },
+      "attendance": 17163,
+      "capturedAt": "2026-12-08T20:26:56.936Z",
+      "duration": {
+        "minutes": 153,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

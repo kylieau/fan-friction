@@ -14560,10 +14560,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "all",
     "month": null,
     "count": 16897,
-    "low": 15808,
-    "high": 18359,
-    "games": 119,
-    "seasons": "2024–2026"
+    "low": 15822,
+    "high": 18392,
+    "games": 81,
+    "seasons": "2025–2027"
   },
   {
     "metroId": "columbus",
@@ -14571,11 +14571,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "opener",
     "month": null,
-    "count": 18614,
-    "low": 18549,
-    "high": 18621,
+    "count": 18484,
+    "low": 18346,
+    "high": 18556,
     "games": 3,
-    "seasons": "2024–2026"
+    "seasons": "2025–2027"
   },
   {
     "metroId": "columbus",
@@ -14583,11 +14583,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "preseason",
     "month": null,
-    "count": 11157,
-    "low": 10147,
-    "high": 12126,
-    "games": 12,
-    "seasons": "2024–2026"
+    "count": 11626,
+    "low": 10342,
+    "high": 12304,
+    "games": 10,
+    "seasons": "2025–2027"
   },
   {
     "metroId": "columbus",
@@ -14595,11 +14595,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "weekday",
     "month": null,
-    "count": 16156,
-    "low": 15088,
-    "high": 17289,
-    "games": 65,
-    "seasons": "2024–2026"
+    "count": 16044,
+    "low": 15091,
+    "high": 16877,
+    "games": 46,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "columbus",
@@ -14607,11 +14607,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "weekday",
     "month": 1,
-    "count": 15131,
-    "low": 14509,
-    "high": 15832,
-    "games": 10,
-    "seasons": "2024–2026"
+    "count": 15018,
+    "low": 14372,
+    "high": 15497,
+    "games": 9,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "columbus",
@@ -14619,11 +14619,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "weekday",
     "month": 2,
-    "count": 18472,
-    "low": 18017,
-    "high": 18559,
-    "games": 4,
-    "seasons": "2024–2026"
+    "count": 18553,
+    "low": 17725,
+    "high": 18564,
+    "games": 3,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "columbus",
@@ -14631,11 +14631,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "weekday",
     "month": 3,
-    "count": 16689,
-    "low": 16074,
-    "high": 17433,
-    "games": 12,
-    "seasons": "2024–2026"
+    "count": 16669,
+    "low": 16156,
+    "high": 16757,
+    "games": 9,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "columbus",
@@ -14643,11 +14643,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "weekday",
     "month": 4,
-    "count": 16731,
-    "low": 16213,
-    "high": 18244,
-    "games": 9,
-    "seasons": "2024–2026"
+    "count": 17325,
+    "low": 15805,
+    "high": 18355,
+    "games": 6,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "columbus",
@@ -14656,10 +14656,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "weekday",
     "month": 10,
     "count": 15682,
-    "low": 14932,
-    "high": 16464,
-    "games": 8,
-    "seasons": "2024–2026"
+    "low": 14948,
+    "high": 16450,
+    "games": 6,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "columbus",
@@ -14667,11 +14667,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "weekday",
     "month": 11,
-    "count": 15697,
-    "low": 14698,
-    "high": 16605,
-    "games": 12,
-    "seasons": "2024–2026"
+    "count": 16260,
+    "low": 15485,
+    "high": 16632,
+    "games": 5,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "columbus",
@@ -14680,10 +14680,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "weekday",
     "month": 12,
     "count": 15630,
-    "low": 15066,
-    "high": 16604,
-    "games": 10,
-    "seasons": "2024–2026"
+    "low": 15006,
+    "high": 16176,
+    "games": 8,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "columbus",
@@ -14691,11 +14691,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "friday",
     "month": null,
-    "count": 18194,
-    "low": 16276,
-    "high": 18586,
-    "games": 13,
-    "seasons": "2024–2026"
+    "count": 17954,
+    "low": 17052,
+    "high": 18408,
+    "games": 8,
+    "seasons": "2025–2027"
   },
   {
     "metroId": "columbus",
@@ -14713,25 +14713,13 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "metroId": "columbus",
     "teamId": "blue-jackets",
     "venueId": "nationwide-arena",
-    "dayClass": "friday",
-    "month": 12,
-    "count": 17115,
-    "low": 15673,
-    "high": 18592,
-    "games": 4,
-    "seasons": "2024–2025"
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "venueId": "nationwide-arena",
     "dayClass": "saturday",
     "month": null,
-    "count": 18222,
-    "low": 17008,
-    "high": 18767,
-    "games": 34,
-    "seasons": "2024–2026"
+    "count": 18272,
+    "low": 17048,
+    "high": 18782,
+    "games": 23,
+    "seasons": "2025–2027"
   },
   {
     "metroId": "columbus",
@@ -14739,11 +14727,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "saturday",
     "month": 1,
-    "count": 18588,
-    "low": 18079,
-    "high": 18790,
-    "games": 7,
-    "seasons": "2024–2026"
+    "count": 18672,
+    "low": 18114,
+    "high": 18837,
+    "games": 4,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "columbus",
@@ -14751,11 +14739,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "saturday",
     "month": 2,
-    "count": 18843,
-    "low": 18796,
-    "high": 18888,
-    "games": 4,
-    "seasons": "2024–2026"
+    "count": 18809,
+    "low": 18782,
+    "high": 18867,
+    "games": 3,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "columbus",
@@ -14763,23 +14751,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "saturday",
     "month": 3,
-    "count": 18668,
-    "low": 18033,
-    "high": 18869,
-    "games": 7,
-    "seasons": "2024–2026"
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "venueId": "nationwide-arena",
-    "dayClass": "saturday",
-    "month": 4,
-    "count": 18323,
-    "low": 18298,
-    "high": 18484,
-    "games": 3,
-    "seasons": "2024–2026"
+    "count": 18766,
+    "low": 18617,
+    "high": 18867,
+    "games": 4,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "columbus",
@@ -14787,11 +14763,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "saturday",
     "month": 10,
-    "count": 16171,
-    "low": 15723,
-    "high": 16609,
-    "games": 4,
-    "seasons": "2024–2026"
+    "count": 16876,
+    "low": 16349,
+    "high": 17026,
+    "games": 3,
+    "seasons": "2025–2027"
   },
   {
     "metroId": "columbus",
@@ -14811,11 +14787,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "saturday",
     "month": 12,
-    "count": 17688,
-    "low": 17288,
-    "high": 17783,
-    "games": 6,
-    "seasons": "2024–2026"
+    "count": 17413,
+    "low": 17114,
+    "high": 17675,
+    "games": 4,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "columbus",
@@ -14823,11 +14799,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "nationwide-arena",
     "dayClass": "sunday",
     "month": null,
-    "count": 18223,
-    "low": 17241,
-    "high": 18413,
-    "games": 7,
-    "seasons": "2024–2026"
+    "count": 18378,
+    "low": 18220,
+    "high": 18570,
+    "games": 4,
+    "seasons": "2026"
   },
   {
     "metroId": "columbus",
@@ -21330,8 +21306,8 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "count": 19515,
     "low": 19515,
     "high": 19515,
-    "games": 119,
-    "seasons": "2024–2026"
+    "games": 83,
+    "seasons": "2025–2027"
   },
   {
     "metroId": "detroit",
@@ -21343,7 +21319,7 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "low": 18716,
     "high": 19515,
     "games": 3,
-    "seasons": "2024–2026"
+    "seasons": "2025–2027"
   },
   {
     "metroId": "detroit",
@@ -21351,11 +21327,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "little-caesars-arena",
     "dayClass": "preseason",
     "month": null,
-    "count": 13850,
-    "low": 11113,
-    "high": 15925,
-    "games": 11,
-    "seasons": "2024–2026"
+    "count": 15374,
+    "low": 11219,
+    "high": 16232,
+    "games": 10,
+    "seasons": "2025–2027"
   },
   {
     "metroId": "detroit",
@@ -21364,10 +21340,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "weekday",
     "month": null,
     "count": 19515,
-    "low": 18809,
+    "low": 18803,
     "high": 19515,
-    "games": 58,
-    "seasons": "2024–2026"
+    "games": 37,
+    "seasons": "2025–2027"
   },
   {
     "metroId": "detroit",
@@ -21376,22 +21352,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "weekday",
     "month": 1,
     "count": 19515,
-    "low": 18899,
+    "low": 18725,
     "high": 19515,
-    "games": 12,
-    "seasons": "2024–2026"
-  },
-  {
-    "metroId": "detroit",
-    "teamId": "red-wings",
-    "venueId": "little-caesars-arena",
-    "dayClass": "weekday",
-    "month": 2,
-    "count": 19515,
-    "low": 19515,
-    "high": 19515,
-    "games": 4,
-    "seasons": "2024–2025"
+    "games": 8,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "detroit",
@@ -21400,10 +21364,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "weekday",
     "month": 3,
     "count": 19515,
-    "low": 18724,
+    "low": 19358,
     "high": 19515,
-    "games": 11,
-    "seasons": "2024–2026"
+    "games": 8,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "detroit",
@@ -21411,11 +21375,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "little-caesars-arena",
     "dayClass": "weekday",
     "month": 4,
-    "count": 18669,
-    "low": 18197,
-    "high": 19515,
-    "games": 5,
-    "seasons": "2024–2026"
+    "count": 18197,
+    "low": 17942,
+    "high": 18433,
+    "games": 3,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "detroit",
@@ -21424,10 +21388,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "weekday",
     "month": 10,
     "count": 18780,
-    "low": 18256,
-    "high": 19205,
-    "games": 7,
-    "seasons": "2024–2026"
+    "low": 18655,
+    "high": 19515,
+    "games": 5,
+    "seasons": "2025–2027"
   },
   {
     "metroId": "detroit",
@@ -21436,10 +21400,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "weekday",
     "month": 11,
     "count": 19515,
-    "low": 18942,
+    "low": 19139,
     "high": 19515,
-    "games": 10,
-    "seasons": "2024–2026"
+    "games": 6,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "detroit",
@@ -21450,8 +21414,8 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "count": 19515,
     "low": 19515,
     "high": 19515,
-    "games": 9,
-    "seasons": "2024–2026"
+    "games": 6,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "detroit",
@@ -21462,8 +21426,8 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "count": 19515,
     "low": 19515,
     "high": 19515,
-    "games": 13,
-    "seasons": "2024–2026"
+    "games": 11,
+    "seasons": "2025–2027"
   },
   {
     "metroId": "detroit",
@@ -21481,25 +21445,13 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "metroId": "detroit",
     "teamId": "red-wings",
     "venueId": "little-caesars-arena",
-    "dayClass": "friday",
-    "month": 12,
-    "count": 19515,
-    "low": 19515,
-    "high": 19515,
-    "games": 4,
-    "seasons": "2024–2025"
-  },
-  {
-    "metroId": "detroit",
-    "teamId": "red-wings",
-    "venueId": "little-caesars-arena",
     "dayClass": "saturday",
     "month": null,
     "count": 19515,
     "low": 19515,
     "high": 19515,
-    "games": 31,
-    "seasons": "2024–2026"
+    "games": 21,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "detroit",
@@ -21510,20 +21462,8 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "count": 19515,
     "low": 19515,
     "high": 19515,
-    "games": 5,
-    "seasons": "2024–2026"
-  },
-  {
-    "metroId": "detroit",
-    "teamId": "red-wings",
-    "venueId": "little-caesars-arena",
-    "dayClass": "saturday",
-    "month": 2,
-    "count": 19515,
-    "low": 19515,
-    "high": 19515,
-    "games": 4,
-    "seasons": "2024–2025"
+    "games": 3,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "detroit",
@@ -21534,8 +21474,8 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "count": 19515,
     "low": 19515,
     "high": 19515,
-    "games": 5,
-    "seasons": "2024–2026"
+    "games": 3,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "detroit",
@@ -21556,10 +21496,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "saturday",
     "month": 11,
     "count": 19515,
-    "low": 19336,
+    "low": 19515,
     "high": 19515,
-    "games": 7,
-    "seasons": "2024–2026"
+    "games": 5,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "detroit",
@@ -21570,8 +21510,8 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "count": 19515,
     "low": 19515,
     "high": 19515,
-    "games": 6,
-    "seasons": "2024–2026"
+    "games": 4,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "detroit",
@@ -21582,32 +21522,8 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "count": 19515,
     "low": 19515,
     "high": 19515,
-    "games": 17,
-    "seasons": "2024–2026"
-  },
-  {
-    "metroId": "detroit",
-    "teamId": "red-wings",
-    "venueId": "little-caesars-arena",
-    "dayClass": "sunday",
-    "month": 1,
-    "count": 19515,
-    "low": 19515,
-    "high": 19515,
-    "games": 3,
-    "seasons": "2024–2026"
-  },
-  {
-    "metroId": "detroit",
-    "teamId": "red-wings",
-    "venueId": "little-caesars-arena",
-    "dayClass": "sunday",
-    "month": 4,
-    "count": 19515,
-    "low": 18704,
-    "high": 19515,
-    "games": 3,
-    "seasons": "2024–2026"
+    "games": 14,
+    "seasons": "2025–2027"
   },
   {
     "metroId": "detroit",
@@ -21616,10 +21532,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "sunday",
     "month": 10,
     "count": 19515,
-    "low": 18571,
+    "low": 18471,
     "high": 19515,
     "games": 3,
-    "seasons": "2024–2026"
+    "seasons": "2025–2027"
   },
   {
     "metroId": "detroit",
@@ -55696,10 +55612,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "all",
     "month": null,
     "count": 4725,
-    "low": 3716,
-    "high": 6282,
-    "games": 99,
-    "seasons": "2023–2025"
+    "low": 3724,
+    "high": 6268,
+    "games": 69,
+    "seasons": "2024–2026"
   },
   {
     "metroId": "portland",
@@ -55707,11 +55623,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "opener",
     "month": null,
-    "count": 4312,
-    "low": 4162,
-    "high": 5646,
+    "count": 5372,
+    "low": 4842,
+    "high": 6176,
     "games": 3,
-    "seasons": "2023–2025"
+    "seasons": "2024–2026"
   },
   {
     "metroId": "portland",
@@ -55719,35 +55635,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "weekday",
     "month": null,
-    "count": 2896,
-    "low": 2520,
-    "high": 3374,
-    "games": 17,
-    "seasons": "2023–2025"
-  },
-  {
-    "metroId": "portland",
-    "teamId": "portland-winterhawks",
-    "venueId": "veterans-memorial-coliseum",
-    "dayClass": "weekday",
-    "month": 1,
-    "count": 2896,
-    "low": 2705,
-    "high": 3463,
-    "games": 3,
-    "seasons": "2023–2025"
-  },
-  {
-    "metroId": "portland",
-    "teamId": "portland-winterhawks",
-    "venueId": "veterans-memorial-coliseum",
-    "dayClass": "weekday",
-    "month": 2,
-    "count": 3419,
-    "low": 3077,
-    "high": 3739,
-    "games": 3,
-    "seasons": "2023–2025"
+    "count": 2945,
+    "low": 2554,
+    "high": 3282,
+    "games": 10,
+    "seasons": "2024–2025"
   },
   {
     "metroId": "portland",
@@ -55755,23 +55647,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "weekday",
     "month": 11,
-    "count": 2520,
-    "low": 2283,
-    "high": 3007,
-    "games": 5,
-    "seasons": "2023–2025"
-  },
-  {
-    "metroId": "portland",
-    "teamId": "portland-winterhawks",
-    "venueId": "veterans-memorial-coliseum",
-    "dayClass": "weekday",
-    "month": 12,
-    "count": 3374,
-    "low": 2949,
-    "high": 4919,
-    "games": 3,
-    "seasons": "2023–2024"
+    "count": 2402,
+    "low": 2261,
+    "high": 2642,
+    "games": 4,
+    "seasons": "2024–2025"
   },
   {
     "metroId": "portland",
@@ -55779,11 +55659,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "friday",
     "month": null,
-    "count": 4585,
-    "low": 3958,
-    "high": 5802,
-    "games": 23,
-    "seasons": "2023–2025"
+    "count": 4349,
+    "low": 3766,
+    "high": 5824,
+    "games": 18,
+    "seasons": "2024–2026"
   },
   {
     "metroId": "portland",
@@ -55791,11 +55671,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "friday",
     "month": 1,
-    "count": 4806,
-    "low": 4437,
-    "high": 6105,
-    "games": 5,
-    "seasons": "2023–2025"
+    "count": 5456,
+    "low": 4633,
+    "high": 6153,
+    "games": 4,
+    "seasons": "2024–2025"
   },
   {
     "metroId": "portland",
@@ -55804,10 +55684,22 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "friday",
     "month": 3,
     "count": 5847,
-    "low": 5307,
-    "high": 6033,
-    "games": 5,
-    "seasons": "2023–2025"
+    "low": 5577,
+    "high": 6190,
+    "games": 3,
+    "seasons": "2024–2025"
+  },
+  {
+    "metroId": "portland",
+    "teamId": "portland-winterhawks",
+    "venueId": "veterans-memorial-coliseum",
+    "dayClass": "friday",
+    "month": 10,
+    "count": 2819,
+    "low": 2554,
+    "high": 3263,
+    "games": 3,
+    "seasons": "2025–2026"
   },
   {
     "metroId": "portland",
@@ -55815,23 +55707,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "friday",
     "month": 11,
-    "count": 4009,
-    "low": 3952,
-    "high": 4451,
-    "games": 6,
-    "seasons": "2023–2025"
-  },
-  {
-    "metroId": "portland",
-    "teamId": "portland-winterhawks",
-    "venueId": "veterans-memorial-coliseum",
-    "dayClass": "friday",
-    "month": 12,
-    "count": 3299,
-    "low": 3256,
-    "high": 4953,
-    "games": 3,
-    "seasons": "2023–2024"
+    "count": 3969,
+    "low": 3946,
+    "high": 4048,
+    "games": 5,
+    "seasons": "2024–2025"
   },
   {
     "metroId": "portland",
@@ -55839,11 +55719,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "saturday",
     "month": null,
-    "count": 6083,
-    "low": 4705,
-    "high": 6996,
-    "games": 39,
-    "seasons": "2023–2025"
+    "count": 5784,
+    "low": 4630,
+    "high": 6660,
+    "games": 27,
+    "seasons": "2024–2026"
   },
   {
     "metroId": "portland",
@@ -55852,10 +55732,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "saturday",
     "month": 1,
     "count": 5784,
-    "low": 5600,
-    "high": 6389,
-    "games": 7,
-    "seasons": "2023–2025"
+    "low": 5565,
+    "high": 6323,
+    "games": 5,
+    "seasons": "2024–2025"
   },
   {
     "metroId": "portland",
@@ -55863,11 +55743,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "saturday",
     "month": 2,
-    "count": 6587,
-    "low": 6200,
-    "high": 6996,
-    "games": 7,
-    "seasons": "2023–2025"
+    "count": 6268,
+    "low": 6132,
+    "high": 6865,
+    "games": 5,
+    "seasons": "2024–2025"
   },
   {
     "metroId": "portland",
@@ -55875,11 +55755,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "saturday",
     "month": 3,
-    "count": 7625,
-    "low": 6537,
-    "high": 8355,
-    "games": 6,
-    "seasons": "2023–2025"
+    "count": 7996,
+    "low": 7625,
+    "high": 8292,
+    "games": 3,
+    "seasons": "2024–2025"
   },
   {
     "metroId": "portland",
@@ -55887,11 +55767,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "saturday",
     "month": 10,
-    "count": 3756,
-    "low": 3722,
-    "high": 3850,
+    "count": 3726,
+    "low": 3719,
+    "high": 3742,
     "games": 4,
-    "seasons": "2023–2024"
+    "seasons": "2024–2026"
   },
   {
     "metroId": "portland",
@@ -55899,11 +55779,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "saturday",
     "month": 11,
-    "count": 4725,
-    "low": 4685,
-    "high": 4800,
-    "games": 5,
-    "seasons": "2023–2025"
+    "count": 4705,
+    "low": 4585,
+    "high": 4744,
+    "games": 4,
+    "seasons": "2024–2025"
   },
   {
     "metroId": "portland",
@@ -55912,10 +55792,10 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "dayClass": "saturday",
     "month": 12,
     "count": 5678,
-    "low": 4599,
-    "high": 7548,
-    "games": 10,
-    "seasons": "2023–2025"
+    "low": 4763,
+    "high": 7113,
+    "games": 6,
+    "seasons": "2024–2025"
   },
   {
     "metroId": "portland",
@@ -55923,23 +55803,11 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "sunday",
     "month": null,
-    "count": 4561,
-    "low": 3428,
-    "high": 5856,
-    "games": 20,
-    "seasons": "2023–2025"
-  },
-  {
-    "metroId": "portland",
-    "teamId": "portland-winterhawks",
-    "venueId": "veterans-memorial-coliseum",
-    "dayClass": "sunday",
-    "month": 2,
-    "count": 6343,
-    "low": 6018,
-    "high": 6836,
-    "games": 3,
-    "seasons": "2023–2025"
+    "count": 5088,
+    "low": 3972,
+    "high": 6825,
+    "games": 14,
+    "seasons": "2024–2025"
   },
   {
     "metroId": "portland",
@@ -55958,36 +55826,12 @@ export const EXPECTED_DRAWS: ExpectedDrawRow[] = [
     "teamId": "portland-winterhawks",
     "venueId": "veterans-memorial-coliseum",
     "dayClass": "sunday",
-    "month": 10,
-    "count": 3232,
-    "low": 3091,
-    "high": 3245,
-    "games": 3,
-    "seasons": "2023–2025"
-  },
-  {
-    "metroId": "portland",
-    "teamId": "portland-winterhawks",
-    "venueId": "veterans-memorial-coliseum",
-    "dayClass": "sunday",
-    "month": 11,
-    "count": 3485,
-    "low": 3119,
-    "high": 3868,
-    "games": 3,
-    "seasons": "2023–2025"
-  },
-  {
-    "metroId": "portland",
-    "teamId": "portland-winterhawks",
-    "venueId": "veterans-memorial-coliseum",
-    "dayClass": "sunday",
     "month": 12,
-    "count": 6986,
-    "low": 3943,
-    "high": 8588,
-    "games": 5,
-    "seasons": "2023–2025"
+    "count": 7787,
+    "low": 6225,
+    "high": 8902,
+    "games": 4,
+    "seasons": "2024–2025"
   },
   {
     "metroId": "portland",
@@ -76009,8 +75853,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "chicago",
     "teamId": "bulls",
     "season": 2027,
-    "level": 0.977,
-    "games": 10
+    "level": 0.974,
+    "games": 11
   },
   {
     "metroId": "chicago",
@@ -76092,9 +75936,9 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
   {
     "metroId": "columbus",
     "teamId": "blue-jackets",
-    "season": 2027,
-    "level": 0.966,
-    "games": 14
+    "season": 2028,
+    "level": 0.949,
+    "games": 11
   },
   {
     "metroId": "columbus",
@@ -76245,6 +76089,13 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
   },
   {
     "metroId": "detroit",
+    "teamId": "michigan-wbb",
+    "season": 2027,
+    "level": 1.311,
+    "games": 5
+  },
+  {
+    "metroId": "detroit",
     "teamId": "pistons",
     "season": 2027,
     "level": 1.031,
@@ -76253,9 +76104,9 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
   {
     "metroId": "detroit",
     "teamId": "red-wings",
-    "season": 2027,
-    "level": 0.935,
-    "games": 16
+    "season": 2028,
+    "level": 0.937,
+    "games": 12
   },
   {
     "metroId": "edmonton",
@@ -76331,8 +76182,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "houston",
     "teamId": "uh-wbb",
     "season": 2027,
-    "level": 0.769,
-    "games": 7
+    "level": 0.764,
+    "games": 8
   },
   {
     "metroId": "indianapolis",
@@ -76695,15 +76546,15 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "new-orleans",
     "teamId": "lsuno-mbb",
     "season": 2027,
-    "level": 0.993,
-    "games": 5
+    "level": 0.947,
+    "games": 6
   },
   {
     "metroId": "new-orleans",
     "teamId": "pelicans",
     "season": 2027,
-    "level": 1.017,
-    "games": 13
+    "level": 1.028,
+    "games": 14
   },
   {
     "metroId": "new-orleans",
@@ -76765,8 +76616,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "new-york",
     "teamId": "fordham-mbb",
     "season": 2027,
-    "level": 1.036,
-    "games": 6
+    "level": 0.888,
+    "games": 7
   },
   {
     "metroId": "new-york",
@@ -76815,7 +76666,7 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "ny-rangers",
     "season": 2028,
     "level": 1,
-    "games": 13
+    "games": 14
   },
   {
     "metroId": "new-york",
@@ -76823,6 +76674,13 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "season": 2027,
     "level": 0.939,
     "games": 9
+  },
+  {
+    "metroId": "new-york",
+    "teamId": "seton-hall-mbb",
+    "season": 2027,
+    "level": 0.852,
+    "games": 5
   },
   {
     "metroId": "new-york",
@@ -77044,9 +76902,9 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
   {
     "metroId": "portland",
     "teamId": "portland-winterhawks",
-    "season": 2026,
-    "level": 0.945,
-    "games": 12
+    "season": 2027,
+    "level": 0.942,
+    "games": 8
   },
   {
     "metroId": "portland",
@@ -77284,7 +77142,7 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "seahawks",
     "season": 2027,
     "level": 1,
-    "games": 4
+    "games": 5
   },
   {
     "metroId": "seattle",
@@ -77332,8 +77190,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "st-louis",
     "teamId": "siue-wbb",
     "season": 2027,
-    "level": 0.88,
-    "games": 5
+    "level": 0.999,
+    "games": 6
   },
   {
     "metroId": "st-louis",
@@ -77368,7 +77226,7 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "raptors",
     "season": 2027,
     "level": 1,
-    "games": 11
+    "games": 12
   },
   {
     "metroId": "toronto",
@@ -77382,7 +77240,7 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "vancouver-canucks",
     "season": 2028,
     "level": 0.916,
-    "games": 11
+    "games": 12
   },
   {
     "metroId": "vancouver",
@@ -77458,8 +77316,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "washington-dc",
     "teamId": "maryland-wbb",
     "season": 2027,
-    "level": 0.853,
-    "games": 6
+    "level": 0.863,
+    "games": 7
   },
   {
     "metroId": "washington-dc",
@@ -82439,8 +82297,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "chicago",
     "teamId": "bulls",
     "opponent": "nets",
-    "ratio": 0.998,
-    "games": 4
+    "ratio": 0.969,
+    "games": 5
   },
   {
     "metroId": "chicago",
@@ -84469,218 +84327,218 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "columbus",
     "teamId": "blue-jackets",
     "opponent": "avalanche",
-    "ratio": 1.02,
-    "games": 4
+    "ratio": 0.994,
+    "games": 3
   },
   {
     "metroId": "columbus",
     "teamId": "blue-jackets",
     "opponent": "blackhawks",
-    "ratio": 1.012,
-    "games": 3
+    "ratio": 1,
+    "games": 2
   },
   {
     "metroId": "columbus",
     "teamId": "blue-jackets",
     "opponent": "blues",
-    "ratio": 1.008,
-    "games": 3
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "bruins",
-    "ratio": 1.024,
-    "games": 5
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "canadiens",
-    "ratio": 0.995,
-    "games": 4
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "canucks",
-    "ratio": 0.995,
-    "games": 3
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "capitals",
-    "ratio": 1.023,
-    "games": 5
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "devils",
-    "ratio": 1.029,
-    "games": 7
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "ducks",
-    "ratio": 0.974,
-    "games": 3
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "flames",
-    "ratio": 0.953,
-    "games": 3
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "flyers",
-    "ratio": 1.002,
-    "games": 6
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "golden-knights",
-    "ratio": 1.009,
-    "games": 4
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "hurricanes",
-    "ratio": 1.011,
-    "games": 6
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "islanders",
-    "ratio": 0.998,
-    "games": 6
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "jets",
-    "ratio": 0.976,
-    "games": 3
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "kings",
-    "ratio": 0.967,
-    "games": 3
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "kraken",
-    "ratio": 1.006,
-    "games": 3
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "lightning",
-    "ratio": 0.973,
-    "games": 6
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "mammoth",
     "ratio": 1.012,
     "games": 2
   },
   {
     "metroId": "columbus",
     "teamId": "blue-jackets",
-    "opponent": "maple-leafs",
+    "opponent": "bruins",
+    "ratio": 1.01,
+    "games": 3
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "canadiens",
+    "ratio": 0.987,
+    "games": 3
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "canucks",
+    "ratio": 1.003,
+    "games": 2
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "capitals",
     "ratio": 1.011,
-    "games": 6
+    "games": 4
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "devils",
+    "ratio": 1.018,
+    "games": 5
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "ducks",
+    "ratio": 0.975,
+    "games": 2
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "flames",
+    "ratio": 0.965,
+    "games": 2
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "flyers",
+    "ratio": 0.993,
+    "games": 4
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "golden-knights",
+    "ratio": 0.998,
+    "games": 3
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "hurricanes",
+    "ratio": 1.012,
+    "games": 4
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "islanders",
+    "ratio": 0.997,
+    "games": 4
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "jets",
+    "ratio": 0.986,
+    "games": 2
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "kings",
+    "ratio": 0.971,
+    "games": 2
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "kraken",
+    "ratio": 1.006,
+    "games": 2
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "lightning",
+    "ratio": 0.961,
+    "games": 4
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "mammoth",
+    "ratio": 1.004,
+    "games": 2
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "maple-leafs",
+    "ratio": 0.996,
+    "games": 4
   },
   {
     "metroId": "columbus",
     "teamId": "blue-jackets",
     "opponent": "oilers",
-    "ratio": 1.052,
-    "games": 3
+    "ratio": 1.035,
+    "games": 2
   },
   {
     "metroId": "columbus",
     "teamId": "blue-jackets",
     "opponent": "panthers",
-    "ratio": 0.97,
-    "games": 6
+    "ratio": 0.95,
+    "games": 5
   },
   {
     "metroId": "columbus",
     "teamId": "blue-jackets",
     "opponent": "penguins",
-    "ratio": 1.001,
-    "games": 6
+    "ratio": 0.993,
+    "games": 4
   },
   {
     "metroId": "columbus",
     "teamId": "blue-jackets",
     "opponent": "predators",
-    "ratio": 0.983,
-    "games": 3
+    "ratio": 0.984,
+    "games": 2
   },
   {
     "metroId": "columbus",
     "teamId": "blue-jackets",
     "opponent": "rangers",
-    "ratio": 0.99,
-    "games": 7
+    "ratio": 0.98,
+    "games": 5
   },
   {
     "metroId": "columbus",
     "teamId": "blue-jackets",
     "opponent": "red-wings",
-    "ratio": 1.029,
-    "games": 4
+    "ratio": 1.019,
+    "games": 3
   },
   {
     "metroId": "columbus",
     "teamId": "blue-jackets",
     "opponent": "sabres",
-    "ratio": 1.034,
-    "games": 5
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "senators",
-    "ratio": 0.948,
-    "games": 5
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "sharks",
-    "ratio": 1.004,
-    "games": 3
-  },
-  {
-    "metroId": "columbus",
-    "teamId": "blue-jackets",
-    "opponent": "stars",
-    "ratio": 0.97,
+    "ratio": 1.043,
     "games": 4
   },
   {
     "metroId": "columbus",
     "teamId": "blue-jackets",
-    "opponent": "wild",
-    "ratio": 0.992,
+    "opponent": "senators",
+    "ratio": 0.956,
     "games": 3
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "sharks",
+    "ratio": 1.01,
+    "games": 2
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "stars",
+    "ratio": 0.965,
+    "games": 3
+  },
+  {
+    "metroId": "columbus",
+    "teamId": "blue-jackets",
+    "opponent": "wild",
+    "ratio": 0.986,
+    "games": 2
   },
   {
     "metroId": "columbus",
@@ -87745,134 +87603,134 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "avalanche",
-    "ratio": 0.978,
-    "games": 4
+    "ratio": 0.97,
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "blackhawks",
-    "ratio": 1.008,
-    "games": 4
+    "ratio": 1.011,
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "blue-jackets",
-    "ratio": 0.983,
-    "games": 5
+    "ratio": 0.994,
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "blues",
-    "ratio": 0.978,
-    "games": 4
+    "ratio": 0.97,
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "bruins",
-    "ratio": 0.983,
-    "games": 7
+    "ratio": 0.98,
+    "games": 5
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "canadiens",
-    "ratio": 1.003,
-    "games": 6
-  },
-  {
-    "metroId": "detroit",
-    "teamId": "red-wings",
-    "opponent": "canucks",
-    "ratio": 0.972,
+    "ratio": 1.004,
     "games": 4
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
+    "opponent": "canucks",
+    "ratio": 0.969,
+    "games": 3
+  },
+  {
+    "metroId": "detroit",
+    "teamId": "red-wings",
     "opponent": "capitals",
-    "ratio": 1.002,
-    "games": 5
+    "ratio": 1,
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "devils",
-    "ratio": 0.999,
-    "games": 5
+    "ratio": 0.995,
+    "games": 4
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "ducks",
     "ratio": 1,
-    "games": 3
+    "games": 2
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "flames",
-    "ratio": 0.973,
-    "games": 4
+    "ratio": 0.97,
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "flyers",
-    "ratio": 0.985,
-    "games": 6
+    "ratio": 0.983,
+    "games": 4
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "golden-knights",
     "ratio": 1,
-    "games": 4
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "hurricanes",
     "ratio": 0.99,
-    "games": 4
-  },
-  {
-    "metroId": "detroit",
-    "teamId": "red-wings",
-    "opponent": "islanders",
-    "ratio": 0.991,
-    "games": 6
-  },
-  {
-    "metroId": "detroit",
-    "teamId": "red-wings",
-    "opponent": "jets",
-    "ratio": 0.974,
-    "games": 4
-  },
-  {
-    "metroId": "detroit",
-    "teamId": "red-wings",
-    "opponent": "kings",
-    "ratio": 0.984,
     "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
-    "opponent": "kraken",
-    "ratio": 0.973,
+    "opponent": "islanders",
+    "ratio": 0.994,
     "games": 4
+  },
+  {
+    "metroId": "detroit",
+    "teamId": "red-wings",
+    "opponent": "jets",
+    "ratio": 0.968,
+    "games": 3
+  },
+  {
+    "metroId": "detroit",
+    "teamId": "red-wings",
+    "opponent": "kings",
+    "ratio": 0.985,
+    "games": 2
+  },
+  {
+    "metroId": "detroit",
+    "teamId": "red-wings",
+    "opponent": "kraken",
+    "ratio": 0.971,
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "lightning",
     "ratio": 1,
-    "games": 6
+    "games": 4
   },
   {
     "metroId": "detroit",
@@ -87886,70 +87744,70 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "teamId": "red-wings",
     "opponent": "oilers",
     "ratio": 1,
-    "games": 3
+    "games": 2
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "panthers",
-    "ratio": 0.992,
-    "games": 5
+    "ratio": 0.999,
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "penguins",
     "ratio": 0.994,
-    "games": 4
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "predators",
     "ratio": 0.974,
-    "games": 4
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "rangers",
-    "ratio": 1.004,
-    "games": 5
+    "ratio": 1.003,
+    "games": 4
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "sabres",
     "ratio": 0.996,
-    "games": 5
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "senators",
-    "ratio": 0.99,
-    "games": 7
+    "ratio": 0.984,
+    "games": 5
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "sharks",
-    "ratio": 0.983,
-    "games": 4
+    "ratio": 0.977,
+    "games": 3
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "stars",
-    "ratio": 0.998,
-    "games": 3
+    "ratio": 1.003,
+    "games": 2
   },
   {
     "metroId": "detroit",
     "teamId": "red-wings",
     "opponent": "wild",
-    "ratio": 0.973,
-    "games": 3
+    "ratio": 0.977,
+    "games": 2
   },
   {
     "metroId": "detroit",
@@ -94108,8 +93966,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "mexico-city",
     "teamId": "capitanes",
     "opponent": "vipers",
-    "ratio": 0.821,
-    "games": 4
+    "ratio": 0.871,
+    "games": 5
   },
   {
     "metroId": "mexico-city",
@@ -99225,8 +99083,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "new-orleans",
     "teamId": "lsuno-mbb",
     "opponent": "texas-a-m-cc",
-    "ratio": 0.893,
-    "games": 3
+    "ratio": 0.899,
+    "games": 4
   },
   {
     "metroId": "new-orleans",
@@ -99498,8 +99356,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "new-orleans",
     "teamId": "pelicans",
     "opponent": "warriors",
-    "ratio": 1.026,
-    "games": 6
+    "ratio": 1.027,
+    "games": 7
   },
   {
     "metroId": "new-orleans",
@@ -100149,8 +100007,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "new-york",
     "teamId": "fordham-mbb",
     "opponent": "fdu",
-    "ratio": 0.755,
-    "games": 3
+    "ratio": 0.754,
+    "games": 4
   },
   {
     "metroId": "new-york",
@@ -101437,8 +101295,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "new-york",
     "teamId": "ny-rangers",
     "opponent": "devils",
-    "ratio": 1.002,
-    "games": 4
+    "ratio": 1.001,
+    "games": 5
   },
   {
     "metroId": "new-york",
@@ -101817,6 +101675,13 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "opponent": "monmouth",
     "ratio": 1.044,
     "games": 3
+  },
+  {
+    "metroId": "new-york",
+    "teamId": "seton-hall-mbb",
+    "opponent": "njit",
+    "ratio": 0.9,
+    "games": 2
   },
   {
     "metroId": "new-york",
@@ -106134,113 +105999,78 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "opponent": "americans",
-    "ratio": 1.051,
-    "games": 9
-  },
-  {
-    "metroId": "portland",
-    "teamId": "portland-winterhawks",
-    "opponent": "blades",
-    "ratio": 1.225,
-    "games": 2
+    "ratio": 1.012,
+    "games": 6
   },
   {
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "opponent": "blazers",
-    "ratio": 0.951,
-    "games": 6
+    "ratio": 0.96,
+    "games": 4
   },
   {
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "opponent": "chiefs",
-    "ratio": 0.977,
-    "games": 13
+    "ratio": 1.037,
+    "games": 10
   },
   {
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "opponent": "cougars",
-    "ratio": 0.818,
-    "games": 6
+    "ratio": 0.919,
+    "games": 4
   },
   {
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "opponent": "giants",
-    "ratio": 0.923,
-    "games": 9
-  },
-  {
-    "metroId": "portland",
-    "teamId": "portland-winterhawks",
-    "opponent": "pats",
-    "ratio": 0.976,
-    "games": 2
-  },
-  {
-    "metroId": "portland",
-    "teamId": "portland-winterhawks",
-    "opponent": "raiders",
-    "ratio": 0.986,
-    "games": 2
+    "ratio": 0.891,
+    "games": 6
   },
   {
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "opponent": "rockets",
-    "ratio": 0.945,
-    "games": 7
+    "ratio": 0.922,
+    "games": 5
   },
   {
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "opponent": "royals",
-    "ratio": 0.987,
-    "games": 8
+    "ratio": 0.92,
+    "games": 6
   },
   {
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "opponent": "silvertips",
-    "ratio": 1.066,
-    "games": 12
+    "ratio": 1.051,
+    "games": 8
   },
   {
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "opponent": "thunderbirds",
-    "ratio": 1.089,
-    "games": 14
+    "ratio": 1.087,
+    "games": 9
   },
   {
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "opponent": "tigers",
-    "ratio": 0.998,
-    "games": 2
-  },
-  {
-    "metroId": "portland",
-    "teamId": "portland-winterhawks",
-    "opponent": "warriors",
-    "ratio": 1,
-    "games": 2
-  },
-  {
-    "metroId": "portland",
-    "teamId": "portland-winterhawks",
-    "opponent": "wheat-kings",
-    "ratio": 1.014,
+    "ratio": 1.003,
     "games": 2
   },
   {
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "opponent": "wild",
-    "ratio": 0.96,
-    "games": 11
+    "ratio": 1,
+    "games": 8
   },
   {
     "metroId": "portland",
@@ -112209,6 +112039,13 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
   {
     "metroId": "st-louis",
     "teamId": "siue-wbb",
+    "opponent": "southern-ill",
+    "ratio": 0.99,
+    "games": 2
+  },
+  {
+    "metroId": "st-louis",
+    "teamId": "siue-wbb",
     "opponent": "southern-ind",
     "ratio": 1.023,
     "games": 2
@@ -113337,8 +113174,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "toronto",
     "teamId": "raptors",
     "opponent": "hornets",
-    "ratio": 1.003,
-    "games": 6
+    "ratio": 0.96,
+    "games": 7
   },
   {
     "metroId": "toronto",
@@ -113722,8 +113559,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "vancouver",
     "teamId": "vancouver-canucks",
     "opponent": "capitals",
-    "ratio": 0.995,
-    "games": 2
+    "ratio": 0.984,
+    "games": 3
   },
   {
     "metroId": "vancouver",

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-07",
+  "results": [
+    {
+      "eventId": "2026-12-07-espn-uh-wbb-401923483",
+      "metroId": "houston",
+      "date": "2026-12-07",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fertitta-center",
+      "homeTeamId": "uh-wbb",
+      "home": {
+        "name": "Houston",
+        "score": 79
+      },
+      "away": {
+        "name": "Montana St",
+        "score": 89
+      },
+      "attendance": 801,
+      "capturedAt": "2026-12-08T20:26:55.872Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "20:03"
+    }
+  ]
+}

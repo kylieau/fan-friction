@@ -1,0 +1,4273 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "metroName": "Bay Area",
+  "timeZone": "America/Los_Angeles",
+  "capturedOn": "2026-12-08",
+  "capturedAt": "2026-12-08T20:21:14.236Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-08",
+    "through": "2026-12-22"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 20
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 1
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 100
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 14
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-08-tm-Z7r9jZ1A70t4p",
+      "metroId": "bay-area",
+      "date": "2026-12-08",
+      "start": "18:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4p",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-08-espn-sharks-401892890",
+      "metroId": "bay-area",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sharks vs. Kraken",
+      "broadcast": "NBC Sports BA",
+      "place": {
+        "type": "venue",
+        "venueId": "sap-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "sharks",
+        "away": "kraken",
+        "awayOpponent": "kraken"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 15772,
+        "low": 13618,
+        "high": 17864,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-08-espn-sjsu-mbb-401911475",
+      "metroId": "bay-area",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "San José St vs. Long Beach St",
+      "place": {
+        "type": "venue",
+        "venueId": "provident-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sjsu-mbb",
+        "away": "long-beach-st",
+        "awayOpponent": "long-beach-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2424,
+        "low": 2060,
+        "high": 3192,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-08-sa-usfdons-com-9091",
+      "metroId": "bay-area",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "San Francisco vs. Grace University",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-sobrato-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "usf-dons-mbb",
+        "away": "Grace University",
+        "awayOpponent": "grace-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 926,
+        "low": 786,
+        "high": 1050,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-08-tm-G5vYZ_1U8_jNx",
+      "metroId": "bay-area",
+      "date": "2026-12-08",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Angine de Poitrine",
+      "place": {
+        "type": "venue",
+        "venueId": "fox-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Angine de Poitrine",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_1U8_jNx",
+      "expectedDraw": {
+        "count": 2800,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-sa-smcgaels-com-12882",
+      "metroId": "bay-area",
+      "date": "2026-12-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Saint Mary's vs. San Diego State",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "smc-wbb",
+        "away": "San Diego State",
+        "awayOpponent": "san-diego-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 326,
+        "low": 326,
+        "high": 328,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1A70t49",
+      "metroId": "bay-area",
+      "date": "2026-12-09",
+      "start": "18:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t49",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-09-ht-pwhl-san-jose-377",
+      "metroId": "bay-area",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sea Lions vs. Torrent",
+      "place": {
+        "type": "venue",
+        "venueId": "sap-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "pwhl-san-jose",
+        "away": "torrent"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech"
+    },
+    {
+      "id": "2026-12-09-sa-smcgaels-com-12795",
+      "metroId": "bay-area",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Saint Mary's vs. New Mexico State",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "smc-mbb",
+        "away": "New Mexico State",
+        "awayOpponent": "new-mexico-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 2616,
+        "low": 2572,
+        "high": 2796,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-G5vYZ_FljpPHE",
+      "metroId": "bay-area",
+      "date": "2026-12-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "The Pineapple Thief",
+      "place": {
+        "type": "venue",
+        "venueId": "august-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "The Pineapple Thief",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_FljpPHE",
+      "expectedDraw": {
+        "count": 951,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-G5vYZ_GkymCSV",
+      "metroId": "bay-area",
+      "date": "2026-12-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Jamey Johnson",
+      "officialTitle": "Jamey Johnson - Traveling Truebadour Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "san-jose-civic"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Jamey Johnson",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_GkymCSV",
+      "expectedDraw": {
+        "count": 3326,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-G5vYZ_ud64RQU",
+      "metroId": "bay-area",
+      "date": "2026-12-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "The Jayhawks",
+      "officialTitle": "Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
+      "place": {
+        "type": "venue",
+        "venueId": "the-fillmore"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "The Jayhawks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_ud64RQU",
+      "expectedDraw": {
+        "count": 1315,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1A70t4b",
+      "metroId": "bay-area",
+      "date": "2026-12-10",
+      "start": "18:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4b",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-10-espn-cal-mbb-401918060",
+      "metroId": "bay-area",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "California vs. SE Louisiana",
+      "place": {
+        "type": "venue",
+        "venueId": "haas-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "cal-mbb",
+        "away": "se-louisiana",
+        "awayOpponent": "se-louisiana"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3418,
+        "low": 3090,
+        "high": 3727,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-10-espn-warriors-401937114",
+      "metroId": "bay-area",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Warriors vs. Nuggets",
+      "place": {
+        "type": "venue",
+        "venueId": "chase-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "warriors",
+        "away": "nuggets",
+        "awayOpponent": "nuggets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18064,
+        "low": 18064,
+        "high": 18064,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1A7Povk",
+      "metroId": "bay-area",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "special",
+      "title": "A Drag Queen Christmas (18 and Over)",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-gate-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "A Drag Queen Christmas",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Povk"
+    },
+    {
+      "id": "2026-12-10-tm-G5vYZ_53UKNHh",
+      "metroId": "bay-area",
+      "date": "2026-12-10",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Strawberry Guy",
+      "place": {
+        "type": "venue",
+        "venueId": "the-fillmore"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Strawberry Guy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_53UKNHh",
+      "expectedDraw": {
+        "count": 1315,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1A7PSrk",
+      "metroId": "bay-area",
+      "date": "2026-12-10",
+      "start": "20:00",
+      "kind": "show",
+      "title": "The Wooten Brothers",
+      "place": {
+        "type": "venue",
+        "venueId": "the-uc-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Jazz"
+      },
+      "performer": "The Wooten Brothers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PSrk",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A70t4O",
+      "metroId": "bay-area",
+      "date": "2026-12-11",
+      "start": "14:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4O",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-11-espn-sharks-401892908",
+      "metroId": "bay-area",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sharks vs. Kings",
+      "broadcast": "NBC Sports BA",
+      "place": {
+        "type": "venue",
+        "venueId": "sap-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "sharks",
+        "away": "kings",
+        "awayOpponent": "kings"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 21422,
+        "low": 18989,
+        "high": 21422,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5vYZ_aMbKo0B",
+      "metroId": "bay-area",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Olivia Rodrigo",
+      "officialTitle": "Olivia Rodrigo: The Unraveled Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "oakland-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Olivia Rodrigo",
+      "act": true,
+      "performerIds": [
+        "K8vZ917_Su0",
+        "K8vZ917hrK0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_aMbKo0B",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 11170,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A70t4_",
+      "metroId": "bay-area",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4_",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAZY_P",
+      "metroId": "bay-area",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Golden Girls LIVE",
+      "place": {
+        "type": "venue",
+        "venueId": "curran-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "The Golden Girls LIVE",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZY_P",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5vYZ_3kAZh9E",
+      "metroId": "bay-area",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Jorma Kaukonen",
+      "place": {
+        "type": "venue",
+        "venueId": "the-fillmore"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Jorma Kaukonen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_3kAZh9E",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 1315,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5vYZ_ab1YJWs",
+      "metroId": "bay-area",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Matteo Lane: We Gotta Catch Up!",
+      "place": {
+        "type": "venue",
+        "venueId": "the-masonic"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Matteo Lane",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_ab1YJWs",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-espn-cal-mbb-401918061",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "start": "12:00",
+      "kind": "game",
+      "title": "California vs. UC Riverside",
+      "place": {
+        "type": "venue",
+        "venueId": "haas-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "cal-mbb",
+        "away": "uc-riverside",
+        "awayOpponent": "uc-riverside"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3472,
+        "low": 3317,
+        "high": 3986,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-espn-sjsu-wbb-401927010",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "start": "12:00",
+      "kind": "game",
+      "title": "San José St vs. Southern Utah",
+      "place": {
+        "type": "venue",
+        "venueId": "provident-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sjsu-wbb",
+        "away": "southern-utah",
+        "awayOpponent": "southern-utah"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 412,
+        "low": 308,
+        "high": 610,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 11 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A70t4-",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4-",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-12-espn-sjsu-mbb-401911476",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "start": "18:00",
+      "kind": "game",
+      "title": "San José St vs. Southern Utah",
+      "place": {
+        "type": "venue",
+        "venueId": "provident-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sjsu-mbb",
+        "away": "southern-utah",
+        "awayOpponent": "southern-utah"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2258,
+        "low": 2239,
+        "high": 2610,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5vYZ_aMbfsP1",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Olivia Rodrigo",
+      "officialTitle": "Olivia Rodrigo: The Unraveled Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "oakland-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Olivia Rodrigo",
+      "act": true,
+      "performerIds": [
+        "K8vZ917_Su0",
+        "K8vZ917hrK0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_aMbfsP1",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 11170,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A70t4x",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4x",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5vYZ_50UZ11w",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "show",
+      "title": "DragonForce",
+      "officialTitle": "DragonForce: Inhuman Rampage 20th Anniversary",
+      "place": {
+        "type": "venue",
+        "venueId": "the-uc-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Metal"
+      },
+      "performer": "DragonForce",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_50UZ11w",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAZY_0",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Golden Girls LIVE",
+      "place": {
+        "type": "venue",
+        "venueId": "curran-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "The Golden Girls LIVE",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZY_0",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5vYZ_3kAvh9s",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Jorma Kaukonen",
+      "place": {
+        "type": "venue",
+        "venueId": "the-fillmore"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Jorma Kaukonen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_3kAvh9s",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 1315,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5vYZ_ab1sUWT",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Matteo Lane: We Gotta Catch Up!",
+      "place": {
+        "type": "venue",
+        "venueId": "the-masonic"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Matteo Lane",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_ab1sUWT",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5vYZ_uk9C1cy",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Virtual Riot",
+      "officialTitle": "Virtual Riot & Blanke - Far From Home Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "san-jose-civic"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Virtual Riot",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_uk9C1cy",
+      "expectedDraw": {
+        "count": 3326,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAZMaE",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Svdden Death",
+      "officialTitle": "SVDDEN DEATH - Ages 21+",
+      "place": {
+        "type": "venue",
+        "venueId": "the-midway"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Svdden Death",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZMaE",
+      "expectedDraw": {
+        "count": 1500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-espn-cal-wbb-401918263",
+      "metroId": "bay-area",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "game",
+      "title": "California vs. Stanford",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "haas-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "cal-wbb",
+        "away": "stanford-wbb",
+        "awayOpponent": "stanford"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1873,
+        "low": 1684,
+        "high": 2075,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-espn-sf-49ers-401873120",
+      "metroId": "bay-area",
+      "date": "2026-12-13",
+      "start": "13:25",
+      "kind": "game",
+      "title": "49ers vs. Rams",
+      "broadcast": "Fox",
+      "place": {
+        "type": "venue",
+        "venueId": "levis-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "sf-49ers",
+        "away": "rams",
+        "awayOpponent": "rams"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 72164,
+        "low": 71851,
+        "high": 72251,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAZY_J",
+      "metroId": "bay-area",
+      "date": "2026-12-13",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Golden Girls LIVE",
+      "place": {
+        "type": "venue",
+        "venueId": "curran-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "The Golden Girls LIVE",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZY_J",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A70t40",
+      "metroId": "bay-area",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t40",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A70t4N",
+      "metroId": "bay-area",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4N",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5vYZ_3kAelbe",
+      "metroId": "bay-area",
+      "date": "2026-12-13",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Jorma Kaukonen",
+      "place": {
+        "type": "venue",
+        "venueId": "the-fillmore"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Jorma Kaukonen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_3kAelbe",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 1315,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5vYZ_8jd0kWO",
+      "metroId": "bay-area",
+      "date": "2026-12-13",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Silvestre Dangond",
+      "officialTitle": "Silvestre Dangond - El Baile de Todos",
+      "place": {
+        "type": "venue",
+        "venueId": "san-jose-civic"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Latin"
+      },
+      "performer": "Silvestre Dangond",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8jd0kWO",
+      "expectedDraw": {
+        "count": 3326,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-14-espn-sharks-401892930",
+      "metroId": "bay-area",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sharks vs. Canucks",
+      "broadcast": "NBC Sports BA",
+      "place": {
+        "type": "venue",
+        "venueId": "sap-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "sharks",
+        "away": "vancouver-canucks",
+        "awayOpponent": "canucks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16876,
+        "low": 14571,
+        "high": 19115,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-14-espn-stanford-mbb-401921730",
+      "metroId": "bay-area",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Stanford vs. N Colorado",
+      "place": {
+        "type": "venue",
+        "venueId": "maples-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "stanford-mbb",
+        "away": "n-colorado",
+        "awayOpponent": "n-colorado"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2012,
+        "low": 1869,
+        "high": 2136,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-14-tm-G5vYZ_Kh8Ba7d",
+      "metroId": "bay-area",
+      "date": "2026-12-14",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Hunxho",
+      "place": {
+        "type": "venue",
+        "venueId": "august-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Hunxho",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_Kh8Ba7d",
+      "expectedDraw": {
+        "count": 951,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-sa-smcgaels-com-12847",
+      "metroId": "bay-area",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Saint Mary's vs. San Francisco State",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "smc-wbb",
+        "away": "San Francisco State",
+        "awayOpponent": "san-francisco-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 326,
+        "low": 326,
+        "high": 328,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1A70t4P",
+      "metroId": "bay-area",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4P",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1AAZOfA",
+      "metroId": "bay-area",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-civic-center-mid-market"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZOfA",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1AAe8Pz",
+      "metroId": "bay-area",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Elf the Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-gate-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Elf the Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAe8Pz",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1AAZOf7",
+      "metroId": "bay-area",
+      "date": "2026-12-16",
+      "start": "13:00",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-civic-center-mid-market"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZOf7",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1A70t4E",
+      "metroId": "bay-area",
+      "date": "2026-12-16",
+      "start": "14:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4E",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-16-tm-G5vYZ_CUAgP-H",
+      "metroId": "bay-area",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "special",
+      "title": "A Magical Cirque Christmas (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "center-for-the-performing-arts"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Magical Cirque Christmas (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_CUAgP-H",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1A70t4J",
+      "metroId": "bay-area",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4J",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1AAe8Py",
+      "metroId": "bay-area",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Elf the Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-gate-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Elf the Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAe8Py",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1AAZOfe",
+      "metroId": "bay-area",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-civic-center-mid-market"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZOfe",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-16-tm-G5vYZ_o9gbWzH",
+      "metroId": "bay-area",
+      "date": "2026-12-16",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Yung Gravy",
+      "officialTitle": "Yung Gravy: The Joyrider Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "the-fillmore"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Yung Gravy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_o9gbWzH",
+      "expectedDraw": {
+        "count": 1315,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1AA7vof",
+      "metroId": "bay-area",
+      "date": "2026-12-16",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Kim Petras",
+      "officialTitle": "Kim Petras: De-Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "the-midway"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Kim Petras",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7vof",
+      "expectedDraw": {
+        "count": 1500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAZPZw",
+      "metroId": "bay-area",
+      "date": "2026-12-17",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Elf the Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-gate-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Elf the Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZPZw",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A70t4I",
+      "metroId": "bay-area",
+      "date": "2026-12-17",
+      "start": "14:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4I",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-17-espn-stanford-wbb-401915988",
+      "metroId": "bay-area",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Stanford vs. Arizona St",
+      "place": {
+        "type": "venue",
+        "venueId": "maples-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "stanford-wbb",
+        "away": "asu-wbb",
+        "awayOpponent": "arizona-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2697,
+        "low": 2493,
+        "high": 3013,
+        "fromCrowds": true,
+        "games": 16,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 16 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5vYZ_CUAMAxA",
+      "metroId": "bay-area",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "special",
+      "title": "A Magical Cirque Christmas (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "center-for-the-performing-arts"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Magical Cirque Christmas (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_CUAMAxA",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A70t4t",
+      "metroId": "bay-area",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4t",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAe8Je",
+      "metroId": "bay-area",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Elf the Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-gate-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Elf the Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAe8Je",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAZO3_",
+      "metroId": "bay-area",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-civic-center-mid-market"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZO3_",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5vYZ_320sgVQ",
+      "metroId": "bay-area",
+      "date": "2026-12-17",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Victoria Monét",
+      "officialTitle": "Victoria Monét: Frequency Of Love Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "bill-graham-civic"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Victoria Monét",
+      "act": true,
+      "performerIds": [
+        "K8vZ917fYD7"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_320sgVQ",
+      "expectedDraw": {
+        "count": 8500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A70t4s",
+      "metroId": "bay-area",
+      "date": "2026-12-18",
+      "start": "14:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4s",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-18-espn-stanford-mbb-401911477",
+      "metroId": "bay-area",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Stanford vs. San José St",
+      "place": {
+        "type": "venue",
+        "venueId": "maples-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "stanford-mbb",
+        "away": "sjsu-mbb",
+        "awayOpponent": "san-jos-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2361,
+        "low": 1910,
+        "high": 2522,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-sa-smcgaels-com-12740",
+      "metroId": "bay-area",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Saint Mary's vs. Iona",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "smc-mbb",
+        "away": "Iona",
+        "awayOpponent": "iona"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 2958,
+        "low": 2952,
+        "high": 2965,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5vYZ_A5ZMtw6",
+      "metroId": "bay-area",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Ali Wong Live",
+      "place": {
+        "type": "venue",
+        "venueId": "the-masonic"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Ali Wong",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_A5ZMtw6",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A70t4Y",
+      "metroId": "bay-area",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4Y",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAZPZs",
+      "metroId": "bay-area",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Elf the Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-gate-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Elf the Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZPZs",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAZY_N",
+      "metroId": "bay-area",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Golden Girls LIVE",
+      "place": {
+        "type": "venue",
+        "venueId": "curran-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "The Golden Girls LIVE",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZY_N",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5vYZ_owBzL2J",
+      "metroId": "bay-area",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Death Angel",
+      "officialTitle": "Death Angel - Another 11th Annual Death Angel Xmas Show",
+      "place": {
+        "type": "venue",
+        "venueId": "the-fillmore"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Metal"
+      },
+      "performer": "Death Angel",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_owBzL2J",
+      "expectedDraw": {
+        "count": 1315,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5vYZ_2l6sDP-",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Oakland Ballet: G. Lustig's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "paramount-theatre-downtown-oakland"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Oakland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_2l6sDP-",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAe8JZ",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Elf the Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-gate-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Elf the Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAe8JZ",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAZOfZ",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-civic-center-mid-market"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZOfZ",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5vYZ_pQqjalA",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Top Rank  Boxing Haney vs Paro",
+      "place": {
+        "type": "venue",
+        "venueId": "chase-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "boxing"
+      },
+      "performer": "Top Rank Boxing",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_pQqjalA"
+    },
+    {
+      "id": "2026-12-19-tm-G5vYZ_3xzum6Z",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Ali Wong Live",
+      "place": {
+        "type": "venue",
+        "venueId": "the-masonic"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Ali Wong",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_3xzum6Z",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5vYZ_4Y7iMJl",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Ali Siddiq: The Custom Fit Tour - 5PM SHOW",
+      "place": {
+        "type": "venue",
+        "venueId": "fox-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Ali Siddiq",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_4Y7iMJl"
+    },
+    {
+      "id": "2026-12-19-tm-G5vYZ_CB5abhn",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Love Actually Live in Concert",
+      "place": {
+        "type": "venue",
+        "venueId": "center-for-the-performing-arts"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Music"
+      },
+      "performer": "Love Actually Live in Concert",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_CB5abhn"
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A70t4w",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4w",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAeA0-",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Honey Revenge",
+      "officialTitle": "Honey Revenge w/ Dead Poet Society",
+      "place": {
+        "type": "venue",
+        "venueId": "the-uc-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Honey Revenge",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAeA0-",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAZPZt",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Elf the Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-gate-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Elf the Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZPZt",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5vYZ_8n0QnDC",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "show",
+      "title": "The Allman Betts Family Revival",
+      "officialTitle": "Allman Betts Family Revival: A DECADE OF REVIVAL",
+      "place": {
+        "type": "venue",
+        "venueId": "the-fillmore"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "The Allman Betts Family Revival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8n0QnDC",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 1315,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5vYZ_8KPzcMP",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Wang Leehom",
+      "officialTitle": "Wang Leehom  The Best Place II World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "sap-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "World"
+      },
+      "performer": "Wang Leehom",
+      "act": true,
+      "performerIds": [
+        "K8vZ9173-Uf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8KPzcMP",
+      "expectedDraw": {
+        "count": 10545,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5vYZ_u2LCDvy",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "YG",
+      "officialTitle": "YG: THE GENTLEMEN'S CLUB TOUR",
+      "place": {
+        "type": "venue",
+        "venueId": "oakland-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "YG",
+      "act": true,
+      "performerIds": [
+        "K8vZ917uBN0",
+        "K8vZ917ppSf",
+        "K8vZ9179WlV",
+        "K8vZ917Lvkf",
+        "K8vZ917LF_0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_u2LCDvy",
+      "expectedDraw": {
+        "count": 11170,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAvIpa",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Takuya Nakamura - Ages 18+",
+      "place": {
+        "type": "venue",
+        "venueId": "the-regency-ballroom"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Takuya Nakamura",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvIpa"
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAef17",
+      "metroId": "bay-area",
+      "date": "2026-12-19",
+      "start": "21:00",
+      "kind": "special",
+      "title": "Hedex - Ages 21+",
+      "place": {
+        "type": "venue",
+        "venueId": "the-midway"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Hedex",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAef17"
+    },
+    {
+      "id": "2026-12-20-espn-cal-mbb-401918062",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "kind": "game",
+      "title": "California vs. Southern",
+      "place": {
+        "type": "venue",
+        "venueId": "haas-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "cal-mbb",
+        "away": "southern",
+        "awayOpponent": "southern"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4291,
+        "low": 3376,
+        "high": 6344,
+        "fromCrowds": true,
+        "games": 50,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 50 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5vYZ_2lFk5Eh",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Oakland Ballet: G. Lustig's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "paramount-theatre-downtown-oakland"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Oakland Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_2lFk5Eh",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAZPZY",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Elf the Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-gate-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Elf the Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZPZY",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAvS8J",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Golden Girls LIVE",
+      "place": {
+        "type": "venue",
+        "venueId": "curran-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "The Golden Girls LIVE",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvS8J",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A70t4V",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4V",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-20-sa-calbears-com-38793",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Cal vs. Nebraska",
+      "place": {
+        "type": "venue",
+        "venueId": "chase-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "cal-wbb",
+        "away": "Nebraska",
+        "awayOpponent": "nebraska"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-20-tm-G5vYZ_9fnqUMU",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "show",
+      "title": "E-40",
+      "officialTitle": "THE RAP SHOW LIVE - CELEBRATING 30 YEARS OF WEST COAST HIP-HOP",
+      "place": {
+        "type": "venue",
+        "venueId": "fox-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "E-40",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_9fnqUMU",
+      "expectedDraw": {
+        "count": 2800,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5vYZ_A5ZBawE",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Ali Wong Live",
+      "place": {
+        "type": "venue",
+        "venueId": "the-masonic"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Ali Wong",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_A5ZBawE",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A70t4S",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4S",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5vYZ_8n0hnDQ",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "kind": "show",
+      "title": "The Allman Betts Family Revival",
+      "officialTitle": "Allman Betts Family Revival: A DECADE OF REVIVAL",
+      "place": {
+        "type": "venue",
+        "venueId": "the-fillmore"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "The Allman Betts Family Revival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8n0hnDQ",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 1315,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-21-sa-santaclarabroncos-com-11049",
+      "metroId": "bay-area",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Santa Clara vs. Montana State",
+      "place": {
+        "type": "venue",
+        "venueId": "leavey-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "santa-clara-wbb",
+        "away": "Montana State",
+        "awayOpponent": "montana-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 243,
+        "low": 242,
+        "high": 287,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1A7Pd03",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "start": "11:00",
+      "kind": "special",
+      "title": "My Very First Nutcracker ??? New Ballet & Symphony San Jose",
+      "place": {
+        "type": "venue",
+        "venueId": "california-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "The New Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Pd03"
+    },
+    {
+      "id": "2026-12-22-espn-cal-wbb-401906072",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "start": "12:00",
+      "kind": "game",
+      "title": "California vs. Southern Utah",
+      "place": {
+        "type": "venue",
+        "venueId": "haas-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "cal-wbb",
+        "away": "southern-utah",
+        "awayOpponent": "southern-utah"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1854,
+        "low": 1161,
+        "high": 2628,
+        "fromCrowds": true,
+        "games": 14,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 14 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1A70t4g",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "start": "14:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4g",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-22-espn-cal-mbb-401918063",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "start": "15:00",
+      "kind": "game",
+      "title": "California vs. Northeastern",
+      "place": {
+        "type": "venue",
+        "venueId": "haas-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "cal-mbb",
+        "away": "northeastern-mbb",
+        "awayOpponent": "northeastern"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3418,
+        "low": 3090,
+        "high": 3727,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-espn-sjsu-mbb-401911478",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "start": "16:30",
+      "kind": "game",
+      "title": "San José St vs. UC San Diego",
+      "place": {
+        "type": "venue",
+        "venueId": "provident-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sjsu-mbb",
+        "away": "uc-san-diego",
+        "awayOpponent": "uc-san-diego"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2424,
+        "low": 2060,
+        "high": 3192,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-espn-stanford-mbb-401920854",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Stanford vs. St Thomas",
+      "place": {
+        "type": "venue",
+        "venueId": "maples-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "stanford-mbb",
+        "away": "st-thomas-mbb",
+        "awayOpponent": "st-thomas"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2012,
+        "low": 1869,
+        "high": 2136,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-sa-smcgaels-com-12903",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Saint Mary's vs. Harvard",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "smc-mbb",
+        "away": "Harvard",
+        "awayOpponent": "harvard"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 2616,
+        "low": 2572,
+        "high": 2796,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-G5vYZ_A5ZHawT",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Ali Wong Live",
+      "place": {
+        "type": "venue",
+        "venueId": "the-masonic"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Ali Wong",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_A5ZHawT",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1A70t4U",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "San Francisco Ballet w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "war-memorial-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "San Francisco Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70t4U",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1AAZO3p",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-civic-center-mid-market"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZO3p",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-22-espn-warriors-401910171",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Warriors vs. Mavericks",
+      "broadcast": "NBC",
+      "place": {
+        "type": "venue",
+        "venueId": "chase-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "warriors",
+        "away": "mavericks",
+        "awayOpponent": "mavericks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18064,
+        "low": 18064,
+        "high": 18064,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-G5vYZ_CnBCS6b",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Dave Koz Christmas",
+      "officialTitle": "29th Annual Dave Koz & Friends Christmas Tour 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "san-jose-civic"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Jazz"
+      },
+      "performer": "Dave Koz Christmas",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_CnBCS6b",
+      "expectedDraw": {
+        "count": 3326,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-08-tm-Z7r9jZ1A70t4p",
+      "date": "2026-12-08",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-08-espn-sharks-401892890",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15772,
+        "low": 13618,
+        "high": 17864
+      }
+    },
+    {
+      "eventId": "2026-12-08-espn-sjsu-mbb-401911475",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2424,
+        "low": 2060,
+        "high": 3192
+      }
+    },
+    {
+      "eventId": "2026-12-08-sa-usfdons-com-9091",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 926,
+        "low": 786,
+        "high": 1050
+      }
+    },
+    {
+      "eventId": "2026-12-08-tm-G5vYZ_1U8_jNx",
+      "date": "2026-12-08",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2800
+      }
+    },
+    {
+      "eventId": "2026-12-09-sa-smcgaels-com-12882",
+      "date": "2026-12-09",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 326,
+        "low": 326,
+        "high": 328
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1A70t49",
+      "date": "2026-12-09",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-09-ht-pwhl-san-jose-377",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-09-sa-smcgaels-com-12795",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2616,
+        "low": 2572,
+        "high": 2796
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-G5vYZ_FljpPHE",
+      "date": "2026-12-09",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 951
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-G5vYZ_GkymCSV",
+      "date": "2026-12-09",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3326
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-G5vYZ_ud64RQU",
+      "date": "2026-12-09",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1315
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1A70t4b",
+      "date": "2026-12-10",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-espn-cal-mbb-401918060",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3418,
+        "low": 3090,
+        "high": 3727
+      }
+    },
+    {
+      "eventId": "2026-12-10-espn-warriors-401937114",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18064,
+        "low": 18064,
+        "high": 18064
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1A7Povk",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-G5vYZ_53UKNHh",
+      "date": "2026-12-10",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1315
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1A7PSrk",
+      "date": "2026-12-10",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A70t4O",
+      "date": "2026-12-11",
+      "start": "14:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-espn-sharks-401892908",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Olivia Rodrigo 33 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 21422,
+        "low": 18989,
+        "high": 21422
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5vYZ_aMbKo0B",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Kings at Sharks 33 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11170
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A70t4_",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAZY_P",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5vYZ_3kAZh9E",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1315
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5vYZ_ab1YJWs",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-cal-mbb-401918061",
+      "date": "2026-12-12",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3472,
+        "low": 3317,
+        "high": 3986
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-sjsu-wbb-401927010",
+      "date": "2026-12-12",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 412,
+        "low": 308,
+        "high": 610
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A70t4-",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-sjsu-mbb-401911476",
+      "date": "2026-12-12",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2258,
+        "low": 2239,
+        "high": 2610
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5vYZ_aMbfsP1",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11170
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A70t4x",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5vYZ_50UZ11w",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAZY_0",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5vYZ_3kAvh9s",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1315
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5vYZ_ab1sUWT",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5vYZ_uk9C1cy",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3326
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAZMaE",
+      "date": "2026-12-12",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1500
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-cal-wbb-401918263",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1873,
+        "low": 1684,
+        "high": 2075
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-sf-49ers-401873120",
+      "date": "2026-12-13",
+      "start": "13:25",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 72164,
+        "low": 71851,
+        "high": 72251
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAZY_J",
+      "date": "2026-12-13",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A70t40",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A70t4N",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5vYZ_3kAelbe",
+      "date": "2026-12-13",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1315
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5vYZ_8jd0kWO",
+      "date": "2026-12-13",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3326
+      }
+    },
+    {
+      "eventId": "2026-12-14-espn-sharks-401892930",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16876,
+        "low": 14571,
+        "high": 19115
+      }
+    },
+    {
+      "eventId": "2026-12-14-espn-stanford-mbb-401921730",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2012,
+        "low": 1869,
+        "high": 2136
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-G5vYZ_Kh8Ba7d",
+      "date": "2026-12-14",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 951
+      }
+    },
+    {
+      "eventId": "2026-12-15-sa-smcgaels-com-12847",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "draw": {
+        "count": 326,
+        "low": 326,
+        "high": 328
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1A70t4P",
+      "date": "2026-12-15",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1AAZOfA",
+      "date": "2026-12-15",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1AAe8Pz",
+      "date": "2026-12-15",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1AAZOf7",
+      "date": "2026-12-16",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1A70t4E",
+      "date": "2026-12-16",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-16-tm-G5vYZ_CUAgP-H",
+      "date": "2026-12-16",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1A70t4J",
+      "date": "2026-12-16",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1AAe8Py",
+      "date": "2026-12-16",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1AAZOfe",
+      "date": "2026-12-16",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-16-tm-G5vYZ_o9gbWzH",
+      "date": "2026-12-16",
+      "start": "20:00",
+      "draw": {
+        "count": 1315
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1AA7vof",
+      "date": "2026-12-16",
+      "start": "21:00",
+      "draw": {
+        "count": 1500
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAZPZw",
+      "date": "2026-12-17",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A70t4I",
+      "date": "2026-12-17",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-espn-stanford-wbb-401915988",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2697,
+        "low": 2493,
+        "high": 3013
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-G5vYZ_CUAMAxA",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A70t4t",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAe8Je",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAZO3_",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-G5vYZ_320sgVQ",
+      "date": "2026-12-17",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8500
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A70t4s",
+      "date": "2026-12-18",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-18-espn-stanford-mbb-401911477",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "draw": {
+        "count": 2361,
+        "low": 1910,
+        "high": 2522
+      }
+    },
+    {
+      "eventId": "2026-12-18-sa-smcgaels-com-12740",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "draw": {
+        "count": 2958,
+        "low": 2952,
+        "high": 2965
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5vYZ_A5ZMtw6",
+      "date": "2026-12-18",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A70t4Y",
+      "date": "2026-12-18",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAZPZs",
+      "date": "2026-12-18",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAZY_N",
+      "date": "2026-12-18",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-18-tm-G5vYZ_owBzL2J",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "draw": {
+        "count": 1315
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_2l6sDP-",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAe8JZ",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAZOfZ",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_pQqjalA",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_3xzum6Z",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_4Y7iMJl",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_CB5abhn",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A70t4w",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAeA0-",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAZPZt",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_8n0QnDC",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1315
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_8KPzcMP",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 2,
+        "friction": "Low",
+        "why": "YG · The Gentlemen's Club Tour 33 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10545
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_u2LCDvy",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 2,
+        "friction": "Low",
+        "why": "Wang Leehom The Best Place II W… 33 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11170
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAvIpa",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAef17",
+      "date": "2026-12-19",
+      "start": "21:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-cal-mbb-401918062",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4291,
+        "low": 3376,
+        "high": 6344
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5vYZ_2lFk5Eh",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAZPZY",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAvS8J",
+      "date": "2026-12-20",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A70t4V",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-sa-calbears-com-38793",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5vYZ_9fnqUMU",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2800
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5vYZ_A5ZBawE",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A70t4S",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5vYZ_8n0hnDQ",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1315
+      }
+    },
+    {
+      "eventId": "2026-12-21-sa-santaclarabroncos-com-11049",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "draw": {
+        "count": 243,
+        "low": 242,
+        "high": 287
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1A7Pd03",
+      "date": "2026-12-22",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-cal-wbb-401906072",
+      "date": "2026-12-22",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1854,
+        "low": 1161,
+        "high": 2628
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1A70t4g",
+      "date": "2026-12-22",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-cal-mbb-401918063",
+      "date": "2026-12-22",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3418,
+        "low": 3090,
+        "high": 3727
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-sjsu-mbb-401911478",
+      "date": "2026-12-22",
+      "start": "16:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2424,
+        "low": 2060,
+        "high": 3192
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-stanford-mbb-401920854",
+      "date": "2026-12-22",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2012,
+        "low": 1869,
+        "high": 2136
+      }
+    },
+    {
+      "eventId": "2026-12-22-sa-smcgaels-com-12903",
+      "date": "2026-12-22",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2616,
+        "low": 2572,
+        "high": 2796
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-G5vYZ_A5ZHawT",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1A70t4U",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1AAZO3p",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-warriors-401910171",
+      "date": "2026-12-22",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18064,
+        "low": 18064,
+        "high": 18064
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-G5vYZ_CnBCS6b",
+      "date": "2026-12-22",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3326
+      }
+    }
+  ]
+}
