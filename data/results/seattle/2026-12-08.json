@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-uw-mbb-401925924",
+      "metroId": "seattle",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "alaska-airlines-arena",
+      "homeTeamId": "uw-mbb",
+      "home": {
+        "name": "Washington",
+        "score": 87
+      },
+      "away": {
+        "name": "Southern Utah",
+        "score": 63
+      },
+      "attendance": 5975,
+      "capturedAt": "2026-12-09T23:30:24.280Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "22:07"
+    }
+  ]
+}

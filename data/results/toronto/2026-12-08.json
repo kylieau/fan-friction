@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-ht-sceptres-371",
+      "metroId": "toronto",
+      "date": "2026-12-08",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "coca-cola-coliseum",
+      "homeTeamId": "sceptres",
+      "home": {
+        "name": "Sceptres",
+        "score": 10
+      },
+      "away": {
+        "name": "Havoc",
+        "score": 2
+      },
+      "attendance": 7454,
+      "capturedAt": "2026-12-09T23:30:31.800Z"
+    }
+  ]
+}

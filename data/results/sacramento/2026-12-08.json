@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-sac-state-wbb-401917745",
+      "metroId": "sacramento",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hornet-pavilion",
+      "homeTeamId": "sac-state-wbb",
+      "home": {
+        "name": "Sacramento St",
+        "score": 53
+      },
+      "away": {
+        "name": "San Francisco",
+        "score": 64
+      },
+      "attendance": 398,
+      "capturedAt": "2026-12-09T23:30:30.355Z",
+      "duration": {
+        "minutes": 99,
+        "kind": "estimated"
+      },
+      "startedAt": "21:32"
+    }
+  ]
+}

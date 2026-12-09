@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "st-louis",
   "teamId": "lindenwood-mbb",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-09",
   "games": [
     {
       "teamId": "lindenwood-mbb",
@@ -496,6 +496,17 @@
       "opponent": "Omaha",
       "venueId": "hyland-performance-arena",
       "attendance": 496,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "lindenwood-mbb",
+      "season": 2027,
+      "date": "2026-12-08",
+      "start": null,
+      "opponent": "Mission U.",
+      "venueId": "hyland-performance-arena",
+      "attendance": 401,
       "kind": "announced",
       "sourceId": "sidearm"
     }

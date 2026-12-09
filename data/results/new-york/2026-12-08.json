@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-rutgers-wbb-401913012",
+      "metroId": "new-york",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jersey-mikes-arena",
+      "homeTeamId": "rutgers-wbb",
+      "home": {
+        "name": "Rutgers",
+        "score": 76
+      },
+      "away": {
+        "name": "Seton Hall",
+        "score": 66
+      },
+      "attendance": 2003,
+      "capturedAt": "2026-12-09T23:30:24.720Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "18:04"
+    },
+    {
+      "eventId": "2026-12-08-espn-stjohns-mbb-401920684",
+      "metroId": "new-york",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carnesecca-arena",
+      "homeTeamId": "stjohns-mbb",
+      "home": {
+        "name": "St John's",
+        "score": 85
+      },
+      "away": {
+        "name": "Wagner",
+        "score": 55
+      },
+      "attendance": 5260,
+      "capturedAt": "2026-12-09T23:30:24.720Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "18:31"
+    }
+  ]
+}

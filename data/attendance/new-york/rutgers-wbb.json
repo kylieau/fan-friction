@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "rutgers-wbb",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-09",
   "games": [
     {
       "teamId": "rutgers-wbb",
@@ -727,6 +727,17 @@
       "opponent": "Ohio St.",
       "venueId": "jersey-mikes-arena",
       "attendance": 2747,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "rutgers-wbb",
+      "season": 2027,
+      "date": "2026-12-08",
+      "start": null,
+      "opponent": "Seton Hall",
+      "venueId": "jersey-mikes-arena",
+      "attendance": 2003,
       "kind": "announced",
       "sourceId": "sidearm"
     }

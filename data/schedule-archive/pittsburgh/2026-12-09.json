@@ -1,0 +1,2652 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "metroName": "Pittsburgh",
+  "timeZone": "America/New_York",
+  "capturedOn": "2026-12-09",
+  "capturedAt": "2026-12-09T23:26:57.413Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-09",
+    "through": "2026-12-23"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 22
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 56
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 18
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-09-espn-duquesne-wbb-401915771",
+      "metroId": "pittsburgh",
+      "date": "2026-12-09",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Duquesne vs. E Michigan",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-cooper-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duquesne-wbb",
+        "away": "e-michigan",
+        "awayOpponent": "e-michigan"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 735,
+        "low": 604,
+        "high": 824,
+        "fromCrowds": true,
+        "games": 13,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 13 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-09-espn-pitt-mbb-401909712",
+      "metroId": "pittsburgh",
+      "date": "2026-12-09",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Pitt vs. West Virginia",
+      "broadcast": "ESPN2",
+      "place": {
+        "type": "venue",
+        "venueId": "ppg-paints-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pitt-mbb",
+        "away": "west-virginia",
+        "awayOpponent": "west-virginia"
+      },
+      "neutralSite": true,
+      "rank": {
+        "home": 23
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-09-espn-robert-morris-mbb-401921688",
+      "metroId": "pittsburgh",
+      "date": "2026-12-09",
+      "start": "20:30",
+      "kind": "game",
+      "title": "Robert Morris vs. Duquesne",
+      "broadcast": "SportsNet PIT",
+      "place": {
+        "type": "venue",
+        "venueId": "ppg-paints-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "robert-morris-mbb",
+        "away": "duquesne-mbb",
+        "awayOpponent": "duquesne"
+      },
+      "neutralSite": true,
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-10-sa-pittsburghpanthers-com-15551",
+      "metroId": "pittsburgh",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pitt vs. Kansas",
+      "place": {
+        "type": "venue",
+        "venueId": "petersen-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1A70-Px",
+      "metroId": "pittsburgh",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70-Px",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-11-espn-robert-morris-wbb-401929112",
+      "metroId": "pittsburgh",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Robert Morris vs. Shippensburg",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "robert-morris-wbb",
+        "away": "shippensburg",
+        "awayOpponent": "shippensburg"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 113,
+        "low": 85,
+        "high": 139,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A70xv-",
+      "metroId": "pittsburgh",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70xv-",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAZp7o",
+      "metroId": "pittsburgh",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Silverstein",
+      "officialTitle": "Silverstein w/ Story of the Year",
+      "place": {
+        "type": "venue",
+        "venueId": "stage-ae-outdoor"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Silverstein",
+      "act": true,
+      "performerIds": [
+        "K8vZ9175NUV",
+        "K8vZ91759-V"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZp7o",
+      "expectedDraw": {
+        "count": 5500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAvI-8",
+      "metroId": "pittsburgh",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Pittsburgh Symphony Orchestra",
+      "officialTitle": "Pittsburgh Symphony Orchestra presents Highmark Holiday Pops",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Pittsburgh Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvI-8",
+      "occasionFacts": {
+        "run": 6
+      },
+      "expectedDraw": {
+        "count": 2676,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-17AOv0G6ClfQyuC",
+      "metroId": "pittsburgh",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "show",
+      "title": "The Taylor Party: Taylor Night",
+      "officialTitle": "The Taylor Party: The TS Dance Party (21+)",
+      "place": {
+        "type": "venue",
+        "venueId": "roxian-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "The Taylor Party: Taylor Night",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AOv0G6ClfQyuC",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A70-PU",
+      "metroId": "pittsburgh",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70-PU",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAvI-o",
+      "metroId": "pittsburgh",
+      "date": "2026-12-12",
+      "start": "14:30",
+      "kind": "show",
+      "title": "Pittsburgh Symphony Orchestra",
+      "officialTitle": "Pittsburgh Symphony Orchestra presents Highmark Holiday Pops",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Pittsburgh Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvI-o",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 2676,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-1AvbZ_fGkwxZfLP",
+      "metroId": "pittsburgh",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Montell Fish",
+      "officialTitle": "Montell Fish: The Nest Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "roxian-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Montell Fish",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AvbZ_fGkwxZfLP",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A70-PI",
+      "metroId": "pittsburgh",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70-PI",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-12-espn-duquesne-mbb-401920283",
+      "metroId": "pittsburgh",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Duquesne vs. Canisius",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-cooper-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duquesne-mbb",
+        "away": "canisius",
+        "awayOpponent": "canisius"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2001,
+        "low": 1912,
+        "high": 2081,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAvI-3",
+      "metroId": "pittsburgh",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Pittsburgh Symphony Orchestra",
+      "officialTitle": "Pittsburgh Symphony Orchestra presents Highmark Holiday Pops",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Pittsburgh Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvI-3",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 2676,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-17AOv0G6CxNHP5m",
+      "metroId": "pittsburgh",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Seth Meyers: Live",
+      "place": {
+        "type": "venue",
+        "venueId": "citizens-live-wylie"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Seth Meyers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AOv0G6CxNHP5m"
+    },
+    {
+      "id": "2026-12-12-tm-1AvbZ_pGkikm3Dt",
+      "metroId": "pittsburgh",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Soulja Boy",
+      "officialTitle": "RMU Winterfest featuring Soulja Boy",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-events-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Soulja Boy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AvbZ_pGkikm3Dt",
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-sa-pittsburghpanthers-com-15553",
+      "metroId": "pittsburgh",
+      "date": "2026-12-12",
+      "start": null,
+      "kind": "game",
+      "title": "Pitt vs. Pitt/Kansas vs. Florida/BYU",
+      "place": {
+        "type": "venue",
+        "venueId": "petersen-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A70xvx",
+      "metroId": "pittsburgh",
+      "date": "2026-12-13",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70xvx",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-13-espn-duquesne-wbb-401915772",
+      "metroId": "pittsburgh",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Duquesne vs. W Michigan",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-cooper-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duquesne-wbb",
+        "away": "w-michigan",
+        "awayOpponent": "w-michigan"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 638,
+        "low": 588,
+        "high": 893,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-espn-robert-morris-mbb-401926832",
+      "metroId": "pittsburgh",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Robert Morris vs. Monmouth",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "robert-morris-mbb",
+        "away": "monmouth",
+        "awayOpponent": "monmouth"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 914,
+        "low": 794,
+        "high": 1495,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 10 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAvI-K",
+      "metroId": "pittsburgh",
+      "date": "2026-12-13",
+      "start": "14:30",
+      "kind": "show",
+      "title": "Pittsburgh Symphony Orchestra",
+      "officialTitle": "Pittsburgh Symphony Orchestra presents Highmark Holiday Pops",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Pittsburgh Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvI-K",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2676,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-1kAOvP-yGAGwdYm",
+      "metroId": "pittsburgh",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "kind": "special",
+      "title": "2026 University Of Pittsburgh Winter Commencement Ceremony",
+      "place": {
+        "type": "venue",
+        "venueId": "petersen-events-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "2026 University Of Pittsburgh Winter Commencement Ceremony",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kAOvP-yGAGwdYm"
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAZ3fO",
+      "metroId": "pittsburgh",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "kind": "game",
+      "title": "West Virginia Mountaineers Mens Basketball vs. Coppin State Eagles Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "hope-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "West Virginia Mountaineers Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ3fO",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A70-Pb",
+      "metroId": "pittsburgh",
+      "date": "2026-12-13",
+      "start": "16:30",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70-Pb",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-15-espn-duquesne-mbb-401920909",
+      "metroId": "pittsburgh",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Duquesne vs. Delaware",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-cooper-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duquesne-mbb",
+        "away": "delaware-mbb",
+        "awayOpponent": "delaware"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1980,
+        "low": 1964,
+        "high": 1993,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-espn-penguins-401892935",
+      "metroId": "pittsburgh",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Penguins vs. Lightning",
+      "broadcast": "The Spot - MTN",
+      "place": {
+        "type": "venue",
+        "venueId": "ppg-paints-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "penguins",
+        "away": "lightning",
+        "awayOpponent": "lightning"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14944,
+        "low": 14555,
+        "high": 16858,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 11 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-espn-pitt-mbb-401909713",
+      "metroId": "pittsburgh",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pitt vs. Drexel",
+      "place": {
+        "type": "venue",
+        "venueId": "petersen-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pitt-mbb",
+        "away": "drexel",
+        "awayOpponent": "drexel"
+      },
+      "rank": {
+        "home": 23
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3399,
+        "low": 3046,
+        "high": 3976,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1AA774g",
+      "metroId": "pittsburgh",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "West Virginia Mountaineers Womens Basketball vs. Robert Morris Colonials Women's Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "hope-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "West Virginia Mountaineers Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA774g"
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1A7J3bI",
+      "metroId": "pittsburgh",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Pittsburgh Symphony Orchestra",
+      "officialTitle": "Pittsburgh Symphony Orchestra presents It's a Wonderful Life in Concert",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Pittsburgh Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J3bI",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2676,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1AAek0A",
+      "metroId": "pittsburgh",
+      "date": "2026-12-16",
+      "start": null,
+      "kind": "game",
+      "title": "West Virginia Mountaineers Mens Basketball vs. Northern Arizona Lumberjacks Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "hope-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "West Virginia Mountaineers Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAek0A",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-17-espn-penguins-401892949",
+      "metroId": "pittsburgh",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Penguins vs. Kings",
+      "broadcast": "ABTV",
+      "place": {
+        "type": "venue",
+        "venueId": "ppg-paints-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "penguins",
+        "away": "kings",
+        "awayOpponent": "kings"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 15710,
+        "low": 15301,
+        "high": 17722,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 11 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-17-espn-pitt-wbb-401913752",
+      "metroId": "pittsburgh",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pitt vs. Mercyhurst",
+      "place": {
+        "type": "venue",
+        "venueId": "petersen-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pitt-wbb",
+        "away": "mercyhurst",
+        "awayOpponent": "mercyhurst"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 692,
+        "low": 564,
+        "high": 698,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A7J3bY",
+      "metroId": "pittsburgh",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Pittsburgh Symphony Orchestra",
+      "officialTitle": "Pittsburgh Symphony Orchestra presents Holiday Brass Spectacular",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Pittsburgh Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J3bY",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2676,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-sa-pittsburghpanthers-com-15506",
+      "metroId": "pittsburgh",
+      "date": "2026-12-18",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Pitt vs. Panther Preview",
+      "place": {
+        "type": "venue",
+        "venueId": "victory-heights-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "gymnastics",
+        "level": "college",
+        "division": "women"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-18-tm-17AOv0G6CyMqeRK",
+      "metroId": "pittsburgh",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "kind": "show",
+      "title": "Trivium",
+      "officialTitle": "TRIVIUM: CROWN IN THE GRAVE WORLD TOUR",
+      "place": {
+        "type": "venue",
+        "venueId": "citizens-live-wylie"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trivium",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AOv0G6CyMqeRK",
+      "expectedDraw": {
+        "count": 4500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-espn-penguins-401892957",
+      "metroId": "pittsburgh",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Penguins vs. Kraken",
+      "broadcast": "KONG",
+      "place": {
+        "type": "venue",
+        "venueId": "ppg-paints-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "penguins",
+        "away": "kraken",
+        "awayOpponent": "kraken"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17222,
+        "low": 17074,
+        "high": 17527,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-espn-pitt-mbb-401909714",
+      "metroId": "pittsburgh",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pitt vs. Georgia St",
+      "place": {
+        "type": "venue",
+        "venueId": "petersen-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pitt-mbb",
+        "away": "gsu-mbb",
+        "awayOpponent": "georgia-st"
+      },
+      "rank": {
+        "home": 23
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4769,
+        "low": 4124,
+        "high": 4878,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-1AvbZ_KGkMbXr7I",
+      "metroId": "pittsburgh",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Bone Thugs-N-Harmony",
+      "place": {
+        "type": "venue",
+        "venueId": "roxian-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Bone Thugs-N-Harmony",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AvbZ_KGkMbXr7I",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A70-PO",
+      "metroId": "pittsburgh",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70-PO",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAvI-f",
+      "metroId": "pittsburgh",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Pittsburgh Symphony Orchestra",
+      "officialTitle": "Pittsburgh Symphony Orchestra presents Highmark Holiday Pops",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Pittsburgh Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvI-f",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2676,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-1AvbZ_pGkw6X7Oz",
+      "metroId": "pittsburgh",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "special",
+      "title": "En Casa Con Los Steelers",
+      "place": {
+        "type": "venue",
+        "venueId": "acrisure-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "En Casa Con Los Steelers",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AvbZ_pGkw6X7Oz"
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A70-Pw",
+      "metroId": "pittsburgh",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70-Pw",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-19-tm-1ApZkfdGkeJ_JI6",
+      "metroId": "pittsburgh",
+      "date": "2026-12-19",
+      "start": "14:30",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "ppg-paints-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1ApZkfdGkeJ_JI6",
+      "expectedDraw": {
+        "count": 8286,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAvI-4",
+      "metroId": "pittsburgh",
+      "date": "2026-12-19",
+      "start": "14:30",
+      "kind": "show",
+      "title": "Pittsburgh Symphony Orchestra",
+      "officialTitle": "Pittsburgh Symphony Orchestra presents Highmark Holiday Pops",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Pittsburgh Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvI-4",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 2676,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A70-P9",
+      "metroId": "pittsburgh",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70-P9",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A70Pbs",
+      "metroId": "pittsburgh",
+      "date": "2026-12-19",
+      "start": "19:10",
+      "kind": "game",
+      "title": "Wheeling Nailers vs. Cincinnati Cyclones",
+      "place": {
+        "type": "venue",
+        "venueId": "wesbanco-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Wheeling Nailers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70Pbs",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-19-tm-1ApZkfdGkeEJpRS",
+      "metroId": "pittsburgh",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "ppg-paints-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1ApZkfdGkeEJpRS",
+      "expectedDraw": {
+        "count": 8286,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAvI-9",
+      "metroId": "pittsburgh",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Pittsburgh Symphony Orchestra",
+      "officialTitle": "Pittsburgh Symphony Orchestra presents Highmark Holiday Pops",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Pittsburgh Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvI-9",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 2676,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-espn-robert-morris-wbb-401919946",
+      "metroId": "pittsburgh",
+      "date": "2026-12-20",
+      "start": "11:00",
+      "kind": "game",
+      "title": "Robert Morris vs. Mercyhurst",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "robert-morris-wbb",
+        "away": "mercyhurst",
+        "awayOpponent": "mercyhurst"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 164,
+        "low": 111,
+        "high": 242,
+        "fromCrowds": true,
+        "games": 27,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 27 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-espn-pitt-wbb-401913753",
+      "metroId": "pittsburgh",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Pitt vs. Duquesne",
+      "place": {
+        "type": "venue",
+        "venueId": "petersen-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pitt-wbb",
+        "away": "duquesne-wbb",
+        "awayOpponent": "duquesne"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 916,
+        "low": 526,
+        "high": 1243,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A70-P-",
+      "metroId": "pittsburgh",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70-P-",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-20-espn-steelers-401873128",
+      "metroId": "pittsburgh",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Steelers vs. Ravens",
+      "broadcast": "CBS",
+      "place": {
+        "type": "venue",
+        "venueId": "acrisure-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "steelers",
+        "away": "ravens",
+        "awayOpponent": "ravens"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 66167,
+        "low": 65767,
+        "high": 66614,
+        "fromCrowds": true,
+        "games": 14,
+        "seasons": "2023–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 14 games, 2023–2025."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAvI-p",
+      "metroId": "pittsburgh",
+      "date": "2026-12-20",
+      "start": "13:30",
+      "kind": "show",
+      "title": "Pittsburgh Symphony Orchestra",
+      "officialTitle": "Pittsburgh Symphony Orchestra presents Highmark Holiday Pops",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Pittsburgh Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvI-p",
+      "occasionFacts": {
+        "run": 6
+      },
+      "expectedDraw": {
+        "count": 2676,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-espn-duquesne-mbb-401924848",
+      "metroId": "pittsburgh",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Duquesne vs. Niagara",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-cooper-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duquesne-mbb",
+        "away": "niagara",
+        "awayOpponent": "niagara"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2226,
+        "low": 2005,
+        "high": 2430,
+        "fromCrowds": true,
+        "games": 47,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 47 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-espn-robert-morris-mbb-401920699",
+      "metroId": "pittsburgh",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Robert Morris vs. Vermont",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "robert-morris-mbb",
+        "away": "vermont",
+        "awayOpponent": "vermont"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 914,
+        "low": 794,
+        "high": 1495,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 10 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A70PbN",
+      "metroId": "pittsburgh",
+      "date": "2026-12-20",
+      "start": "16:10",
+      "kind": "game",
+      "title": "Wheeling Nailers vs. Cincinnati Cyclones",
+      "place": {
+        "type": "venue",
+        "venueId": "wesbanco-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Wheeling Nailers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70PbN",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A70-P4",
+      "metroId": "pittsburgh",
+      "date": "2026-12-20",
+      "start": "16:30",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70-P4",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-21-espn-pitt-mbb-401909715",
+      "metroId": "pittsburgh",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pitt vs. Cleveland St",
+      "place": {
+        "type": "venue",
+        "venueId": "petersen-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pitt-mbb",
+        "away": "cleveland-state-mbb",
+        "awayOpponent": "cleveland-st"
+      },
+      "rank": {
+        "home": 23
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3399,
+        "low": 3046,
+        "high": 3976,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1A70-Pg",
+      "metroId": "pittsburgh",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70-Pg",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-21-tm-1ApZk8VGkdk8zer",
+      "metroId": "pittsburgh",
+      "date": "2026-12-21",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Andrea Bocelli",
+      "officialTitle": "ANDREA BOCELLI \"Romanza - 30th Anniversary World Tour\"",
+      "place": {
+        "type": "venue",
+        "venueId": "ppg-paints-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Andrea Bocelli",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171bQ0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1ApZk8VGkdk8zer",
+      "expectedDraw": {
+        "count": 8286,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1AAek0k",
+      "metroId": "pittsburgh",
+      "date": "2026-12-21",
+      "start": null,
+      "kind": "game",
+      "title": "West Virginia Mountaineers Mens Basketball vs. South Carolina State Bulldogs Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "hope-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "West Virginia Mountaineers Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAek0k",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-22-espn-penguins-401892986",
+      "metroId": "pittsburgh",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Penguins vs. Sabres",
+      "broadcast": "MSGB",
+      "place": {
+        "type": "venue",
+        "venueId": "ppg-paints-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "penguins",
+        "away": "sabres",
+        "awayOpponent": "sabres"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 15710,
+        "low": 15301,
+        "high": 17722,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 11 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1A70-PE",
+      "metroId": "pittsburgh",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70-PE",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1AAvtbw",
+      "metroId": "pittsburgh",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Feel The Love - A B.E. Taylor Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Fairs & Festivals"
+      },
+      "performer": "B.E. Taylor Christmas Concert",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvtbw"
+    },
+    {
+      "id": "2026-12-23-espn-robert-morris-mbb-401928827",
+      "metroId": "pittsburgh",
+      "date": "2026-12-23",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Robert Morris vs. Ohio",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "robert-morris-mbb",
+        "away": "ohio",
+        "awayOpponent": "ohio"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1010,
+        "low": 953,
+        "high": 1387,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1A70-P0",
+      "metroId": "pittsburgh",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Pittsburgh Ballet Theatre w/ The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Pittsburgh Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70-P0",
+      "occasionFacts": {
+        "run": 8
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-09-espn-duquesne-wbb-401915771",
+      "date": "2026-12-09",
+      "start": "18:00",
+      "read": {
+        "rating": 2.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 735,
+        "low": 604,
+        "high": 824
+      }
+    },
+    {
+      "eventId": "2026-12-09-espn-pitt-mbb-401909712",
+      "date": "2026-12-09",
+      "start": "18:00",
+      "read": {
+        "rating": 2.8,
+        "friction": "Moderate",
+        "why": "Robert Morris · Neutral site (MBB) next door, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-09-espn-robert-morris-mbb-401921688",
+      "date": "2026-12-09",
+      "start": "20:30",
+      "read": {
+        "rating": 2.8,
+        "friction": "Moderate",
+        "why": "Pitt · Neutral site (MBB) next door, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-10-sa-pittsburghpanthers-com-15551",
+      "date": "2026-12-10",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1A70-Px",
+      "date": "2026-12-10",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-11-espn-robert-morris-wbb-401929112",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 113,
+        "low": 85,
+        "high": 139
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A70xv-",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAZp7o",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5500
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAvI-8",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2676
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-17AOv0G6ClfQyuC",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A70-PU",
+      "date": "2026-12-12",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAvI-o",
+      "date": "2026-12-12",
+      "start": "14:30",
+      "draw": {
+        "count": 2676
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-1AvbZ_fGkwxZfLP",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A70-PI",
+      "date": "2026-12-12",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-12-espn-duquesne-mbb-401920283",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "draw": {
+        "count": 2001,
+        "low": 1912,
+        "high": 2081
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAvI-3",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "draw": {
+        "count": 2676
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-17AOv0G6CxNHP5m",
+      "date": "2026-12-12",
+      "start": "20:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-1AvbZ_pGkikm3Dt",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-12-sa-pittsburghpanthers-com-15553",
+      "date": "2026-12-12",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A70xvx",
+      "date": "2026-12-13",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-duquesne-wbb-401915772",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 638,
+        "low": 588,
+        "high": 893
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-robert-morris-mbb-401926832",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 914,
+        "low": 794,
+        "high": 1495
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAvI-K",
+      "date": "2026-12-13",
+      "start": "14:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2676
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-1kAOvP-yGAGwdYm",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAZ3fO",
+      "date": "2026-12-13",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A70-Pb",
+      "date": "2026-12-13",
+      "start": "16:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-duquesne-mbb-401920909",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1980,
+        "low": 1964,
+        "high": 1993
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-penguins-401892935",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14944,
+        "low": 14555,
+        "high": 16858
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-pitt-mbb-401909713",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3399,
+        "low": 3046,
+        "high": 3976
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1AA774g",
+      "date": "2026-12-15",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1A7J3bI",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "draw": {
+        "count": 2676
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1AAek0A",
+      "date": "2026-12-16",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-17-espn-penguins-401892949",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15710,
+        "low": 15301,
+        "high": 17722
+      }
+    },
+    {
+      "eventId": "2026-12-17-espn-pitt-wbb-401913752",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 692,
+        "low": 564,
+        "high": 698
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A7J3bY",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2676
+      }
+    },
+    {
+      "eventId": "2026-12-18-sa-pittsburghpanthers-com-15506",
+      "date": "2026-12-18",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-17AOv0G6CyMqeRK",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4500
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-penguins-401892957",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17222,
+        "low": 17074,
+        "high": 17527
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-pitt-mbb-401909714",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4769,
+        "low": 4124,
+        "high": 4878
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-1AvbZ_KGkMbXr7I",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A70-PO",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAvI-f",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2676
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-1AvbZ_pGkw6X7Oz",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "read": {
+        "rating": 2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A70-Pw",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-1ApZkfdGkeJ_JI6",
+      "date": "2026-12-19",
+      "start": "14:30",
+      "read": {
+        "rating": 2,
+        "friction": "Low",
+        "why": "En Casa Con Los Steelers 1.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8286
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAvI-4",
+      "date": "2026-12-19",
+      "start": "14:30",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2676
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A70-P9",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A70Pbs",
+      "date": "2026-12-19",
+      "start": "19:10"
+    },
+    {
+      "eventId": "2026-12-19-tm-1ApZkfdGkeEJpRS",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 2,
+        "friction": "Low",
+        "why": "En Casa Con Los Steelers 1.5 mi away, earlier in the day.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8286
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAvI-9",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2676
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-robert-morris-wbb-401919946",
+      "date": "2026-12-20",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 164,
+        "low": 111,
+        "high": 242
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-pitt-wbb-401913753",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 916,
+        "low": 526,
+        "high": 1243
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A70-P-",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-steelers-401873128",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 66167,
+        "low": 65767,
+        "high": 66614
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAvI-p",
+      "date": "2026-12-20",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2676
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-duquesne-mbb-401924848",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2226,
+        "low": 2005,
+        "high": 2430
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-robert-morris-mbb-401920699",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 914,
+        "low": 794,
+        "high": 1495
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A70PbN",
+      "date": "2026-12-20",
+      "start": "16:10"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A70-P4",
+      "date": "2026-12-20",
+      "start": "16:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-pitt-mbb-401909715",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3399,
+        "low": 3046,
+        "high": 3976
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1A70-Pg",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-1ApZk8VGkdk8zer",
+      "date": "2026-12-21",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8286
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1AAek0k",
+      "date": "2026-12-21",
+      "start": null
+    },
+    {
+      "eventId": "2026-12-22-espn-penguins-401892986",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15710,
+        "low": 15301,
+        "high": 17722
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1A70-PE",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1AAvtbw",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-espn-robert-morris-mbb-401928827",
+      "date": "2026-12-23",
+      "start": "14:00",
+      "draw": {
+        "count": 1010,
+        "low": 953,
+        "high": 1387
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1A70-P0",
+      "date": "2026-12-23",
+      "start": "19:00"
+    }
+  ]
+}

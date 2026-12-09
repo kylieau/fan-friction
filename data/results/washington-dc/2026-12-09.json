@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-capital-city-go-go-401914670",
+      "metroId": "washington-dc",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carefirst-arena",
+      "homeTeamId": "capital-city-go-go",
+      "home": {
+        "name": "Go-Go",
+        "score": 109
+      },
+      "away": {
+        "name": "Skyhawks",
+        "score": 111
+      },
+      "attendance": 614,
+      "note": "OT",
+      "capturedAt": "2026-12-09T23:30:33.205Z"
+    }
+  ]
+}

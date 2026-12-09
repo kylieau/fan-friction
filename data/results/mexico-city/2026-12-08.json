@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "mexico-city",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-capitanes-401914668",
+      "metroId": "mexico-city",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "arena-cdmx",
+      "homeTeamId": "capitanes",
+      "home": {
+        "name": "Mexico City Capitanes",
+        "score": 107
+      },
+      "away": {
+        "name": "Vipers",
+        "score": 116
+      },
+      "attendance": 5681,
+      "capturedAt": "2026-12-09T23:30:30.646Z",
+      "duration": {
+        "minutes": 144,
+        "kind": "estimated"
+      },
+      "startedAt": "21:04"
+    }
+  ]
+}

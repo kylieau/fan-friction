@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "kansas-city",
   "teamId": "kc-roos-mbb",
-  "collectedOn": "2026-12-01",
+  "collectedOn": "2026-12-09",
   "games": [
     {
       "teamId": "kc-roos-mbb",
@@ -507,6 +507,17 @@
       "opponent": "Peru St.",
       "venueId": "municipal-auditorium-arena",
       "attendance": 809,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "kc-roos-mbb",
+      "season": 2027,
+      "date": "2026-12-08",
+      "start": null,
+      "opponent": "Denver",
+      "venueId": "swinney-recreation-center",
+      "attendance": 1895,
       "kind": "announced",
       "sourceId": "sidearm"
     }

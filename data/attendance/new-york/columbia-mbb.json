@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "columbia-mbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-12-09",
   "games": [
     {
       "teamId": "columbia-mbb",
@@ -540,6 +540,17 @@
       "opponent": "North Florida",
       "venueId": "levien-gymnasium",
       "attendance": 684,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "columbia-mbb",
+      "season": 2027,
+      "date": "2026-12-08",
+      "start": null,
+      "opponent": "Hofstra",
+      "venueId": "levien-gymnasium",
+      "attendance": 561,
       "kind": "announced",
       "sourceId": "sidearm"
     }

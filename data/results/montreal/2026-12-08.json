@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "montreal",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-canadiens-401892881",
+      "metroId": "montreal",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bell-centre",
+      "homeTeamId": "canadiens",
+      "home": {
+        "name": "Canadiens",
+        "score": 3
+      },
+      "away": {
+        "name": "Golden Knights",
+        "score": 5
+      },
+      "attendance": 20962,
+      "capturedAt": "2026-12-09T23:30:27.417Z",
+      "duration": {
+        "minutes": 157,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-uh-mbb-401906764",
+      "metroId": "houston",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "uh-mbb",
+      "home": {
+        "name": "Houston",
+        "score": 84
+      },
+      "away": {
+        "name": "Alabama",
+        "score": 78
+      },
+      "capturedAt": "2026-12-09T23:30:31.218Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "18:38"
+    }
+  ]
+}

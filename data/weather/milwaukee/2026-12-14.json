@@ -111,6 +111,18 @@
       "code": 75,
       "precipProbability": 9,
       "precipMm": 8.5
+    },
+    {
+      "metroId": "milwaukee",
+      "venueId": "city",
+      "date": "2026-12-14",
+      "basis": "forecast",
+      "capturedAt": "2026-12-09T23:09:45.505Z",
+      "feelsLikeHighF": 28.5,
+      "feelsLikeLowF": 22,
+      "code": 3,
+      "precipProbability": 7,
+      "precipMm": 0
     }
   ]
 }

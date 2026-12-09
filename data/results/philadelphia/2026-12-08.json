@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-temple-wbb-401925997",
+      "metroId": "philadelphia",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "liacouras-center",
+      "homeTeamId": "temple-wbb",
+      "home": {
+        "name": "Temple",
+        "score": 80
+      },
+      "away": {
+        "name": "Binghamton",
+        "score": 68
+      },
+      "attendance": 1135,
+      "capturedAt": "2026-12-09T23:30:27.964Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "18:32"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-penguins-401892884",
+      "metroId": "pittsburgh",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "penguins",
+      "home": {
+        "name": "Penguins",
+        "score": 5
+      },
+      "away": {
+        "name": "Blackhawks",
+        "score": 3
+      },
+      "attendance": 15147,
+      "capturedAt": "2026-12-09T23:30:28.259Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "19:38"
+    }
+  ]
+}

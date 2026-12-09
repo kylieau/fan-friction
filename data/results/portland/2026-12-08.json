@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-psu-mbb-401925918",
+      "metroId": "portland",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "viking-pavilion",
+      "homeTeamId": "psu-mbb",
+      "home": {
+        "name": "Portland St",
+        "score": 102
+      },
+      "away": {
+        "name": "Evergreen",
+        "score": 48
+      },
+      "attendance": 378,
+      "capturedAt": "2026-12-09T23:30:33.681Z",
+      "duration": {
+        "minutes": 99,
+        "kind": "estimated"
+      },
+      "startedAt": "22:01"
+    },
+    {
+      "eventId": "2026-12-08-espn-rip-city-remix-401914669",
+      "metroId": "portland",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chiles-center",
+      "homeTeamId": "rip-city-remix",
+      "home": {
+        "name": "Remix",
+        "score": 121
+      },
+      "away": {
+        "name": "Coachella Valley Lakers",
+        "score": 114
+      },
+      "attendance": 476,
+      "capturedAt": "2026-12-09T23:30:33.681Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "21:03"
+    }
+  ]
+}

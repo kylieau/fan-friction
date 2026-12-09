@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-smu-mbb-401918974",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-coliseum",
+      "homeTeamId": "smu-mbb",
+      "home": {
+        "name": "SMU",
+        "score": 103
+      },
+      "away": {
+        "name": "UTSA",
+        "score": 46
+      },
+      "attendance": 3982,
+      "capturedAt": "2026-12-09T23:30:26.362Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    },
+    {
+      "eventId": "2026-12-08-espn-tcu-mbb-401919052",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "schollmaier-arena",
+      "homeTeamId": "tcu-mbb",
+      "home": {
+        "name": "TCU",
+        "score": 88
+      },
+      "away": {
+        "name": "Alabama St",
+        "score": 51
+      },
+      "attendance": 4573,
+      "capturedAt": "2026-12-09T23:30:26.362Z",
+      "duration": {
+        "minutes": 124,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    }
+  ]
+}

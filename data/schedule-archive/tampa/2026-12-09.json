@@ -1,0 +1,2612 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "metroName": "Tampa Bay",
+  "timeZone": "America/New_York",
+  "capturedOn": "2026-12-09",
+  "capturedAt": "2026-12-09T23:27:06.210Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-09",
+    "through": "2026-12-23"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 9
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 74
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 4
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-09-espn-usf-mbb-401918998",
+      "metroId": "tampa",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "South Florida vs. Jacksonville",
+      "place": {
+        "type": "venue",
+        "venueId": "yuengling-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "usf-mbb",
+        "away": "jacksonville",
+        "awayOpponent": "jacksonville"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1AAAEod",
+      "metroId": "tampa",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Shaft",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Shaft",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEod"
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1AAearK",
+      "metroId": "tampa",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Death Becomes Her (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "carol-morsani-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Death Becomes Her (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAearK",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-10-tm-vvG1VZ_1xT_HAy",
+      "metroId": "tampa",
+      "date": "2026-12-10",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Vienna Light Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Vienna Light Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_1xT_HAy",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2031,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-espn-lightning-401892897",
+      "metroId": "tampa",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Lightning vs. Bruins",
+      "broadcast": "The Spot - MTN",
+      "place": {
+        "type": "venue",
+        "venueId": "benchmark-international-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "lightning",
+        "away": "bruins",
+        "awayOpponent": "bruins"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-10-tm-1AeFZ_8GkSGRdLZ",
+      "metroId": "tampa",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Orlando Magic vs. Chicago Bulls",
+      "place": {
+        "type": "venue",
+        "venueId": "kia-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Orlando Magic",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AeFZ_8GkSGRdLZ",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-10-tm-vvG1VZ_1xTlHF1",
+      "metroId": "tampa",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Vienna Light Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Vienna Light Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_1xTlHF1",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2031,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAAEo7",
+      "metroId": "tampa",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Nightmare Before Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "The Nightmare Before Christmas",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEo7"
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAearf",
+      "metroId": "tampa",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Death Becomes Her (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "carol-morsani-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Death Becomes Her (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAearf",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vvG1VZ_8DdSORN",
+      "metroId": "tampa",
+      "date": "2026-12-11",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Vienna Light Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Vienna Light Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_8DdSORN",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2031,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vvG1VZ_8D70YUZ",
+      "metroId": "tampa",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Vienna Light Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Vienna Light Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_8D70YUZ",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2031,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vvG1VZ_FMcsrkM",
+      "metroId": "tampa",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Usher Raymond & Chris Brown",
+      "officialTitle": "The R&B Tour - Starring Usher Raymond & Chris Brown",
+      "place": {
+        "type": "venue",
+        "venueId": "raymond-james-stadium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Usher Raymond & Chris Brown",
+      "act": true,
+      "performerIds": [
+        "K8vZ917LxIV",
+        "K8vZ9171bMV",
+        "K8vZ9175MQf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_FMcsrkM",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 39454,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAear4",
+      "metroId": "tampa",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Death Becomes Her (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "carol-morsani-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Death Becomes Her (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAear4",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A7PY7F",
+      "metroId": "tampa",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Lily Rose",
+      "place": {
+        "type": "venue",
+        "venueId": "jannus-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Lily Rose",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PY7F",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-1AxZkfkGkeBZSJb",
+      "metroId": "tampa",
+      "date": "2026-12-12",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Hall of Fame Orlando, Presented by Wellpoint: UF vs GT, FAU vs VCU",
+      "place": {
+        "type": "venue",
+        "venueId": "kia-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Basketball Hall of Fame",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AxZkfkGkeBZSJb"
+    },
+    {
+      "id": "2026-12-12-tm-vvG1VZ_C1Ug9OF",
+      "metroId": "tampa",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Holiday Pops",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Classical"
+      },
+      "performer": "Florida Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_C1Ug9OF",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAear9",
+      "metroId": "tampa",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Death Becomes Her (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "carol-morsani-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Death Becomes Her (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAear9",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-12-espn-lightning-401892911",
+      "metroId": "tampa",
+      "date": "2026-12-12",
+      "start": "15:30",
+      "kind": "game",
+      "title": "Lightning vs. Penguins",
+      "broadcast": "The Spot - MTN",
+      "place": {
+        "type": "venue",
+        "venueId": "benchmark-international-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "lightning",
+        "away": "penguins",
+        "awayOpponent": "penguins"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-12-tm-vvG1VZ_Cru7fol",
+      "metroId": "tampa",
+      "date": "2026-12-12",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Jeff Dunham Inappropiate Contact",
+      "place": {
+        "type": "venue",
+        "venueId": "hertz-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Jeff Dunham",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_Cru7fol"
+    },
+    {
+      "id": "2026-12-12-tm-vvG1VZ_FD61h3I",
+      "metroId": "tampa",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Usher Raymond & Chris Brown",
+      "officialTitle": "The R&B Tour - Starring Usher Raymond & Chris Brown",
+      "place": {
+        "type": "venue",
+        "venueId": "raymond-james-stadium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Usher Raymond & Chris Brown",
+      "act": true,
+      "performerIds": [
+        "K8vZ917LxIV",
+        "K8vZ9171bMV",
+        "K8vZ9175MQf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_FD61h3I",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 39454,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A70Y7A",
+      "metroId": "tampa",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Ax and the Hatchetmen",
+      "place": {
+        "type": "venue",
+        "venueId": "jannus-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Ax and the Hatchetmen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70Y7A",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vvG1VZ_C1UgMOu",
+      "metroId": "tampa",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Holiday Pops",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Classical"
+      },
+      "performer": "Florida Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_C1UgMOu",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7-sOJ",
+      "metroId": "tampa",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "show",
+      "title": "The Fab Four",
+      "officialTitle": "The Fab Four: Tribute To The Beatles A Hard Days Night",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "The Fab Four",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-sOJ",
+      "expectedDraw": {
+        "count": 1238,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAearp",
+      "metroId": "tampa",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Death Becomes Her (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "carol-morsani-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Death Becomes Her (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAearp",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAvf7K",
+      "metroId": "tampa",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Kenny G",
+      "place": {
+        "type": "venue",
+        "venueId": "ruth-eckerd-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Kenny G",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvf7K",
+      "expectedDraw": {
+        "count": 2180,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAearb",
+      "metroId": "tampa",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Death Becomes Her (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "carol-morsani-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Death Becomes Her (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAearb",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAAEoA",
+      "metroId": "tampa",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Elf - Film",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "Elf",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEoA"
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAear_",
+      "metroId": "tampa",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Death Becomes Her (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "carol-morsani-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Death Becomes Her (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAear_",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vvG1VZ_2QBbE54",
+      "metroId": "tampa",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Jodeci",
+      "officialTitle": "Jodeci - 35th Anniversary Tour of Forever My Lady",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Jodeci",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_2QBbE54",
+      "expectedDraw": {
+        "count": 2031,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-14-tm-1AeFZ_8GkSGYdL1",
+      "metroId": "tampa",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Orlando Magic vs. Philadelphia 76ers",
+      "place": {
+        "type": "venue",
+        "venueId": "kia-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Orlando Magic",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AeFZ_8GkSGYdL1",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-15-tm-16eFZ_KpvG7moRK",
+      "metroId": "tampa",
+      "date": "2026-12-15",
+      "start": "18:30",
+      "kind": "game",
+      "title": "UCF Knights Womens Basketball vs. Florida Atlantic University Owls Women's Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "addition-financial-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "UCF Knights Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "16eFZ_KpvG7moRK",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-15-espn-usf-wbb-401913870",
+      "metroId": "tampa",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "South Florida vs. Longwood",
+      "place": {
+        "type": "venue",
+        "venueId": "yuengling-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "usf-wbb",
+        "away": "longwood",
+        "awayOpponent": "longwood"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-15-tm-1kFOvPFIGA2a3fG",
+      "metroId": "tampa",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Orlando Solar Bears vs. Jacksonville Icemen",
+      "place": {
+        "type": "venue",
+        "venueId": "kia-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Orlando Solar Bears",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kFOvPFIGA2a3fG",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-15-tm-vvG1VZ_fQsC_EY",
+      "metroId": "tampa",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "special",
+      "title": "JOSH JOHNSON'S COMEDY BAND CAMP",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Josh Johnson",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_fQsC_EY",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1AAAEok",
+      "metroId": "tampa",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "special",
+      "title": "End of the Century: The Story of the Ramones",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "End of the Century: The Story of the Ramones",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEok"
+    },
+    {
+      "id": "2026-12-16-espn-usf-mbb-401906766",
+      "metroId": "tampa",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "South Florida vs. Alabama",
+      "broadcast": "ESPN2",
+      "place": {
+        "type": "venue",
+        "venueId": "yuengling-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "usf-mbb",
+        "away": "alabama",
+        "awayOpponent": "alabama"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-16-tm-1AeFZ_3GkB0M3N8",
+      "metroId": "tampa",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "UCF Knights Mens Basketball vs. Florida International University Golden Panthers",
+      "place": {
+        "type": "venue",
+        "venueId": "addition-financial-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "UCF Knights Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AeFZ_3GkB0M3N8",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-16-tm-1AeFZ_8GkSGsNLo",
+      "metroId": "tampa",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Orlando Magic vs. Cleveland Cavaliers",
+      "place": {
+        "type": "venue",
+        "venueId": "kia-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Orlando Magic",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AeFZ_8GkSGsNLo",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-16-tm-vvG1VZ_C1nckPM",
+      "metroId": "tampa",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "special",
+      "title": "JOSH JOHNSON'S COMEDY BAND CAMP",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Josh Johnson",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_C1nckPM",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1AAAEo6",
+      "metroId": "tampa",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Wings Of Demise - Film",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Wings Of Demise - Film",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEo6"
+    },
+    {
+      "id": "2026-12-17-espn-lightning-401892947",
+      "metroId": "tampa",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Lightning vs. Flames",
+      "broadcast": "The Spot - MTN",
+      "place": {
+        "type": "venue",
+        "venueId": "benchmark-international-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "lightning",
+        "away": "flames",
+        "awayOpponent": "flames"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-17-tm-1kFOvPFIGA21wfs",
+      "metroId": "tampa",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Orlando Solar Bears vs. Savannah Ghost Pirates",
+      "place": {
+        "type": "venue",
+        "venueId": "kia-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Orlando Solar Bears",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kFOvPFIGA21wfs",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-17-tm-vvG1VZ_axIrkDe",
+      "metroId": "tampa",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "special",
+      "title": "JOSH JOHNSON'S COMEDY BAND CAMP",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Josh Johnson",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_axIrkDe",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vvG1VZ_fkjrIyd",
+      "metroId": "tampa",
+      "date": "2026-12-18",
+      "start": "14:30",
+      "kind": "game",
+      "title": "2026 Union Home Mortgage Gasparilla Bowl - Alabama vs. Cincinnati",
+      "place": {
+        "type": "venue",
+        "venueId": "raymond-james-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "performer": "Gasparilla Bowl",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_fkjrIyd"
+    },
+    {
+      "id": "2026-12-18-tm-vvG1VZ_GKNvPRR",
+      "metroId": "tampa",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "kind": "show",
+      "title": "UNDERØATH",
+      "officialTitle": "Underoath - Define the Great Line 20th Anniversary Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "yuengling-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "UNDERØATH",
+      "act": true,
+      "performerIds": [
+        "K8vZ9175Y30",
+        "K8vZ917GGe7",
+        "K8vZ9175prV",
+        "K8vZ9175lh0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_GKNvPRR",
+      "expectedDraw": {
+        "count": 5934,
+        "note": "57% of the building's listed size (no concert figure on file), the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vvG1VZ_FErRmsj",
+      "metroId": "tampa",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "JOSH JOHNSON'S COMEDY BAND CAMP",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Josh Johnson",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_FErRmsj",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAvKkp",
+      "metroId": "tampa",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Cirque Musica",
+      "place": {
+        "type": "venue",
+        "venueId": "ruth-eckerd-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Cirque Musica Holiday Wonderland",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvKkp"
+    },
+    {
+      "id": "2026-12-18-tm-vvG1VZ_32bhs2L",
+      "metroId": "tampa",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Florida Everblades vs. Jacksonville Icemen",
+      "place": {
+        "type": "venue",
+        "venueId": "hertz-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Florida Everblades",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_32bhs2L",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AA7EfJ",
+      "metroId": "tampa",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Zingara",
+      "place": {
+        "type": "venue",
+        "venueId": "jannus-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Zingara",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7EfJ",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAAkPA",
+      "metroId": "tampa",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Shaun Hopper",
+      "place": {
+        "type": "venue",
+        "venueId": "ruth-eckerd-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Shaun Hopper",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAkPA"
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAZwQd",
+      "metroId": "tampa",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Chelsea Handler",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Chelsea Handler",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZwQd"
+    },
+    {
+      "id": "2026-12-18-tm-vvG1VZ_931YJ9G",
+      "metroId": "tampa",
+      "date": "2026-12-18",
+      "start": "22:00",
+      "kind": "special",
+      "title": "Laugh Factory Presents - Jamie Kennedy & Mike  E. Winfield",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-event-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Jamie Kennedy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_931YJ9G"
+    },
+    {
+      "id": "2026-12-19-espn-usf-mbb-401918999",
+      "metroId": "tampa",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "game",
+      "title": "South Florida vs. Kennesaw St",
+      "place": {
+        "type": "venue",
+        "venueId": "yuengling-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "usf-mbb",
+        "away": "ksu-mbb",
+        "awayOpponent": "kennesaw-st"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-19-tm-1AeFZ_8GkMASNhq",
+      "metroId": "tampa",
+      "date": "2026-12-19",
+      "start": "14:30",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "kia-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AeFZ_8GkMASNhq",
+      "expectedDraw": {
+        "count": 10532,
+        "note": "57% of the building's listed size (no concert figure on file), the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAAEoF",
+      "metroId": "tampa",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "kind": "special",
+      "title": "It's a Wonderful Life",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Drama"
+      },
+      "performer": "It's a Wonderful Life",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEoF",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1VZ_32bqv2I",
+      "metroId": "tampa",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Florida Everblades vs. Jacksonville Icemen",
+      "place": {
+        "type": "venue",
+        "venueId": "hertz-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Florida Everblades",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_32bqv2I",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAAEoa",
+      "metroId": "tampa",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "It's a Wonderful Life",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Drama"
+      },
+      "performer": "It's a Wonderful Life",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEoa",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-19-tm-1AeFZ_8GkMAJNh1",
+      "metroId": "tampa",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "kia-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AeFZ_8GkMAJNh1",
+      "expectedDraw": {
+        "count": 10532,
+        "note": "57% of the building's listed size (no concert figure on file), the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1VZ_o2GRjcd",
+      "metroId": "tampa",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Classical Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Classical"
+      },
+      "performer": "Florida Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_o2GRjcd",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7Jo_9",
+      "metroId": "tampa",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Zingara",
+      "place": {
+        "type": "venue",
+        "venueId": "jannus-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Zingara",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Jo_9",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAAEo8",
+      "metroId": "tampa",
+      "date": "2026-12-19",
+      "start": "22:15",
+      "kind": "special",
+      "title": "Santa Claus Conquers the Martians",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Santa Claus Conquers the Martians",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEo8"
+    },
+    {
+      "id": "2026-12-20-espn-buccaneers-401873134",
+      "metroId": "tampa",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Buccaneers vs. Saints",
+      "broadcast": "Fox",
+      "place": {
+        "type": "venue",
+        "venueId": "raymond-james-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "buccaneers",
+        "away": "saints",
+        "awayOpponent": "saints"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-20-tm-vvG1VZ_GCEQa3v",
+      "metroId": "tampa",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "special",
+      "title": "A Very Broadway Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Very Broadway Christmas",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_GCEQa3v"
+    },
+    {
+      "id": "2026-12-20-tm-16eFZ_KpvG7R-R9",
+      "metroId": "tampa",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UCF Knights Womens Basketball vs. West Virginia Mountaineers Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "addition-financial-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "UCF Knights Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "16eFZ_KpvG7R-R9",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAAEoo",
+      "metroId": "tampa",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "kind": "special",
+      "title": "It's a Wonderful Life",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Drama"
+      },
+      "performer": "It's a Wonderful Life",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEoo",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1VZ_GCE4_o3",
+      "metroId": "tampa",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "kind": "special",
+      "title": "A Very Broadway Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "mahaffey-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Very Broadway Christmas",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_GCE4_o3"
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAAEo3",
+      "metroId": "tampa",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "special",
+      "title": "It's a Wonderful Life",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Drama"
+      },
+      "performer": "It's a Wonderful Life",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEo3",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-21-tm-1AeFZ_8GkSGwSLr",
+      "metroId": "tampa",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Orlando Magic vs. Sacramento Kings",
+      "place": {
+        "type": "venue",
+        "venueId": "kia-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Orlando Magic",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AeFZ_8GkSGwSLr",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1AAAEoK",
+      "metroId": "tampa",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "special",
+      "title": "It's a Wonderful Life",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Drama"
+      },
+      "performer": "It's a Wonderful Life",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEoK",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-22-tm-1AeFZ_3GkB0UeNC",
+      "metroId": "tampa",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "kind": "game",
+      "title": "UCF Knights Mens Basketball vs. Towson University Tigers Men's Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "addition-financial-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "UCF Knights Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AeFZ_3GkB0UeNC",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1AAAEof",
+      "metroId": "tampa",
+      "date": "2026-12-22",
+      "start": "15:45",
+      "kind": "special",
+      "title": "Elf - Film",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "Elf",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEof"
+    },
+    {
+      "id": "2026-12-22-tm-17FOv0G6CQWgeqt",
+      "metroId": "tampa",
+      "date": "2026-12-22",
+      "start": "17:00",
+      "kind": "game",
+      "title": "2026 StaffDNA Cure Bowl: Georgia Southern vs. Toledo",
+      "place": {
+        "type": "venue",
+        "venueId": "acrisure-bounce-house"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "performer": "StaffDNA Cure Bowl",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17FOv0G6CQWgeqt"
+    },
+    {
+      "id": "2026-12-22-espn-lightning-401892983",
+      "metroId": "tampa",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Lightning vs. Blues",
+      "broadcast": "TNT",
+      "place": {
+        "type": "venue",
+        "venueId": "benchmark-international-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "lightning",
+        "away": "blues",
+        "awayOpponent": "blues"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1A7JebZ",
+      "metroId": "tampa",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "A Christmas Carol",
+      "place": {
+        "type": "venue",
+        "venueId": "ruth-eckerd-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "A Christmas Carol",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7JebZ"
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1AAAEo4",
+      "metroId": "tampa",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "It's a Wonderful Life",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Drama"
+      },
+      "performer": "It's a Wonderful Life",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEo4",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1AAAEop",
+      "metroId": "tampa",
+      "date": "2026-12-23",
+      "start": "15:30",
+      "kind": "special",
+      "title": "It's a Wonderful Life",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Drama"
+      },
+      "performer": "It's a Wonderful Life",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEop",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-23-tm-1AeFZ_8GkSGVdLP",
+      "metroId": "tampa",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Orlando Magic vs. Charlotte Hornets",
+      "place": {
+        "type": "venue",
+        "venueId": "kia-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Orlando Magic",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AeFZ_8GkSGVdLP",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1AAAEo9",
+      "metroId": "tampa",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Enter the Dragon",
+      "place": {
+        "type": "venue",
+        "venueId": "tampa-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Enter the Dragon",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAEo9"
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-09-espn-usf-mbb-401918998",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1AAAEod",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1AAearK",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-vvG1VZ_1xT_HAy",
+      "date": "2026-12-10",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2031
+      }
+    },
+    {
+      "eventId": "2026-12-10-espn-lightning-401892897",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-1AeFZ_8GkSGRdLZ",
+      "date": "2026-12-10",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-10-tm-vvG1VZ_1xTlHF1",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2031
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAAEo7",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAearf",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vvG1VZ_8DdSORN",
+      "date": "2026-12-11",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2031
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vvG1VZ_8D70YUZ",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2031
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vvG1VZ_FMcsrkM",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 39454
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAear4",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A7PY7F",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-1AxZkfkGkeBZSJb",
+      "date": "2026-12-12",
+      "start": "12:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1VZ_C1Ug9OF",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAear9",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-lightning-401892911",
+      "date": "2026-12-12",
+      "start": "15:30",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "The R&B Tour - Starring Usher R… 3.9 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1VZ_Cru7fol",
+      "date": "2026-12-12",
+      "start": "17:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1VZ_FD61h3I",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "Penguins at Lightning 3.9 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 39454
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A70Y7A",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1VZ_C1UgMOu",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7-sOJ",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1238
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAearp",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAvf7K",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2180
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAearb",
+      "date": "2026-12-13",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAAEoA",
+      "date": "2026-12-13",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAear_",
+      "date": "2026-12-13",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2026-12-13-tm-vvG1VZ_2QBbE54",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "draw": {
+        "count": 2031
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-1AeFZ_8GkSGYdL1",
+      "date": "2026-12-14",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-15-tm-16eFZ_KpvG7moRK",
+      "date": "2026-12-15",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2026-12-15-espn-usf-wbb-401913870",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-1kFOvPFIGA2a3fG",
+      "date": "2026-12-15",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-15-tm-vvG1VZ_fQsC_EY",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1AAAEok",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-usf-mbb-401906766",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-1AeFZ_3GkB0M3N8",
+      "date": "2026-12-16",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-16-tm-1AeFZ_8GkSGsNLo",
+      "date": "2026-12-16",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-16-tm-vvG1VZ_C1nckPM",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1AAAEo6",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-espn-lightning-401892947",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-1kFOvPFIGA21wfs",
+      "date": "2026-12-17",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-17-tm-vvG1VZ_axIrkDe",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1VZ_fkjrIyd",
+      "date": "2026-12-18",
+      "start": "14:30",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1VZ_GKNvPRR",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Cincinnati at 2026 Union Home Mortgage Gasparilla Bowl - Alabama 8.2 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5934
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1VZ_FErRmsj",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAvKkp",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1VZ_32bhs2L",
+      "date": "2026-12-18",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AA7EfJ",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAAkPA",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAZwQd",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1VZ_931YJ9G",
+      "date": "2026-12-18",
+      "start": "22:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-usf-mbb-401918999",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-1AeFZ_8GkMASNhq",
+      "date": "2026-12-19",
+      "start": "14:30",
+      "draw": {
+        "count": 10532
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAAEoF",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1VZ_32bqv2I",
+      "date": "2026-12-19",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAAEoa",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-1AeFZ_8GkMAJNh1",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "draw": {
+        "count": 10532
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1VZ_o2GRjcd",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7Jo_9",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAAEo8",
+      "date": "2026-12-19",
+      "start": "22:15",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-buccaneers-401873134",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1VZ_GCEQa3v",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-16eFZ_KpvG7R-R9",
+      "date": "2026-12-20",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAAEoo",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1VZ_GCE4_o3",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAAEo3",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-1AeFZ_8GkSGwSLr",
+      "date": "2026-12-21",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1AAAEoK",
+      "date": "2026-12-21",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-22-tm-1AeFZ_3GkB0UeNC",
+      "date": "2026-12-22",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1AAAEof",
+      "date": "2026-12-22",
+      "start": "15:45",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-17FOv0G6CQWgeqt",
+      "date": "2026-12-22",
+      "start": "17:00"
+    },
+    {
+      "eventId": "2026-12-22-espn-lightning-401892983",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1A7JebZ",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1AAAEo4",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1AAAEop",
+      "date": "2026-12-23",
+      "start": "15:30"
+    },
+    {
+      "eventId": "2026-12-23-tm-1AeFZ_8GkSGVdLP",
+      "date": "2026-12-23",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1AAAEo9",
+      "date": "2026-12-23",
+      "start": "19:00"
+    }
+  ]
+}

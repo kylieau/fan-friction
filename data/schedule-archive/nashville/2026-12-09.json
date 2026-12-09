@@ -1,0 +1,3965 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "metroName": "Nashville",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2026-12-09",
+  "capturedAt": "2026-12-09T23:27:41.648Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-09",
+    "through": "2026-12-23"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 19
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 88
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 12
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-09-espn-tsu-mbb-401920767",
+      "metroId": "nashville",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Tennessee St vs. Oakwood",
+      "place": {
+        "type": "venue",
+        "venueId": "gentry-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tsu-mbb",
+        "away": "oakwood",
+        "awayOpponent": "oakwood"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 917,
+        "low": 544,
+        "high": 1329,
+        "fromCrowds": true,
+        "games": 19,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 19 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-G5viZ_8pdi7WI",
+      "metroId": "nashville",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Pentatonix",
+      "officialTitle": "Pentatonix: Christmas in the City Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "bridgestone-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Pentatonix",
+      "act": true,
+      "performerIds": [
+        "K8vZ9172Wtf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_8pdi7WI",
+      "expectedDraw": {
+        "count": 10545,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-G5viZ_kmYaC0s",
+      "metroId": "nashville",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Sabaton",
+      "officialTitle": "Sabaton: Legends on Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "the-truth-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Metal"
+      },
+      "performer": "Sabaton",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_kmYaC0s",
+      "expectedDraw": {
+        "count": 4400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1A7O48U",
+      "metroId": "nashville",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Grand Ole Opry",
+      "officialTitle": "Opry Country Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Grand Ole Opry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7O48U",
+      "occasionFacts": {
+        "run": 6
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-G5viZ_u5DsKhC",
+      "metroId": "nashville",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Turnover",
+      "officialTitle": "Turnover - Down On Earth Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "brooklyn-bowl-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Turnover",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_u5DsKhC",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1A7J8_7",
+      "metroId": "nashville",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Little Big Town",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Little Big Town",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J8_7",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-G5viZ_fh1KKQC",
+      "metroId": "nashville",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Austin Peay Men's Basketball v Air Force",
+      "place": {
+        "type": "venue",
+        "venueId": "fandm-bank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Austin Peay Governors Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_fh1KKQC"
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1A7O48M",
+      "metroId": "nashville",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Grand Ole Opry",
+      "officialTitle": "Opry Country Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Grand Ole Opry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7O48M",
+      "occasionFacts": {
+        "run": 6
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-G5viZ_2dXCMMk",
+      "metroId": "nashville",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Atreyu",
+      "officialTitle": "Atreyu - The End is Not the End 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "brooklyn-bowl-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Metal"
+      },
+      "performer": "Atreyu",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_2dXCMMk",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-G5viZ_9ksgczX",
+      "metroId": "nashville",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Dave Barnes",
+      "officialTitle": "A Very Dave Barnes Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "laura-turner-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Dave Barnes",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_9ksgczX",
+      "expectedDraw": {
+        "count": 1844,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1A7J_4x",
+      "metroId": "nashville",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Little Big Town",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Little Big Town",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J_4x",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAZ6q8",
+      "metroId": "nashville",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Frozen (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-k-polk-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Frozen (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ6q8",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-10-tm-G5viZ_2rJh5VS",
+      "metroId": "nashville",
+      "date": "2026-12-10",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Jodeci",
+      "officialTitle": "Jodeci - 35th Anniversary Tour of Forever My Lady",
+      "place": {
+        "type": "venue",
+        "venueId": "the-truth-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Jodeci",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_2rJh5VS",
+      "expectedDraw": {
+        "count": 4400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vv17fZ_KGkwyZ9Tn",
+      "metroId": "nashville",
+      "date": "2026-12-11",
+      "start": "11:00",
+      "kind": "game",
+      "title": "University of Evansville Aces Mens Basketball vs. Brescia University Men's Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "ford-center-evansville"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "University of Evansville Aces Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17fZ_KGkwyZ9Tn",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-11-tm-1AOZkf_Gke-i35Z",
+      "metroId": "nashville",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Huntsville Havoc Vs. Quad City Storm",
+      "place": {
+        "type": "venue",
+        "venueId": "propst-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Huntsville Havoc",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AOZkf_Gke-i35Z",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5viZ_63sl46b",
+      "metroId": "nashville",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Leanne Morgan: THE TIME OF OUR LIVES TOUR",
+      "place": {
+        "type": "venue",
+        "venueId": "bridgestone-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Leanne Morgan",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_63sl46b"
+    },
+    {
+      "id": "2026-12-11-tm-G5viZ_8wLDMVr",
+      "metroId": "nashville",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Cirque Musica Holiday Wonderland",
+      "place": {
+        "type": "venue",
+        "venueId": "fandm-bank-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Cirque Musica Holiday Wonderland",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_8wLDMVr"
+    },
+    {
+      "id": "2026-12-11-tm-vv17fZ_8Gkw8AKIz",
+      "metroId": "nashville",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Evansville Thunderbolts vs. Fayetteville Marksmen",
+      "place": {
+        "type": "venue",
+        "venueId": "ford-center-evansville"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Evansville Thunderbolts",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17fZ_8Gkw8AKIz",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A7O4fx",
+      "metroId": "nashville",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Grand Ole Opry",
+      "officialTitle": "Grand Ole Opry: OPRY 100",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Grand Ole Opry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7O4fx",
+      "occasionFacts": {
+        "run": 6
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5viZ_KJvkpSj",
+      "metroId": "nashville",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Drew & Ellie Holcomb",
+      "officialTitle": "Drew & Ellie Holcomb's Neighborly Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "laura-turner-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Drew & Ellie Holcomb",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_KJvkpSj",
+      "expectedDraw": {
+        "count": 1844,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5viZ_kwuZzw3",
+      "metroId": "nashville",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Stephen Wilson Jr.",
+      "officialTitle": "Stephen Wilson Jr. - Gary The Torch Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "the-truth-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Stephen Wilson Jr.",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_kwuZzw3",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 4400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAZ6qo",
+      "metroId": "nashville",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Frozen (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-k-polk-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Frozen (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ6qo",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5viZ_3TRhz14",
+      "metroId": "nashville",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Thievery Corporation",
+      "place": {
+        "type": "venue",
+        "venueId": "brooklyn-bowl-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Thievery Corporation",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_3TRhz14",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-espn-vanderbilt-mbb-401917908",
+      "metroId": "nashville",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Vanderbilt vs. West Georgia",
+      "broadcast": "SEC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "vanderbilt-memorial-gymnasium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "vanderbilt-mbb",
+        "away": "west-georgia",
+        "awayOpponent": "west-georgia"
+      },
+      "rank": {
+        "home": 10
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 8697,
+        "low": 7623,
+        "high": 9671,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7PyJf",
+      "metroId": "nashville",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Frozen (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-k-polk-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Frozen (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PyJf",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-12-tm-1AOZkf_Gke-l31M",
+      "metroId": "nashville",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Huntsville Havoc Vs. Quad City Storm",
+      "place": {
+        "type": "venue",
+        "venueId": "propst-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Huntsville Havoc",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AOZkf_Gke-l31M",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vv17fZ_8Gkw8kNt7",
+      "metroId": "nashville",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Evansville Thunderbolts vs. Fayetteville Marksmen",
+      "place": {
+        "type": "venue",
+        "venueId": "ford-center-evansville"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Evansville Thunderbolts",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17fZ_8Gkw8kNt7",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7O4fN",
+      "metroId": "nashville",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Grand Ole Opry",
+      "officialTitle": "Grand Ole Opry: OPRY 100",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Grand Ole Opry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7O4fN",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5viZ_kwuvzwJ",
+      "metroId": "nashville",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Stephen Wilson Jr.",
+      "officialTitle": "Stephen Wilson Jr. - Gary The Torch Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "the-truth-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Stephen Wilson Jr.",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_kwuvzwJ",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 4400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5viZbM6ZeHu8",
+      "metroId": "nashville",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Tommee Profitt - The Birth of a King",
+      "place": {
+        "type": "venue",
+        "venueId": "bridgestone-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Classical"
+      },
+      "performer": "Tommee Profitt",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZbM6ZeHu8",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAZ6q9",
+      "metroId": "nashville",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Frozen (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-k-polk-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Frozen (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ6q9",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5viZ_uMRCLvU",
+      "metroId": "nashville",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Winyah",
+      "place": {
+        "type": "venue",
+        "venueId": "brooklyn-bowl-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Winyah",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_uMRCLvU",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAAzk6",
+      "metroId": "nashville",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Emo Nite",
+      "officialTitle": "Emo Nite w/ The Emo Band",
+      "place": {
+        "type": "venue",
+        "venueId": "marathon-music-works"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Emo Nite",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAzk6",
+      "expectedDraw": {
+        "count": 1500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-espn-belmont-wbb-401919665",
+      "metroId": "nashville",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Belmont vs. MTSU",
+      "place": {
+        "type": "venue",
+        "venueId": "curb-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "belmont-wbb",
+        "away": "mtsu-wbb",
+        "awayOpponent": "mtsu"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 767,
+        "low": 656,
+        "high": 889,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAZ6qb",
+      "metroId": "nashville",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Frozen (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-k-polk-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Frozen (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ6qb",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5viZbM6Z7Huq",
+      "metroId": "nashville",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Tommee Profitt - The Birth of a King",
+      "place": {
+        "type": "venue",
+        "venueId": "bridgestone-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Classical"
+      },
+      "performer": "Tommee Profitt",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZbM6Z7Huq",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7OFaw",
+      "metroId": "nashville",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Grand Ole Opry",
+      "officialTitle": "Opry Country Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Grand Ole Opry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OFaw",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5viZ_1DHr_HT",
+      "metroId": "nashville",
+      "date": "2026-12-13",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Dax",
+      "officialTitle": "Dax - The Anger Management Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "brooklyn-bowl-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Dax",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_1DHr_HT",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-14-espn-lipscomb-wbb-401916075",
+      "metroId": "nashville",
+      "date": "2026-12-14",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Lipscomb vs. Samford",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "lipscomb-wbb",
+        "away": "samford",
+        "awayOpponent": "samford"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 325,
+        "low": 235,
+        "high": 386,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-14-espn-belmont-mbb-401920764",
+      "metroId": "nashville",
+      "date": "2026-12-14",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Belmont vs. Charleston",
+      "place": {
+        "type": "venue",
+        "venueId": "curb-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "belmont-mbb",
+        "away": "charleston",
+        "awayOpponent": "charleston"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1425,
+        "low": 1156,
+        "high": 1689,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-14-tm-Z7r9jZ1A7OFaS",
+      "metroId": "nashville",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Grand Ole Opry",
+      "officialTitle": "Opry Country Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Grand Ole Opry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OFaS",
+      "occasionFacts": {
+        "run": 9
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-14-tm-Z7r9jZ1A7-VG3",
+      "metroId": "nashville",
+      "date": "2026-12-14",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Amy Grant w/ Vince Gill",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-VG3",
+      "occasionFacts": {
+        "run": 6
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-espn-predators-401892938",
+      "metroId": "nashville",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Predators vs. Kraken",
+      "broadcast": "KONG",
+      "place": {
+        "type": "venue",
+        "venueId": "bridgestone-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "predators",
+        "away": "kraken",
+        "awayOpponent": "kraken"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17159,
+        "low": 17159,
+        "high": 17159,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-17FZv0G6G6qFgKx",
+      "metroId": "nashville",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Rocket City Classic:  Auburn vs MTSU",
+      "place": {
+        "type": "venue",
+        "venueId": "propst-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Auburn University Tigers Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17FZv0G6G6qFgKx"
+    },
+    {
+      "id": "2026-12-15-tm-vv17fZ_KGkwyvIZ6",
+      "metroId": "nashville",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "University of Evansville Aces Mens Basketball vs. Drake University Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "ford-center-evansville"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "University of Evansville Aces Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17fZ_KGkwyvIZ6",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1AAZeqt",
+      "metroId": "nashville",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "show",
+      "title": "for KING & COUNTRY",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "for KING & COUNTRY",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZeqt",
+      "occasionFacts": {
+        "run": 4
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-rZ7HnEZ1Af8M70",
+      "metroId": "nashville",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Charles Esten",
+      "officialTitle": "Bluebird at The Nashville Symphony with Charles Esten, Victoria Banks & Lee Brice",
+      "place": {
+        "type": "venue",
+        "venueId": "laura-turner-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Charles Esten",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Af8M70",
+      "expectedDraw": {
+        "count": 1844,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1A7-VGo",
+      "metroId": "nashville",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Amy Grant w/ Vince Gill",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-VGo",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-16-espn-lipscomb-wbb-401916076",
+      "metroId": "nashville",
+      "date": "2026-12-16",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Lipscomb vs. Austin Peay",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "lipscomb-wbb",
+        "away": "austin-peay",
+        "awayOpponent": "austin-peay"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 362,
+        "low": 262,
+        "high": 430,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1AAA_a_",
+      "metroId": "nashville",
+      "date": "2026-12-16",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Frozen (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-k-polk-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Frozen (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA_a_",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1AAZeqY",
+      "metroId": "nashville",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "show",
+      "title": "for KING & COUNTRY",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "for KING & COUNTRY",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZeqY",
+      "occasionFacts": {
+        "run": 4
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1A7xd38",
+      "metroId": "nashville",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Amy Grant w/ Vince Gill",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xd38",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-espn-mtsu-wbb-401913840",
+      "metroId": "nashville",
+      "date": "2026-12-17",
+      "start": "18:00",
+      "kind": "game",
+      "title": "MTSU vs. Rice Owls",
+      "place": {
+        "type": "venue",
+        "venueId": "murphy-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "mtsu-wbb",
+        "away": "rice-wbb",
+        "awayOpponent": "rice"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3378,
+        "low": 3195,
+        "high": 4530,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAZeqs",
+      "metroId": "nashville",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "show",
+      "title": "for KING & COUNTRY",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "for KING & COUNTRY",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZeqs",
+      "occasionFacts": {
+        "run": 4
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5viZ_3nlEhcd",
+      "metroId": "nashville",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Josiah and the Bonnevilles",
+      "place": {
+        "type": "venue",
+        "venueId": "brooklyn-bowl-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Josiah and the Bonnevilles",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_3nlEhcd",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5viZ_KL9Hgzz",
+      "metroId": "nashville",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Jingle Ball",
+      "officialTitle": "107.5 The River's Jingle Ball Presented by Capital One",
+      "place": {
+        "type": "venue",
+        "venueId": "bridgestone-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Jingle Ball",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171Q8f",
+        "K8vZ917hel0",
+        "K8vZ9175rEf",
+        "K8vZ917bnP0",
+        "K8vZ917Gah0",
+        "K8vZ9171EXf",
+        "K8vZ917qyp7",
+        "K8vZ917oXAf",
+        "K8vZpZAk1lvk",
+        "K8vZ917KBRV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_KL9Hgzz",
+      "expectedDraw": {
+        "count": 10545,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5viZ_p4PJKae",
+      "metroId": "nashville",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Jon Pardi",
+      "officialTitle": "JON PARDI - THE CHRISTMAS SHOW - ONE NIGHT ONLY",
+      "place": {
+        "type": "venue",
+        "venueId": "the-truth-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Jon Pardi",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_p4PJKae",
+      "expectedDraw": {
+        "count": 4400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A7xd3o",
+      "metroId": "nashville",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Amy Grant w/ Vince Gill",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xd3o",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAZ6q3",
+      "metroId": "nashville",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Frozen (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-k-polk-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Frozen (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ6q3",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-18-espn-vanderbilt-mbb-401921828",
+      "metroId": "nashville",
+      "date": "2026-12-18",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Vanderbilt vs. S Indiana",
+      "place": {
+        "type": "venue",
+        "venueId": "vanderbilt-memorial-gymnasium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "vanderbilt-mbb",
+        "away": "s-indiana",
+        "awayOpponent": "s-indiana"
+      },
+      "rank": {
+        "home": 10
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 7153,
+        "low": 7087,
+        "high": 7636,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5viZ_9JjwMYd",
+      "metroId": "nashville",
+      "date": "2026-12-18",
+      "start": "17:30",
+      "kind": "game",
+      "title": "MISFITS BOXING - Chase Demoor v Andrei Arlovski",
+      "place": {
+        "type": "venue",
+        "venueId": "nashville-municipal-auditorium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "boxing"
+      },
+      "performer": "Misfits Boxing",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_9JjwMYd"
+    },
+    {
+      "id": "2026-12-18-tm-vv17fZ_8Gkw86Sto",
+      "metroId": "nashville",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Evansville Thunderbolts vs. Peoria Rivermen",
+      "place": {
+        "type": "venue",
+        "venueId": "ford-center-evansville"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Evansville Thunderbolts",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17fZ_8Gkw86Sto",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAZeqw",
+      "metroId": "nashville",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "show",
+      "title": "for KING & COUNTRY",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "for KING & COUNTRY",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZeqw",
+      "occasionFacts": {
+        "run": 4
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-espn-vanderbilt-wbb-401918837",
+      "metroId": "nashville",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Vanderbilt vs. Belmont",
+      "broadcast": "ESPNU",
+      "place": {
+        "type": "venue",
+        "venueId": "bridgestone-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "vanderbilt-wbb",
+        "away": "belmont-wbb",
+        "awayOpponent": "belmont"
+      },
+      "neutralSite": true,
+      "rank": {
+        "home": 13
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-18-tm-G5viZ_3z70VLg",
+      "metroId": "nashville",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Smith & Myers",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Folk"
+      },
+      "performer": "Smith & Myers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_3z70VLg",
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAZ6qf",
+      "metroId": "nashville",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Frozen (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-k-polk-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Frozen (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ6qf",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5viZ_2hrVZHf",
+      "metroId": "nashville",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Emancipator",
+      "officialTitle": "Emancipator \"Chrysalis Tour\"",
+      "place": {
+        "type": "venue",
+        "venueId": "brooklyn-bowl-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Emancipator",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_2hrVZHf",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-espn-lipscomb-wbb-401916077",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "kind": "game",
+      "title": "Lipscomb vs. E Kentucky",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "lipscomb-wbb",
+        "away": "e-kentucky",
+        "awayOpponent": "e-kentucky"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 389,
+        "low": 333,
+        "high": 544,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 9 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-16OZkftJeZACdeud",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Mississippi St vs Virginia Commonwealth Men's Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "propst-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Mississippi State University Bulldogs Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "16OZkftJeZACdeud"
+    },
+    {
+      "id": "2026-12-19-tm-G5viZ_fh1fdQj",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Austin Peay Men's Basketball v Bellarmine",
+      "place": {
+        "type": "venue",
+        "venueId": "fandm-bank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Austin Peay Governors Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_fh1fdQj",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAZ6q_",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Frozen (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-k-polk-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Frozen (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ6q_",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-19-espn-tsu-mbb-401920768",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "14:30",
+      "kind": "game",
+      "title": "Tennessee St vs. Alabama A&M",
+      "place": {
+        "type": "venue",
+        "venueId": "gentry-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "tsu-mbb",
+        "away": "alabama-a-m",
+        "awayOpponent": "alabama-a-m"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 327,
+        "low": 247,
+        "high": 493,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5viZ_1N1Cdjn",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "kind": "game",
+      "title": "The Bad Boys Mower Series: Auburn v Wisconsin Men's College Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "bridgestone-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Auburn University Tigers Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_1N1Cdjn"
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7xd33",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Amy Grant w/ Vince Gill",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xd33",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-espn-lipscomb-mbb-401920714",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Lipscomb vs. SE Missouri",
+      "place": {
+        "type": "venue",
+        "venueId": "allen-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "lipscomb-mbb",
+        "away": "se-missouri",
+        "awayOpponent": "se-missouri"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1190,
+        "low": 874,
+        "high": 1678,
+        "fromCrowds": true,
+        "games": 16,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 16 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7O4f0",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Grand Ole Opry",
+      "officialTitle": "Grand Ole Opry: OPRY 100",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Grand Ole Opry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7O4f0",
+      "occasionFacts": {
+        "run": 9
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A70faO",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Amy Grant w/ Vince Gill",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70faO",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAZ6qO",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Frozen (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-k-polk-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Frozen (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ6qO",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5viZ_8S3vWEx",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Grahame Lesh",
+      "officialTitle": "Grahame Lesh & Friends",
+      "place": {
+        "type": "venue",
+        "venueId": "brooklyn-bowl-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Grahame Lesh",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_8S3vWEx",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5viZ_aUsoACF",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Scott Bradlee's Postmodern Jukebox",
+      "officialTitle": "Scott Bradlees Postmodern Jukebox - The Future Is Vintage World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "the-truth-nashville"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Jazz"
+      },
+      "performer": "Scott Bradlee's Postmodern Jukebox",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_aUsoACF",
+      "expectedDraw": {
+        "count": 4400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-espn-titans-401873131",
+      "metroId": "nashville",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Titans vs. Colts",
+      "broadcast": "CBS",
+      "place": {
+        "type": "venue",
+        "venueId": "nissan-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "titans",
+        "away": "colts",
+        "awayOpponent": "colts"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 58579,
+        "low": 58083,
+        "high": 59777,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2023–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 6 games, 2023–2025."
+      }
+    },
+    {
+      "id": "2026-12-20-espn-mtsu-mbb-401926014",
+      "metroId": "nashville",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "game",
+      "title": "MTSU vs. UT Southern",
+      "place": {
+        "type": "venue",
+        "venueId": "murphy-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "mtsu-mbb",
+        "away": "ut-southern",
+        "awayOpponent": "ut-southern"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3216,
+        "low": 2883,
+        "high": 3238,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 3 games, 2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAZ6qN",
+      "metroId": "nashville",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Frozen (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-k-polk-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Frozen (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ6qN",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7-Vb8",
+      "metroId": "nashville",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Amy Grant w/ Vince Gill",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-Vb8",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-1AOZkf_Gke-n31S",
+      "metroId": "nashville",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Huntsville Havoc Vs. Birmingham Bulls",
+      "place": {
+        "type": "venue",
+        "venueId": "propst-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Huntsville Havoc",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AOZkf_Gke-n31S"
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7OpG6",
+      "metroId": "nashville",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Grand Ole Opry",
+      "officialTitle": "Opry Country Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Grand Ole Opry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OpG6",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7xd3f",
+      "metroId": "nashville",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Amy Grant w/ Vince Gill",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xd3f",
+      "occasionFacts": {
+        "run": 8
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5viZ_CT6wLNq",
+      "metroId": "nashville",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Derek Hough Dance For The Holidays",
+      "place": {
+        "type": "venue",
+        "venueId": "the-truth-nashville"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Derek Hough",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_CT6wLNq"
+    },
+    {
+      "id": "2026-12-21-espn-vanderbilt-wbb-401918838",
+      "metroId": "nashville",
+      "date": "2026-12-21",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Vanderbilt vs. Tennessee St",
+      "place": {
+        "type": "venue",
+        "venueId": "vanderbilt-memorial-gymnasium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "vanderbilt-wbb",
+        "away": "tsu-wbb",
+        "awayOpponent": "tennessee-st"
+      },
+      "rank": {
+        "home": 13
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2170,
+        "low": 2154,
+        "high": 2385,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2026."
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1A7P0p9",
+      "metroId": "nashville",
+      "date": "2026-12-21",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Lady A",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Lady A",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7P0p9",
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-21-espn-vanderbilt-mbb-401921829",
+      "metroId": "nashville",
+      "date": "2026-12-21",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Vanderbilt vs. Milwaukee",
+      "place": {
+        "type": "venue",
+        "venueId": "vanderbilt-memorial-gymnasium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "vanderbilt-mbb",
+        "away": "uwm-mbb",
+        "awayOpponent": "milwaukee"
+      },
+      "rank": {
+        "home": 10
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 9112,
+        "low": 7342,
+        "high": 9905,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-21-tm-G5viZ_fh14dQs",
+      "metroId": "nashville",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Austin Peay Men's Basketball v Lipscomb",
+      "place": {
+        "type": "venue",
+        "venueId": "fandm-bank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Austin Peay Governors Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5viZ_fh14dQs",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1A7O4oo",
+      "metroId": "nashville",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Grand Ole Opry",
+      "officialTitle": "Opry Country Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Grand Ole Opry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7O4oo",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1A7P0pb",
+      "metroId": "nashville",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Lady A",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Lady A",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7P0pb",
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-22-espn-belmont-wbb-401922358",
+      "metroId": "nashville",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Belmont vs. Bradley",
+      "place": {
+        "type": "venue",
+        "venueId": "curb-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "belmont-wbb",
+        "away": "bradley",
+        "awayOpponent": "bradley"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 559,
+        "low": 544,
+        "high": 644,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1A7-Vx7",
+      "metroId": "nashville",
+      "date": "2026-12-22",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Amy Grant w/ Vince Gill",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-Vx7",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-22-espn-predators-401892989",
+      "metroId": "nashville",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Predators vs. Winnipeg Jets",
+      "place": {
+        "type": "venue",
+        "venueId": "bridgestone-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "predators",
+        "away": "jets",
+        "awayOpponent": "jets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17159,
+        "low": 17159,
+        "high": 17159,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1A7O4o7",
+      "metroId": "nashville",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Grand Ole Opry",
+      "officialTitle": "Opry Country Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-ole-opry-house"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Grand Ole Opry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7O4o7",
+      "occasionFacts": {
+        "run": 6
+      },
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1A7xd3p",
+      "metroId": "nashville",
+      "date": "2026-12-22",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Amy Grant w/ Vince Gill",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xd3p",
+      "occasionFacts": {
+        "run": 7
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1A7xd39",
+      "metroId": "nashville",
+      "date": "2026-12-23",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Amy Grant w/ Vince Gill",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xd39",
+      "occasionFacts": {
+        "run": 6
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vv17fZ_8Gkw8adtO",
+      "metroId": "nashville",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Evansville Thunderbolts vs. Birmingham Bulls",
+      "place": {
+        "type": "venue",
+        "venueId": "ford-center-evansville"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Evansville Thunderbolts",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17fZ_8Gkw8adtO",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1A7-VG8",
+      "metroId": "nashville",
+      "date": "2026-12-23",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Amy Grant",
+      "officialTitle": "Amy Grant w/ Vince Gill",
+      "place": {
+        "type": "venue",
+        "venueId": "ryman-auditorium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Amy Grant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-VG8",
+      "occasionFacts": {
+        "run": 6
+      },
+      "expectedDraw": {
+        "count": 2362,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-09-espn-tsu-mbb-401920767",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 917,
+        "low": 544,
+        "high": 1329
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-G5viZ_8pdi7WI",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10545
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-G5viZ_kmYaC0s",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4400
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1A7O48U",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-G5viZ_u5DsKhC",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1A7J8_7",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-G5viZ_fh1KKQC",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1A7O48M",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-G5viZ_2dXCMMk",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-G5viZ_9ksgczX",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1844
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1A7J_4x",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAZ6q8",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-G5viZ_2rJh5VS",
+      "date": "2026-12-10",
+      "start": "20:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4400
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vv17fZ_KGkwyZ9Tn",
+      "date": "2026-12-11",
+      "start": "11:00"
+    },
+    {
+      "eventId": "2026-12-11-tm-1AOZkf_Gke-i35Z",
+      "date": "2026-12-11",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-11-tm-G5viZ_63sl46b",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "friction": "Low",
+        "why": "Cirque Musica Holiday Wonderland 41 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5viZ_8wLDMVr",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "friction": "Low",
+        "why": "Leanne Morgan 41 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vv17fZ_8Gkw8AKIz",
+      "date": "2026-12-11",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A7O4fx",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5viZ_KJvkpSj",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1844
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5viZ_kwuZzw3",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4400
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAZ6qo",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5viZ_3TRhz14",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-vanderbilt-mbb-401917908",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "read": {
+        "rating": 1.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8697,
+        "low": 7623,
+        "high": 9671
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7PyJf",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-1AOZkf_Gke-l31M",
+      "date": "2026-12-12",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-vv17fZ_8Gkw8kNt7",
+      "date": "2026-12-12",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7O4fN",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5viZ_kwuvzwJ",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4400
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5viZbM6ZeHu8",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAZ6q9",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5viZ_uMRCLvU",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAAzk6",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1500
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-belmont-wbb-401919665",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 767,
+        "low": 656,
+        "high": 889
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAZ6qb",
+      "date": "2026-12-13",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5viZbM6Z7Huq",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7OFaw",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5viZ_1DHr_HT",
+      "date": "2026-12-13",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-14-espn-lipscomb-wbb-401916075",
+      "date": "2026-12-14",
+      "start": "18:00",
+      "draw": {
+        "count": 325,
+        "low": 235,
+        "high": 386
+      }
+    },
+    {
+      "eventId": "2026-12-14-espn-belmont-mbb-401920764",
+      "date": "2026-12-14",
+      "start": "18:30",
+      "draw": {
+        "count": 1425,
+        "low": 1156,
+        "high": 1689
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-Z7r9jZ1A7OFaS",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-Z7r9jZ1A7-VG3",
+      "date": "2026-12-14",
+      "start": "19:30",
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-predators-401892938",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17159,
+        "low": 17159,
+        "high": 17159
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-17FZv0G6G6qFgKx",
+      "date": "2026-12-15",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-15-tm-vv17fZ_KGkwyvIZ6",
+      "date": "2026-12-15",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1AAZeqt",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-rZ7HnEZ1Af8M70",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1844
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1A7-VGo",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-lipscomb-wbb-401916076",
+      "date": "2026-12-16",
+      "start": "18:00",
+      "draw": {
+        "count": 362,
+        "low": 262,
+        "high": 430
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1AAA_a_",
+      "date": "2026-12-16",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1AAZeqY",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1A7xd38",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-17-espn-mtsu-wbb-401913840",
+      "date": "2026-12-17",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3378,
+        "low": 3195,
+        "high": 4530
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAZeqs",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-G5viZ_3nlEhcd",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-G5viZ_KL9Hgzz",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10545
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-G5viZ_p4PJKae",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4400
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A7xd3o",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAZ6q3",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-vanderbilt-mbb-401921828",
+      "date": "2026-12-18",
+      "start": "16:00",
+      "read": {
+        "rating": 3.5,
+        "friction": "Extreme",
+        "why": "Vanderbilt · Neutral site (WBB) 1.9 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7153,
+        "low": 7087,
+        "high": 7636
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5viZ_9JjwMYd",
+      "date": "2026-12-18",
+      "start": "17:30",
+      "read": {
+        "rating": 3.5,
+        "friction": "Moderate",
+        "why": "Vanderbilt · Neutral site (WBB) 0.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv17fZ_8Gkw86Sto",
+      "date": "2026-12-18",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAZeqw",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 3.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-vanderbilt-wbb-401918837",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 3.5,
+        "friction": "Moderate",
+        "why": "S Indiana at Vanderbilt (MBB) 1.9 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5viZ_3z70VLg",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 3.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAZ6qf",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 3.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5viZ_2hrVZHf",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 3.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-lipscomb-wbb-401916077",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 389,
+        "low": 333,
+        "high": 544
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-16OZkftJeZACdeud",
+      "date": "2026-12-19",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-G5viZ_fh1fdQj",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 2,
+        "friction": "Moderate",
+        "why": "The Bad Boys Mower Series: Aubu… 41 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAZ6q_",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-tsu-mbb-401920768",
+      "date": "2026-12-19",
+      "start": "14:30",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 327,
+        "low": 247,
+        "high": 493
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5viZ_1N1Cdjn",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "read": {
+        "rating": 2,
+        "friction": "Low",
+        "why": "Austin Peay Men's Basketball v… 41 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7xd33",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-lipscomb-mbb-401920714",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1190,
+        "low": 874,
+        "high": 1678
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7O4f0",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A70faO",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAZ6qO",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5viZ_8S3vWEx",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5viZ_aUsoACF",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4400
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-titans-401873131",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 58579,
+        "low": 58083,
+        "high": 59777
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-mtsu-mbb-401926014",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3216,
+        "low": 2883,
+        "high": 3238
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAZ6qN",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7-Vb8",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-1AOZkf_Gke-n31S",
+      "date": "2026-12-20",
+      "start": "17:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7OpG6",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7xd3f",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5viZ_CT6wLNq",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-vanderbilt-wbb-401918838",
+      "date": "2026-12-21",
+      "start": "12:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2170,
+        "low": 2154,
+        "high": 2385
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1A7P0p9",
+      "date": "2026-12-21",
+      "start": "15:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-vanderbilt-mbb-401921829",
+      "date": "2026-12-21",
+      "start": "16:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "Austin Peay Men's Basketball v… 41 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 9112,
+        "low": 7342,
+        "high": 9905
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-G5viZ_fh14dQs",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Moderate",
+        "why": "Milwaukee at Vanderbilt (MBB) 41 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1A7O4oo",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1A7P0pb",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-belmont-wbb-401922358",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 559,
+        "low": 544,
+        "high": 644
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1A7-Vx7",
+      "date": "2026-12-22",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-predators-401892989",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17159,
+        "low": 17159,
+        "high": 17159
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1A7O4o7",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1A7xd3p",
+      "date": "2026-12-22",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1A7xd39",
+      "date": "2026-12-23",
+      "start": "15:00",
+      "draw": {
+        "count": 2362
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-vv17fZ_8Gkw8adtO",
+      "date": "2026-12-23",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1A7-VG8",
+      "date": "2026-12-23",
+      "start": "19:30",
+      "draw": {
+        "count": 2362
+      }
+    }
+  ]
+}

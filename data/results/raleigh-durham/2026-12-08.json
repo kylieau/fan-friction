@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-duke-mbb-401906786",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "duke-mbb",
+      "home": {
+        "name": "Duke",
+        "score": 74
+      },
+      "away": {
+        "name": "Georgia",
+        "score": 63
+      },
+      "attendance": 16565,
+      "capturedAt": "2026-12-09T23:30:33.902Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "21:18"
+    },
+    {
+      "eventId": "2026-12-08-espn-hurricanes-401892885",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lenovo-center",
+      "homeTeamId": "hurricanes",
+      "home": {
+        "name": "Hurricanes",
+        "score": 6
+      },
+      "away": {
+        "name": "Rangers",
+        "score": 0
+      },
+      "attendance": 18800,
+      "capturedAt": "2026-12-09T23:30:33.902Z",
+      "duration": {
+        "minutes": 161,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

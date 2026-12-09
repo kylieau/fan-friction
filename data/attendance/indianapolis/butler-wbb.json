@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "indianapolis",
   "teamId": "butler-wbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-12-09",
   "games": [
     {
       "teamId": "butler-wbb",
@@ -628,6 +628,17 @@
       "opponent": "Eastern Mich.",
       "venueId": "hinkle-fieldhouse",
       "attendance": 1116,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "butler-wbb",
+      "season": 2027,
+      "date": "2026-12-04",
+      "start": null,
+      "opponent": "Seton Hall",
+      "venueId": "hinkle-fieldhouse",
+      "attendance": 1949,
       "kind": "announced",
       "sourceId": "sidearm"
     }

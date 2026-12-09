@@ -1,0 +1,2156 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "metroName": "Las Vegas",
+  "timeZone": "America/Los_Angeles",
+  "capturedOn": "2026-12-09",
+  "capturedAt": "2026-12-09T23:28:21.888Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-09",
+    "through": "2026-12-23"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 9
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 4
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 50
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 3
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-09-tm-1avjZ_d7_OYZdukA",
+      "metroId": "las-vegas",
+      "date": "2026-12-09",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1avjZ_d7_OYZdukA",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-09-tm-Z7r9jZ1A7OO4K",
+      "metroId": "las-vegas",
+      "date": "2026-12-09",
+      "start": "17:45",
+      "kind": "game",
+      "title": "National Finals Rodeo",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "rodeo"
+      },
+      "performer": "National Finals Rodeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OO4K",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-09-ht-henderson-silver-knights-1029467",
+      "metroId": "las-vegas",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Silver Knights vs. Condors",
+      "place": {
+        "type": "venue",
+        "venueId": "lees-family-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "henderson-silver-knights",
+        "away": "condors"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 2291,
+        "low": 1917,
+        "high": 2393,
+        "fromCrowds": true,
+        "games": 15,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 15 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-1kAYvN_IGAGtEq4",
+      "metroId": "las-vegas",
+      "date": "2026-12-10",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kAYvN_IGAGtEq4",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1A7OO4f",
+      "metroId": "las-vegas",
+      "date": "2026-12-10",
+      "start": "17:45",
+      "kind": "game",
+      "title": "National Finals Rodeo",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "rodeo"
+      },
+      "performer": "National Finals Rodeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OO4f",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-10-ht-pwhl-las-vegas-378",
+      "metroId": "las-vegas",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Vanguards vs. Frost",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "pwhl-las-vegas",
+        "away": "frost"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech"
+    },
+    {
+      "id": "2026-12-10-tm-17AYv0G6C5k-HVz",
+      "metroId": "las-vegas",
+      "date": "2026-12-10",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AYv0G6C5k-HVz",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-11-tm-16vjZ_d7KG7cRAs",
+      "metroId": "las-vegas",
+      "date": "2026-12-11",
+      "start": "11:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "16vjZ_d7KG7cRAs",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A7OO44",
+      "metroId": "las-vegas",
+      "date": "2026-12-11",
+      "start": "17:45",
+      "kind": "game",
+      "title": "National Finals Rodeo",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "rodeo"
+      },
+      "performer": "National Finals Rodeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OO44",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-11-tm-1AvjZ_aGkws6GFV",
+      "metroId": "las-vegas",
+      "date": "2026-12-11",
+      "start": "18:00",
+      "kind": "show",
+      "title": "Luke Bryan",
+      "officialTitle": "Luke Bryan & Jason Aldean: Double Down Tour 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "allegiant-stadium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Luke Bryan",
+      "act": true,
+      "performerIds": [
+        "K8vZ917G4u0",
+        "K8vZ9175zpV",
+        "K8vZ917ugvf",
+        "K8vZ917QKSV",
+        "K8vZ91746CV",
+        "K8vZ9178r30"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AvjZ_aGkws6GFV",
+      "expectedDraw": {
+        "count": 37050,
+        "note": "57% of the building's listed size (no concert figure on file), the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-1Ad0Z_8GkBRtzOn",
+      "metroId": "las-vegas",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Koe Wetzel",
+      "officialTitle": "Koe Wetzel  | Official Caesars Ticket + Hotel Packages",
+      "place": {
+        "type": "venue",
+        "venueId": "ph-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Koe Wetzel",
+      "act": true,
+      "performerIds": [
+        "K8vZ917pldV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1Ad0Z_8GkBRtzOn",
+      "expectedDraw": {
+        "count": 7000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-1A9Zk3dGkdpXRsO",
+      "metroId": "las-vegas",
+      "date": "2026-12-11",
+      "start": "20:30",
+      "kind": "show",
+      "title": "Eagles",
+      "officialTitle": "Eagles Live at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Eagles",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171ob7"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9Zk3dGkdpXRsO",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 17600,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-1kAYvN_IGAGn9qO",
+      "metroId": "las-vegas",
+      "date": "2026-12-12",
+      "start": "11:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kAYvN_IGAGn9qO",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-12-espn-unlv-mbb-401924915",
+      "metroId": "las-vegas",
+      "date": "2026-12-12",
+      "start": "12:45",
+      "kind": "game",
+      "title": "UNLV vs. Washington St",
+      "broadcast": "CW",
+      "place": {
+        "type": "venue",
+        "venueId": "lees-family-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unlv-mbb",
+        "away": "washington-st",
+        "awayOpponent": "washington-st"
+      },
+      "neutralSite": true,
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7OO4p",
+      "metroId": "las-vegas",
+      "date": "2026-12-12",
+      "start": "17:45",
+      "kind": "game",
+      "title": "National Finals Rodeo",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "rodeo"
+      },
+      "performer": "National Finals Rodeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OO4p",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-12-tm-1A9Zk3dGkdbGZR6",
+      "metroId": "las-vegas",
+      "date": "2026-12-12",
+      "start": "20:30",
+      "kind": "show",
+      "title": "Eagles",
+      "officialTitle": "Eagles Live at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Eagles",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171ob7"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9Zk3dGkdbGZR6",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 17600,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAv7Af",
+      "metroId": "las-vegas",
+      "date": "2026-12-12",
+      "start": null,
+      "kind": "game",
+      "title": "UFC 335: Oliveira vs Lopes",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "other"
+      },
+      "performer": "Ultimate Fighting Championship - UFC",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAv7Af"
+    },
+    {
+      "id": "2026-12-13-tm-17AYv0G6ulbOeRP",
+      "metroId": "las-vegas",
+      "date": "2026-12-13",
+      "start": "11:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AYv0G6ulbOeRP",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-13-espn-unlv-wbb-401920494",
+      "metroId": "las-vegas",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "game",
+      "title": "UNLV WBB vs. Santa Barbara",
+      "place": {
+        "type": "venue",
+        "venueId": "lees-family-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unlv-wbb",
+        "away": "santa-barbara",
+        "awayOpponent": "santa-barbara"
+      },
+      "neutralSite": true,
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-13-espn-raiders-401873118",
+      "metroId": "las-vegas",
+      "date": "2026-12-13",
+      "start": "13:05",
+      "kind": "game",
+      "title": "Raiders vs. Chargers",
+      "broadcast": "CBS",
+      "place": {
+        "type": "venue",
+        "venueId": "allegiant-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "raiders",
+        "away": "chargers",
+        "awayOpponent": "chargers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 62021,
+        "low": 61672,
+        "high": 62232,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-16vjZ_d7KG7R2AX",
+      "metroId": "las-vegas",
+      "date": "2026-12-13",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "16vjZ_d7KG7R2AX",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-14-tm-1avjZ_d7_x8ZduFv",
+      "metroId": "las-vegas",
+      "date": "2026-12-14",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1avjZ_d7_x8ZduFv",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-15-tm-169Zk8skbZA2vuFu",
+      "metroId": "las-vegas",
+      "date": "2026-12-15",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "169Zk8skbZA2vuFu",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-16-tm-1avjZ_d7_0YZdu1A",
+      "metroId": "las-vegas",
+      "date": "2026-12-16",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1avjZ_d7_0YZdu1A",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-16-espn-golden-knights-401892945",
+      "metroId": "las-vegas",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Golden Knights vs. Sharks",
+      "broadcast": "TNT",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "golden-knights",
+        "away": "sharks",
+        "awayOpponent": "sharks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16859,
+        "low": 16783,
+        "high": 17005,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 10 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-1avjZ_d7_J8Zdu58",
+      "metroId": "las-vegas",
+      "date": "2026-12-17",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1avjZ_d7_J8Zdu58",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-17-tm-1A9Zkp6GkduQj5V",
+      "metroId": "las-vegas",
+      "date": "2026-12-17",
+      "start": null,
+      "kind": "game",
+      "title": "Tarkanian Classic Basketball Tournament",
+      "place": {
+        "type": "venue",
+        "venueId": "orleans-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Tarkanian Classic",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9Zkp6GkduQj5V"
+    },
+    {
+      "id": "2026-12-18-tm-17AYv0G6ulhbNka",
+      "metroId": "las-vegas",
+      "date": "2026-12-18",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AYv0G6ulhbNka",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-18-espn-golden-knights-401892960",
+      "metroId": "las-vegas",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Golden Knights vs. Islanders",
+      "broadcast": "MSGSN",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "golden-knights",
+        "away": "islanders",
+        "awayOpponent": "islanders"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16912,
+        "low": 16776,
+        "high": 17121,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 12 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-1A9ZkuPGkdYSQtA",
+      "metroId": "las-vegas",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkuPGkdYSQtA",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-18-tm-1Ad0Z_oGkctCOgG",
+      "metroId": "las-vegas",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Jeezy",
+      "officialTitle": "Jeezy | Official Caesars Ticket + Hotel Packages",
+      "place": {
+        "type": "venue",
+        "venueId": "ph-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Jeezy",
+      "act": true,
+      "performerIds": [
+        "K8vZ917Gesf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1Ad0Z_oGkctCOgG",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 7000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-17AYv0G6ulbxeRU",
+      "metroId": "las-vegas",
+      "date": "2026-12-19",
+      "start": "11:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AYv0G6ulbxeRU",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-19-espn-unlv-mbb-401918975",
+      "metroId": "phoenix",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "kind": "game",
+      "title": "UNLV vs. SMU",
+      "broadcast": "CW",
+      "place": {
+        "type": "venue",
+        "venueId": "mortgage-matchup-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unlv-mbb",
+        "away": "smu-mbb",
+        "awayOpponent": "smu"
+      },
+      "neutralSite": true,
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-19-tm-1kAYvN_tGA2O_xs",
+      "metroId": "las-vegas",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kAYvN_tGA2O_xs",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-19-ht-henderson-silver-knights-1029537",
+      "metroId": "las-vegas",
+      "date": "2026-12-19",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Silver Knights vs. Reign",
+      "place": {
+        "type": "venue",
+        "venueId": "lees-family-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "henderson-silver-knights",
+        "away": "reign"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 2528,
+        "low": 2002,
+        "high": 3083,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5ezZ_aVC7ajD",
+      "metroId": "las-vegas",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Olivia Rodrigo",
+      "officialTitle": "Olivia Rodrigo: The Unraveled Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Olivia Rodrigo",
+      "act": true,
+      "performerIds": [
+        "K8vZ917_Su0",
+        "K8vZ917hrK0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5ezZ_aVC7ajD",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 10260,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-1Ad0Z_oGkct2Zg3",
+      "metroId": "las-vegas",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Jeezy",
+      "officialTitle": "Jeezy | Official Caesars Ticket + Hotel Packages",
+      "place": {
+        "type": "venue",
+        "venueId": "ph-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Jeezy",
+      "act": true,
+      "performerIds": [
+        "K8vZ917Gesf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1Ad0Z_oGkct2Zg3",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 7000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5ezZ_3J070nT",
+      "metroId": "las-vegas",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "George Lam & Sally Yeh",
+      "officialTitle": "George Lam & Sally Yeh: WE ARE ONE",
+      "place": {
+        "type": "venue",
+        "venueId": "dolby-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "World"
+      },
+      "performer": "George Lam & Sally Yeh",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5ezZ_3J070nT",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-sa-unlvrebels-com-17946",
+      "metroId": "las-vegas",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "game",
+      "title": "UNLV vs. Vanguard",
+      "place": {
+        "type": "venue",
+        "venueId": "cox-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "unlv-wbb",
+        "away": "Vanguard",
+        "awayOpponent": "vanguard"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-20-espn-raiders-401873137",
+      "metroId": "las-vegas",
+      "date": "2026-12-20",
+      "start": "13:25",
+      "kind": "game",
+      "title": "Raiders vs. Broncos",
+      "broadcast": "CBS",
+      "place": {
+        "type": "venue",
+        "venueId": "allegiant-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "raiders",
+        "away": "broncos",
+        "awayOpponent": "broncos"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 62207,
+        "low": 61857,
+        "high": 62419,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-1A9ZkuPGkdYg1tp",
+      "metroId": "las-vegas",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkuPGkdYg1tp",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-20-ht-henderson-silver-knights-1029551",
+      "metroId": "las-vegas",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Silver Knights vs. Reign",
+      "place": {
+        "type": "venue",
+        "venueId": "lees-family-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "henderson-silver-knights",
+        "away": "reign"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 2074,
+        "low": 2034,
+        "high": 2190,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5ezZ_aVCzaqI",
+      "metroId": "las-vegas",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Olivia Rodrigo",
+      "officialTitle": "Olivia Rodrigo: The Unraveled Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Olivia Rodrigo",
+      "act": true,
+      "performerIds": [
+        "K8vZ917_Su0",
+        "K8vZ917hrK0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5ezZ_aVCzaqI",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 10260,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-16vjZ_d7KG7SLky",
+      "metroId": "las-vegas",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "16vjZ_d7KG7SLky",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-20-tm-1Ad0Z_oGkct2OgL",
+      "metroId": "las-vegas",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Jeezy",
+      "officialTitle": "Jeezy | Official Caesars Ticket + Hotel Packages",
+      "place": {
+        "type": "venue",
+        "venueId": "ph-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Jeezy",
+      "act": true,
+      "performerIds": [
+        "K8vZ917Gesf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1Ad0Z_oGkct2OgL",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 7000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5ezZ_3J0k0l7",
+      "metroId": "las-vegas",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "kind": "show",
+      "title": "George Lam & Sally Yeh",
+      "officialTitle": "George Lam & Sally Yeh: WE ARE ONE",
+      "place": {
+        "type": "venue",
+        "venueId": "dolby-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "World"
+      },
+      "performer": "George Lam & Sally Yeh",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5ezZ_3J0k0l7",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-21-tm-17AYv0G6uEra-3b",
+      "metroId": "las-vegas",
+      "date": "2026-12-21",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AYv0G6uEra-3b",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-21-espn-golden-knights-401892982",
+      "metroId": "las-vegas",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Golden Knights vs. Hurricanes",
+      "broadcast": "CARNHL",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "golden-knights",
+        "away": "hurricanes",
+        "awayOpponent": "hurricanes"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16876,
+        "low": 16800,
+        "high": 17022,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 10 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-21-tm-1A9ZkuPGkdYU1t_",
+      "metroId": "las-vegas",
+      "date": "2026-12-21",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkuPGkdYU1t_",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-22-tm-17AYv0G6uEr5v3P",
+      "metroId": "las-vegas",
+      "date": "2026-12-22",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AYv0G6uEr5v3P",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-22-espn-unlv-mbb-401920127",
+      "metroId": "las-vegas",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "game",
+      "title": "UNLV vs. Cal Poly",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unlv-mbb",
+        "away": "cal-poly",
+        "awayOpponent": "cal-poly"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4390,
+        "low": 4113,
+        "high": 4888,
+        "fromCrowds": true,
+        "games": 23,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 23 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-1A9ZkuPGkdYMQtq",
+      "metroId": "las-vegas",
+      "date": "2026-12-22",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkuPGkdYMQtq",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-23-tm-17AYv0G6uErG-K4",
+      "metroId": "las-vegas",
+      "date": "2026-12-23",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AYv0G6uErG-K4",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-23-tm-1A9ZkuPGkdYzQt0",
+      "metroId": "las-vegas",
+      "date": "2026-12-23",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkuPGkdYzQt0",
+      "occasionFacts": {
+        "run": 15
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-09-tm-1avjZ_d7_OYZdukA",
+      "date": "2026-12-09",
+      "start": "17:00",
+      "read": {
+        "rating": 1.9,
+        "friction": "Low",
+        "why": "National Finals Rodeo 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-Z7r9jZ1A7OO4K",
+      "date": "2026-12-09",
+      "start": "17:45",
+      "read": {
+        "rating": 1.9,
+        "friction": "Low",
+        "why": "The Wizard of Oz at Sphere 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-09-ht-henderson-silver-knights-1029467",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2291,
+        "low": 1917,
+        "high": 2393
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-1kAYvN_IGAGtEq4",
+      "date": "2026-12-10",
+      "start": "14:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "National Finals Rodeo 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1A7OO4f",
+      "date": "2026-12-10",
+      "start": "17:45",
+      "read": {
+        "rating": 3.8,
+        "friction": "Moderate",
+        "why": "The Wizard of Oz at Sphere and The Wizard of Oz at Sphere 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-10-ht-pwhl-las-vegas-378",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Moderate",
+        "why": "National Finals Rodeo and The Wizard of Oz at Sphere 1.9 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-17AYv0G6C5k-HVz",
+      "date": "2026-12-10",
+      "start": "20:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Moderate",
+        "why": "National Finals Rodeo and Frost at Vanguards 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-16vjZ_d7KG7cRAs",
+      "date": "2026-12-11",
+      "start": "11:00",
+      "read": {
+        "rating": 4.5,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A7OO44",
+      "date": "2026-12-11",
+      "start": "17:45",
+      "read": {
+        "rating": 4.5,
+        "friction": "Moderate",
+        "why": "Luke Bryan & Jason Aldean: Doub… 2.4 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-1AvjZ_aGkws6GFV",
+      "date": "2026-12-11",
+      "start": "18:00",
+      "read": {
+        "rating": 4.5,
+        "friction": "Low",
+        "why": "Eagles Live at Sphere and Koe Wetzel | Official Caesars T… 2.4 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 37050
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-1Ad0Z_8GkBRtzOn",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 4.5,
+        "friction": "Heavy",
+        "why": "Luke Bryan & Jason Aldean: Doub… 1.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7000
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-1A9Zk3dGkdpXRsO",
+      "date": "2026-12-11",
+      "start": "20:30",
+      "read": {
+        "rating": 4.5,
+        "friction": "Moderate",
+        "why": "Luke Bryan & Jason Aldean: Doub… 2.4 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17600
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-1kAYvN_IGAGn9qO",
+      "date": "2026-12-12",
+      "start": "11:00",
+      "read": {
+        "rating": 3.1,
+        "friction": "Low",
+        "why": "UNLV · Neutral site (MBB) 8.4 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-unlv-mbb-401924915",
+      "date": "2026-12-12",
+      "start": "12:45",
+      "read": {
+        "rating": 3.1,
+        "friction": "Moderate",
+        "why": "The Wizard of Oz at Sphere 8.4 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7OO4p",
+      "date": "2026-12-12",
+      "start": "17:45",
+      "read": {
+        "rating": 3.1,
+        "friction": "Moderate",
+        "why": "Eagles Live at Sphere 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-1A9Zk3dGkdbGZR6",
+      "date": "2026-12-12",
+      "start": "20:30",
+      "read": {
+        "rating": 3.1,
+        "friction": "Low",
+        "why": "National Finals Rodeo 1.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17600
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAv7Af",
+      "date": "2026-12-12",
+      "start": null,
+      "read": {
+        "rating": 3.1,
+        "friction": "Low",
+        "why": "Eagles Live at Sphere and National Finals Rodeo 1.6 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-17AYv0G6ulbOeRP",
+      "date": "2026-12-13",
+      "start": "11:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Moderate",
+        "why": "Chargers at Raiders 2.4 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-unlv-wbb-401920494",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Moderate",
+        "why": "Chargers at Raiders and The Wizard of Oz at Sphere 7.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-raiders-401873118",
+      "date": "2026-12-13",
+      "start": "13:05",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "The Wizard of Oz at Sphere and The Wizard of Oz at Sphere 2.4 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 62021,
+        "low": 61672,
+        "high": 62232
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-16vjZ_d7KG7R2AX",
+      "date": "2026-12-13",
+      "start": "17:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Moderate",
+        "why": "Chargers at Raiders 2.4 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-1avjZ_d7_x8ZduFv",
+      "date": "2026-12-14",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-169Zk8skbZA2vuFu",
+      "date": "2026-12-15",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-1avjZ_d7_0YZdu1A",
+      "date": "2026-12-16",
+      "start": "17:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "Sharks at Golden Knights 1.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-golden-knights-401892945",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "The Wizard of Oz at Sphere 1.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16859,
+        "low": 16783,
+        "high": 17005
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-1avjZ_d7_J8Zdu58",
+      "date": "2026-12-17",
+      "start": "17:00",
+      "read": {
+        "rating": 1.3,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-1A9Zkp6GkduQj5V",
+      "date": "2026-12-17",
+      "start": null,
+      "read": {
+        "rating": 1.3,
+        "friction": "Low",
+        "why": "The Wizard of Oz at Sphere 2.5 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-17AYv0G6ulhbNka",
+      "date": "2026-12-18",
+      "start": "14:00",
+      "read": {
+        "rating": 3.1,
+        "friction": "Low",
+        "why": "Islanders at Golden Knights 1.6 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-golden-knights-401892960",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 3.1,
+        "friction": "Moderate",
+        "why": "The Wizard of Oz at Sphere 1.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16912,
+        "low": 16776,
+        "high": 17121
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-1A9ZkuPGkdYSQtA",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 3.1,
+        "friction": "Low",
+        "why": "Islanders at Golden Knights 1.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-1Ad0Z_oGkctCOgG",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 3.1,
+        "friction": "Moderate",
+        "why": "The Wizard of Oz at Sphere and Islanders at Golden Knights 0.9 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-17AYv0G6ulbxeRU",
+      "date": "2026-12-19",
+      "start": "11:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-unlv-mbb-401918975",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-1kAYvN_tGA2O_xs",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Low",
+        "why": "Olivia Rodrigo 1.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-ht-henderson-silver-knights-1029537",
+      "date": "2026-12-19",
+      "start": "18:00",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2528,
+        "low": 2002,
+        "high": 3083
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5ezZ_aVC7ajD",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "The Wizard of Oz at Sphere 1.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10260
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-1Ad0Z_oGkct2Zg3",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "The Wizard of Oz at Sphere and Olivia Rodrigo 0.9 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5ezZ_3J070nT",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-sa-unlvrebels-com-17946",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 4.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-raiders-401873137",
+      "date": "2026-12-20",
+      "start": "13:25",
+      "read": {
+        "rating": 4.3,
+        "friction": "Low",
+        "why": "The Wizard of Oz at Sphere 2.4 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 62207,
+        "low": 61857,
+        "high": 62419
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-1A9ZkuPGkdYg1tp",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 4.3,
+        "friction": "Moderate",
+        "why": "Broncos at Raiders 2.4 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-ht-henderson-silver-knights-1029551",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "read": {
+        "rating": 4.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2074,
+        "low": 2034,
+        "high": 2190
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5ezZ_aVCzaqI",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "read": {
+        "rating": 4.3,
+        "friction": "Moderate",
+        "why": "The Wizard of Oz at Sphere and Broncos at Raiders 1.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10260
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-16vjZ_d7KG7SLky",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "read": {
+        "rating": 4.3,
+        "friction": "Moderate",
+        "why": "Olivia Rodrigo 1.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-1Ad0Z_oGkct2OgL",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "read": {
+        "rating": 4.3,
+        "friction": "Moderate",
+        "why": "The Wizard of Oz at Sphere and Olivia Rodrigo 0.9 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7000
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5ezZ_3J0k0l7",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "read": {
+        "rating": 4.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-17AYv0G6uEra-3b",
+      "date": "2026-12-21",
+      "start": "14:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "Hurricanes at Golden Knights 1.6 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-golden-knights-401892982",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "The Wizard of Oz at Sphere 1.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16876,
+        "low": 16800,
+        "high": 17022
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-1A9ZkuPGkdYU1t_",
+      "date": "2026-12-21",
+      "start": "20:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "Hurricanes at Golden Knights 1.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-17AYv0G6uEr5v3P",
+      "date": "2026-12-22",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-unlv-mbb-401920127",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4390,
+        "low": 4113,
+        "high": 4888
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-1A9ZkuPGkdYMQtq",
+      "date": "2026-12-22",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-17AYv0G6uErG-K4",
+      "date": "2026-12-23",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-1A9ZkuPGkdYzQt0",
+      "date": "2026-12-23",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    }
+  ]
+}

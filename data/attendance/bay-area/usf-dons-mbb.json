@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "usf-dons-mbb",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-09",
   "games": [
     {
       "teamId": "usf-dons-mbb",
@@ -595,6 +595,17 @@
       "opponent": "South Dakota",
       "venueId": "war-memorial-sobrato-center",
       "attendance": 948,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usf-dons-mbb",
+      "season": 2027,
+      "date": "2026-12-08",
+      "start": null,
+      "opponent": "Grace (CA)",
+      "venueId": "war-memorial-sobrato-center",
+      "attendance": 744,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-texas-mbb-401906871",
+      "metroId": "austin",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-center",
+      "homeTeamId": "texas-mbb",
+      "home": {
+        "name": "Texas Longhorns",
+        "score": 83
+      },
+      "away": {
+        "name": "Jackson St",
+        "score": 41
+      },
+      "attendance": 10801,
+      "capturedAt": "2026-12-09T23:30:29.680Z",
+      "duration": {
+        "minutes": 132,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    },
+    {
+      "eventId": "2026-12-08-espn-texas-state-mbb-401925110",
+      "metroId": "austin",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "strahan-arena",
+      "homeTeamId": "texas-state-mbb",
+      "home": {
+        "name": "Texas St",
+        "score": 57
+      },
+      "away": {
+        "name": "UT Rio Grande",
+        "score": 51
+      },
+      "attendance": 1407,
+      "capturedAt": "2026-12-09T23:30:29.680Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    }
+  ]
+}

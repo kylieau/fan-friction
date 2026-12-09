@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-usc-wbb-401927109",
+      "metroId": "la",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "galen-center",
+      "homeTeamId": "usc-wbb",
+      "home": {
+        "name": "USC",
+        "score": 120
+      },
+      "away": {
+        "name": "Grambling",
+        "score": 55
+      },
+      "attendance": 4092,
+      "capturedAt": "2026-12-09T23:30:23.242Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "22:01"
+    }
+  ]
+}

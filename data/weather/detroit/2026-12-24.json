@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-24",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "detroit",
+      "venueId": "city",
+      "date": "2026-12-24",
+      "basis": "forecast",
+      "capturedAt": "2026-12-09T23:09:30.578Z",
+      "feelsLikeHighF": 30.2,
+      "feelsLikeLowF": 25.5,
+      "code": 71,
+      "precipProbability": 29,
+      "precipMm": 0.9
+    }
+  ]
+}

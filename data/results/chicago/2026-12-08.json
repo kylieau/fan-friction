@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-depaul-mbb-401909509",
+      "metroId": "chicago",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wintrust-arena",
+      "homeTeamId": "depaul-mbb",
+      "home": {
+        "name": "DePaul",
+        "score": 74
+      },
+      "away": {
+        "name": "Maine",
+        "score": 52
+      },
+      "attendance": 2695,
+      "capturedAt": "2026-12-09T23:30:25.995Z",
+      "duration": {
+        "minutes": 111,
+        "kind": "estimated"
+      },
+      "startedAt": "21:07"
+    }
+  ]
+}

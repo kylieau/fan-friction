@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-asu-mbb-401921736",
+      "metroId": "phoenix",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "desert-financial-arena",
+      "homeTeamId": "asu-mbb",
+      "home": {
+        "name": "Arizona St",
+        "score": 88
+      },
+      "away": {
+        "name": "Mercer",
+        "score": 63
+      },
+      "attendance": 5322,
+      "capturedAt": "2026-12-09T23:30:29.896Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "22:02"
+    },
+    {
+      "eventId": "2026-12-08-espn-asu-wbb-401916089",
+      "metroId": "phoenix",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "desert-financial-arena",
+      "homeTeamId": "asu-wbb",
+      "home": {
+        "name": "Arizona St",
+        "score": 61
+      },
+      "away": {
+        "name": "UT Rio Grande",
+        "score": 40
+      },
+      "attendance": 1926,
+      "capturedAt": "2026-12-09T23:30:29.896Z",
+      "duration": {
+        "minutes": 102,
+        "kind": "estimated"
+      },
+      "startedAt": "18:33"
+    },
+    {
+      "eventId": "2026-12-08-espn-gcu-mbb-401911351",
+      "metroId": "phoenix",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "global-credit-union-arena",
+      "homeTeamId": "gcu-mbb",
+      "home": {
+        "name": "Grand Canyon",
+        "score": 70
+      },
+      "away": {
+        "name": "N'Western St",
+        "score": 54
+      },
+      "attendance": 6706,
+      "capturedAt": "2026-12-09T23:30:29.896Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "21:03"
+    }
+  ]
+}

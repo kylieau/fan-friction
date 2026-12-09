@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-unc-wbb-401906099",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carmichael-arena",
+      "homeTeamId": "unc-wbb",
+      "home": {
+        "name": "North Carolina",
+        "score": 88
+      },
+      "away": {
+        "name": "Winthrop",
+        "score": 53
+      },
+      "attendance": 4000,
+      "capturedAt": "2026-12-09T23:30:33.902Z",
+      "duration": {
+        "minutes": 100,
+        "kind": "estimated"
+      },
+      "startedAt": "11:02"
+    }
+  ]
+}

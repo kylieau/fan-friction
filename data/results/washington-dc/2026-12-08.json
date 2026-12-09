@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-gmu-mbb-401920079",
+      "metroId": "washington-dc",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "eaglebank-arena",
+      "homeTeamId": "gmu-mbb",
+      "home": {
+        "name": "George Mason",
+        "score": 93
+      },
+      "away": {
+        "name": "Morgan St",
+        "score": 64
+      },
+      "attendance": 2940,
+      "capturedAt": "2026-12-09T23:30:33.205Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

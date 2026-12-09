@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-salt-lake-city-stars-401914667",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "maverik-center",
+      "homeTeamId": "salt-lake-city-stars",
+      "home": {
+        "name": "Stars",
+        "score": 121
+      },
+      "away": {
+        "name": "Santa Cruz Warriors",
+        "score": 102
+      },
+      "attendance": 894,
+      "capturedAt": "2026-12-09T23:30:32.661Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    }
+  ]
+}

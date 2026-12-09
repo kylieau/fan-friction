@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "eventId": "2026-12-08-espn-panthers-401892883",
+      "metroId": "miami",
+      "date": "2026-12-08",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "amerant-bank-arena",
+      "homeTeamId": "panthers",
+      "home": {
+        "name": "Panthers",
+        "score": 7
+      },
+      "away": {
+        "name": "Bruins",
+        "score": 3
+      },
+      "attendance": 19118,
+      "capturedAt": "2026-12-09T23:30:28.757Z",
+      "duration": {
+        "minutes": 159,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

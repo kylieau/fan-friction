@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "stony-brook-mbb",
-  "collectedOn": "2026-12-03",
+  "collectedOn": "2026-12-09",
   "games": [
     {
       "teamId": "stony-brook-mbb",
@@ -562,6 +562,17 @@
       "opponent": "UMES",
       "venueId": "island-federal-arena",
       "attendance": 1142,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-mbb",
+      "season": 2027,
+      "date": "2026-12-08",
+      "start": null,
+      "opponent": "SUNY Canton",
+      "venueId": "island-federal-arena",
+      "attendance": 1041,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -1,0 +1,3719 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "metroName": "Raleigh–Durham",
+  "timeZone": "America/New_York",
+  "capturedOn": "2026-12-09",
+  "capturedAt": "2026-12-09T23:29:53.105Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-09",
+    "through": "2026-12-23"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 18
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 88
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 16
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-09-espn-unc-wbb-401906099",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-09",
+      "start": "11:00",
+      "kind": "game",
+      "title": "North Carolina vs. Winthrop",
+      "place": {
+        "type": "venue",
+        "venueId": "carmichael-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unc-wbb",
+        "away": "winthrop",
+        "awayOpponent": "winthrop"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1745,
+        "low": 1581,
+        "high": 1966,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-G5eVZ_2MyNdz6",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-09",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MyNdz6",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-09-espn-nc-state-wbb-401913742",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "NC State vs. Jacksonville",
+      "place": {
+        "type": "venue",
+        "venueId": "reynolds-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "nc-state-wbb",
+        "away": "jacksonville",
+        "awayOpponent": "jacksonville"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5577,
+        "low": 5095,
+        "high": 5962,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-09-tm-G5eVZ_oC3gb5T",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Charlotte Checkers vs. Wilkes Barre Scranton Penguins",
+      "place": {
+        "type": "venue",
+        "venueId": "bojangles-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Charlotte Checkers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_oC3gb5T"
+    },
+    {
+      "id": "2026-12-09-tm-G5eVZ_2F-Qe2-",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Bodyguard (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Bodyguard (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2F-Qe2-",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1AAZ--o",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-10",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ--o",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-10-tm-G5eVZ_2My0dzu",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-10",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2My0dzu",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-10-tm-G5eVZ_2pXs-bQ",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Charlotte Hornets vs. New York Knicks",
+      "place": {
+        "type": "venue",
+        "venueId": "spectrum-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Charlotte Hornets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2pXs-bQ",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-10-tm-G5eVZ_GpBRH98",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "crown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GpBRH98",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-10-tm-G5eVZ_KxAAUFs",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Arrival",
+      "place": {
+        "type": "venue",
+        "venueId": "bojangles-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous Theatre"
+      },
+      "performer": "The Arrival - A Christmas Experience",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_KxAAUFs"
+    },
+    {
+      "id": "2026-12-10-tm-G5eVZ_2F-he2z",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Bodyguard (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Bodyguard (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2F-he2z",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-10-tm-G5eVZ_2wEe5m0",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2wEe5m0",
+      "expectedDraw": {
+        "count": 11115,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-10-sa-goduke-com-26049",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-10",
+      "start": "20:30",
+      "kind": "game",
+      "title": "Duke vs. Wake Forest",
+      "place": {
+        "type": "venue",
+        "venueId": "first-horizon-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "soccer",
+        "level": "college",
+        "division": "women"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-11-tm-G5eVZ_GpBYi9-",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-11",
+      "start": "10:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "crown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GpBYi9-",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAZ--a",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-11",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ--a",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5eVZ_2MyPKzM",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-11",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MyPKzM",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-11-espn-hurricanes-401892907",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Hurricanes vs. Islanders",
+      "broadcast": "MSGSN",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "hurricanes",
+        "away": "islanders",
+        "awayOpponent": "islanders"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18916,
+        "low": 18579,
+        "high": 19009,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2027",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 10 games, 2025–2027."
+      }
+    },
+    {
+      "id": "2026-12-11-espn-nc-state-mbb-401918963",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "NC State vs. UNC Greensboro",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "reynolds-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "nc-state-mbb",
+        "away": "unc-greensboro",
+        "awayOpponent": "unc-greensboro"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6353,
+        "low": 6353,
+        "high": 6353,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5eVZ_GpBsj9E",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "crown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GpBsj9E",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-11-tm-G5eVZ_2F-je8i",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Bodyguard (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Bodyguard (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2F-je8i",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5eVZ_GpBwj9m",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-12",
+      "start": "10:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "crown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GpBwj9m",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5eVZ_2F-r3o5",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Bodyguard (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Bodyguard (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2F-r3o5",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5eVZ_GpBwH9S",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-12",
+      "start": "14:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "crown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GpBwH9S",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5eVZ_o6L3kKc",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-12",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "spectrum-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_o6L3kKc",
+      "expectedDraw": {
+        "count": 11083,
+        "note": "57% of the building's listed size (no concert figure on file), the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAZ-jy",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-12",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ-jy",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5eVZ_2MyJKyb",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-12",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MyJKyb",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5eVZ_GpBSibd",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-12",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "crown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GpBSibd",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5eVZ_2F-q38X",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Bodyguard (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Bodyguard (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2F-q38X",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-12-tm-G5eVZ_o6LKJf1",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "spectrum-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_o6LKJf1",
+      "expectedDraw": {
+        "count": 11083,
+        "note": "57% of the building's listed size (no concert figure on file), the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-espn-hurricanes-401892922",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Hurricanes vs. Bruins",
+      "broadcast": "NHL Net",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "hurricanes",
+        "away": "bruins",
+        "awayOpponent": "bruins"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18562,
+        "low": 18559,
+        "high": 18762,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5eVZ_2F-L3ob",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "special",
+      "title": "The Bodyguard (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Bodyguard (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2F-L3ob",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5eVZ_GpBVGbO",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "crown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GpBVGbO",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5eVZ_kmjOlh-",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Carolina Panthers v New Orleans Saints",
+      "place": {
+        "type": "venue",
+        "venueId": "bank-of-america-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "performer": "Carolina Panthers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_kmjOlh-",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAZ-ON",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-13",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ-ON",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5eVZ_GpBVibJ",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-13",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "crown-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GpBVibJ",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5eVZ_2MyENyI",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-13",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MyENyI",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-13-espn-unc-wbb-401918261",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-13",
+      "start": "18:00",
+      "kind": "game",
+      "title": "North Carolina vs. NC State",
+      "broadcast": "ESPN",
+      "place": {
+        "type": "venue",
+        "venueId": "carmichael-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unc-wbb",
+        "away": "nc-state-wbb",
+        "awayOpponent": "nc-state"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1874,
+        "low": 1848,
+        "high": 2035,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-G5eVZ_2F-OwoT",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "kind": "special",
+      "title": "The Bodyguard (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Bodyguard (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2F-OwoT",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-14-tm-Z7r9jZ1AAZxoS",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-14",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZxoS",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-14-tm-G5eVZ_2pXVv_X",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Charlotte Hornets vs. Toronto Raptors",
+      "place": {
+        "type": "venue",
+        "venueId": "spectrum-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Charlotte Hornets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2pXVv_X",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1AAZ--6",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-15",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ--6",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-15-tm-G5eVZ_2MyISB9",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-15",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MyISB9",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-15-espn-duke-mbb-401909570",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Duke vs. Campbell",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "cameron-indoor-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duke-mbb",
+        "away": "campbell",
+        "awayOpponent": "campbell"
+      },
+      "rank": {
+        "home": 6
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 9314,
+        "low": 9314,
+        "high": 9314,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-sa-gopack-com-24857",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "NC State vs. North Carolina",
+      "place": {
+        "type": "venue",
+        "venueId": "first-horizon-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "nc-state-mbb",
+        "away": "unc-mbb",
+        "awayOpponent": "north-carolina"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1AA7apv",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-15",
+      "start": "21:00",
+      "kind": "game",
+      "title": "Wake Forest Demon Deacons Mens Basketball vs. Gardner Webb Bulldogs Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "lawrence-joel-veterans-memorial-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Wake Forest Demon Deacons Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7apv",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1AAZ-Oa",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-16",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ-Oa",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-16-tm-G5eVZ_2MytSDk",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-16",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MytSDk",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-16-espn-nccu-wbb-401925627",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-16",
+      "start": "18:00",
+      "kind": "game",
+      "title": "NC Central vs. NC A&T",
+      "place": {
+        "type": "venue",
+        "venueId": "mcdougald-mclendon-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "nccu-wbb",
+        "away": "nc-a-t",
+        "awayOpponent": "nc-a-t"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 382,
+        "low": 278,
+        "high": 725,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-G5eVZ_GS_2dbv",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-16",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GS_2dbv",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-16-tm-G5eVZ_2pXgoQ2",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Charlotte Hornets vs. LA Clippers",
+      "place": {
+        "type": "venue",
+        "venueId": "spectrum-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Charlotte Hornets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2pXgoQ2",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-16-tm-G5eVZ_8ldSTAR",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "kind": "special",
+      "title": "A Christmas Carol - Presented by Theatre in the Park",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Christmas Carol Presented by Theatre in the Park",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_8ldSTAR",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAZ-jz",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-17",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ-jz",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5eVZ_2MyldHt",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-17",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MyldHt",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-17-espn-unc-wbb-401918264",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-17",
+      "start": "18:00",
+      "kind": "game",
+      "title": "North Carolina vs. Georgia Tech",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "carmichael-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unc-wbb",
+        "away": "gt-wbb",
+        "awayOpponent": "georgia-tech"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1745,
+        "low": 1581,
+        "high": 1966,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5eVZ_GSQSKSe",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-17",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GSQSKSe",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-17-tm-G5eVZ_8ldg2AV",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "special",
+      "title": "A Christmas Carol - Presented by Theatre in the Park",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Christmas Carol Presented by Theatre in the Park",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_8ldg2AV",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-17-espn-duke-mbb-401909691",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Duke vs. Grambling",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "cameron-indoor-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duke-mbb",
+        "away": "grambling",
+        "awayOpponent": "grambling"
+      },
+      "rank": {
+        "home": 6
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 9314,
+        "low": 9314,
+        "high": 9314,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5eVZ_GSQUNVu",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-18",
+      "start": "10:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GSQUNVu",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-18-espn-nccu-wbb-401925628",
+      "metroId": "miami",
+      "date": "2026-12-18",
+      "start": "13:30",
+      "kind": "game",
+      "title": "NC Central vs. Hampton",
+      "place": {
+        "type": "venue",
+        "venueId": "ocean-bank-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "nccu-wbb",
+        "away": "hampton",
+        "awayOpponent": "hampton"
+      },
+      "neutralSite": true,
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAZ-Ox",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-18",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ-Ox",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-18-sa-goduke-com-25840",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-18",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Duke vs. Gardner-Webb",
+      "place": {
+        "type": "venue",
+        "venueId": "cameron-indoor-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "wrestling",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-18-tm-G5eVZ_2MyidWG",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-18",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MyidWG",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5eVZ_2pXU-QL",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Charlotte Hornets vs. Oklahoma City Thunder",
+      "place": {
+        "type": "venue",
+        "venueId": "spectrum-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Charlotte Hornets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2pXU-QL",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5eVZ_CrtQhOz",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Fayetteville Marksmen vs. Pee Dee IceCats",
+      "place": {
+        "type": "venue",
+        "venueId": "crown-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Fayetteville Marksmen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_CrtQhOz",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5eVZ_GSQBKVX",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GSQBKVX",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5eVZ_o5q9eWC",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Greensboro Gargoyles vs South Carolina Stingrays - Teddy Bear Toss",
+      "place": {
+        "type": "venue",
+        "venueId": "first-horizon-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Greensboro Gargoyles",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_o5q9eWC",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-18-tm-G5eVZ_8ldU2AM",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "special",
+      "title": "A Christmas Carol - Presented by Theatre in the Park",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Christmas Carol Presented by Theatre in the Park",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_8ldU2AM",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5eVZ_GSqQfIW",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "start": "10:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GSqQfIW",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5eVZ_8ldzLAT",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "A Christmas Carol - Presented by Theatre in the Park",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Christmas Carol Presented by Theatre in the Park",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_8ldzLAT",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5eVZ_GSqqVtw",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "start": "14:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GSqqVtw",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-19-espn-duke-wbb-401915935",
+      "metroId": "las-vegas",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Duke vs. Texas Longhorns",
+      "broadcast": "ESPN2",
+      "place": {
+        "type": "venue",
+        "venueId": "michelob-ultra-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duke-wbb",
+        "away": "texas-wbb",
+        "awayOpponent": "texas"
+      },
+      "neutralSite": true,
+      "rank": {
+        "home": 15,
+        "away": 3
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-19-tm-G5eVZ_oC3UIGI",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Charlotte Checkers vs. Springfield Thunderbirds",
+      "place": {
+        "type": "venue",
+        "venueId": "bojangles-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Charlotte Checkers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_oC3UIGI",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAZxoI",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZxoI",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-19-sa-gopack-com-25064",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "kind": "game",
+      "title": "NC State vs. Red vs. White Exhibition",
+      "preseason": true,
+      "place": {
+        "type": "venue",
+        "venueId": "reynolds-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "gymnastics",
+        "level": "college",
+        "division": "women"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-19-tm-G5eVZ_2MycKWV",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MycKWV",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5eVZ_2pXMsQY",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Charlotte Hornets vs. Portland Trail Blazers",
+      "place": {
+        "type": "venue",
+        "venueId": "spectrum-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Charlotte Hornets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2pXMsQY",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5eVZ_CrtQD-Z",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Fayetteville Marksmen vs. Pee Dee IceCats",
+      "place": {
+        "type": "venue",
+        "venueId": "crown-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Fayetteville Marksmen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_CrtQD-Z",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5eVZ_GSq-0lv",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GSq-0lv",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5eVZ_8ldMLAW",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "A Christmas Carol - Presented by Theatre in the Park",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Christmas Carol Presented by Theatre in the Park",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_8ldMLAW",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5eVZ_GSq00i8",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-20",
+      "start": "10:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GSq00i8",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-20-espn-nc-state-wbb-401913743",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "kind": "game",
+      "title": "NC State vs. Navy",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "reynolds-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "nc-state-wbb",
+        "away": "navy",
+        "awayOpponent": "navy"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5962,
+        "low": 5577,
+        "high": 5962,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5eVZ_8ldBRk-",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "special",
+      "title": "A Christmas Carol - Presented by Theatre in the Park",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Christmas Carol Presented by Theatre in the Park",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_8ldBRk-",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5eVZ_kmUYmEd",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Carolina Panthers v Cincinnati Bengals",
+      "place": {
+        "type": "venue",
+        "venueId": "bank-of-america-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "performer": "Carolina Panthers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_kmUYmEd",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5eVZ_oC3MzGS",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Charlotte Checkers vs. Springfield Thunderbirds",
+      "place": {
+        "type": "venue",
+        "venueId": "bojangles-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Charlotte Checkers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_oC3MzGS",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5eVZ_GSqE0iW",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-20",
+      "start": "14:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GSqE0iW",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5eVZ_o5qb3X-",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Greensboro Gargoyles vs South Carolina Stingrays - Sunday Funday",
+      "place": {
+        "type": "venue",
+        "venueId": "first-horizon-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Greensboro Gargoyles",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_o5qb3X-",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAZ-OO",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-20",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ-OO",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5eVZ_2MymKXG",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-20",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MymKXG",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5eVZ_8ldyRk8",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-20",
+      "start": "18:30",
+      "kind": "special",
+      "title": "A Christmas Carol - Presented by Theatre in the Park",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Christmas Carol Presented by Theatre in the Park",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_8ldyRk8",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5eVZ_GSQWSU3",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-20",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Spotlight Magic!",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Spotlight Magic!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_GSQWSU3",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-21-espn-unc-wbb-401906100",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-21",
+      "start": "16:00",
+      "kind": "game",
+      "title": "North Carolina vs. Norfolk St",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "carmichael-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unc-wbb",
+        "away": "norfolk-st",
+        "awayOpponent": "norfolk-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1745,
+        "low": 1581,
+        "high": 1966,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1AAZ-jN",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-21",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ-jN",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-21-tm-G5eVZ_2MyRNX0",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-21",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MyRNX0",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-21-espn-duke-mbb-401909692",
+      "metroId": "new-york",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Duke vs. Texas Tech",
+      "place": {
+        "type": "venue",
+        "venueId": "madison-square-garden"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duke-mbb",
+        "away": "texas-tech",
+        "awayOpponent": "texas-tech"
+      },
+      "neutralSite": true,
+      "rank": {
+        "home": 6,
+        "away": 8
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-21-tm-G5eVZ_2pXy-h1",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Charlotte Hornets vs. Philadelphia 76ers",
+      "place": {
+        "type": "venue",
+        "venueId": "spectrum-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Charlotte Hornets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2pXy-h1",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-21-espn-unc-mbb-401913103",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-21",
+      "start": "20:00",
+      "kind": "game",
+      "title": "North Carolina vs. The Citadel",
+      "broadcast": "CW",
+      "place": {
+        "type": "venue",
+        "venueId": "dean-smith-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unc-mbb",
+        "away": "the-citadel",
+        "awayOpponent": "the-citadel"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19131,
+        "low": 18151,
+        "high": 19459,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-espn-nc-state-mbb-401918965",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "kind": "game",
+      "title": "NC State vs. Alabama A&M",
+      "place": {
+        "type": "venue",
+        "venueId": "lenovo-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "nc-state-mbb",
+        "away": "alabama-a-m",
+        "awayOpponent": "alabama-a-m"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14987,
+        "low": 14146,
+        "high": 15796,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-espn-nccu-wbb-401913894",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "kind": "game",
+      "title": "NC Central vs. Queens",
+      "place": {
+        "type": "venue",
+        "venueId": "mcdougald-mclendon-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "nccu-wbb",
+        "away": "queens",
+        "awayOpponent": "queens"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 382,
+        "low": 278,
+        "high": 725,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1AA7ap_",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-22",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Wake Forest Demon Deacons Mens Basketball vs. Presbyterian Blue Hose Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "lawrence-joel-veterans-memorial-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Wake Forest Demon Deacons Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7ap_",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1AAZ-qe",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-22",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ-qe",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-22-tm-G5eVZ_2MyYSXX",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-22",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MyYSXX",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1AAZ--S",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-23",
+      "start": "16:30",
+      "kind": "special",
+      "title": "North Carolina Chinese Lantern Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "koka-booth-amphitheatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "North Carolina Chinese Lantern Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ--S",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-23-tm-G5eVZ_2MysST5",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-23",
+      "start": "17:30",
+      "kind": "special",
+      "title": "FestiBull of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "durham-bulls-athletic-park"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "FestiBull of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_2MysST5",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-23-tm-G5eVZ_1XpvWRU",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-23",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Straight No Chaser",
+      "place": {
+        "type": "venue",
+        "venueId": "dpac"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Straight No Chaser",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5eVZ_1XpvWRU",
+      "expectedDraw": {
+        "count": 2712,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-09-espn-unc-wbb-401906099",
+      "date": "2026-12-09",
+      "start": "11:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1745,
+        "low": 1581,
+        "high": 1966
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-G5eVZ_2MyNdz6",
+      "date": "2026-12-09",
+      "start": "17:30",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "Jacksonville at NC State (WBB) 19 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-09-espn-nc-state-wbb-401913742",
+      "date": "2026-12-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "FestiBull of Lights 19 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5577,
+        "low": 5095,
+        "high": 5962
+      }
+    },
+    {
+      "eventId": "2026-12-09-tm-G5eVZ_oC3gb5T",
+      "date": "2026-12-09",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-09-tm-G5eVZ_2F-Qe2-",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1AAZ--o",
+      "date": "2026-12-10",
+      "start": "16:30",
+      "read": {
+        "rating": 2.2,
+        "friction": "Moderate",
+        "why": "Trans-Siberian Orchestra and FestiBull of Lights 6.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-G5eVZ_2My0dzu",
+      "date": "2026-12-10",
+      "start": "17:30",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "Trans-Siberian Orchestra 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-G5eVZ_2pXs-bQ",
+      "date": "2026-12-10",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-10-tm-G5eVZ_GpBRH98",
+      "date": "2026-12-10",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-10-tm-G5eVZ_KxAAUFs",
+      "date": "2026-12-10",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-10-tm-G5eVZ_2F-he2z",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-G5eVZ_2wEe5m0",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "FestiBull of Lights and North Carolina Chinese Lantern… 17 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11115
+      }
+    },
+    {
+      "eventId": "2026-12-10-sa-goduke-com-26049",
+      "date": "2026-12-10",
+      "start": "20:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5eVZ_GpBYi9-",
+      "date": "2026-12-11",
+      "start": "10:30"
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAZ--a",
+      "date": "2026-12-11",
+      "start": "16:30",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Islanders at Hurricanes and FestiBull of Lights 6.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5eVZ_2MyPKzM",
+      "date": "2026-12-11",
+      "start": "17:30",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Islanders at Hurricanes 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-espn-hurricanes-401892907",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "friction": "Low",
+        "why": "FestiBull of Lights 17 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18916,
+        "low": 18579,
+        "high": 19009
+      }
+    },
+    {
+      "eventId": "2026-12-11-espn-nc-state-mbb-401918963",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Islanders at Hurricanes and FestiBull of Lights 3.2 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6353,
+        "low": 6353,
+        "high": 6353
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-G5eVZ_GpBsj9E",
+      "date": "2026-12-11",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-11-tm-G5eVZ_2F-je8i",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5eVZ_GpBwj9m",
+      "date": "2026-12-12",
+      "start": "10:30"
+    },
+    {
+      "eventId": "2026-12-12-tm-G5eVZ_2F-r3o5",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5eVZ_GpBwH9S",
+      "date": "2026-12-12",
+      "start": "14:30"
+    },
+    {
+      "eventId": "2026-12-12-tm-G5eVZ_o6L3kKc",
+      "date": "2026-12-12",
+      "start": "15:00",
+      "draw": {
+        "count": 11083
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAZ-jy",
+      "date": "2026-12-12",
+      "start": "16:30",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "FestiBull of Lights 19 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5eVZ_2MyJKyb",
+      "date": "2026-12-12",
+      "start": "17:30",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "North Carolina Chinese Lantern… 19 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5eVZ_GpBSibd",
+      "date": "2026-12-12",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2026-12-12-tm-G5eVZ_2F-q38X",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-G5eVZ_o6LKJf1",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "draw": {
+        "count": 11083
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-hurricanes-401892922",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "North Carolina Chinese Lantern… and FestiBull of Lights 6.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18562,
+        "low": 18559,
+        "high": 18762
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5eVZ_2F-L3ob",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5eVZ_GpBVGbO",
+      "date": "2026-12-13",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-13-tm-G5eVZ_kmjOlh-",
+      "date": "2026-12-13",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAZ-ON",
+      "date": "2026-12-13",
+      "start": "16:30",
+      "read": {
+        "rating": 2.2,
+        "friction": "Moderate",
+        "why": "Bruins at Hurricanes and FestiBull of Lights 6.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5eVZ_GpBVibJ",
+      "date": "2026-12-13",
+      "start": "17:00"
+    },
+    {
+      "eventId": "2026-12-13-tm-G5eVZ_2MyENyI",
+      "date": "2026-12-13",
+      "start": "17:30",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "Bruins at Hurricanes and North Carolina Chinese Lantern… 17 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-unc-wbb-401918261",
+      "date": "2026-12-13",
+      "start": "18:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1874,
+        "low": 1848,
+        "high": 2035
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-G5eVZ_2F-OwoT",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-Z7r9jZ1AAZxoS",
+      "date": "2026-12-14",
+      "start": "16:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-G5eVZ_2pXVv_X",
+      "date": "2026-12-14",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1AAZ--6",
+      "date": "2026-12-15",
+      "start": "16:30",
+      "read": {
+        "rating": 2.1,
+        "friction": "Moderate",
+        "why": "FestiBull of Lights and Campbell at Duke (MBB) 19 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-G5eVZ_2MyISB9",
+      "date": "2026-12-15",
+      "start": "17:30",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "Campbell at Duke (MBB) and North Carolina Chinese Lantern… 2.2 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-duke-mbb-401909570",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "FestiBull of Lights and North Carolina Chinese Lantern… 2.2 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 9314,
+        "low": 9314,
+        "high": 9314
+      }
+    },
+    {
+      "eventId": "2026-12-15-sa-gopack-com-24857",
+      "date": "2026-12-15",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1AA7apv",
+      "date": "2026-12-15",
+      "start": "21:00"
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1AAZ-Oa",
+      "date": "2026-12-16",
+      "start": "16:30",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "Disney On Ice · Spotlight Magic! 6.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-G5eVZ_2MytSDk",
+      "date": "2026-12-16",
+      "start": "17:30",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "Disney On Ice · Spotlight Magic! 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-nccu-wbb-401925627",
+      "date": "2026-12-16",
+      "start": "18:00",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 382,
+        "low": 278,
+        "high": 725
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-G5eVZ_GS_2dbv",
+      "date": "2026-12-16",
+      "start": "18:30",
+      "read": {
+        "rating": 2.4,
+        "friction": "Low",
+        "why": "FestiBull of Lights 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-G5eVZ_2pXgoQ2",
+      "date": "2026-12-16",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-16-tm-G5eVZ_8ldSTAR",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAZ-jz",
+      "date": "2026-12-17",
+      "start": "16:30",
+      "read": {
+        "rating": 3.2,
+        "friction": "Moderate",
+        "why": "Disney On Ice · Spotlight Magic! 6.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-G5eVZ_2MyldHt",
+      "date": "2026-12-17",
+      "start": "17:30",
+      "read": {
+        "rating": 3.2,
+        "friction": "Moderate",
+        "why": "Disney On Ice · Spotlight Magic! 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-17-espn-unc-wbb-401918264",
+      "date": "2026-12-17",
+      "start": "18:00",
+      "read": {
+        "rating": 3.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1745,
+        "low": 1581,
+        "high": 1966
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-G5eVZ_GSQSKSe",
+      "date": "2026-12-17",
+      "start": "18:30",
+      "read": {
+        "rating": 3.2,
+        "friction": "Low",
+        "why": "FestiBull of Lights and Grambling at Duke (MBB) 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-G5eVZ_8ldg2AV",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "read": {
+        "rating": 3.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-espn-duke-mbb-401909691",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "read": {
+        "rating": 3.2,
+        "friction": "Moderate",
+        "why": "Disney On Ice · Spotlight Magic! 18 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 9314,
+        "low": 9314,
+        "high": 9314
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5eVZ_GSQUNVu",
+      "date": "2026-12-18",
+      "start": "10:30",
+      "read": {
+        "rating": 2.6,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-nccu-wbb-401925628",
+      "date": "2026-12-18",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAZ-Ox",
+      "date": "2026-12-18",
+      "start": "16:30",
+      "read": {
+        "rating": 2.6,
+        "friction": "Moderate",
+        "why": "Disney On Ice · Spotlight Magic! 6.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-sa-goduke-com-25840",
+      "date": "2026-12-18",
+      "start": "17:00",
+      "read": {
+        "rating": 2.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5eVZ_2MyidWG",
+      "date": "2026-12-18",
+      "start": "17:30",
+      "read": {
+        "rating": 2.6,
+        "friction": "Moderate",
+        "why": "Disney On Ice · Spotlight Magic! 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5eVZ_2pXU-QL",
+      "date": "2026-12-18",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-18-tm-G5eVZ_CrtQhOz",
+      "date": "2026-12-18",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-18-tm-G5eVZ_GSQBKVX",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 2.6,
+        "friction": "Low",
+        "why": "FestiBull of Lights 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-G5eVZ_o5q9eWC",
+      "date": "2026-12-18",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-18-tm-G5eVZ_8ldU2AM",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 2.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5eVZ_GSqQfIW",
+      "date": "2026-12-19",
+      "start": "10:30",
+      "read": {
+        "rating": 3.3,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5eVZ_8ldzLAT",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 3.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5eVZ_GSqqVtw",
+      "date": "2026-12-19",
+      "start": "14:30",
+      "read": {
+        "rating": 3.3,
+        "friction": "Low",
+        "why": "FestiBull of Lights 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-duke-wbb-401915935",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5eVZ_oC3UIGI",
+      "date": "2026-12-19",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAZxoI",
+      "date": "2026-12-19",
+      "start": "16:30",
+      "read": {
+        "rating": 3.3,
+        "friction": "Moderate",
+        "why": "Disney On Ice · Spotlight Magic! and Disney On Ice · Spotlight Magic! 6.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-sa-gopack-com-25064",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "read": {
+        "rating": 3.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5eVZ_2MycKWV",
+      "date": "2026-12-19",
+      "start": "17:30",
+      "read": {
+        "rating": 3.3,
+        "friction": "Moderate",
+        "why": "Disney On Ice · Spotlight Magic! and Disney On Ice · Spotlight Magic! 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5eVZ_2pXMsQY",
+      "date": "2026-12-19",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-G5eVZ_CrtQD-Z",
+      "date": "2026-12-19",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-G5eVZ_GSq-0lv",
+      "date": "2026-12-19",
+      "start": "18:30",
+      "read": {
+        "rating": 3.3,
+        "friction": "Low",
+        "why": "FestiBull of Lights 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5eVZ_8ldMLAW",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 3.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5eVZ_GSq00i8",
+      "date": "2026-12-20",
+      "start": "10:30",
+      "read": {
+        "rating": 3.9,
+        "friction": "Low",
+        "why": "Navy at NC State (WBB) 3.2 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-nc-state-wbb-401913743",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "read": {
+        "rating": 3.9,
+        "friction": "Heavy",
+        "why": "Disney On Ice · Spotlight Magic! and Disney On Ice · Spotlight Magic! 3.2 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5962,
+        "low": 5577,
+        "high": 5962
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5eVZ_8ldBRk-",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 3.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5eVZ_kmUYmEd",
+      "date": "2026-12-20",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-G5eVZ_oC3MzGS",
+      "date": "2026-12-20",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-G5eVZ_GSqE0iW",
+      "date": "2026-12-20",
+      "start": "14:30",
+      "read": {
+        "rating": 3.9,
+        "friction": "Low",
+        "why": "FestiBull of Lights 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5eVZ_o5qb3X-",
+      "date": "2026-12-20",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAZ-OO",
+      "date": "2026-12-20",
+      "start": "16:30",
+      "read": {
+        "rating": 3.9,
+        "friction": "Heavy",
+        "why": "Disney On Ice · Spotlight Magic! and Disney On Ice · Spotlight Magic! 6.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5eVZ_2MymKXG",
+      "date": "2026-12-20",
+      "start": "17:30",
+      "read": {
+        "rating": 3.9,
+        "friction": "Moderate",
+        "why": "Disney On Ice · Spotlight Magic! and Disney On Ice · Spotlight Magic! 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5eVZ_8ldyRk8",
+      "date": "2026-12-20",
+      "start": "18:30",
+      "read": {
+        "rating": 3.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5eVZ_GSQWSU3",
+      "date": "2026-12-20",
+      "start": "18:30",
+      "read": {
+        "rating": 3.9,
+        "friction": "Low",
+        "why": "FestiBull of Lights 17 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-unc-wbb-401906100",
+      "date": "2026-12-21",
+      "start": "16:00",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1745,
+        "low": 1581,
+        "high": 1966
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1AAZ-jN",
+      "date": "2026-12-21",
+      "start": "16:30",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "The Citadel at North Carolina (MBB) and FestiBull of Lights 18 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-G5eVZ_2MyRNX0",
+      "date": "2026-12-21",
+      "start": "17:30",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "The Citadel at North Carolina (MBB) 10 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-duke-mbb-401909692",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-G5eVZ_2pXy-h1",
+      "date": "2026-12-21",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-21-espn-unc-mbb-401913103",
+      "date": "2026-12-21",
+      "start": "20:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Low",
+        "why": "FestiBull of Lights 10 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19131,
+        "low": 18151,
+        "high": 19459
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-nc-state-mbb-401918965",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "North Carolina Chinese Lantern… and FestiBull of Lights 6.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14987,
+        "low": 14146,
+        "high": 15796
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-nccu-wbb-401913894",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 382,
+        "low": 278,
+        "high": 725
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1AA7ap_",
+      "date": "2026-12-22",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1AAZ-qe",
+      "date": "2026-12-22",
+      "start": "16:30",
+      "read": {
+        "rating": 2.2,
+        "friction": "Moderate",
+        "why": "Alabama A&M at NC State (MBB) and FestiBull of Lights 6.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-G5eVZ_2MyYSXX",
+      "date": "2026-12-22",
+      "start": "17:30",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "Alabama A&M at NC State (MBB) and North Carolina Chinese Lantern… 17 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1AAZ--S",
+      "date": "2026-12-23",
+      "start": "16:30",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "FestiBull of Lights 19 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-G5eVZ_2MysST5",
+      "date": "2026-12-23",
+      "start": "17:30",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "North Carolina Chinese Lantern… 19 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-G5eVZ_1XpvWRU",
+      "date": "2026-12-23",
+      "start": "19:30",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2712
+      }
+    }
+  ]
+}
