@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-salt-lake-city-stars-401914672",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "maverik-center",
+      "homeTeamId": "salt-lake-city-stars",
+      "home": {
+        "name": "Stars",
+        "score": 124
+      },
+      "away": {
+        "name": "Santa Cruz Warriors",
+        "score": 118
+      },
+      "attendance": 659,
+      "capturedAt": "2026-12-11T01:30:34.387Z",
+      "duration": {
+        "minutes": 130,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    },
+    {
+      "eventId": "2026-12-09-espn-utah-mbb-401920346",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jon-m-huntsman-center",
+      "homeTeamId": "utah-mbb",
+      "home": {
+        "name": "Utah Utes",
+        "score": 77
+      },
+      "away": {
+        "name": "CA Baptist",
+        "score": 80
+      },
+      "attendance": 5336,
+      "capturedAt": "2026-12-11T01:30:34.387Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "21:02"
+    }
+  ]
+}

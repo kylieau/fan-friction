@@ -123,6 +123,18 @@
       "code": 95,
       "precipProbability": 54,
       "precipMm": 6.8
+    },
+    {
+      "metroId": "miami",
+      "venueId": "city",
+      "date": "2026-12-14",
+      "basis": "forecast",
+      "capturedAt": "2026-12-11T01:12:12.132Z",
+      "feelsLikeHighF": 84.3,
+      "feelsLikeLowF": 78.2,
+      "code": 95,
+      "precipProbability": 59,
+      "precipMm": 3.9
     }
   ]
 }

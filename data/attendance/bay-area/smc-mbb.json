@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "smc-mbb",
-  "collectedOn": "2026-12-04",
+  "collectedOn": "2026-12-10",
   "games": [
     {
       "teamId": "smc-mbb",
@@ -650,6 +650,17 @@
       "opponent": "Hofstra",
       "venueId": "university-credit-union-pavilion",
       "attendance": 2857,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "smc-mbb",
+      "season": 2027,
+      "date": "2026-12-09",
+      "start": null,
+      "opponent": "New Mexico St.",
+      "venueId": "university-credit-union-pavilion",
+      "attendance": 3007,
       "kind": "announced",
       "sourceId": "sidearm"
     }

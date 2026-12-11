@@ -15,6 +15,18 @@
       "code": 2,
       "precipProbability": 13,
       "precipMm": 0
+    },
+    {
+      "metroId": "phoenix",
+      "venueId": "city",
+      "date": "2026-12-24",
+      "basis": "forecast",
+      "capturedAt": "2026-12-11T01:14:00.621Z",
+      "feelsLikeHighF": 50.8,
+      "feelsLikeLowF": 38.2,
+      "code": 2,
+      "precipProbability": 9,
+      "precipMm": 0
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-sac-state-mbb-401920351",
+      "metroId": "sacramento",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hornet-pavilion",
+      "homeTeamId": "sac-state-mbb",
+      "home": {
+        "name": "Sacramento St",
+        "score": 116
+      },
+      "away": {
+        "name": "Bethesda",
+        "score": 55
+      },
+      "attendance": 1736,
+      "capturedAt": "2026-12-11T01:30:22.739Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "22:01"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "st-louis",
   "teamId": "siue-mbb",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-10",
   "games": [
     {
       "teamId": "siue-mbb",
@@ -551,6 +551,17 @@
       "opponent": "Denver",
       "venueId": "siue-vadalabene-arena",
       "attendance": 1454,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-mbb",
+      "season": 2027,
+      "date": "2026-12-09",
+      "start": null,
+      "opponent": "North Dakota",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 1200,
       "kind": "announced",
       "sourceId": "sidearm"
     }

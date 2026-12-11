@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-du-wbb-401920273",
+      "metroId": "denver",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hamilton-gymnasium",
+      "homeTeamId": "du-wbb",
+      "home": {
+        "name": "Denver",
+        "score": 64
+      },
+      "away": {
+        "name": "Nevada",
+        "score": 52
+      },
+      "attendance": 436,
+      "capturedAt": "2026-12-11T01:30:38.369Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    }
+  ]
+}

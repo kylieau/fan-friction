@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-tulane-mbb-401919010",
+      "metroId": "new-orleans",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "devlin-fieldhouse",
+      "homeTeamId": "tulane-mbb",
+      "home": {
+        "name": "Tulane",
+        "score": 78
+      },
+      "away": {
+        "name": "Dillard",
+        "score": 46
+      },
+      "attendance": 906,
+      "capturedAt": "2026-12-11T01:30:27.954Z",
+      "duration": {
+        "minutes": 111,
+        "kind": "estimated"
+      },
+      "startedAt": "17:02"
+    },
+    {
+      "eventId": "2026-12-09-espn-tulane-wbb-401916062",
+      "metroId": "new-orleans",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "devlin-fieldhouse",
+      "homeTeamId": "tulane-wbb",
+      "home": {
+        "name": "Tulane",
+        "score": 65
+      },
+      "away": {
+        "name": "SE Louisiana",
+        "score": 49
+      },
+      "attendance": 957,
+      "capturedAt": "2026-12-11T01:30:27.954Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    }
+  ]
+}

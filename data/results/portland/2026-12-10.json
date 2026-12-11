@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-up-pilots-mbb-401917565",
+      "metroId": "portland",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chiles-center",
+      "homeTeamId": "up-pilots-mbb",
+      "home": {
+        "name": "Portland",
+        "score": 88
+      },
+      "away": {
+        "name": "Lamar",
+        "score": 79
+      },
+      "attendance": 1077,
+      "capturedAt": "2026-12-11T01:30:36.243Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "16:03"
+    }
+  ]
+}

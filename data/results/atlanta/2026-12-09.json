@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-gsu-mbb-401926790",
+      "metroId": "atlanta",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gsu-convocation-center",
+      "homeTeamId": "gsu-mbb",
+      "home": {
+        "name": "Georgia St",
+        "score": 73
+      },
+      "away": {
+        "name": "Kennesaw St",
+        "score": 75
+      },
+      "attendance": 2487,
+      "capturedAt": "2026-12-11T01:30:12.661Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    },
+    {
+      "eventId": "2026-12-09-espn-gt-mbb-401920312",
+      "metroId": "atlanta",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mccamish-pavilion",
+      "homeTeamId": "gt-mbb",
+      "home": {
+        "name": "Georgia Tech",
+        "score": 71
+      },
+      "away": {
+        "name": "The Citadel",
+        "score": 62
+      },
+      "attendance": 5016,
+      "capturedAt": "2026-12-11T01:30:12.661Z",
+      "duration": {
+        "minutes": 134,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    }
+  ]
+}

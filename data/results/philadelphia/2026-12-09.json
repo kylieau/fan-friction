@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-temple-mbb-401925859",
+      "metroId": "philadelphia",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "liacouras-center",
+      "homeTeamId": "temple-mbb",
+      "home": {
+        "name": "Temple",
+        "score": 142
+      },
+      "away": {
+        "name": "Cheyney (PA)",
+        "score": 54
+      },
+      "capturedAt": "2026-12-11T01:30:18.047Z",
+      "duration": {
+        "minutes": 101,
+        "kind": "estimated"
+      },
+      "startedAt": "18:32"
+    }
+  ]
+}

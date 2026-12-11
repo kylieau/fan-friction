@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "kansas-city",
   "teamId": "kc-roos-mbb",
-  "collectedOn": "2026-12-09",
+  "collectedOn": "2026-12-10",
   "games": [
     {
       "teamId": "kc-roos-mbb",
@@ -518,6 +518,17 @@
       "opponent": "Denver",
       "venueId": "swinney-recreation-center",
       "attendance": 1895,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "kc-roos-mbb",
+      "season": 2027,
+      "date": "2026-12-09",
+      "start": null,
+      "opponent": "Eastern Ill.",
+      "venueId": "municipal-auditorium-arena",
+      "attendance": 1805,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-duquesne-mbb-401921688",
+      "metroId": "pittsburgh",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "duquesne-mbb",
+      "home": {
+        "name": "Duquesne",
+        "score": 66
+      },
+      "away": {
+        "name": "Robert Morris",
+        "score": 43
+      },
+      "attendance": 11531,
+      "capturedAt": "2026-12-11T01:30:18.364Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "20:43"
+    },
+    {
+      "eventId": "2026-12-09-espn-duquesne-wbb-401915771",
+      "metroId": "pittsburgh",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-cooper-fieldhouse",
+      "homeTeamId": "duquesne-wbb",
+      "home": {
+        "name": "Duquesne",
+        "score": 75
+      },
+      "away": {
+        "name": "E Michigan",
+        "score": 69
+      },
+      "attendance": 651,
+      "capturedAt": "2026-12-11T01:30:18.364Z",
+      "duration": {
+        "minutes": 126,
+        "kind": "estimated"
+      },
+      "startedAt": "18:03"
+    },
+    {
+      "eventId": "2026-12-09-espn-pitt-mbb-401909712",
+      "metroId": "pittsburgh",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "pitt-mbb",
+      "home": {
+        "name": "Pitt",
+        "score": 59
+      },
+      "away": {
+        "name": "West Virginia",
+        "score": 93
+      },
+      "capturedAt": "2026-12-11T01:30:18.364Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "18:05"
+    }
+  ]
+}

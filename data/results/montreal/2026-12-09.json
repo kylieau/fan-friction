@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "montreal",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-ht-laval-rocket-1029469",
+      "metroId": "montreal",
+      "date": "2026-12-09",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "place-bell",
+      "homeTeamId": "laval-rocket",
+      "home": {
+        "name": "Rocket",
+        "score": 2
+      },
+      "away": {
+        "name": "Comets",
+        "score": 6
+      },
+      "attendance": 9619,
+      "capturedAt": "2026-12-11T01:30:15.864Z"
+    }
+  ]
+}

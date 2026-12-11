@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-usf-mbb-401918998",
+      "metroId": "tampa",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "yuengling-center",
+      "homeTeamId": "usf-mbb",
+      "home": {
+        "name": "South Florida",
+        "score": 85
+      },
+      "away": {
+        "name": "Jacksonville",
+        "score": 82
+      },
+      "attendance": 2652,
+      "note": "OT",
+      "capturedAt": "2026-12-11T01:30:18.842Z",
+      "duration": {
+        "minutes": 149,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

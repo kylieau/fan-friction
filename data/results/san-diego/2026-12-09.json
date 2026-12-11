@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "san-diego",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-ht-san-diego-gulls-1029471",
+      "metroId": "san-diego",
+      "date": "2026-12-09",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "pechanga-arena",
+      "homeTeamId": "san-diego-gulls",
+      "home": {
+        "name": "Gulls",
+        "score": 2
+      },
+      "away": {
+        "name": "Wranglers",
+        "score": 6
+      },
+      "attendance": 4923,
+      "capturedAt": "2026-12-11T01:30:10.830Z"
+    }
+  ]
+}

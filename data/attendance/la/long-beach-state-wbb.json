@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "long-beach-state-wbb",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-10",
   "games": [
     {
       "teamId": "long-beach-state-wbb",
@@ -529,6 +529,17 @@
       "opponent": "Cal St. Fullerton",
       "venueId": "walter-pyramid",
       "attendance": 723,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "long-beach-state-wbb",
+      "season": 2027,
+      "date": "2026-12-09",
+      "start": null,
+      "opponent": "Idaho",
+      "venueId": "walter-pyramid",
+      "attendance": 580,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-bc-mbb-401909558",
+      "metroId": "boston",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "conte-forum",
+      "homeTeamId": "bc-mbb",
+      "home": {
+        "name": "Boston College",
+        "score": 80
+      },
+      "away": {
+        "name": "Northeastern",
+        "score": 58
+      },
+      "attendance": 3573,
+      "capturedAt": "2026-12-11T01:30:16.598Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "21:05"
+    },
+    {
+      "eventId": "2026-12-09-ht-boston-fleet-372",
+      "metroId": "boston",
+      "date": "2026-12-09",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "agganis-arena",
+      "homeTeamId": "boston-fleet",
+      "home": {
+        "name": "Fleet",
+        "score": 4
+      },
+      "away": {
+        "name": "Charge",
+        "score": 2
+      },
+      "attendance": 5843,
+      "capturedAt": "2026-12-11T01:30:16.599Z"
+    }
+  ]
+}

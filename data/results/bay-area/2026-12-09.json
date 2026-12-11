@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-ht-pwhl-san-jose-377",
+      "metroId": "bay-area",
+      "date": "2026-12-09",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "sap-center",
+      "homeTeamId": "pwhl-san-jose",
+      "home": {
+        "name": "Sea Lions",
+        "score": 1
+      },
+      "away": {
+        "name": "Torrent",
+        "score": 5
+      },
+      "attendance": 5412,
+      "capturedAt": "2026-12-11T01:30:13.838Z"
+    }
+  ]
+}

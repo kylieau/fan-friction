@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-gophers-wbb-401918912",
+      "metroId": "minneapolis",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "williams-arena",
+      "homeTeamId": "gophers-wbb",
+      "home": {
+        "name": "Minnesota",
+        "score": 84
+      },
+      "away": {
+        "name": "Northern Iowa",
+        "score": 46
+      },
+      "attendance": 3845,
+      "capturedAt": "2026-12-11T01:30:27.358Z",
+      "duration": {
+        "minutes": 96,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    }
+  ]
+}

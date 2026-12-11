@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "eventId": "2026-12-09-espn-tsu-mbb-401920767",
+      "metroId": "nashville",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gentry-center",
+      "homeTeamId": "tsu-mbb",
+      "home": {
+        "name": "Tennessee St",
+        "score": 114
+      },
+      "away": {
+        "name": "Oakwood",
+        "score": 60
+      },
+      "attendance": 275,
+      "capturedAt": "2026-12-11T01:30:20.466Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "20:03"
+    }
+  ]
+}

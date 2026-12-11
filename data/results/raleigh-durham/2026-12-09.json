@@ -4,6 +4,30 @@
   "date": "2026-12-09",
   "results": [
     {
+      "eventId": "2026-12-09-espn-nc-state-wbb-401913742",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "reynolds-coliseum",
+      "homeTeamId": "nc-state-wbb",
+      "home": {
+        "name": "NC State",
+        "score": 86
+      },
+      "away": {
+        "name": "Jacksonville",
+        "score": 50
+      },
+      "attendance": 4481,
+      "capturedAt": "2026-12-11T01:30:36.493Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    },
+    {
       "eventId": "2026-12-09-espn-unc-wbb-401906099",
       "metroId": "raleigh-durham",
       "date": "2026-12-09",
@@ -20,7 +44,7 @@
         "score": 53
       },
       "attendance": 4000,
-      "capturedAt": "2026-12-09T23:30:33.902Z",
+      "capturedAt": "2026-12-11T01:30:36.493Z",
       "duration": {
         "minutes": 100,
         "kind": "estimated"

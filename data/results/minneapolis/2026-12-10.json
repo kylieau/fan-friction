@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-st-thomas-wbb-401918731",
+      "metroId": "minneapolis",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "anderson-arena",
+      "homeTeamId": "st-thomas-wbb",
+      "home": {
+        "name": "St Thomas",
+        "score": 67
+      },
+      "away": {
+        "name": "Grand Canyon",
+        "score": 72
+      },
+      "attendance": 458,
+      "note": "OT",
+      "capturedAt": "2026-12-11T01:30:27.358Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "17:06"
+    }
+  ]
+}

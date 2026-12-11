@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "pepperdine-mbb",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-10",
   "games": [
     {
       "teamId": "pepperdine-mbb",
@@ -595,6 +595,17 @@
       "opponent": "FGCU",
       "venueId": "the-mountain-at-mullin-park",
       "attendance": 3742,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "pepperdine-mbb",
+      "season": 2027,
+      "date": "2026-12-09",
+      "start": null,
+      "opponent": "Prairie View",
+      "venueId": "the-mountain-at-mullin-park",
+      "attendance": 1081,
       "kind": "announced",
       "sourceId": "sidearm"
     }

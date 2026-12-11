@@ -21,7 +21,79 @@
       },
       "attendance": 614,
       "note": "OT",
-      "capturedAt": "2026-12-09T23:30:33.205Z"
+      "capturedAt": "2026-12-11T01:30:35.259Z"
+    },
+    {
+      "eventId": "2026-12-09-espn-georgetown-mbb-401909519",
+      "metroId": "washington-dc",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "capital-one-arena",
+      "homeTeamId": "georgetown-mbb",
+      "home": {
+        "name": "Georgetown",
+        "score": 119
+      },
+      "away": {
+        "name": "Rider",
+        "score": 87
+      },
+      "attendance": 3401,
+      "capturedAt": "2026-12-11T01:30:35.259Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "18:32"
+    },
+    {
+      "eventId": "2026-12-09-espn-gw-mbb-401911214",
+      "metroId": "washington-dc",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "charles-e-smith-center",
+      "homeTeamId": "gw-mbb",
+      "home": {
+        "name": "G Washington",
+        "score": 88
+      },
+      "away": {
+        "name": "American",
+        "score": 67
+      },
+      "attendance": 2261,
+      "capturedAt": "2026-12-11T01:30:35.259Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "19:03"
+    },
+    {
+      "eventId": "2026-12-09-espn-maryland-mbb-401921886",
+      "metroId": "washington-dc",
+      "date": "2026-12-09",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "umd-xfinity-center",
+      "homeTeamId": "maryland-mbb",
+      "home": {
+        "name": "Maryland",
+        "score": 66
+      },
+      "away": {
+        "name": "Michigan St",
+        "score": 76
+      },
+      "attendance": 16022,
+      "capturedAt": "2026-12-11T01:30:35.259Z",
+      "duration": {
+        "minutes": 144,
+        "kind": "estimated"
+      },
+      "startedAt": "20:42"
     }
   ]
 }

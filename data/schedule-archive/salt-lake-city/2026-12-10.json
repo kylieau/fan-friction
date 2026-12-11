@@ -1,0 +1,2217 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "metroName": "Salt Lake City",
+  "timeZone": "America/Denver",
+  "capturedOn": "2026-12-10",
+  "capturedAt": "2026-12-11T01:29:05.455Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-10",
+    "through": "2026-12-24"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 11
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 51
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 8
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-10-tm-LvZ18Q-Wf0qvh_OZvl7HC",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-10",
+      "start": "18:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7HC",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-10-espn-utah-mammoth-401892902",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Mammoth vs. Blues",
+      "broadcast": "Utah 16",
+      "place": {
+        "type": "venue",
+        "venueId": "delta-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "utah-mammoth",
+        "away": "blues",
+        "awayOpponent": "blues"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14763,
+        "low": 14763,
+        "high": 16550,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-10-tm-Z7r9jZ1A7-7CZ",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7CZ",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-10-sa-utahutes-com-25098",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-10",
+      "start": null,
+      "kind": "game",
+      "title": "Utah vs. BYU December Invite",
+      "place": {
+        "type": "venue",
+        "venueId": "smith-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "track",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-11-tm-LvZ18Q-Wf0qvh_OZvl7Hf",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-11",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7Hf",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1A7-7Cv",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7Cv",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-11-tm-LvZ18Q-Wf0qvh_OZvl7Hh",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-11",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7Hh",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-11-sa-utahutes-com-25099",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-11",
+      "start": null,
+      "kind": "game",
+      "title": "Utah vs. BYU December Invite",
+      "place": {
+        "type": "venue",
+        "venueId": "smith-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "track",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7-7Cd",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7Cd",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-12-espn-utah-wbb-401918938",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Utah Utes vs. Green Bay",
+      "place": {
+        "type": "venue",
+        "venueId": "jon-m-huntsman-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "utah-wbb",
+        "away": "green-bay",
+        "awayOpponent": "green-bay"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1780,
+        "low": 1487,
+        "high": 2184,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 12 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAvgjg",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-12",
+      "start": "14:30",
+      "kind": "game",
+      "title": "BYU Cougars Mens Basketball vs. Cal State Fullerton Titans Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "marriott-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "BYU Cougars Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvgjg",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-LvZ18Q-Wf0qvh_OZvl7Hj",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-12",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7Hj",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-12-espn-utah-jazz-401910096",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Jazz vs. Nuggets",
+      "broadcast": "KJZZ-TV",
+      "place": {
+        "type": "venue",
+        "venueId": "delta-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "utah-jazz",
+        "away": "nuggets",
+        "awayOpponent": "nuggets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17818,
+        "low": 17812,
+        "high": 17823,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7-7Ce",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7Ce",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAZba7",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Utah State Aggies Mens Basketball vs. Winthrop Eagles Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "dee-glen-smith-spectrum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Utah State University Aggies Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZba7"
+    },
+    {
+      "id": "2026-12-12-tm-LvZ18Q-Wf0qvh_OZvl7HN",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-12",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7HN",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-13-espn-utah-mbb-401917972",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Utah Utes vs. Abilene Chrstn",
+      "place": {
+        "type": "venue",
+        "venueId": "jon-m-huntsman-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "utah-mbb",
+        "away": "abilene-chrstn",
+        "awayOpponent": "abilene-chrstn"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6301,
+        "low": 5649,
+        "high": 6948,
+        "fromCrowds": true,
+        "games": 49,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 49 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7-7C7",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7C7",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-13-tm-LvZ18QY9yPHpa2dVPuQ6k",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-13",
+      "start": "18:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QY9yPHpa2dVPuQ6k",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7-7CA",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7CA",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-14-tm-LvZ18QshcWIjekwVbTsXe",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-14",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QshcWIjekwVbTsXe",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-14-espn-utah-jazz-401910113",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Jazz vs. Timberwolves",
+      "broadcast": "KJZZ-TV",
+      "place": {
+        "type": "venue",
+        "venueId": "delta-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "utah-jazz",
+        "away": "timberwolves",
+        "awayOpponent": "timberwolves"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17877,
+        "low": 17877,
+        "high": 17877,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-LvZ18Q-Wf0qvh_OZvl7HV",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-15",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7HV",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-15-espn-utah-mammoth-401892940",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Mammoth vs. Islanders",
+      "broadcast": "MSGSN",
+      "place": {
+        "type": "venue",
+        "venueId": "delta-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "utah-mammoth",
+        "away": "islanders",
+        "awayOpponent": "islanders"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14552,
+        "low": 14552,
+        "high": 16313,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-espn-utah-wbb-401918939",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Utah Utes vs. Montana",
+      "place": {
+        "type": "venue",
+        "venueId": "jon-m-huntsman-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "utah-wbb",
+        "away": "montana",
+        "awayOpponent": "montana"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1150,
+        "low": 1135,
+        "high": 1616,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1A7-7Ck",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7Ck",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1A7P98Z",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "BYU Cougars Mens Basketball vs. Weber State Wildcats Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "marriott-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "BYU Cougars Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7P98Z",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-15-tm-LvZ18Q-Wf0qvh_OZvl7HD",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-15",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7HD",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-16-tm-LvZ18Q-Wf0qvh_OZvl7HH",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-16",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7HH",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-16-espn-utah-mbb-401917576",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Utah Utes vs. Portland",
+      "place": {
+        "type": "venue",
+        "venueId": "jon-m-huntsman-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "utah-mbb",
+        "away": "up-pilots-mbb",
+        "awayOpponent": "portland"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5987,
+        "low": 5793,
+        "high": 6049,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1A7-7C6",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7C6",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-16-tm-LvZ18Q-Wf0qvh_OZvl7Wd",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-16",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7Wd",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-17-tm-LvZ18Q-Wf0qvh_OZvl7W7",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-17",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7W7",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-17-espn-utah-mammoth-401892953",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Mammoth vs. Hurricanes",
+      "broadcast": "CARNHL",
+      "place": {
+        "type": "venue",
+        "venueId": "delta-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "utah-mammoth",
+        "away": "hurricanes",
+        "awayOpponent": "hurricanes"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14326,
+        "low": 14326,
+        "high": 16059,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A7-7CF",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7CF",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-17-tm-LvZ18Q-Wf0qvh_OZvl7W5",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-17",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7W5",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A7-7C8",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-18",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7C8",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-18-tm-LvZ18Q-Wf0qvh_OZvl7WG",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-18",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7WG",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A7-7Ca",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7Ca",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A7P6P-",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Stella Cole",
+      "place": {
+        "type": "venue",
+        "venueId": "kingsbury-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Stella Cole",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7P6P-"
+    },
+    {
+      "id": "2026-12-18-tm-LvZ18Q-Wf0qvh_OZvl7WK",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-18",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7WK",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7-7C3",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7C3",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-19-espn-utah-mbb-401921761",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Utah Utes vs. Sam Houston",
+      "place": {
+        "type": "venue",
+        "venueId": "jon-m-huntsman-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "utah-mbb",
+        "away": "sam-houston",
+        "awayOpponent": "sam-houston"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6216,
+        "low": 5637,
+        "high": 6612,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 7 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-LvZ18Q-Wf0qvh_OZvl7Wf",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7Wf",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7-7CK",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-7CK",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-19-tm-LvZ18Q-Wf0qvh_OZvl7Wh",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-19",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7Wh",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-20-tm-LvZ18Q-Wf0qvh_OZvl7Wj",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7Wj",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-20-tm-LvZ18Q-Wf0qvh_OZvl7WN",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-20",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7WN",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-21-tm-LvZ18Q-Wf0qvh_OZvl7W0",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-21",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7W0",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-21-tm-LvZ18Q-Wf0qvh_OZvl7Wl",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-21",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7Wl",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-22-tm-LvZ18Q-Wf0qvh_OZvl7Wi",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-22",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7Wi",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-22-espn-utah-mbb-401921762",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Utah Utes vs. Southern Utah",
+      "place": {
+        "type": "venue",
+        "venueId": "jon-m-huntsman-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "utah-mbb",
+        "away": "southern-utah",
+        "awayOpponent": "southern-utah"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5987,
+        "low": 5793,
+        "high": 6049,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1A7P9Ck",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "game",
+      "title": "BYU Cougars Mens Basketball vs. LaSalle Explorers Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "marriott-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "BYU Cougars Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7P9Ck",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1AAAJJ_",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "A Magical Cirque Christmas (Recommended for ages 8 and up. Infants not admitted)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "A Magical Cirque Christmas (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAJJ_",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-22-tm-LvZ18Q-Wf0qvh_OZvl7WS",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-22",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7WS",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1AAAJ7P",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-23",
+      "start": "14:00",
+      "kind": "special",
+      "title": "A Magical Cirque Christmas (Recommended for ages 8 and up. Infants not admitted)",
+      "place": {
+        "type": "venue",
+        "venueId": "eccles-theater-slc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "A Magical Cirque Christmas (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAJ7P",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-23-tm-LvZ18Q-Wf0qvh_OZvl7WV",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-23",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7WV",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-23-tm-LvZ18Q-Wf0qvh_OZvl7WD",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-23",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Q-Wf0qvh_OZvl7WD",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2026-12-24-tm-LvZ18QshcWt4OOTVNMdqD",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-24",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Holiday Lights at The Ballpark at America First Square",
+      "place": {
+        "type": "venue",
+        "venueId": "ballpark-at-america-first-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Holiday Lights at The Ballpark at America First Square",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QshcWt4OOTVNMdqD",
+      "occasionFacts": {
+        "run": 14
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-10-tm-LvZ18Q-Wf0qvh_OZvl7HC",
+      "date": "2026-12-10",
+      "start": "18:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Blues at Mammoth 16 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-10-espn-utah-mammoth-401892902",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Holiday Lights at The Ballpark… 16 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14763,
+        "low": 14763,
+        "high": 16550
+      }
+    },
+    {
+      "eventId": "2026-12-10-tm-Z7r9jZ1A7-7CZ",
+      "date": "2026-12-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-10-sa-utahutes-com-25098",
+      "date": "2026-12-10",
+      "start": null,
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-LvZ18Q-Wf0qvh_OZvl7Hf",
+      "date": "2026-12-11",
+      "start": "17:00",
+      "read": {
+        "rating": 9.8,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1A7-7Cv",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 9.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-LvZ18Q-Wf0qvh_OZvl7Hh",
+      "date": "2026-12-11",
+      "start": "20:30",
+      "read": {
+        "rating": 9.8,
+        "friction": "Low",
+        "why": "16° feels-like at a 8:30 pm start, no roof.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-sa-utahutes-com-25099",
+      "date": "2026-12-11",
+      "start": null,
+      "read": {
+        "rating": 9.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7-7Cd",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-utah-wbb-401918938",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1780,
+        "low": 1487,
+        "high": 2184
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAvgjg",
+      "date": "2026-12-12",
+      "start": "14:30",
+      "read": {
+        "rating": 7.7,
+        "friction": "Moderate",
+        "why": "Nuggets at Jazz 38 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-LvZ18Q-Wf0qvh_OZvl7Hj",
+      "date": "2026-12-12",
+      "start": "17:00",
+      "read": {
+        "rating": 7.7,
+        "friction": "Moderate",
+        "why": "Cal State Fullerton Titans Mens Basketball at BYU Cougars Mens Basketball and Nuggets at Jazz 28 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-utah-jazz-401910096",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 7.7,
+        "friction": "Moderate",
+        "why": "Cal State Fullerton Titans Mens Basketball at BYU Cougars Mens Basketball 38 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17818,
+        "low": 17812,
+        "high": 17823
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7-7Ce",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAZba7",
+      "date": "2026-12-12",
+      "start": "20:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-LvZ18Q-Wf0qvh_OZvl7HN",
+      "date": "2026-12-12",
+      "start": "20:30",
+      "read": {
+        "rating": 7.7,
+        "friction": "Moderate",
+        "why": "Rain in the forecast at a 8:30 pm start.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-utah-mbb-401917972",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 2.5,
+        "friction": "Low",
+        "why": "Holiday Lights at The Ballpark… 18 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6301,
+        "low": 5649,
+        "high": 6948
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7-7C7",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 2.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-LvZ18QY9yPHpa2dVPuQ6k",
+      "date": "2026-12-13",
+      "start": "18:00",
+      "read": {
+        "rating": 2.5,
+        "friction": "Low",
+        "why": "16° feels-like at a 6:00 pm start, no roof.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7-7CA",
+      "date": "2026-12-13",
+      "start": "18:30",
+      "read": {
+        "rating": 2.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-LvZ18QshcWIjekwVbTsXe",
+      "date": "2026-12-14",
+      "start": "17:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Timberwolves at Jazz 16 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-14-espn-utah-jazz-401910113",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Holiday Lights at The Ballpark… 16 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17877,
+        "low": 17877,
+        "high": 17877
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-LvZ18Q-Wf0qvh_OZvl7HV",
+      "date": "2026-12-15",
+      "start": "17:00",
+      "read": {
+        "rating": 9,
+        "friction": "Moderate",
+        "why": "Weber State Wildcats Mens Basketball at BYU Cougars Mens Basketball and Islanders at Mammoth 28 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-utah-mammoth-401892940",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 9,
+        "friction": "Moderate",
+        "why": "Weber State Wildcats Mens Basketball at BYU Cougars Mens Basketball 38 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14552,
+        "low": 14552,
+        "high": 16313
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-utah-wbb-401918939",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1150,
+        "low": 1135,
+        "high": 1616
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1A7-7Ck",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1A7P98Z",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 9,
+        "friction": "Low",
+        "why": "Islanders at Mammoth 38 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-LvZ18Q-Wf0qvh_OZvl7HD",
+      "date": "2026-12-15",
+      "start": "20:30",
+      "read": {
+        "rating": 9,
+        "friction": "Moderate",
+        "why": "Weber State Wildcats Mens Basketball at BYU Cougars Mens Basketball and Islanders at Mammoth 28 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-LvZ18Q-Wf0qvh_OZvl7HH",
+      "date": "2026-12-16",
+      "start": "17:00",
+      "read": {
+        "rating": 9,
+        "friction": "Low",
+        "why": "Portland at Utah Utes (MBB) 18 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-utah-mbb-401917576",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 9,
+        "friction": "Moderate",
+        "why": "Holiday Lights at The Ballpark… and Holiday Lights at The Ballpark… 18 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5987,
+        "low": 5793,
+        "high": 6049
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1A7-7C6",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-LvZ18Q-Wf0qvh_OZvl7Wd",
+      "date": "2026-12-16",
+      "start": "20:30",
+      "read": {
+        "rating": 9,
+        "friction": "Low",
+        "why": "Portland at Utah Utes (MBB) 18 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-LvZ18Q-Wf0qvh_OZvl7W7",
+      "date": "2026-12-17",
+      "start": "17:00",
+      "read": {
+        "rating": 9,
+        "friction": "Low",
+        "why": "Hurricanes at Mammoth 16 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-17-espn-utah-mammoth-401892953",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 9,
+        "friction": "Low",
+        "why": "Holiday Lights at The Ballpark… and Holiday Lights at The Ballpark… 16 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14326,
+        "low": 14326,
+        "high": 16059
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A7-7CF",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-LvZ18Q-Wf0qvh_OZvl7W5",
+      "date": "2026-12-17",
+      "start": "20:30",
+      "read": {
+        "rating": 9,
+        "friction": "Low",
+        "why": "Hurricanes at Mammoth 16 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A7-7C8",
+      "date": "2026-12-18",
+      "start": "13:00",
+      "read": {
+        "rating": 9.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-LvZ18Q-Wf0qvh_OZvl7WG",
+      "date": "2026-12-18",
+      "start": "17:00",
+      "read": {
+        "rating": 9.8,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A7-7Ca",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 9.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A7P6P-",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 9.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-LvZ18Q-Wf0qvh_OZvl7WK",
+      "date": "2026-12-18",
+      "start": "20:30",
+      "read": {
+        "rating": 9.8,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7-7C3",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "read": {
+        "rating": 6.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-utah-mbb-401921761",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "read": {
+        "rating": 6.1,
+        "friction": "Moderate",
+        "why": "Holiday Lights at The Ballpark… and Holiday Lights at The Ballpark… 18 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6216,
+        "low": 5637,
+        "high": 6612
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-LvZ18Q-Wf0qvh_OZvl7Wf",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "read": {
+        "rating": 6.1,
+        "friction": "Low",
+        "why": "Sam Houston at Utah Utes (MBB) 18 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7-7CK",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 6.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-LvZ18Q-Wf0qvh_OZvl7Wh",
+      "date": "2026-12-19",
+      "start": "20:30",
+      "read": {
+        "rating": 6.1,
+        "friction": "Low",
+        "why": "Sam Houston at Utah Utes (MBB) 18 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-LvZ18Q-Wf0qvh_OZvl7Wj",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "read": {
+        "rating": 6.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-LvZ18Q-Wf0qvh_OZvl7WN",
+      "date": "2026-12-20",
+      "start": "20:30",
+      "read": {
+        "rating": 6.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-LvZ18Q-Wf0qvh_OZvl7W0",
+      "date": "2026-12-21",
+      "start": "17:00",
+      "read": {
+        "rating": 9,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-LvZ18Q-Wf0qvh_OZvl7Wl",
+      "date": "2026-12-21",
+      "start": "20:30",
+      "read": {
+        "rating": 9,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-LvZ18Q-Wf0qvh_OZvl7Wi",
+      "date": "2026-12-22",
+      "start": "17:00",
+      "read": {
+        "rating": 9,
+        "friction": "Moderate",
+        "why": "LaSalle Explorers Mens Basketball at BYU Cougars Mens Basketball 28 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-utah-mbb-401921762",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 9,
+        "friction": "Heavy",
+        "why": "LaSalle Explorers Mens Basketball at BYU Cougars Mens Basketball 36 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5987,
+        "low": 5793,
+        "high": 6049
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1A7P9Ck",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 9,
+        "friction": "Moderate",
+        "why": "Southern Utah at Utah Utes (MBB) 36 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1AAAJJ_",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-LvZ18Q-Wf0qvh_OZvl7WS",
+      "date": "2026-12-22",
+      "start": "20:30",
+      "read": {
+        "rating": 9,
+        "friction": "Moderate",
+        "why": "LaSalle Explorers Mens Basketball at BYU Cougars Mens Basketball 28 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1AAAJ7P",
+      "date": "2026-12-23",
+      "start": "14:00",
+      "read": {
+        "rating": 10,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-LvZ18Q-Wf0qvh_OZvl7WV",
+      "date": "2026-12-23",
+      "start": "17:00",
+      "read": {
+        "rating": 10,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-LvZ18Q-Wf0qvh_OZvl7WD",
+      "date": "2026-12-23",
+      "start": "20:30",
+      "read": {
+        "rating": 10,
+        "friction": "Moderate",
+        "why": "Rain in the forecast at a 8:30 pm start.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-24-tm-LvZ18QshcWt4OOTVNMdqD",
+      "date": "2026-12-24",
+      "start": "17:00",
+      "read": {
+        "rating": 5.2,
+        "friction": "Moderate",
+        "why": "11° feels-like at a 5:00 pm start, no roof.",
+        "method": "formula"
+      }
+    }
+  ]
+}
