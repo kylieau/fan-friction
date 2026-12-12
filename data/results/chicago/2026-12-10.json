@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-depaul-wbb-401923016",
+      "metroId": "chicago",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wintrust-arena",
+      "homeTeamId": "depaul-wbb",
+      "home": {
+        "name": "DePaul",
+        "score": 65
+      },
+      "away": {
+        "name": "Butler",
+        "score": 86
+      },
+      "attendance": 1186,
+      "capturedAt": "2026-12-12T01:36:11.368Z",
+      "duration": {
+        "minutes": 106,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    }
+  ]
+}

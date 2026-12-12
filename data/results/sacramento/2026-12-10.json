@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-sacramento-kings-401937116",
+      "metroId": "sacramento",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "golden-1-center",
+      "homeTeamId": "sacramento-kings",
+      "home": {
+        "name": "Sac Kings",
+        "score": 109
+      },
+      "away": {
+        "name": "Timberwolves",
+        "score": 106
+      },
+      "attendance": 15172,
+      "capturedAt": "2026-12-12T01:36:17.796Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "22:10"
+    }
+  ]
+}

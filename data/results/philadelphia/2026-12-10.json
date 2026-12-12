@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-delaware-mbb-401918459",
+      "metroId": "philadelphia",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bob-carpenter-center",
+      "homeTeamId": "delaware-mbb",
+      "home": {
+        "name": "Delaware",
+        "score": 84
+      },
+      "away": {
+        "name": "William & Mary",
+        "score": 69
+      },
+      "attendance": 1384,
+      "capturedAt": "2026-12-12T01:36:13.910Z",
+      "duration": {
+        "minutes": 110,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    },
+    {
+      "eventId": "2026-12-10-espn-sixers-401938680",
+      "metroId": "philadelphia",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "sixers",
+      "home": {
+        "name": "76ers",
+        "score": 93
+      },
+      "away": {
+        "name": "Pistons",
+        "score": 110
+      },
+      "attendance": 20013,
+      "capturedAt": "2026-12-12T01:36:13.910Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    }
+  ]
+}

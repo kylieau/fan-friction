@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-ht-pwhl-las-vegas-378",
+      "metroId": "las-vegas",
+      "date": "2026-12-10",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "t-mobile-arena",
+      "homeTeamId": "pwhl-las-vegas",
+      "home": {
+        "name": "Vanguards",
+        "score": 2
+      },
+      "away": {
+        "name": "Frost",
+        "score": 1
+      },
+      "attendance": 3425,
+      "capturedAt": "2026-12-12T01:36:18.934Z"
+    }
+  ]
+}

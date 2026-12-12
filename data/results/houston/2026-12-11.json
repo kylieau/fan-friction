@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-11",
+  "results": [
+    {
+      "eventId": "2026-12-11-espn-rice-wbb-401913839",
+      "metroId": "houston",
+      "date": "2026-12-11",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "tudor-fieldhouse",
+      "homeTeamId": "rice-wbb",
+      "home": {
+        "name": "Rice Owls",
+        "score": 75
+      },
+      "away": {
+        "name": "Houston",
+        "score": 44
+      },
+      "attendance": 1095,
+      "capturedAt": "2026-12-12T01:36:19.433Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "12:16"
+    }
+  ]
+}

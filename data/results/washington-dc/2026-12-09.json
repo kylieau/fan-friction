@@ -21,7 +21,12 @@
       },
       "attendance": 614,
       "note": "OT",
-      "capturedAt": "2026-12-11T01:30:35.259Z"
+      "capturedAt": "2026-12-12T01:36:22.665Z",
+      "duration": {
+        "minutes": 257,
+        "kind": "estimated"
+      },
+      "startedAt": "11:33"
     },
     {
       "eventId": "2026-12-09-espn-georgetown-mbb-401909519",
@@ -40,7 +45,7 @@
         "score": 87
       },
       "attendance": 3401,
-      "capturedAt": "2026-12-11T01:30:35.259Z",
+      "capturedAt": "2026-12-12T01:36:22.665Z",
       "duration": {
         "minutes": 108,
         "kind": "estimated"
@@ -64,7 +69,7 @@
         "score": 67
       },
       "attendance": 2261,
-      "capturedAt": "2026-12-11T01:30:35.259Z",
+      "capturedAt": "2026-12-12T01:36:22.665Z",
       "duration": {
         "minutes": 112,
         "kind": "estimated"
@@ -88,7 +93,7 @@
         "score": 76
       },
       "attendance": 16022,
-      "capturedAt": "2026-12-11T01:30:35.259Z",
+      "capturedAt": "2026-12-12T01:36:22.665Z",
       "duration": {
         "minutes": 144,
         "kind": "estimated"

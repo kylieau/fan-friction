@@ -20,12 +20,36 @@
         "score": 58
       },
       "attendance": 5426,
-      "capturedAt": "2026-12-11T01:30:16.598Z",
+      "capturedAt": "2026-12-12T01:36:13.438Z",
       "duration": {
         "minutes": 111,
         "kind": "estimated"
       },
       "startedAt": "11:02"
+    },
+    {
+      "eventId": "2026-12-10-espn-patriots-401873109",
+      "metroId": "boston",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gillette-stadium",
+      "homeTeamId": "patriots",
+      "home": {
+        "name": "Patriots",
+        "score": 9
+      },
+      "away": {
+        "name": "Vikings",
+        "score": 10
+      },
+      "attendance": 64628,
+      "capturedAt": "2026-12-12T01:36:13.438Z",
+      "duration": {
+        "minutes": 183,
+        "kind": "estimated"
+      },
+      "startedAt": "20:16"
     }
   ]
 }

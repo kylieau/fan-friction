@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "fordham-mbb",
-  "collectedOn": "2026-12-08",
+  "collectedOn": "2026-12-11",
   "games": [
     {
       "teamId": "fordham-mbb",
@@ -639,6 +639,17 @@
       "opponent": "FDU",
       "venueId": "rose-hill-gymnasium",
       "attendance": 1034,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-mbb",
+      "season": 2027,
+      "date": "2026-12-10",
+      "start": null,
+      "opponent": "Bryant",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 1016,
       "kind": "announced",
       "sourceId": "sidearm"
     }

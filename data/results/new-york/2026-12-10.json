@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-islanders-401892899",
+      "metroId": "new-york",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ubs-arena",
+      "homeTeamId": "islanders",
+      "home": {
+        "name": "Islanders",
+        "score": 2
+      },
+      "away": {
+        "name": "Flames",
+        "score": 3
+      },
+      "attendance": 16839,
+      "capturedAt": "2026-12-12T01:36:09.881Z",
+      "duration": {
+        "minutes": 154,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-10-espn-nets-401937110",
+      "metroId": "new-york",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "barclays-center",
+      "homeTeamId": "nets",
+      "home": {
+        "name": "Nets",
+        "score": 121
+      },
+      "away": {
+        "name": "Pelicans",
+        "score": 116
+      },
+      "attendance": 15042,
+      "note": "OT",
+      "capturedAt": "2026-12-12T01:36:09.881Z",
+      "duration": {
+        "minutes": 153,
+        "kind": "estimated"
+      },
+      "startedAt": "19:40"
+    }
+  ]
+}

@@ -1,0 +1,2557 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "metroName": "Minneapolis–St. Paul",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2026-12-11",
+  "capturedAt": "2026-12-12T01:34:44.684Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-11",
+    "through": "2026-12-25"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 18
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 3
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 55
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 9
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-11-sa-gophersports-com-22988",
+      "metroId": "minneapolis",
+      "date": "2026-12-11",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Minnesota vs. Minnesota State",
+      "place": {
+        "type": "venue",
+        "venueId": "mariucci-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "gophers-whockey",
+        "away": "Minnesota State",
+        "awayOpponent": "minnesota-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-11-tm-LvZ18QI9S3M2fLNbcM1xs",
+      "metroId": "minneapolis",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1xs",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vvG1bZ_2ATIPsm",
+      "metroId": "minneapolis",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Love Actually Live in Concert",
+      "place": {
+        "type": "venue",
+        "venueId": "mayo-civic-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Music"
+      },
+      "performer": "Love Actually Live in Concert",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_2ATIPsm"
+    },
+    {
+      "id": "2026-12-11-tm-vv1FbZ_KaEOwZd8F8",
+      "metroId": "minneapolis",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Lucy Darling Of The Holidays",
+      "place": {
+        "type": "venue",
+        "venueId": "pantages-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Lucy Darling",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1FbZ_KaEOwZd8F8",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-11-tm-Z7r9jZ1AAAFF6",
+      "metroId": "minneapolis",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Garth Brooks",
+      "place": {
+        "type": "venue",
+        "venueId": "target-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Garth Brooks",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171aAV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAFF6",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 11685,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vv1AkZkoJGkd-CCbQ",
+      "metroId": "minneapolis",
+      "date": "2026-12-12",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Bluey's Big Play",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Children's Theatre"
+      },
+      "performer": "Bluey's Big Play",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkoJGkd-CCbQ",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-espn-gophers-wbb-401918824",
+      "metroId": "minneapolis",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Minnesota vs. Kansas City",
+      "place": {
+        "type": "venue",
+        "venueId": "williams-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gophers-wbb",
+        "away": "kansas-city",
+        "awayOpponent": "kansas-city"
+      },
+      "rank": {
+        "home": 14
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5407,
+        "low": 3960,
+        "high": 6488,
+        "fromCrowds": true,
+        "games": 30,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 30 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-espn-st-thomas-mbb-401920853",
+      "metroId": "minneapolis",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "game",
+      "title": "St Thomas vs. Arkansas St",
+      "place": {
+        "type": "venue",
+        "venueId": "anderson-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "st-thomas-mbb",
+        "away": "arkansas-st",
+        "awayOpponent": "arkansas-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2300,
+        "low": 1936,
+        "high": 2687,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 4 games, 2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vvG1bZ_Cky-yFI",
+      "metroId": "minneapolis",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Loyce Houlton's Nutcracker Fantasy",
+      "place": {
+        "type": "venue",
+        "venueId": "state-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Loyce Houlton's Nutcracker Fantasy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_Cky-yFI",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-espn-wild-401892912",
+      "metroId": "minneapolis",
+      "date": "2026-12-12",
+      "start": "14:30",
+      "kind": "game",
+      "title": "Wild vs. Winnipeg Jets",
+      "broadcast": "MINNHL",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "wild",
+        "away": "jets",
+        "awayOpponent": "jets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20230,
+        "low": 19708,
+        "high": 20780,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vvG1bZ_uZBkqbA",
+      "metroId": "minneapolis",
+      "date": "2026-12-12",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Minnesota State Maverick Women's Hockey vs. Minnesota Golden Gophers",
+      "place": {
+        "type": "venue",
+        "venueId": "mayo-clinic-health-system-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Minnesota State Mankato Mavericks Womens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_uZBkqbA"
+    },
+    {
+      "id": "2026-12-12-tm-LvZ18QI9S3M2fLNbcM1xS",
+      "metroId": "minneapolis",
+      "date": "2026-12-12",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1xS",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vv1FbZ_KaExeZd817",
+      "metroId": "minneapolis",
+      "date": "2026-12-12",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Lucy Darling Of The Holidays",
+      "place": {
+        "type": "venue",
+        "venueId": "pantages-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Lucy Darling",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1FbZ_KaExeZd817",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAv7uf",
+      "metroId": "minneapolis",
+      "date": "2026-12-12",
+      "start": "18:00",
+      "kind": "game",
+      "title": "St. Cloud State Huskies Hockey vs. Denver Pioneers Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "herb-brooks-national-hockey-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "St Cloud State University Huskies Mens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAv7uf",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vvG1bZ_CkyNaFV",
+      "metroId": "minneapolis",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Loyce Houlton's Nutcracker Fantasy",
+      "place": {
+        "type": "venue",
+        "venueId": "state-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Loyce Houlton's Nutcracker Fantasy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_CkyNaFV",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vv1AkZkfYGkd_ao6R",
+      "metroId": "minneapolis",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "A Boogie Wit Da Hoodie",
+      "officialTitle": "A BOOGIE WIT DA HOODIE: 10 YEARS OF ARTIST",
+      "place": {
+        "type": "venue",
+        "venueId": "minneapolis-armory"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "A Boogie Wit Da Hoodie",
+      "act": true,
+      "performerIds": [
+        "K8vZ9174hA7",
+        "K8vZ917LZP7",
+        "K8vZ917jjX7"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkfYGkd_ao6R",
+      "expectedDraw": {
+        "count": 8400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAAAGg",
+      "metroId": "minneapolis",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Garth Brooks",
+      "place": {
+        "type": "venue",
+        "venueId": "target-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Garth Brooks",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171aAV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAAGg",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 11685,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vv1AkZkoJGkd-3C_b",
+      "metroId": "minneapolis",
+      "date": "2026-12-13",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Bluey's Big Play",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Children's Theatre"
+      },
+      "performer": "Bluey's Big Play",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkoJGkd-3C_b",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-13-ht-minnesota-frost-375",
+      "metroId": "minneapolis",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Frost vs. Torrent",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "minnesota-frost",
+        "away": "torrent"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 9418,
+        "low": 8896,
+        "high": 10924,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 12 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vv1FbZ_KaEPxZd85C",
+      "metroId": "minneapolis",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Lucy Darling Of The Holidays",
+      "place": {
+        "type": "venue",
+        "venueId": "pantages-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Lucy Darling",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1FbZ_KaEPxZd85C",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vvG1bZ_Cky0aFX",
+      "metroId": "minneapolis",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Loyce Houlton's Nutcracker Fantasy",
+      "place": {
+        "type": "venue",
+        "venueId": "state-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Loyce Houlton's Nutcracker Fantasy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_Cky0aFX",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-13-tm-LvZ18QI9S3M2fLNbcM1xM",
+      "metroId": "minneapolis",
+      "date": "2026-12-13",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1xM",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-14-tm-vvG1bZ_u6OvAMi",
+      "metroId": "minneapolis",
+      "date": "2026-12-14",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Unauthorized Hallmark(ish) Parody Musical",
+      "place": {
+        "type": "venue",
+        "venueId": "pantages-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Unauthorized Hallmark(ish) Parody Musical",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_u6OvAMi",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-15-tm-vv1akZk4_JA4vZe5e",
+      "metroId": "minneapolis",
+      "date": "2026-12-15",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Winter Warm-Up",
+      "place": {
+        "type": "venue",
+        "venueId": "us-bank-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Health/Wellness"
+      },
+      "performer": "Winter Warm-Up",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1akZk4_JA4vZe5e",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-15-espn-gophers-wbb-401918913",
+      "metroId": "minneapolis",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Minnesota vs. Mercyhurst",
+      "place": {
+        "type": "venue",
+        "venueId": "williams-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gophers-wbb",
+        "away": "mercyhurst",
+        "awayOpponent": "mercyhurst"
+      },
+      "rank": {
+        "home": 14
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3771,
+        "low": 3766,
+        "high": 3851,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-espn-st-thomas-mbb-401920375",
+      "metroId": "minneapolis",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "St Thomas vs. UC San Diego",
+      "place": {
+        "type": "venue",
+        "venueId": "anderson-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "st-thomas-mbb",
+        "away": "uc-san-diego",
+        "awayOpponent": "uc-san-diego"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2658,
+        "low": 2322,
+        "high": 4708,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 5 games, 2026."
+      }
+    },
+    {
+      "id": "2026-12-15-espn-wild-401892939",
+      "metroId": "minneapolis",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Wild vs. Maple Leafs",
+      "broadcast": "MINNHL",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "wild",
+        "away": "maple-leafs",
+        "awayOpponent": "maple-leafs"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19418,
+        "low": 19051,
+        "high": 20103,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-vvG1bZ_u6OeAMD",
+      "metroId": "minneapolis",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Unauthorized Hallmark(ish) Parody Musical",
+      "place": {
+        "type": "venue",
+        "venueId": "pantages-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Unauthorized Hallmark(ish) Parody Musical",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_u6OeAMD",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1AAv6eA",
+      "metroId": "minneapolis",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "St. Cloud State Huskies Hockey vs. Bemidji State Beavers Mens Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "herb-brooks-national-hockey-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "St Cloud State University Huskies Mens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAv6eA",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-16-espn-gophers-mbb-401916310",
+      "metroId": "minneapolis",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Minnesota vs. Texas Southern Tigers",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "williams-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gophers-mbb",
+        "away": "texas-southern",
+        "awayOpponent": "texas-southern"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 7547,
+        "low": 7081,
+        "high": 8335,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-espn-timberwolves-401910129",
+      "metroId": "minneapolis",
+      "date": "2026-12-16",
+      "start": "20:30",
+      "kind": "game",
+      "title": "Timberwolves vs. Lakers",
+      "broadcast": "ESPN",
+      "place": {
+        "type": "venue",
+        "venueId": "target-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "timberwolves",
+        "away": "lakers",
+        "awayOpponent": "lakers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18132,
+        "low": 17696,
+        "high": 19092,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-LvZ18QI9S3M2fLNbcM1xD",
+      "metroId": "minneapolis",
+      "date": "2026-12-17",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1xD",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-17-tm-vv16kZk4_JAZA5Ae5u",
+      "metroId": "minneapolis",
+      "date": "2026-12-17",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Winter Warm-Up",
+      "place": {
+        "type": "venue",
+        "venueId": "us-bank-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Health/Wellness"
+      },
+      "performer": "Winter Warm-Up",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv16kZk4_JAZA5Ae5u",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-17-ht-minnesota-frost-385",
+      "metroId": "minneapolis",
+      "date": "2026-12-17",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Frost vs. Goldeneyes",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "minnesota-frost",
+        "away": "goldeneyes"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 4991,
+        "low": 4618,
+        "high": 6183,
+        "fromCrowds": true,
+        "games": 15,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 15 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-LvZ18QI9S3M2fLNbcM1xT",
+      "metroId": "minneapolis",
+      "date": "2026-12-18",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1xT",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-18-espn-timberwolves-401910142",
+      "metroId": "minneapolis",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Timberwolves vs. Lakers",
+      "broadcast": "Spectrum Sports Net",
+      "place": {
+        "type": "venue",
+        "venueId": "target-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "timberwolves",
+        "away": "lakers",
+        "awayOpponent": "lakers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19092,
+        "low": 18132,
+        "high": 19092,
+        "fromCrowds": true,
+        "games": 21,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 21 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-espn-wild-401892958",
+      "metroId": "minneapolis",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Wild vs. Ducks",
+      "broadcast": "KCOP",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "wild",
+        "away": "ducks",
+        "awayOpponent": "ducks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19857,
+        "low": 19620,
+        "high": 20227,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vv1kbZ_ok_G7gp1e",
+      "metroId": "minneapolis",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "special",
+      "title": "MEATEATER LIVE: THE CHRISTMAS TOUR",
+      "place": {
+        "type": "venue",
+        "venueId": "pantages-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Civic"
+      },
+      "performer": "MeatEater Podcast",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kbZ_ok_G7gp1e"
+    },
+    {
+      "id": "2026-12-19-tm-vvG1bZ_CkyPtaP",
+      "metroId": "minneapolis",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Loyce Houlton's Nutcracker Fantasy",
+      "place": {
+        "type": "venue",
+        "venueId": "state-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Loyce Houlton's Nutcracker Fantasy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_CkyPtaP",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-19-tm-LvZ18QI9S3M2fLNbcM1Nd",
+      "metroId": "minneapolis",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1Nd",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-19-espn-wild-401892967",
+      "metroId": "minneapolis",
+      "date": "2026-12-19",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Wild vs. Canadiens",
+      "broadcast": "MINNHL",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "wild",
+        "away": "canadiens",
+        "awayOpponent": "canadiens"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20150,
+        "low": 19629,
+        "high": 20697,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1bZ_CkyEaaS",
+      "metroId": "minneapolis",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Loyce Houlton's Nutcracker Fantasy",
+      "place": {
+        "type": "venue",
+        "venueId": "state-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Loyce Houlton's Nutcracker Fantasy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_CkyEaaS",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AA7kJ6",
+      "metroId": "minneapolis",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Big Wu (18 and Over with Valid Government ID)",
+      "place": {
+        "type": "venue",
+        "venueId": "first-avenue"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "The Big Wu",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7kJ6"
+    },
+    {
+      "id": "2026-12-20-espn-gophers-wbb-401918914",
+      "metroId": "minneapolis",
+      "date": "2026-12-20",
+      "start": "10:00",
+      "kind": "game",
+      "title": "Minnesota vs. Grambling",
+      "place": {
+        "type": "venue",
+        "venueId": "williams-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gophers-wbb",
+        "away": "grambling",
+        "awayOpponent": "grambling"
+      },
+      "rank": {
+        "home": 14
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6509,
+        "low": 5821,
+        "high": 8204,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 11 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-espn-gophers-mbb-401916311",
+      "metroId": "minneapolis",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Minnesota vs. Alcorn St",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "williams-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gophers-mbb",
+        "away": "alcorn-st",
+        "awayOpponent": "alcorn-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 8153,
+        "low": 7922,
+        "high": 8250,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-ht-minnesota-frost-388",
+      "metroId": "minneapolis",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Frost vs. Victoire",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "minnesota-frost",
+        "away": "victoire"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 8756,
+        "low": 8270,
+        "high": 10156,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 12 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1bZ_CkyIt10",
+      "metroId": "minneapolis",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Loyce Houlton's Nutcracker Fantasy",
+      "place": {
+        "type": "venue",
+        "venueId": "state-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Loyce Houlton's Nutcracker Fantasy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_CkyIt10",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-20-tm-LvZ18QI9S3M2fLNbcM1N6",
+      "metroId": "minneapolis",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1N6",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vv1AkZk46GkeT_hDk",
+      "metroId": "minneapolis",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Sounds of Blackness",
+      "officialTitle": "Sounds Of Blackness: The Night Before Christmas Concert",
+      "place": {
+        "type": "venue",
+        "venueId": "pantages-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Sounds of Blackness",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZk46GkeT_hDk",
+      "expectedDraw": {
+        "count": 1014,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAZeqV",
+      "metroId": "minneapolis",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "show",
+      "title": "for KING & COUNTRY",
+      "place": {
+        "type": "venue",
+        "venueId": "target-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "for KING & COUNTRY",
+      "act": true,
+      "performerIds": [
+        "K8vZ9172rR0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZeqV",
+      "expectedDraw": {
+        "count": 11685,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-espn-vikings-401873138",
+      "metroId": "minneapolis",
+      "date": "2026-12-20",
+      "start": "19:20",
+      "kind": "game",
+      "title": "Vikings vs. Lions",
+      "broadcast": "NBC",
+      "place": {
+        "type": "venue",
+        "venueId": "us-bank-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "vikings",
+        "away": "lions",
+        "awayOpponent": "lions"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 66941,
+        "low": 66857,
+        "high": 67014,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-21-tm-LvZ18QI9V1-DwAKj3HztT",
+      "metroId": "minneapolis",
+      "date": "2026-12-21",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9V1-DwAKj3HztT",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-21-espn-timberwolves-401910164",
+      "metroId": "minneapolis",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Timberwolves vs. Suns",
+      "broadcast": "Arizona's Family CBS5",
+      "place": {
+        "type": "venue",
+        "venueId": "target-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "timberwolves",
+        "away": "suns",
+        "awayOpponent": "suns"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17465,
+        "low": 17045,
+        "high": 18390,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-LvZ18QI9V1-DwAKj3Hznd",
+      "metroId": "minneapolis",
+      "date": "2026-12-22",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9V1-DwAKj3Hznd",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-22-tm-vv16kZk4_JAZA2AeG6",
+      "metroId": "minneapolis",
+      "date": "2026-12-22",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Winter Warm-Up",
+      "place": {
+        "type": "venue",
+        "venueId": "us-bank-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Health/Wellness"
+      },
+      "performer": "Winter Warm-Up",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv16kZk4_JAZA2AeG6",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-22-espn-st-thomas-wbb-401918734",
+      "metroId": "minneapolis",
+      "date": "2026-12-22",
+      "start": "18:00",
+      "kind": "game",
+      "title": "St Thomas vs. Green Bay",
+      "place": {
+        "type": "venue",
+        "venueId": "anderson-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "st-thomas-wbb",
+        "away": "green-bay",
+        "awayOpponent": "green-bay"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 318,
+        "low": 300,
+        "high": 438,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2026."
+      }
+    },
+    {
+      "id": "2026-12-22-espn-wild-401892991",
+      "metroId": "minneapolis",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Wild vs. Kings",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "wild",
+        "away": "kings",
+        "awayOpponent": "kings"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19967,
+        "low": 19589,
+        "high": 20671,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-vvG1bZ_2UB4u4p",
+      "metroId": "minneapolis",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Cirque Dreams Holidaze",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "Cirque Dreams Holidaze (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_2UB4u4p",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vvG1bZ_2UBpq4t",
+      "metroId": "minneapolis",
+      "date": "2026-12-23",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Cirque Dreams Holidaze",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "Cirque Dreams Holidaze (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_2UBpq4t",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-23-tm-LvZ18QI9V1-DwAKj3Hzn6",
+      "metroId": "minneapolis",
+      "date": "2026-12-23",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9V1-DwAKj3Hzn6",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vvG1bZ_2UBbq4H",
+      "metroId": "minneapolis",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Cirque Dreams Holidaze",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "Cirque Dreams Holidaze (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_2UBbq4H",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-24-tm-vvG1bZ_2UBQupk",
+      "metroId": "minneapolis",
+      "date": "2026-12-24",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Cirque Dreams Holidaze",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "Cirque Dreams Holidaze (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1bZ_2UBQupk",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-24-tm-LvZ18QI9S3M2fLNbcM1N5",
+      "metroId": "minneapolis",
+      "date": "2026-12-24",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1N5",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2026-12-25-espn-timberwolves-401909100",
+      "metroId": "minneapolis",
+      "date": "2026-12-25",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Timberwolves vs. Thunder",
+      "broadcast": "ABC",
+      "place": {
+        "type": "venue",
+        "venueId": "target-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "timberwolves",
+        "away": "thunder",
+        "awayOpponent": "thunder"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17970,
+        "low": 17970,
+        "high": 18921,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in December: 5 games, 2024–2026."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-11-sa-gophersports-com-22988",
+      "date": "2026-12-11",
+      "start": "12:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-LvZ18QI9S3M2fLNbcM1xs",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Garth Brooks 9.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vvG1bZ_2ATIPsm",
+      "date": "2026-12-11",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-11-tm-vv1FbZ_KaEOwZd8F8",
+      "date": "2026-12-11",
+      "start": "19:30",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-Z7r9jZ1AAAFF6",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Glow Holiday Festival 2026 9.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11685
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vv1AkZkoJGkd-CCbQ",
+      "date": "2026-12-12",
+      "start": "11:00",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-gophers-wbb-401918824",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 5407,
+        "low": 3960,
+        "high": 6488
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-st-thomas-mbb-401920853",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2300,
+        "low": 1936,
+        "high": 2687
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1bZ_Cky-yFI",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-wild-401892912",
+      "date": "2026-12-12",
+      "start": "14:30",
+      "read": {
+        "rating": 2.9,
+        "friction": "Low",
+        "why": "Glow Holiday Festival 2026 0.9 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20230,
+        "low": 19708,
+        "high": 20780
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1bZ_uZBkqbA",
+      "date": "2026-12-12",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-LvZ18QI9S3M2fLNbcM1xS",
+      "date": "2026-12-12",
+      "start": "17:00",
+      "read": {
+        "rating": 2.9,
+        "friction": "Moderate",
+        "why": "Winnipeg Jets at Wild and Garth Brooks 0.9 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vv1FbZ_KaExeZd817",
+      "date": "2026-12-12",
+      "start": "17:00",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAv7uf",
+      "date": "2026-12-12",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1bZ_CkyNaFV",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 2.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vv1AkZkfYGkd_ao6R",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 2.9,
+        "friction": "Moderate",
+        "why": "Garth Brooks 0.7 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8400
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAAAGg",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 2.9,
+        "friction": "Low",
+        "why": "A Boogie Wit Da Hoodie and Glow Holiday Festival 2026 0.7 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11685
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vv1AkZkoJGkd-3C_b",
+      "date": "2026-12-13",
+      "start": "11:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-ht-minnesota-frost-375",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "Glow Holiday Festival 2026 0.9 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 9418,
+        "low": 8896,
+        "high": 10924
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vv1FbZ_KaEPxZd85C",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vvG1bZ_Cky0aFX",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-LvZ18QI9S3M2fLNbcM1xM",
+      "date": "2026-12-13",
+      "start": "17:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "Torrent at Frost 0.9 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-vvG1bZ_u6OvAMi",
+      "date": "2026-12-14",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-15-tm-vv1akZk4_JA4vZe5e",
+      "date": "2026-12-15",
+      "start": "17:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "Maple Leafs at Wild 8.0 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-gophers-wbb-401918913",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3771,
+        "low": 3766,
+        "high": 3851
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-st-thomas-mbb-401920375",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2658,
+        "low": 2322,
+        "high": 4708
+      }
+    },
+    {
+      "eventId": "2026-12-15-espn-wild-401892939",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "Winter Warm-Up 8.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19418,
+        "low": 19051,
+        "high": 20103
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-vvG1bZ_u6OeAMD",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "read": {
+        "rating": 2.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1AAv6eA",
+      "date": "2026-12-16",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-16-espn-gophers-mbb-401916310",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "read": {
+        "rating": 2.1,
+        "friction": "Moderate",
+        "why": "Lakers at Timberwolves 2.3 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7547,
+        "low": 7081,
+        "high": 8335
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-timberwolves-401910129",
+      "date": "2026-12-16",
+      "start": "20:30",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "Texas Southern Tigers at Minnesota (MBB) 2.3 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18132,
+        "low": 17696,
+        "high": 19092
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-LvZ18QI9S3M2fLNbcM1xD",
+      "date": "2026-12-17",
+      "start": "17:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "Winter Warm-Up 8.7 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-vv16kZk4_JAZA5Ae5u",
+      "date": "2026-12-17",
+      "start": "17:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-17-ht-minnesota-frost-385",
+      "date": "2026-12-17",
+      "start": "18:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4991,
+        "low": 4618,
+        "high": 6183
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-LvZ18QI9S3M2fLNbcM1xT",
+      "date": "2026-12-18",
+      "start": "17:00",
+      "read": {
+        "rating": 2.6,
+        "friction": "Moderate",
+        "why": "Lakers at Timberwolves and Ducks at Wild 9.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-timberwolves-401910142",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 2.6,
+        "friction": "Low",
+        "why": "Ducks at Wild 8.9 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19092,
+        "low": 18132,
+        "high": 19092
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-wild-401892958",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 2.6,
+        "friction": "Low",
+        "why": "Lakers at Timberwolves 8.9 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19857,
+        "low": 19620,
+        "high": 20227
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv1kbZ_ok_G7gp1e",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 2.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1bZ_CkyPtaP",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-LvZ18QI9S3M2fLNbcM1Nd",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Canadiens at Wild 0.9 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-wild-401892967",
+      "date": "2026-12-19",
+      "start": "18:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Glow Holiday Festival 2026 0.9 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20150,
+        "low": 19629,
+        "high": 20697
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1bZ_CkyEaaS",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AA7kJ6",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-gophers-wbb-401918914",
+      "date": "2026-12-20",
+      "start": "10:00",
+      "read": {
+        "rating": 4.6,
+        "friction": "Heavy",
+        "why": "Alcorn St at Minnesota (MBB) next door, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6509,
+        "low": 5821,
+        "high": 8204
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-gophers-mbb-401916311",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 4.6,
+        "friction": "Heavy",
+        "why": "Grambling at Minnesota (WBB) next door, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8153,
+        "low": 7922,
+        "high": 8250
+      }
+    },
+    {
+      "eventId": "2026-12-20-ht-minnesota-frost-388",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 4.6,
+        "friction": "Moderate",
+        "why": "Alcorn St at Minnesota (MBB) and Grambling at Minnesota (WBB) 6.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8756,
+        "low": 8270,
+        "high": 10156
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1bZ_CkyIt10",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "read": {
+        "rating": 4.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-LvZ18QI9S3M2fLNbcM1N6",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "read": {
+        "rating": 4.6,
+        "friction": "Heavy",
+        "why": "Lions at Vikings 8.7 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vv1AkZk46GkeT_hDk",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "read": {
+        "rating": 4.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1014
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAZeqV",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "read": {
+        "rating": 4.6,
+        "friction": "Moderate",
+        "why": "Lions at Vikings 0.9 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11685
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-vikings-401873138",
+      "date": "2026-12-20",
+      "start": "19:20",
+      "read": {
+        "rating": 4.6,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 66941,
+        "low": 66857,
+        "high": 67014
+      }
+    },
+    {
+      "eventId": "2026-12-21-tm-LvZ18QI9V1-DwAKj3HztT",
+      "date": "2026-12-21",
+      "start": "17:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Suns at Timberwolves 9.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-timberwolves-401910164",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Glow Holiday Festival 2026 9.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17465,
+        "low": 17045,
+        "high": 18390
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-LvZ18QI9V1-DwAKj3Hznd",
+      "date": "2026-12-22",
+      "start": "17:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Winter Warm-Up 8.7 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-vv16kZk4_JAZA2AeG6",
+      "date": "2026-12-22",
+      "start": "17:00",
+      "read": {
+        "rating": 3,
+        "friction": "Low",
+        "why": "Kings at Wild 8.0 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-st-thomas-wbb-401918734",
+      "date": "2026-12-22",
+      "start": "18:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 318,
+        "low": 300,
+        "high": 438
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-wild-401892991",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Winter Warm-Up 8.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19967,
+        "low": 19589,
+        "high": 20671
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-vvG1bZ_2UB4u4p",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-vvG1bZ_2UBpq4t",
+      "date": "2026-12-23",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-LvZ18QI9V1-DwAKj3Hzn6",
+      "date": "2026-12-23",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-vvG1bZ_2UBbq4H",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-24-tm-vvG1bZ_2UBQupk",
+      "date": "2026-12-24",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-24-tm-LvZ18QI9S3M2fLNbcM1N5",
+      "date": "2026-12-24",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-25-espn-timberwolves-401909100",
+      "date": "2026-12-25",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17970,
+        "low": 17970,
+        "high": 18921
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-cal-mbb-401918060",
+      "metroId": "bay-area",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "haas-pavilion",
+      "homeTeamId": "cal-mbb",
+      "home": {
+        "name": "California",
+        "score": 77
+      },
+      "away": {
+        "name": "SE Louisiana",
+        "score": 62
+      },
+      "attendance": 2653,
+      "capturedAt": "2026-12-12T01:36:10.893Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "22:01"
+    },
+    {
+      "eventId": "2026-12-10-espn-warriors-401937114",
+      "metroId": "bay-area",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chase-center",
+      "homeTeamId": "warriors",
+      "home": {
+        "name": "Warriors",
+        "score": 142
+      },
+      "away": {
+        "name": "Nuggets",
+        "score": 117
+      },
+      "attendance": 18064,
+      "capturedAt": "2026-12-12T01:36:10.893Z",
+      "duration": {
+        "minutes": 138,
+        "kind": "estimated"
+      },
+      "startedAt": "22:10"
+    }
+  ]
+}

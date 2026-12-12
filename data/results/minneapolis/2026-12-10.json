@@ -4,6 +4,30 @@
   "date": "2026-12-10",
   "results": [
     {
+      "eventId": "2026-12-10-espn-st-thomas-mbb-401920852",
+      "metroId": "minneapolis",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "anderson-arena",
+      "homeTeamId": "st-thomas-mbb",
+      "home": {
+        "name": "St Thomas",
+        "score": 82
+      },
+      "away": {
+        "name": "UNC Asheville",
+        "score": 75
+      },
+      "attendance": 1323,
+      "capturedAt": "2026-12-12T01:36:20.553Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "20:07"
+    },
+    {
       "eventId": "2026-12-10-espn-st-thomas-wbb-401918731",
       "metroId": "minneapolis",
       "date": "2026-12-10",
@@ -21,7 +45,7 @@
       },
       "attendance": 458,
       "note": "OT",
-      "capturedAt": "2026-12-11T01:30:27.358Z",
+      "capturedAt": "2026-12-12T01:36:20.553Z",
       "duration": {
         "minutes": 127,
         "kind": "estimated"

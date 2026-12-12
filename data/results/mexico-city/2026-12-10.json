@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "metroId": "mexico-city",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-cruz-azul-401938871",
+      "metroId": "mexico-city",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "estadio-banorte",
+      "homeTeamId": "cruz-azul",
+      "home": {
+        "name": "Cruz Azul",
+        "score": 2
+      },
+      "away": {
+        "name": "Guadalajara",
+        "score": 1
+      },
+      "capturedAt": "2026-12-12T01:36:18.520Z"
+    }
+  ]
+}

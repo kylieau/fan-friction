@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-motor-city-cruise-401914673",
+      "metroId": "detroit",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wayne-state-fieldhouse",
+      "homeTeamId": "motor-city-cruise",
+      "home": {
+        "name": "Cruise",
+        "score": 110
+      },
+      "away": {
+        "name": "Iowa Wolves",
+        "score": 118
+      },
+      "note": "OT",
+      "capturedAt": "2026-12-12T01:36:12.287Z",
+      "duration": {
+        "minutes": 130,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

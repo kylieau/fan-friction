@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "metroId": "ottawa-gatineau",
+  "metroName": "Ottawa–Gatineau",
+  "timeZone": "America/Toronto",
+  "capturedOn": "2026-12-11",
+  "capturedAt": "2026-12-12T01:35:03.494Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-11",
+    "through": "2026-12-25"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 2
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 2
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 4
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 0
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-12-espn-ottawa-senators-401892915",
+      "metroId": "ottawa-gatineau",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Senators vs. Oilers",
+      "broadcast": "NHL Net",
+      "place": {
+        "type": "venue",
+        "venueId": "canadian-tire-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ottawa-senators",
+        "away": "oilers",
+        "awayOpponent": "oilers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17099,
+        "low": 16194,
+        "high": 17994,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-14-espn-ottawa-senators-401892926",
+      "metroId": "ottawa-gatineau",
+      "date": "2026-12-14",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Senators vs. Sabres",
+      "broadcast": "NHL Net",
+      "place": {
+        "type": "venue",
+        "venueId": "canadian-tire-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ottawa-senators",
+        "away": "sabres",
+        "awayOpponent": "sabres"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16220,
+        "low": 15794,
+        "high": 16810,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-15-ht-ottawa-charge-382",
+      "metroId": "ottawa-gatineau",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Charge vs. Sea Lions",
+      "place": {
+        "type": "venue",
+        "venueId": "canadian-tire-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ottawa-charge",
+        "away": "sea-lions"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech"
+    },
+    {
+      "id": "2026-12-23-ht-ottawa-charge-391",
+      "metroId": "ottawa-gatineau",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Charge vs. Clutch",
+      "place": {
+        "type": "venue",
+        "venueId": "canadian-tire-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ottawa-charge",
+        "away": "clutch"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech"
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-12-espn-ottawa-senators-401892915",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17099,
+        "low": 16194,
+        "high": 17994
+      }
+    },
+    {
+      "eventId": "2026-12-14-espn-ottawa-senators-401892926",
+      "date": "2026-12-14",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16220,
+        "low": 15794,
+        "high": 16810
+      }
+    },
+    {
+      "eventId": "2026-12-15-ht-ottawa-charge-382",
+      "date": "2026-12-15",
+      "start": "19:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-23-ht-ottawa-charge-391",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    }
+  ]
+}

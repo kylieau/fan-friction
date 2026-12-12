@@ -1,0 +1,4768 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "metroName": "Philadelphia",
+  "timeZone": "America/New_York",
+  "capturedOn": "2026-12-11",
+  "capturedAt": "2026-12-12T01:32:19.456Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-11",
+    "through": "2026-12-25"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 22
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 108
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 22
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-11-sa-pennathletics-com-30764",
+      "metroId": "philadelphia",
+      "date": "2026-12-11",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Penn vs. Red & Blue Intrasquad",
+      "place": {
+        "type": "venue",
+        "venueId": "the-palestra"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "gymnastics",
+        "level": "college",
+        "division": "women"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-11-espn-flyers-401892906",
+      "metroId": "philadelphia",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Flyers vs. Flames",
+      "broadcast": "NBC Sports Phil",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "flyers",
+        "away": "flames",
+        "awayOpponent": "flames"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18298,
+        "low": 17546,
+        "high": 18858,
+        "fromCrowds": true,
+        "games": 82,
+        "seasons": "2025–2027",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 82 games, 2025–2027."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-1AdZZ_oGkljCEUo",
+      "metroId": "philadelphia",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Delaware Blue Coats vs. Westchester Knicks",
+      "place": {
+        "type": "venue",
+        "venueId": "chase-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Delaware Blue Coats",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AdZZ_oGkljCEUo"
+    },
+    {
+      "id": "2026-12-11-tm-k7vGF_3BC_0D9",
+      "metroId": "philadelphia",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Trenton Ironhawks vs. Trois-Rivières Lions (Teddy Bear Toss)",
+      "place": {
+        "type": "venue",
+        "venueId": "cure-insurance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Trenton Ironhawks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "k7vGF_3BC_0D9",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vv17FZ_KGkV25yjU",
+      "metroId": "philadelphia",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Colin Lynch",
+      "officialTitle": "Front Porch Revival: A Local Folk Fest (18+)",
+      "place": {
+        "type": "venue",
+        "venueId": "brooklyn-bowl-philadelphia"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Colin Lynch",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17FZ_KGkV25yjU",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vv1AeZk39GkeMUMkn",
+      "metroId": "philadelphia",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "show",
+      "title": "GWAR",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-philadelphia"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Metal"
+      },
+      "performer": "GWAR",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AeZk39GkeMUMkn",
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vvG1FZ_u1i-rs4",
+      "metroId": "philadelphia",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Worcester Railers vs. Reading Royals (Wizard Wonderland Christmas)",
+      "place": {
+        "type": "venue",
+        "venueId": "santander-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Reading Royals",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_u1i-rs4",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-11-tm-1kGZvPvFGACze7E",
+      "metroId": "philadelphia",
+      "date": "2026-12-11",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Lehigh Valley Phantoms v Hershey Bears",
+      "place": {
+        "type": "venue",
+        "venueId": "ppl-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Lehigh Valley Phantoms",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kGZvPvFGACze7E",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vv1AeZkfAGkd-8Nc-",
+      "metroId": "philadelphia",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Earth, Wind & Fire",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-at-etess-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Earth, Wind & Fire",
+      "act": true,
+      "performerIds": [
+        "K8vZ91711UV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AeZkfAGkd-8Nc-",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 7000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-11-tm-vvG1FZ_2FgErSb",
+      "metroId": "philadelphia",
+      "date": "2026-12-11",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Trisha Paytas",
+      "officialTitle": "Trisha Paytas: Trishmas LIVE!",
+      "place": {
+        "type": "venue",
+        "venueId": "ovation-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Trisha Paytas",
+      "act": true,
+      "performerIds": [
+        "K8vZ9179qkf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_2FgErSb",
+      "expectedDraw": {
+        "count": 5500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-sa-villanova-com-17875",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Villanova vs. University of Wisconsin",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "villanova-mbb",
+        "away": "University of Wisconsin",
+        "awayOpponent": "university-of-wisconsin"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 15861,
+        "low": 13791,
+        "high": 18430,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7-pvV",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pvV",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-12-espn-temple-mbb-401925860",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Temple vs. St Bonaventure",
+      "place": {
+        "type": "venue",
+        "venueId": "the-palestra"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "temple-mbb",
+        "away": "st-bonaventure",
+        "awayOpponent": "st-bonaventure"
+      },
+      "neutralSite": true,
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-12-tm-vv1AeZkf3Gkd8mBx8",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "15:05",
+      "kind": "game",
+      "title": "Wilkes-barre/scranton Penguins Vs. Hershey Bears",
+      "place": {
+        "type": "venue",
+        "venueId": "mohegan-arena-at-casey-plaza"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Wilkes Barre Scranton Penguins",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AeZkf3Gkd8mBx8",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7-pvg",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pvg",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AA7A7k",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Jim Gaffigan",
+      "place": {
+        "type": "venue",
+        "venueId": "miller-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Jim Gaffigan",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7A7k"
+    },
+    {
+      "id": "2026-12-12-espn-villanova-wbb-401907171",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "18:05",
+      "kind": "game",
+      "title": "Villanova vs. West Virginia",
+      "place": {
+        "type": "venue",
+        "venueId": "finneran-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "villanova-wbb",
+        "away": "west-virginia",
+        "awayOpponent": "west-virginia"
+      },
+      "rank": {
+        "away": 22
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1551,
+        "low": 1518,
+        "high": 1951,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 9 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vvG1FZ_u1ixrsL",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "TR Lions vs. Reading Royals (Military Appreciation Night + Teddy Toss)",
+      "place": {
+        "type": "venue",
+        "venueId": "santander-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Reading Royals",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_u1ixrsL",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-1kGZvPvFGACy37t",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Lehigh Valley Phantoms v Charlotte Checkers",
+      "place": {
+        "type": "venue",
+        "venueId": "ppl-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Lehigh Valley Phantoms",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kGZvPvFGACy37t",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-espn-sixers-401910092",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "kind": "game",
+      "title": "76ers vs. Magic",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sixers",
+        "away": "magic",
+        "awayOpponent": "magic"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20917,
+        "low": 20730,
+        "high": 21269,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 12 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vv16eZkfYqIZA5A167",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Runnin' Late Holiday Show",
+      "place": {
+        "type": "venue",
+        "venueId": "the-queen"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Holiday"
+      },
+      "performer": "Runnin' Late Holiday Show",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv16eZkfYqIZA5A167",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vv17FZ_oGkmwm-13",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Zoso The Ultimate Led Zeppelin Experience",
+      "place": {
+        "type": "venue",
+        "venueId": "the-queen"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Zoso The Ultimate Led Zeppelin Experience",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17FZ_oGkmwm-13",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vv1AeZkfAGkd-oKcm",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Earth, Wind & Fire",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-at-etess-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Earth, Wind & Fire",
+      "act": true,
+      "performerIds": [
+        "K8vZ91711UV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AeZkfAGkd-oKcm",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 7000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-vvG1FZ_2mgbLqL",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Lord Huron",
+      "officialTitle": "An Evening with Lord Huron",
+      "place": {
+        "type": "venue",
+        "venueId": "the-met-philadelphia"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Lord Huron",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_2mgbLqL",
+      "expectedDraw": {
+        "count": 3400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAv7eK",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Into It. Over It.",
+      "place": {
+        "type": "venue",
+        "venueId": "union-transfer"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Alternative"
+      },
+      "performer": "Into It. Over It.",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAv7eK",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAvkZO",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Old Crow Medicine Show",
+      "place": {
+        "type": "venue",
+        "venueId": "keswick-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Old Crow Medicine Show",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvkZO",
+      "expectedDraw": {
+        "count": 1361,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAvg0t",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "21:30",
+      "kind": "special",
+      "title": "Beltran (21 and Over)",
+      "place": {
+        "type": "venue",
+        "venueId": "the-ave-live"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Beltran",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvg0t"
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1AAv9-P",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "start": "22:00",
+      "kind": "show",
+      "title": "MitiS",
+      "officialTitle": "MiTis: Through The Dark EP Tour - Ages 21+",
+      "place": {
+        "type": "venue",
+        "venueId": "noto-philadelphia"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "MitiS",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAv9-P",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7-pvU",
+      "metroId": "philadelphia",
+      "date": "2026-12-13",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pvU",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vv17FZ_9GkcWswY4",
+      "metroId": "philadelphia",
+      "date": "2026-12-13",
+      "start": "12:30",
+      "kind": "show",
+      "title": "Future Stars Showcase",
+      "place": {
+        "type": "venue",
+        "venueId": "the-queen"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Future Stars Showcase",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17FZ_9GkcWswY4",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-espn-eagles-401873114",
+      "metroId": "philadelphia",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Eagles vs. Colts",
+      "broadcast": "Fox",
+      "place": {
+        "type": "venue",
+        "venueId": "lincoln-financial-field"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "eagles",
+        "away": "colts",
+        "awayOpponent": "colts"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 69879,
+        "low": 69879,
+        "high": 69879,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-13-sa-drexeldragons-com-12757",
+      "metroId": "philadelphia",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Drexel vs. LIU",
+      "place": {
+        "type": "venue",
+        "venueId": "daskalakis-athletic-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "wrestling",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-13-tm-k7vGF_3BC_VDj",
+      "metroId": "philadelphia",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Trenton Ironhawks vs. Reading Royals (Marvel Family Matinee)",
+      "place": {
+        "type": "venue",
+        "venueId": "cure-insurance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Trenton Ironhawks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "k7vGF_3BC_VDj",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vvG1FZ_CXUOrc6",
+      "metroId": "philadelphia",
+      "date": "2026-12-13",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Hershey Bears vs. Charlotte Checkers - Wizards & Wands Night",
+      "place": {
+        "type": "venue",
+        "venueId": "giant-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Hershey Bears",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_CXUOrc6",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7-pvM",
+      "metroId": "philadelphia",
+      "date": "2026-12-13",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pvM",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vv1AeZkf3Gkd8RnxO",
+      "metroId": "philadelphia",
+      "date": "2026-12-13",
+      "start": "17:05",
+      "kind": "game",
+      "title": "Wilkes-Barre/Scranton Penguins vs. Lehigh Valley Phantoms",
+      "place": {
+        "type": "venue",
+        "venueId": "mohegan-arena-at-casey-plaza"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Wilkes Barre Scranton Penguins",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AeZkf3Gkd8RnxO",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vv17FZ_4GkU7OSNM",
+      "metroId": "philadelphia",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Improvised Shakespeare Company",
+      "place": {
+        "type": "venue",
+        "venueId": "the-queen"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Improvised Shakespeare Company",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17FZ_4GkU7OSNM"
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAvgFE",
+      "metroId": "philadelphia",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Big Bad Voodoo Daddy",
+      "officialTitle": "Big Bad Voodoo Daddy - Wild and Swingin Holiday Party",
+      "place": {
+        "type": "venue",
+        "venueId": "keswick-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Blues"
+      },
+      "performer": "Big Bad Voodoo Daddy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvgFE",
+      "expectedDraw": {
+        "count": 1361,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1AAZd-y",
+      "metroId": "philadelphia",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "kind": "show",
+      "title": "The Bouncing Souls",
+      "officialTitle": "Bouncing Souls w/ The Suicide Machines",
+      "place": {
+        "type": "venue",
+        "venueId": "union-transfer"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "The Bouncing Souls",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZd-y",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-vv1AOvPxaGA2yMVB",
+      "metroId": "philadelphia",
+      "date": "2026-12-13",
+      "start": "22:00",
+      "kind": "show",
+      "title": "ROA",
+      "place": {
+        "type": "venue",
+        "venueId": "noto-philadelphia"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Latin"
+      },
+      "performer": "ROA",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AOvPxaGA2yMVB",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-14-espn-flyers-401892927",
+      "metroId": "philadelphia",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Flyers vs. Panthers",
+      "broadcast": "NBC Sports Phil",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "flyers",
+        "away": "panthers",
+        "awayOpponent": "panthers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19504,
+        "low": 19026,
+        "high": 20077,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-14-tm-Z7r9jZ1A70PPv",
+      "metroId": "philadelphia",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Pink Martini",
+      "place": {
+        "type": "venue",
+        "venueId": "marian-anderson-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Blues"
+      },
+      "performer": "Pink Martini",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70PPv",
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-14-tm-vv16eZkfI-pZACAdG5",
+      "metroId": "philadelphia",
+      "date": "2026-12-14",
+      "start": "20:00",
+      "kind": "show",
+      "title": "MATISYAHU",
+      "officialTitle": "Matisyahu - Festival of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "the-queen"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "MATISYAHU",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv16eZkfI-pZACAdG5",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-vv1AeZkf3Gkd8YQxi",
+      "metroId": "philadelphia",
+      "date": "2026-12-15",
+      "start": "18:35",
+      "kind": "game",
+      "title": "Wilkes-Barre/Scranton Penguins vs. Charlotte Checkers",
+      "place": {
+        "type": "venue",
+        "venueId": "mohegan-arena-at-casey-plaza"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Wilkes Barre Scranton Penguins",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AeZkf3Gkd8YQxi",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-15-tm-1AdZZ_3GkD57zG1",
+      "metroId": "philadelphia",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Q102 Jingle Ball",
+      "officialTitle": "Q102's Jingle Ball Presented by Capital One",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Q102 Jingle Ball",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171TF0",
+        "K8vZ917ji4V",
+        "K8vZ917KKd7",
+        "K8vZ917Gah0",
+        "K8vZ9171w9f",
+        "K8vZ917rmt7",
+        "K8vZ917G0l0",
+        "K8vZ917-A-7",
+        "K8vZ917oXAf",
+        "K8vZpZAk1lvk",
+        "K8vZ9171Q8f",
+        "K8vZ917KBRV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AdZZ_3GkD57zG1",
+      "expectedDraw": {
+        "count": 11970,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1AAvfAg",
+      "metroId": "philadelphia",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Jim Brickman",
+      "officialTitle": "Jim Brickman Presents A Christmas Celebration",
+      "place": {
+        "type": "venue",
+        "venueId": "the-playhouse-on-rodney-square"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Blues"
+      },
+      "performer": "Jim Brickman",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvfAg",
+      "expectedDraw": {
+        "count": 1252,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-k7vGF_2dG2Gdo",
+      "metroId": "philadelphia",
+      "date": "2026-12-15",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Derek Hough Dance For The Holidays",
+      "place": {
+        "type": "venue",
+        "venueId": "cure-insurance-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Derek Hough",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "k7vGF_2dG2Gdo"
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1A7-pvz",
+      "metroId": "philadelphia",
+      "date": "2026-12-16",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pvz",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-16-sa-drexeldragons-com-12672",
+      "metroId": "philadelphia",
+      "date": "2026-12-16",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Drexel vs. Delaware Valley",
+      "place": {
+        "type": "venue",
+        "venueId": "daskalakis-athletic-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "drexel-wbb",
+        "away": "Delaware Valley",
+        "awayOpponent": "delaware-valley"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-16-espn-temple-mbb-401920242",
+      "metroId": "philadelphia",
+      "date": "2026-12-16",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Temple vs. Dartmouth",
+      "place": {
+        "type": "venue",
+        "venueId": "liacouras-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "temple-mbb",
+        "away": "dartmouth",
+        "awayOpponent": "dartmouth"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2472,
+        "low": 2463,
+        "high": 2755,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-16-sa-sjuhawks-com-20323",
+      "metroId": "philadelphia",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Saint Joseph's vs. UMES",
+      "place": {
+        "type": "venue",
+        "venueId": "hagan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "sju-mbb",
+        "away": "UMES",
+        "awayOpponent": "umes"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1790,
+        "low": 1452,
+        "high": 2091,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-k7vGF_3BCQfDO",
+      "metroId": "philadelphia",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Trenton Ironhawks vs. Reading Royals (State of NJ Night)",
+      "place": {
+        "type": "venue",
+        "venueId": "cure-insurance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Trenton Ironhawks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "k7vGF_3BCQfDO",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1A7-pvy",
+      "metroId": "philadelphia",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pvy",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-16-espn-flyers-401892942",
+      "metroId": "philadelphia",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Flyers vs. Rangers",
+      "broadcast": "TNT",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "flyers",
+        "away": "ny-rangers",
+        "awayOpponent": "rangers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18726,
+        "low": 18266,
+        "high": 19275,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A7-peZ",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-peZ",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-17-espn-temple-wbb-401926056",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Temple vs. Cheyney (PA)",
+      "place": {
+        "type": "venue",
+        "venueId": "liacouras-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "temple-wbb",
+        "away": "cheyney-pa",
+        "awayOpponent": "cheyney-pa"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1135,
+        "low": 1038,
+        "high": 1258,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-17-espn-sixers-401910131",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "game",
+      "title": "76ers vs. Mavericks",
+      "broadcast": "NBA TV",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sixers",
+        "away": "mavericks",
+        "awayOpponent": "mavericks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20997,
+        "low": 19375,
+        "high": 21108,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A7-pev",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pev",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-17-tm-vvG1FZ_CRX9X4l",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "special",
+      "title": "'Twas the Night Before... by Cirque du Soleil",
+      "place": {
+        "type": "venue",
+        "venueId": "the-met-philadelphia"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "'Twas the Night Before... by Cirque du Soleil",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_CRX9X4l",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-17-tm-vv17FZ_3GkBtf584",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "kind": "special",
+      "title": "UpDating (18+ Event)",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-philadelphia"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "UpDating",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17FZ_3GkBtf584"
+    },
+    {
+      "id": "2026-12-17-tm-vv17FZ_4GkU5Z07Y",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Ski Mask The Slump God",
+      "place": {
+        "type": "venue",
+        "venueId": "the-queen"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Ski Mask The Slump God",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17FZ_4GkU5Z07Y",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-vv1FFZ_9keOSZdCu5",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "kind": "show",
+      "title": "2Rare",
+      "officialTitle": "A Very Club Christmas with Special Guests: 2Rare and Tobi Lou",
+      "place": {
+        "type": "venue",
+        "venueId": "brooklyn-bowl-philadelphia"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "2Rare",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1FFZ_9keOSZdCu5",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAe7Ce",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "kind": "special",
+      "title": "DJ Meredith Marks - YOU. CAN. DANCE. TOUR - Ages 21+",
+      "place": {
+        "type": "venue",
+        "venueId": "union-transfer"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "DJ Meredith Marks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAe7Ce"
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAvgFI",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Darlene Love",
+      "officialTitle": "Darlene Love - Love For The Holidays",
+      "place": {
+        "type": "venue",
+        "venueId": "keswick-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Darlene Love",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvgFI",
+      "expectedDraw": {
+        "count": 1361,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAZsFU",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Tig Notaro",
+      "place": {
+        "type": "venue",
+        "venueId": "the-playhouse-on-rodney-square"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Tig Notaro",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZsFU"
+    },
+    {
+      "id": "2026-12-18-espn-penn-wbb-401927984",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": "11:00",
+      "kind": "game",
+      "title": "Penn vs. William & Mary",
+      "place": {
+        "type": "venue",
+        "venueId": "the-palestra"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "penn-wbb",
+        "away": "william-mary",
+        "awayOpponent": "william-mary"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 696,
+        "low": 332,
+        "high": 844,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A7-pee",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pee",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vv1AOvPkFGAu5bFb",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "giant-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AOvPkFGAu5bFb",
+      "expectedDraw": {
+        "count": 12500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-espn-flyers-401892956",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Flyers vs. Red Wings",
+      "broadcast": "NBC Sports Phil",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "flyers",
+        "away": "red-wings",
+        "awayOpponent": "red-wings"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19267,
+        "low": 18475,
+        "high": 19857,
+        "fromCrowds": true,
+        "games": 82,
+        "seasons": "2025–2027",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 82 games, 2025–2027."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A7-ped",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-ped",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vv1AeZkf3Gkd8sQxB",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Wilkes-barre/scranton Penguins Vs. Hershey Bears",
+      "place": {
+        "type": "venue",
+        "venueId": "mohegan-arena-at-casey-plaza"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Wilkes Barre Scranton Penguins",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AeZkf3Gkd8sQxB",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vv1AOvPkFGAuNFuO",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "giant-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AOvPkFGAuNFuO",
+      "expectedDraw": {
+        "count": 12500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vvG1FZ_CRXsrx8",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "special",
+      "title": "'Twas the Night Before... by Cirque du Soleil",
+      "place": {
+        "type": "venue",
+        "venueId": "the-met-philadelphia"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "'Twas the Night Before... by Cirque du Soleil",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_CRXsrx8",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAvbF7",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "scottish-rite-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvbF7",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vv17FZ_4GkBCE4My",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Better Off Dead",
+      "place": {
+        "type": "venue",
+        "venueId": "the-queen"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Better Off Dead",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17FZ_4GkBCE4My",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vv1AeZkfxGkeWkkC7",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Echoes",
+      "officialTitle": "Echoes - The American Pink Floyd",
+      "place": {
+        "type": "venue",
+        "venueId": "the-queen"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Echoes",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AeZkfxGkeWkkC7",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A70Sab",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "they are gutting a body of water",
+      "place": {
+        "type": "venue",
+        "venueId": "union-transfer"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "they are gutting a body of water",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70Sab",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vv1AeZkfzGkdoFPTT",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "start": null,
+      "kind": "show",
+      "title": "The Starting Line",
+      "officialTitle": "Reconnect 2026 - The Starting Line - 2 Day Ticket",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-philadelphia"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "The Starting Line",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AeZkfzGkdoFPTT",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vv17FZ_4GkBQ7EVZ",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "11:30",
+      "kind": "special",
+      "title": "Santa Brunch",
+      "place": {
+        "type": "venue",
+        "venueId": "the-queen"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Santa Brunch",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17FZ_4GkBQ7EVZ"
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7-pe7",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pe7",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-19-espn-penn-mbb-401921189",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Penn vs. Monmouth",
+      "place": {
+        "type": "venue",
+        "venueId": "the-palestra"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "penn-mbb",
+        "away": "monmouth",
+        "awayOpponent": "monmouth"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1893,
+        "low": 1513,
+        "high": 2593,
+        "fromCrowds": true,
+        "games": 18,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 18 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1FZ_CRTCrc3",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "special",
+      "title": "'Twas the Night Before... by Cirque du Soleil",
+      "place": {
+        "type": "venue",
+        "venueId": "the-met-philadelphia"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "'Twas the Night Before... by Cirque du Soleil",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_CRTCrc3",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-19-espn-temple-mbb-401925861",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Temple vs. Wright St",
+      "place": {
+        "type": "venue",
+        "venueId": "liacouras-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "temple-mbb",
+        "away": "wright-st",
+        "awayOpponent": "wright-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4007,
+        "low": 3138,
+        "high": 4014,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 7 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-sa-sjuhawks-com-20324",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Saint Joseph's vs. Coppin State",
+      "place": {
+        "type": "venue",
+        "venueId": "hagan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "sju-mbb",
+        "away": "Coppin State",
+        "awayOpponent": "coppin-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 2592,
+        "low": 2295,
+        "high": 2959,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 10 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAvbFA",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "scottish-rite-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvbFA",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-19-espn-penn-wbb-401925998",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Penn vs. Binghamton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-palestra"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "penn-wbb",
+        "away": "binghamton",
+        "awayOpponent": "binghamton"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 968,
+        "low": 689,
+        "high": 999,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 11 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-sa-drexeldragons-com-12652",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Drexel vs. UAlbany",
+      "place": {
+        "type": "venue",
+        "venueId": "daskalakis-athletic-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "drexel-mbb",
+        "away": "UAlbany",
+        "awayOpponent": "ualbany"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1502,
+        "low": 1150,
+        "high": 1975,
+        "fromCrowds": true,
+        "games": 19,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 19 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-espn-eagles-401873125",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Eagles vs. Seahawks",
+      "broadcast": "Fox",
+      "place": {
+        "type": "venue",
+        "venueId": "lincoln-financial-field"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "eagles",
+        "away": "seahawks",
+        "awayOpponent": "seahawks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 69879,
+        "low": 69879,
+        "high": 69879,
+        "fromCrowds": true,
+        "games": 15,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 15 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7-peA",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-peA",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-19-tm-15dZZ_fkbxfxd",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "17:05",
+      "kind": "game",
+      "title": "Lehigh Valley Spirits vs. Kansas City Comets",
+      "place": {
+        "type": "venue",
+        "venueId": "ppl-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "soccer"
+      },
+      "performer": "Lehigh Valley Spirits",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "15dZZ_fkbxfxd",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vv1AeZkfzGkdolp7H",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "show",
+      "title": "The Starting Line",
+      "officialTitle": "Reconnect 2026 - The Starting Line with special guests",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-philadelphia"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "The Starting Line",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AeZkfzGkdolp7H",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1FZ_CXU-mco",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Hershey Bears vs. Wilkes Barre Scranton Penguins - Santa Claus",
+      "place": {
+        "type": "venue",
+        "venueId": "giant-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Hershey Bears",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_CXU-mco",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1FZ_CiZZ2dJ",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "'Twas the Night Before... by Cirque du Soleil",
+      "place": {
+        "type": "venue",
+        "venueId": "the-met-philadelphia"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "'Twas the Night Before... by Cirque du Soleil",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_CiZZ2dJ",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAvSfw",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Jamison Celtic Rock - An American Celtic Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "keswick-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Jamison Celtic Rock",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvSfw"
+    },
+    {
+      "id": "2026-12-19-tm-vv1AOvPoZGAuLyBo",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Jawn Of The Dead",
+      "officialTitle": "Jawn Of The Dead + Reality Check Experiment",
+      "place": {
+        "type": "venue",
+        "venueId": "brooklyn-bowl-philadelphia"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Jawn Of The Dead",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AOvPoZGAuLyBo",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-sa-sjuhawks-com-20344",
+      "metroId": "philadelphia",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Saint Joseph's vs. Holy Cross",
+      "place": {
+        "type": "venue",
+        "venueId": "hagan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "sju-wbb",
+        "away": "Holy Cross",
+        "awayOpponent": "holy-cross"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1578,
+        "low": 801,
+        "high": 1674,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 5 games, 2025."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1FZ_CiZx22q",
+      "metroId": "philadelphia",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "kind": "special",
+      "title": "'Twas the Night Before... by Cirque du Soleil",
+      "place": {
+        "type": "venue",
+        "venueId": "the-met-philadelphia"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "'Twas the Night Before... by Cirque du Soleil",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_CiZx22q",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7-ffz",
+      "metroId": "philadelphia",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-ffz",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAvbFd",
+      "metroId": "philadelphia",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "scottish-rite-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvbFd",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-20-tm-1AdZZ_8GkBPbARL",
+      "metroId": "philadelphia",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AdZZ_8GkBPbARL",
+      "expectedDraw": {
+        "count": 11970,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-16YZk4vJFZA2Aaaa",
+      "metroId": "philadelphia",
+      "date": "2026-12-20",
+      "start": "15:05",
+      "kind": "game",
+      "title": "Lehigh Valley Spirits vs. Empire Strykers",
+      "place": {
+        "type": "venue",
+        "venueId": "ppl-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "soccer"
+      },
+      "performer": "Lehigh Valley Spirits",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "16YZk4vJFZA2Aaaa",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vv1AOvPO_GAubAmL",
+      "metroId": "philadelphia",
+      "date": "2026-12-20",
+      "start": "16:00",
+      "kind": "show",
+      "title": "Joe Grushecky",
+      "officialTitle": "A Very Asbury Park Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "the-queen"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Joe Grushecky",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AOvPO_GAubAmL",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1FZ_Cnpcj_v",
+      "metroId": "philadelphia",
+      "date": "2026-12-20",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Cirque Dreams Holidaze",
+      "place": {
+        "type": "venue",
+        "venueId": "ovation-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "Cirque Dreams Holidaze (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_Cnpcj_v"
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7-pek",
+      "metroId": "philadelphia",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pek",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1FZ_CidZsEK",
+      "metroId": "philadelphia",
+      "date": "2026-12-20",
+      "start": "18:00",
+      "kind": "special",
+      "title": "'Twas the Night Before... by Cirque du Soleil",
+      "place": {
+        "type": "venue",
+        "venueId": "the-met-philadelphia"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "'Twas the Night Before... by Cirque du Soleil",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_CidZsEK",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-20-tm-1AdZZ_8GkBPMgVp",
+      "metroId": "philadelphia",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AdZZ_8GkBPMgVp",
+      "expectedDraw": {
+        "count": 11970,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1FZ_G89Od9G",
+      "metroId": "philadelphia",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Anthony Robustiano Live!",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-philadelphia"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Anthony Robustiano",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_G89Od9G"
+    },
+    {
+      "id": "2026-12-21-sa-drexeldragons-com-12673",
+      "metroId": "philadelphia",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Drexel vs. Buffalo",
+      "place": {
+        "type": "venue",
+        "venueId": "daskalakis-athletic-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "drexel-wbb",
+        "away": "Buffalo",
+        "awayOpponent": "buffalo"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-21-sa-sjuhawks-com-20345",
+      "metroId": "philadelphia",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Saint Joseph's vs. Washington State/Liberty",
+      "place": {
+        "type": "venue",
+        "venueId": "hagan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "sju-wbb",
+        "away": "Washington State/Liberty",
+        "awayOpponent": "washington-state-liberty"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 725,
+        "low": 593,
+        "high": 824,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-21-espn-flyers-401892980",
+      "metroId": "philadelphia",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Flyers vs. Blue Jackets",
+      "broadcast": "NBC Sports Phil",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "flyers",
+        "away": "blue-jackets",
+        "awayOpponent": "blue-jackets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19226,
+        "low": 18755,
+        "high": 19790,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1A7-pe6",
+      "metroId": "philadelphia",
+      "date": "2026-12-22",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pe6",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1A7-peF",
+      "metroId": "philadelphia",
+      "date": "2026-12-22",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-peF",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2026-12-22-espn-penn-mbb-401912219",
+      "metroId": "philadelphia",
+      "date": "2026-12-22",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Penn vs. American",
+      "place": {
+        "type": "venue",
+        "venueId": "the-palestra"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "penn-mbb",
+        "away": "american",
+        "awayOpponent": "american"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 878,
+        "low": 734,
+        "high": 938,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-sa-drexeldragons-com-12653",
+      "metroId": "philadelphia",
+      "date": "2026-12-22",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Drexel vs. Norfolk State",
+      "place": {
+        "type": "venue",
+        "venueId": "daskalakis-athletic-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "drexel-mbb",
+        "away": "Norfolk State",
+        "awayOpponent": "norfolk-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1367,
+        "low": 1214,
+        "high": 1661,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-espn-villanova-mbb-401920575",
+      "metroId": "philadelphia",
+      "date": "2026-12-22",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Villanova vs. Providence",
+      "broadcast": "FS1",
+      "place": {
+        "type": "venue",
+        "venueId": "finneran-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "villanova-mbb",
+        "away": "providence",
+        "awayOpponent": "providence"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6917,
+        "low": 6917,
+        "high": 6917,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-vv17FZ_8GkwEFGpL",
+      "metroId": "philadelphia",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Penn State Nittany Lion Basketball Vs. St. Joseph's Hawks",
+      "place": {
+        "type": "venue",
+        "venueId": "giant-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Penn State Nittany Lion Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17FZ_8GkwEFGpL"
+    },
+    {
+      "id": "2026-12-22-tm-1AYZk8yGkdwg9ej",
+      "metroId": "philadelphia",
+      "date": "2026-12-22",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Andrea Bocelli",
+      "officialTitle": "ANDREA BOCELLI \"Romanza - 30th Anniversary World Tour\"",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Andrea Bocelli",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171bQ0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AYZk8yGkdwg9ej",
+      "expectedDraw": {
+        "count": 11970,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1A7-pea",
+      "metroId": "philadelphia",
+      "date": "2026-12-23",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pea",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-23-espn-villanova-wbb-401923024",
+      "metroId": "philadelphia",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Villanova vs. UConn",
+      "place": {
+        "type": "venue",
+        "venueId": "finneran-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "villanova-wbb",
+        "away": "uconn",
+        "awayOpponent": "uconn"
+      },
+      "rank": {
+        "away": 6
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1773,
+        "low": 1606,
+        "high": 2186,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vvG1FZ_Cid_ozg",
+      "metroId": "philadelphia",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "kind": "special",
+      "title": "'Twas the Night Before... by Cirque du Soleil",
+      "place": {
+        "type": "venue",
+        "venueId": "the-met-philadelphia"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "'Twas the Night Before... by Cirque du Soleil",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_Cid_ozg",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1A7-pe8",
+      "metroId": "philadelphia",
+      "date": "2026-12-23",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-pe8",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-23-espn-sixers-401910179",
+      "metroId": "philadelphia",
+      "date": "2026-12-23",
+      "start": "19:30",
+      "kind": "game",
+      "title": "76ers vs. Rockets",
+      "place": {
+        "type": "venue",
+        "venueId": "xfinity-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sixers",
+        "away": "rockets",
+        "awayOpponent": "rockets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 21187,
+        "low": 19551,
+        "high": 21300,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vv11FZ_b130Jek",
+      "metroId": "philadelphia",
+      "date": "2026-12-23",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Lyric Drive",
+      "officialTitle": "Lyric Drive & Friends",
+      "place": {
+        "type": "venue",
+        "venueId": "the-queen"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Folk"
+      },
+      "performer": "Lyric Drive",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv11FZ_b130Jek",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-24-tm-vvG1FZ_Ci753Ka",
+      "metroId": "philadelphia",
+      "date": "2026-12-24",
+      "start": "12:00",
+      "kind": "special",
+      "title": "'Twas the Night Before... by Cirque du Soleil",
+      "place": {
+        "type": "venue",
+        "venueId": "the-met-philadelphia"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Circus & Specialty Acts"
+      },
+      "performer": "'Twas the Night Before... by Cirque du Soleil",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1FZ_Ci753Ka",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-24-tm-Z7r9jZ1A7-peo",
+      "metroId": "philadelphia",
+      "date": "2026-12-24",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "academy-of-music"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Philadelphia Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-peo",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2026-12-24-espn-eagles-401873140",
+      "metroId": "philadelphia",
+      "date": "2026-12-24",
+      "start": "20:15",
+      "kind": "game",
+      "title": "Eagles vs. Texans",
+      "place": {
+        "type": "venue",
+        "venueId": "lincoln-financial-field"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "eagles",
+        "away": "texans",
+        "awayOpponent": "texans"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 69879,
+        "low": 69879,
+        "high": 69879,
+        "fromCrowds": true,
+        "games": 15,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 15 games, 2024–2026."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-11-sa-pennathletics-com-30764",
+      "date": "2026-12-11",
+      "start": "18:00",
+      "read": {
+        "rating": 4.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-espn-flyers-401892906",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 4.6,
+        "friction": "Low",
+        "why": "Trenton Ironhawks 31 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18298,
+        "low": 17546,
+        "high": 18858
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-1AdZZ_oGkljCEUo",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 4.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-k7vGF_3BC_0D9",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 4.6,
+        "friction": "Moderate",
+        "why": "Flames at Flyers 31 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vv17FZ_KGkV25yjU",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 4.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vv1AeZk39GkeMUMkn",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 4.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vvG1FZ_u1i-rs4",
+      "date": "2026-12-11",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-11-tm-1kGZvPvFGACze7E",
+      "date": "2026-12-11",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2026-12-11-tm-vv1AeZkfAGkd-8Nc-",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "draw": {
+        "count": 7000
+      }
+    },
+    {
+      "eventId": "2026-12-11-tm-vvG1FZ_2FgErSb",
+      "date": "2026-12-11",
+      "start": "21:00",
+      "draw": {
+        "count": 5500
+      }
+    },
+    {
+      "eventId": "2026-12-12-sa-villanova-com-17875",
+      "date": "2026-12-12",
+      "start": "12:00",
+      "read": {
+        "rating": 2.7,
+        "friction": "Low",
+        "why": "Temple · Neutral site (MBB) 3.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15861,
+        "low": 13791,
+        "high": 18430
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7-pvV",
+      "date": "2026-12-12",
+      "start": "12:00",
+      "read": {
+        "rating": 2.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-temple-mbb-401925860",
+      "date": "2026-12-12",
+      "start": "14:00",
+      "read": {
+        "rating": 2.7,
+        "friction": "Moderate",
+        "why": "University of Wisconsin at Villanova (MBB) 3.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vv1AeZkf3Gkd8mBx8",
+      "date": "2026-12-12",
+      "start": "15:05"
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7-pvg",
+      "date": "2026-12-12",
+      "start": "17:00",
+      "read": {
+        "rating": 2.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AA7A7k",
+      "date": "2026-12-12",
+      "start": "17:00",
+      "read": {
+        "rating": 2.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-espn-villanova-wbb-401907171",
+      "date": "2026-12-12",
+      "start": "18:05",
+      "read": {
+        "rating": 2.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1551,
+        "low": 1518,
+        "high": 1951
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1FZ_u1ixrsL",
+      "date": "2026-12-12",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-12-tm-1kGZvPvFGACy37t",
+      "date": "2026-12-12",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2026-12-12-espn-sixers-401910092",
+      "date": "2026-12-12",
+      "start": "19:30",
+      "read": {
+        "rating": 2.7,
+        "friction": "Low",
+        "why": "Temple · Neutral site (MBB) 3.6 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20917,
+        "low": 20730,
+        "high": 21269
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vv16eZkfYqIZA5A167",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 2.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vv17FZ_oGkmwm-13",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 2.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vv1AeZkfAGkd-oKcm",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "draw": {
+        "count": 7000
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-vvG1FZ_2mgbLqL",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 2.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3400
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAv7eK",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 2.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAvkZO",
+      "date": "2026-12-12",
+      "start": "20:00",
+      "read": {
+        "rating": 2.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1361
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAvg0t",
+      "date": "2026-12-12",
+      "start": "21:30",
+      "read": {
+        "rating": 2.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1AAv9-P",
+      "date": "2026-12-12",
+      "start": "22:00",
+      "read": {
+        "rating": 2.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7-pvU",
+      "date": "2026-12-13",
+      "start": "12:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vv17FZ_9GkcWswY4",
+      "date": "2026-12-13",
+      "start": "12:30",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-13-espn-eagles-401873114",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 69879,
+        "low": 69879,
+        "high": 69879
+      }
+    },
+    {
+      "eventId": "2026-12-13-sa-drexeldragons-com-12757",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-k7vGF_3BC_VDj",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Colts at Eagles 31 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vvG1FZ_CXUOrc6",
+      "date": "2026-12-13",
+      "start": "17:00"
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7-pvM",
+      "date": "2026-12-13",
+      "start": "17:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vv1AeZkf3Gkd8RnxO",
+      "date": "2026-12-13",
+      "start": "17:05"
+    },
+    {
+      "eventId": "2026-12-13-tm-vv17FZ_4GkU7OSNM",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAvgFE",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1361
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1AAZd-y",
+      "date": "2026-12-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-vv1AOvPxaGA2yMVB",
+      "date": "2026-12-13",
+      "start": "22:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-14-espn-flyers-401892927",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19504,
+        "low": 19026,
+        "high": 20077
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-Z7r9jZ1A70PPv",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2026-12-14-tm-vv16eZkfI-pZACAdG5",
+      "date": "2026-12-14",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-vv1AeZkf3Gkd8YQxi",
+      "date": "2026-12-15",
+      "start": "18:35"
+    },
+    {
+      "eventId": "2026-12-15-tm-1AdZZ_3GkD57zG1",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "Derek Hough Dance For The Holid… 31 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11970
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1AAvfAg",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "read": {
+        "rating": 3.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1252
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-k7vGF_2dG2Gdo",
+      "date": "2026-12-15",
+      "start": "20:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "Q102's Jingle Ball Presented by… 31 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1A7-pvz",
+      "date": "2026-12-16",
+      "start": "11:00",
+      "read": {
+        "rating": 3.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-16-sa-drexeldragons-com-12672",
+      "date": "2026-12-16",
+      "start": "18:00",
+      "read": {
+        "rating": 3.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-temple-mbb-401920242",
+      "date": "2026-12-16",
+      "start": "18:30",
+      "read": {
+        "rating": 3.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2472,
+        "low": 2463,
+        "high": 2755
+      }
+    },
+    {
+      "eventId": "2026-12-16-sa-sjuhawks-com-20323",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 3.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1790,
+        "low": 1452,
+        "high": 2091
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-k7vGF_3BCQfDO",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Moderate",
+        "why": "Rangers at Flyers 31 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1A7-pvy",
+      "date": "2026-12-16",
+      "start": "19:00",
+      "read": {
+        "rating": 3.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-16-espn-flyers-401892942",
+      "date": "2026-12-16",
+      "start": "19:30",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "Trenton Ironhawks 31 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18726,
+        "low": 18266,
+        "high": 19275
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A7-peZ",
+      "date": "2026-12-17",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-espn-temple-wbb-401926056",
+      "date": "2026-12-17",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1135,
+        "low": 1038,
+        "high": 1258
+      }
+    },
+    {
+      "eventId": "2026-12-17-espn-sixers-401910131",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20997,
+        "low": 19375,
+        "high": 21108
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A7-pev",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-vvG1FZ_CRX9X4l",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-vv17FZ_3GkBtf584",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-vv17FZ_4GkU5Z07Y",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-vv1FFZ_9keOSZdCu5",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAe7Ce",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAvgFI",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1361
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAZsFU",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-penn-wbb-401927984",
+      "date": "2026-12-18",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 696,
+        "low": 332,
+        "high": 844
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A7-pee",
+      "date": "2026-12-18",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv1AOvPkFGAu5bFb",
+      "date": "2026-12-18",
+      "start": "15:00",
+      "draw": {
+        "count": 12500
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-flyers-401892956",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19267,
+        "low": 18475,
+        "high": 19857
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A7-ped",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv1AeZkf3Gkd8sQxB",
+      "date": "2026-12-18",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2026-12-18-tm-vv1AOvPkFGAuNFuO",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "draw": {
+        "count": 12500
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1FZ_CRXsrx8",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAvbF7",
+      "date": "2026-12-18",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv17FZ_4GkBCE4My",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv1AeZkfxGkeWkkC7",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A70Sab",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv1AeZkfzGkdoFPTT",
+      "date": "2026-12-18",
+      "start": null,
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vv17FZ_4GkBQ7EVZ",
+      "date": "2026-12-19",
+      "start": "11:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7-pe7",
+      "date": "2026-12-19",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-penn-mbb-401921189",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1893,
+        "low": 1513,
+        "high": 2593
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1FZ_CRTCrc3",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-temple-mbb-401925861",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4007,
+        "low": 3138,
+        "high": 4014
+      }
+    },
+    {
+      "eventId": "2026-12-19-sa-sjuhawks-com-20324",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2592,
+        "low": 2295,
+        "high": 2959
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAvbFA",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-penn-wbb-401925998",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 968,
+        "low": 689,
+        "high": 999
+      }
+    },
+    {
+      "eventId": "2026-12-19-sa-drexeldragons-com-12652",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1502,
+        "low": 1150,
+        "high": 1975
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-eagles-401873125",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 69879,
+        "low": 69879,
+        "high": 69879
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7-peA",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-15dZZ_fkbxfxd",
+      "date": "2026-12-19",
+      "start": "17:05"
+    },
+    {
+      "eventId": "2026-12-19-tm-vv1AeZkfzGkdolp7H",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1FZ_CXU-mco",
+      "date": "2026-12-19",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1FZ_CiZZ2dJ",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAvSfw",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vv1AOvPoZGAuLyBo",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-20-sa-sjuhawks-com-20344",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1578,
+        "low": 801,
+        "high": 1674
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1FZ_CiZx22q",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7-ffz",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAvbFd",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-1AdZZ_8GkBPbARL",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11970
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-16YZk4vJFZA2Aaaa",
+      "date": "2026-12-20",
+      "start": "15:05"
+    },
+    {
+      "eventId": "2026-12-20-tm-vv1AOvPO_GAubAmL",
+      "date": "2026-12-20",
+      "start": "16:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1FZ_Cnpcj_v",
+      "date": "2026-12-20",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7-pek",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1FZ_CidZsEK",
+      "date": "2026-12-20",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-1AdZZ_8GkBPMgVp",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11970
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1FZ_G89Od9G",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-sa-drexeldragons-com-12673",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-21-sa-sjuhawks-com-20345",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 725,
+        "low": 593,
+        "high": 824
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-flyers-401892980",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19226,
+        "low": 18755,
+        "high": 19790
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1A7-pe6",
+      "date": "2026-12-22",
+      "start": "12:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1A7-peF",
+      "date": "2026-12-22",
+      "start": "17:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-penn-mbb-401912219",
+      "date": "2026-12-22",
+      "start": "18:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 878,
+        "low": 734,
+        "high": 938
+      }
+    },
+    {
+      "eventId": "2026-12-22-sa-drexeldragons-com-12653",
+      "date": "2026-12-22",
+      "start": "18:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1367,
+        "low": 1214,
+        "high": 1661
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-villanova-mbb-401920575",
+      "date": "2026-12-22",
+      "start": "18:30",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "Andrea Bocelli 13 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6917,
+        "low": 6917,
+        "high": 6917
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-vv17FZ_8GkwEFGpL",
+      "date": "2026-12-22",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-22-tm-1AYZk8yGkdwg9ej",
+      "date": "2026-12-22",
+      "start": "20:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "Providence at Villanova (MBB) 13 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11970
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1A7-pea",
+      "date": "2026-12-23",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-espn-villanova-wbb-401923024",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1773,
+        "low": 1606,
+        "high": 2186
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-vvG1FZ_Cid_ozg",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1A7-pe8",
+      "date": "2026-12-23",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-espn-sixers-401910179",
+      "date": "2026-12-23",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 21187,
+        "low": 19551,
+        "high": 21300
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-vv11FZ_b130Jek",
+      "date": "2026-12-23",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-24-tm-vvG1FZ_Ci753Ka",
+      "date": "2026-12-24",
+      "start": "12:00",
+      "read": {
+        "rating": 1.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-24-tm-Z7r9jZ1A7-peo",
+      "date": "2026-12-24",
+      "start": "12:00",
+      "read": {
+        "rating": 1.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-24-espn-eagles-401873140",
+      "date": "2026-12-24",
+      "start": "20:15",
+      "read": {
+        "rating": 1.9,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 69879,
+        "low": 69879,
+        "high": 69879
+      }
+    }
+  ]
+}

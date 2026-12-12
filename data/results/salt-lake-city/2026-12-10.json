@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-utah-mammoth-401892902",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-mammoth",
+      "home": {
+        "name": "Mammoth",
+        "score": 3
+      },
+      "away": {
+        "name": "Blues",
+        "score": 1
+      },
+      "attendance": 14111,
+      "capturedAt": "2026-12-12T01:36:21.342Z",
+      "duration": {
+        "minutes": 156,
+        "kind": "estimated"
+      },
+      "startedAt": "21:08"
+    }
+  ]
+}

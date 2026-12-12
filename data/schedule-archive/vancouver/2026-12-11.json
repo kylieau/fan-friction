@@ -1,0 +1,1116 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "metroName": "Vancouver",
+  "timeZone": "America/Vancouver",
+  "capturedOn": "2026-12-11",
+  "capturedAt": "2026-12-12T01:33:46.680Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-11",
+    "through": "2026-12-25"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 2
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 5
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 26
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 0
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-11-tm-1AoZkfbGkdIq8W2",
+      "metroId": "vancouver",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Abbotsford Canucks vs. Bakersfield Condors",
+      "place": {
+        "type": "venue",
+        "venueId": "rogers-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Abbotsford Canucks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AoZkfbGkdIq8W2",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7Px8o",
+      "metroId": "vancouver",
+      "date": "2026-12-12",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "queen-elizabeth-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Px8o",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7J8AP",
+      "metroId": "vancouver",
+      "date": "2026-12-12",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Abbotsford Canucks vs. Bakersfield Condors",
+      "place": {
+        "type": "venue",
+        "venueId": "rogers-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "other"
+      },
+      "performer": "Abbotsford Canucks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J8AP",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-12-tm-Z7r9jZ1A7Px8a",
+      "metroId": "vancouver",
+      "date": "2026-12-12",
+      "start": "18:30",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "queen-elizabeth-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Px8a",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-12-ht-vancouver-giants-1023421",
+      "metroId": "vancouver",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Giants vs. Vees",
+      "place": {
+        "type": "venue",
+        "venueId": "langley-events-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "vancouver-giants",
+        "away": "vees"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 4074,
+        "low": 3656,
+        "high": 4387,
+        "fromCrowds": true,
+        "games": 27,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 27 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-12-ht-vancouver-goldeneyes-381",
+      "metroId": "vancouver",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Goldeneyes vs. Vanguards",
+      "place": {
+        "type": "venue",
+        "venueId": "pacific-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "vancouver-goldeneyes",
+        "away": "vanguards"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 11201,
+        "low": 10366,
+        "high": 11310,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 5 games, 2025."
+      }
+    },
+    {
+      "id": "2026-12-12-tm-1AoZk44GkdQmlLs",
+      "metroId": "vancouver",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "2026 MLS Cup Playoffs W Conf Final : Whitecaps FC v St. Louis CITY SC",
+      "place": {
+        "type": "venue",
+        "venueId": "bc-place"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "soccer"
+      },
+      "performer": "Vancouver Whitecaps FC",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AoZk44GkdQmlLs"
+    },
+    {
+      "id": "2026-12-13-tm-Z7r9jZ1A7Px88",
+      "metroId": "vancouver",
+      "date": "2026-12-13",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "queen-elizabeth-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Px88",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-13-ht-vancouver-giants-1023426",
+      "metroId": "vancouver",
+      "date": "2026-12-13",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Giants vs. Wild",
+      "place": {
+        "type": "venue",
+        "venueId": "langley-events-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "vancouver-giants",
+        "away": "wild"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 3765,
+        "low": 3656,
+        "high": 4566,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 5 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-13-tm-1k78vPj9GA5qweQ",
+      "metroId": "vancouver",
+      "date": "2026-12-13",
+      "start": "18:00",
+      "kind": "show",
+      "title": "Peach Pit",
+      "officialTitle": "Kingfisher Bluez Christmas Party - 19+ EVENING SHOW",
+      "place": {
+        "type": "venue",
+        "venueId": "commodore-ballroom"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Peach Pit",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1k78vPj9GA5qweQ",
+      "expectedDraw": {
+        "count": 990,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-Z7r9jZ1A7J8A0",
+      "metroId": "vancouver",
+      "date": "2026-12-15",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Abbotsford Canucks vs. Hamilton Hammers",
+      "place": {
+        "type": "venue",
+        "venueId": "rogers-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "other"
+      },
+      "performer": "Abbotsford Canucks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J8A0",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-15-tm-15v7ZbgA7vfqk",
+      "metroId": "vancouver",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "show",
+      "title": "RUSH",
+      "officialTitle": "RUSH: Fifty Something",
+      "place": {
+        "type": "venue",
+        "venueId": "rogers-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "RUSH",
+      "act": true,
+      "performerIds": [
+        "K8vZ917184V"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "15v7ZbgA7vfqk",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 10830,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-15-tm-1Av7Z_oGkXjQUL3",
+      "metroId": "vancouver",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Jann Arden",
+      "officialTitle": "Jann Arden and Her Holiday Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-vancouver"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Jann Arden",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1Av7Z_oGkXjQUL3",
+      "expectedDraw": {
+        "count": 2672,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-16-tm-Z7r9jZ1A7J8AN",
+      "metroId": "vancouver",
+      "date": "2026-12-16",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Abbotsford Canucks vs. Hamilton Hammers",
+      "place": {
+        "type": "venue",
+        "venueId": "rogers-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "other"
+      },
+      "performer": "Abbotsford Canucks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J8AN",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1A70MPw",
+      "metroId": "vancouver",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Gianmarco Soresi",
+      "place": {
+        "type": "venue",
+        "venueId": "vogue-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "Gianmarco Soresi",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70MPw",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-17-tm-Z7r9jZ1AAZ7qO",
+      "metroId": "vancouver",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Goh Ballet Academy",
+      "place": {
+        "type": "venue",
+        "venueId": "queen-elizabeth-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Goh Ballet Academy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ7qO",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-17-tm-1k78vN4_GAG8JN9",
+      "metroId": "vancouver",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "kind": "show",
+      "title": "RUSH",
+      "officialTitle": "RUSH: Fifty Something",
+      "place": {
+        "type": "venue",
+        "venueId": "rogers-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "RUSH",
+      "act": true,
+      "performerIds": [
+        "K8vZ917184V"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1k78vN4_GAG8JN9",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 10830,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-ht-vancouver-giants-1023447",
+      "metroId": "vancouver",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Giants vs. Royals",
+      "place": {
+        "type": "venue",
+        "venueId": "langley-events-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "vancouver-giants",
+        "away": "royals"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 3621,
+        "low": 3410,
+        "high": 3784,
+        "fromCrowds": true,
+        "games": 18,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 18 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-1AoZk4fGkdvNXhq",
+      "metroId": "vancouver",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Vancouver Warriors vs. Georgia Swarm",
+      "place": {
+        "type": "venue",
+        "venueId": "rogers-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "lacrosse"
+      },
+      "performer": "Vancouver Warriors",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AoZk4fGkdvNXhq"
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1A7-VG7",
+      "metroId": "vancouver",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Gianmarco Soresi",
+      "place": {
+        "type": "venue",
+        "venueId": "vogue-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "Gianmarco Soresi",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-VG7",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AAZ7q-",
+      "metroId": "vancouver",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Goh Ballet Academy",
+      "place": {
+        "type": "venue",
+        "venueId": "queen-elizabeth-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Goh Ballet Academy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ7q-",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-18-tm-1Av7Z_8GkgTsJqs",
+      "metroId": "vancouver",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "The Funk Hunters",
+      "officialTitle": "The Funk Hunters - Funk The Halls",
+      "place": {
+        "type": "venue",
+        "venueId": "commodore-ballroom"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "The Funk Hunters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1Av7Z_8GkgTsJqs",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 990,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A708Oe",
+      "metroId": "vancouver",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Adam Ray",
+      "place": {
+        "type": "venue",
+        "venueId": "vogue-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Adam Ray",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A708Oe"
+    },
+    {
+      "id": "2026-12-19-espn-vancouver-canucks-401892969",
+      "metroId": "vancouver",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Canucks vs. Sharks",
+      "broadcast": "NBC Sports BA",
+      "place": {
+        "type": "venue",
+        "venueId": "rogers-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "vancouver-canucks",
+        "away": "sharks",
+        "awayOpponent": "sharks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17352,
+        "low": 17243,
+        "high": 17384,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-1Av7Z_3GkmthbVK",
+      "metroId": "vancouver",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Crankdat",
+      "officialTitle": "STACKED Presents: Crankdat",
+      "place": {
+        "type": "venue",
+        "venueId": "pacific-coliseum"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Crankdat",
+      "act": true,
+      "performerIds": [
+        "K8vZ9174XQV",
+        "K8vZ9174Rt0",
+        "K8vZ917Qhwf",
+        "K8vZ917rMmf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1Av7Z_3GkmthbVK",
+      "expectedDraw": {
+        "count": 9690,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-1Av7Z_8GkUZcpJW",
+      "metroId": "vancouver",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "The Funk Hunters",
+      "officialTitle": "The Funk Hunters - Funk The Halls",
+      "place": {
+        "type": "venue",
+        "venueId": "commodore-ballroom"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "The Funk Hunters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1Av7Z_8GkUZcpJW",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 990,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-21-espn-vancouver-canucks-401892981",
+      "metroId": "vancouver",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Canucks vs. Mammoth",
+      "broadcast": "Utah 16",
+      "place": {
+        "type": "venue",
+        "venueId": "rogers-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "vancouver-canucks",
+        "away": "utah-mammoth",
+        "awayOpponent": "mammoth"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17144,
+        "low": 17059,
+        "high": 17206,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-ht-vancouver-goldeneyes-390",
+      "metroId": "vancouver",
+      "date": "2026-12-22",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Goldeneyes vs. Fleet",
+      "place": {
+        "type": "venue",
+        "venueId": "pacific-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "vancouver-goldeneyes",
+        "away": "fleet"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 9913,
+        "low": 9405,
+        "high": 10733,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 6 games, 2025."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-11-tm-1AoZkfbGkdIq8W2",
+      "date": "2026-12-11",
+      "start": "19:00",
+      "read": {
+        "rating": 4.6,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7Px8o",
+      "date": "2026-12-12",
+      "start": "13:30",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7J8AP",
+      "date": "2026-12-12",
+      "start": "15:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "2026 MLS Cup Playoffs W Conf Fi… and Vanguards at Goldeneyes 41 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-Z7r9jZ1A7Px8a",
+      "date": "2026-12-12",
+      "start": "18:30",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-12-ht-vancouver-giants-1023421",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4074,
+        "low": 3656,
+        "high": 4387
+      }
+    },
+    {
+      "eventId": "2026-12-12-ht-vancouver-goldeneyes-381",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "2026 MLS Cup Playoffs W Conf Fi… 3.2 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11201,
+        "low": 10366,
+        "high": 11310
+      }
+    },
+    {
+      "eventId": "2026-12-12-tm-1AoZk44GkdQmlLs",
+      "date": "2026-12-12",
+      "start": "19:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Low",
+        "why": "Vanguards at Goldeneyes 3.2 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-Z7r9jZ1A7Px88",
+      "date": "2026-12-13",
+      "start": "13:30"
+    },
+    {
+      "eventId": "2026-12-13-ht-vancouver-giants-1023426",
+      "date": "2026-12-13",
+      "start": "16:00",
+      "draw": {
+        "count": 3765,
+        "low": 3656,
+        "high": 4566
+      }
+    },
+    {
+      "eventId": "2026-12-13-tm-1k78vPj9GA5qweQ",
+      "date": "2026-12-13",
+      "start": "18:00",
+      "draw": {
+        "count": 990
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-Z7r9jZ1A7J8A0",
+      "date": "2026-12-15",
+      "start": "17:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "RUSH · Fifty Something 41 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-15v7ZbgA7vfqk",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "Hamilton Hammers at Abbotsford Canucks 41 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10830
+      }
+    },
+    {
+      "eventId": "2026-12-15-tm-1Av7Z_oGkXjQUL3",
+      "date": "2026-12-15",
+      "start": "19:30",
+      "read": {
+        "rating": 3.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2672
+      }
+    },
+    {
+      "eventId": "2026-12-16-tm-Z7r9jZ1A7J8AN",
+      "date": "2026-12-16",
+      "start": "17:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1A70MPw",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-Z7r9jZ1AAZ7qO",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-17-tm-1k78vN4_GAG8JN9",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10830
+      }
+    },
+    {
+      "eventId": "2026-12-18-ht-vancouver-giants-1023447",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "draw": {
+        "count": 3621,
+        "low": 3410,
+        "high": 3784
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-1AoZk4fGkdvNXhq",
+      "date": "2026-12-18",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1A7-VG7",
+      "date": "2026-12-18",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AAZ7q-",
+      "date": "2026-12-18",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-18-tm-1Av7Z_8GkgTsJqs",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "draw": {
+        "count": 990
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A708Oe",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-vancouver-canucks-401892969",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "STACKED Presents: Crankdat 3.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17352,
+        "low": 17243,
+        "high": 17384
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-1Av7Z_3GkmthbVK",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "Sharks at Canucks 3.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 9690
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-1Av7Z_8GkUZcpJW",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 990
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-vancouver-canucks-401892981",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17144,
+        "low": 17059,
+        "high": 17206
+      }
+    },
+    {
+      "eventId": "2026-12-22-ht-vancouver-goldeneyes-390",
+      "date": "2026-12-22",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 9913,
+        "low": 9405,
+        "high": 10733
+      }
+    }
+  ]
+}

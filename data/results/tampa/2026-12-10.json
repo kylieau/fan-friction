@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-lightning-401892897",
+      "metroId": "tampa",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "benchmark-international-arena",
+      "homeTeamId": "lightning",
+      "home": {
+        "name": "Lightning",
+        "score": 1
+      },
+      "away": {
+        "name": "Bruins",
+        "score": 5
+      },
+      "attendance": 19092,
+      "capturedAt": "2026-12-12T01:36:14.814Z",
+      "duration": {
+        "minutes": 160,
+        "kind": "estimated"
+      },
+      "startedAt": "19:09"
+    }
+  ]
+}

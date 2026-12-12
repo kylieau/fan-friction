@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-texas-wbb-401918709",
+      "metroId": "austin",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-center",
+      "homeTeamId": "texas-wbb",
+      "home": {
+        "name": "Texas Longhorns",
+        "score": 104
+      },
+      "away": {
+        "name": "Arkansas St",
+        "score": 42
+      },
+      "attendance": 9272,
+      "capturedAt": "2026-12-12T01:36:16.733Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    }
+  ]
+}

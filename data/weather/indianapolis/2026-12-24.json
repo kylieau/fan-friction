@@ -27,6 +27,18 @@
       "code": 53,
       "precipProbability": 30,
       "precipMm": 5.7
+    },
+    {
+      "metroId": "indianapolis",
+      "venueId": "city",
+      "date": "2026-12-24",
+      "basis": "forecast",
+      "capturedAt": "2026-12-12T01:22:57.517Z",
+      "feelsLikeHighF": 50.1,
+      "feelsLikeLowF": 34.6,
+      "code": 3,
+      "precipProbability": 26,
+      "precipMm": 0
     }
   ]
 }

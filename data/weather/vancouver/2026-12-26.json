@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-12-26",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "vancouver",
+      "venueId": "city",
+      "date": "2026-12-26",
+      "basis": "forecast",
+      "capturedAt": "2026-12-12T01:20:40.818Z",
+      "feelsLikeHighF": 40.3,
+      "feelsLikeLowF": 34.8,
+      "code": 63,
+      "precipProbability": 45,
+      "precipMm": 49.8
+    }
+  ]
+}

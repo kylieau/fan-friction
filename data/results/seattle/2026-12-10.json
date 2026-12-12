@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-kraken-401892904",
+      "metroId": "seattle",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "climate-pledge-arena",
+      "homeTeamId": "kraken",
+      "home": {
+        "name": "Kraken",
+        "score": 3
+      },
+      "away": {
+        "name": "Capitals",
+        "score": 6
+      },
+      "attendance": 17151,
+      "capturedAt": "2026-12-12T01:36:09.294Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "21:50"
+    },
+    {
+      "eventId": "2026-12-10-espn-uw-wbb-401927839",
+      "metroId": "seattle",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "alaska-airlines-arena",
+      "homeTeamId": "uw-wbb",
+      "home": {
+        "name": "Washington",
+        "score": 60
+      },
+      "away": {
+        "name": "Southern",
+        "score": 23
+      },
+      "capturedAt": "2026-12-12T01:36:09.294Z",
+      "duration": {
+        "minutes": 95,
+        "kind": "estimated"
+      },
+      "startedAt": "22:01"
+    }
+  ]
+}

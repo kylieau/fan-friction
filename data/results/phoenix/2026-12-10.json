@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-suns-401937113",
+      "metroId": "phoenix",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mortgage-matchup-center",
+      "homeTeamId": "suns",
+      "home": {
+        "name": "Suns",
+        "score": 104
+      },
+      "away": {
+        "name": "Thunder",
+        "score": 123
+      },
+      "attendance": 17071,
+      "capturedAt": "2026-12-12T01:36:17.125Z",
+      "duration": {
+        "minutes": 138,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    },
+    {
+      "eventId": "2026-12-10-espn-valley-suns-401914675",
+      "metroId": "phoenix",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mullett-arena",
+      "homeTeamId": "valley-suns",
+      "home": {
+        "name": "Valley Suns",
+        "score": 127
+      },
+      "away": {
+        "name": "Stockton Kings",
+        "score": 130
+      },
+      "note": "OT",
+      "capturedAt": "2026-12-12T01:36:17.125Z",
+      "duration": {
+        "minutes": 145,
+        "kind": "estimated"
+      },
+      "startedAt": "21:00"
+    }
+  ]
+}

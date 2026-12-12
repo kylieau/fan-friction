@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-clippers-401937117",
+      "metroId": "la",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "intuit-dome",
+      "homeTeamId": "clippers",
+      "home": {
+        "name": "Clippers",
+        "score": 113
+      },
+      "away": {
+        "name": "Rockets",
+        "score": 127
+      },
+      "attendance": 15565,
+      "capturedAt": "2026-12-12T01:36:07.915Z",
+      "duration": {
+        "minutes": 139,
+        "kind": "estimated"
+      },
+      "startedAt": "22:40"
+    },
+    {
+      "eventId": "2026-12-10-espn-lakers-401937115",
+      "metroId": "la",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crypto-com-arena",
+      "homeTeamId": "lakers",
+      "home": {
+        "name": "Lakers",
+        "score": 119
+      },
+      "away": {
+        "name": "Jazz",
+        "score": 120
+      },
+      "attendance": 17459,
+      "capturedAt": "2026-12-12T01:36:07.915Z",
+      "duration": {
+        "minutes": 154,
+        "kind": "estimated"
+      },
+      "startedAt": "22:11"
+    }
+  ]
+}

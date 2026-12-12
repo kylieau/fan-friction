@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-heat-401937111",
+      "metroId": "miami",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "kaseya-center",
+      "homeTeamId": "heat",
+      "home": {
+        "name": "Heat",
+        "score": 139
+      },
+      "away": {
+        "name": "Cavaliers",
+        "score": 89
+      },
+      "attendance": 19726,
+      "capturedAt": "2026-12-12T01:36:15.125Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "19:42"
+    },
+    {
+      "eventId": "2026-12-10-espn-panthers-401892898",
+      "metroId": "miami",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "amerant-bank-arena",
+      "homeTeamId": "panthers",
+      "home": {
+        "name": "Panthers",
+        "score": 2
+      },
+      "away": {
+        "name": "Penguins",
+        "score": 0
+      },
+      "attendance": 19717,
+      "capturedAt": "2026-12-12T01:36:15.125Z",
+      "duration": {
+        "minutes": 156,
+        "kind": "estimated"
+      },
+      "startedAt": "19:11"
+    }
+  ]
+}

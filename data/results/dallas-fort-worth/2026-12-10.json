@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-mavericks-401938765",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "american-airlines-center",
+      "homeTeamId": "mavericks",
+      "home": {
+        "name": "Mavericks",
+        "score": 129
+      },
+      "away": {
+        "name": "Blazers",
+        "score": 95
+      },
+      "attendance": 18221,
+      "capturedAt": "2026-12-12T01:36:11.743Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    },
+    {
+      "eventId": "2026-12-10-espn-tcu-wbb-401918008",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "schollmaier-arena",
+      "homeTeamId": "tcu-wbb",
+      "home": {
+        "name": "TCU",
+        "score": 65
+      },
+      "away": {
+        "name": "UTSA",
+        "score": 48
+      },
+      "attendance": 2313,
+      "capturedAt": "2026-12-12T01:36:11.743Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "19:32"
+    }
+  ]
+}

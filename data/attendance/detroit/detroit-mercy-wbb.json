@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "detroit",
   "teamId": "detroit-mercy-wbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-12-11",
   "games": [
     {
       "teamId": "detroit-mercy-wbb",
@@ -529,6 +529,17 @@
       "opponent": "Sacred Heart",
       "venueId": "calihan-hall",
       "attendance": 299,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "detroit-mercy-wbb",
+      "season": 2027,
+      "date": "2026-12-10",
+      "start": null,
+      "opponent": "Buffalo",
+      "venueId": "calihan-hall",
+      "attendance": 307,
       "kind": "announced",
       "sourceId": "sidearm"
     }

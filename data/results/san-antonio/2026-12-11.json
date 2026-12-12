@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "san-antonio",
+  "date": "2026-12-11",
+  "results": [
+    {
+      "eventId": "2026-12-11-espn-utsa-mbb-401926231",
+      "metroId": "san-antonio",
+      "date": "2026-12-11",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "utsa-convocation-center",
+      "homeTeamId": "utsa-mbb",
+      "home": {
+        "name": "UTSA",
+        "score": 73
+      },
+      "away": {
+        "name": "Denver",
+        "score": 81
+      },
+      "attendance": 1749,
+      "capturedAt": "2026-12-12T01:36:23.194Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

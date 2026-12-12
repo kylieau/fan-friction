@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "csun-wbb",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-11",
   "games": [
     {
       "teamId": "csun-wbb",
@@ -529,6 +529,17 @@
       "opponent": "CSU Bakersfield",
       "venueId": "premier-america-credit-union-arena",
       "attendance": 252,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "csun-wbb",
+      "season": 2027,
+      "date": "2026-12-10",
+      "start": null,
+      "opponent": "Westcliff",
+      "venueId": "premier-america-credit-union-arena",
+      "attendance": 253,
       "kind": "announced",
       "sourceId": "sidearm"
     }

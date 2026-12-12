@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-12-10",
+  "results": [
+    {
+      "eventId": "2026-12-10-espn-vancouver-canucks-401892903",
+      "metroId": "vancouver",
+      "date": "2026-12-10",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rogers-arena",
+      "homeTeamId": "vancouver-canucks",
+      "home": {
+        "name": "Canucks",
+        "score": 1
+      },
+      "away": {
+        "name": "Predators",
+        "score": 5
+      },
+      "attendance": 17195,
+      "capturedAt": "2026-12-12T01:36:17.529Z",
+      "duration": {
+        "minutes": 142,
+        "kind": "estimated"
+      },
+      "startedAt": "21:08"
+    }
+  ]
+}
