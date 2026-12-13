@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-tulane-mbb-401919011",
+      "metroId": "new-orleans",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "devlin-fieldhouse",
+      "homeTeamId": "tulane-mbb",
+      "home": {
+        "name": "Tulane",
+        "score": 79
+      },
+      "away": {
+        "name": "Rhode Island",
+        "score": 65
+      },
+      "attendance": 1017,
+      "capturedAt": "2026-12-13T00:05:40.790Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

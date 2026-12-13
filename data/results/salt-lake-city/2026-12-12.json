@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-utah-wbb-401918938",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jon-m-huntsman-center",
+      "homeTeamId": "utah-wbb",
+      "home": {
+        "name": "Utah Utes",
+        "score": 63
+      },
+      "away": {
+        "name": "Green Bay",
+        "score": 70
+      },
+      "attendance": 1516,
+      "capturedAt": "2026-12-13T00:05:41.048Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

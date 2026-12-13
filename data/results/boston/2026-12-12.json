@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-bc-mbb-401909559",
+      "metroId": "boston",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "conte-forum",
+      "homeTeamId": "bc-mbb",
+      "home": {
+        "name": "Boston College",
+        "score": 74
+      },
+      "away": {
+        "name": "G Washington",
+        "score": 77
+      },
+      "attendance": 7883,
+      "capturedAt": "2026-12-13T00:05:35.063Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "12:01"
+    },
+    {
+      "eventId": "2026-12-12-espn-bruins-401892909",
+      "metroId": "boston",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "bruins",
+      "home": {
+        "name": "Bruins",
+        "score": 3
+      },
+      "away": {
+        "name": "Devils",
+        "score": 5
+      },
+      "attendance": 17850,
+      "capturedAt": "2026-12-13T00:05:35.063Z",
+      "duration": {
+        "minutes": 155,
+        "kind": "estimated"
+      },
+      "startedAt": "13:08"
+    }
+  ]
+}

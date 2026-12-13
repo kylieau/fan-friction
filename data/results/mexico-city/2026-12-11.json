@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "metroId": "mexico-city",
+  "date": "2026-12-11",
+  "results": [
+    {
+      "eventId": "2026-12-11-espn-pumas-femenil-401932076",
+      "metroId": "mexico-city",
+      "date": "2026-12-11",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "estadio-olimpico-universitario",
+      "homeTeamId": "pumas-femenil",
+      "home": {
+        "name": "Pumas",
+        "score": 2
+      },
+      "away": {
+        "name": "América",
+        "score": 2
+      },
+      "capturedAt": "2026-12-13T00:05:38.785Z"
+    }
+  ]
+}

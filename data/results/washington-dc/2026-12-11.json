@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-11",
+  "results": [
+    {
+      "eventId": "2026-12-11-espn-capital-city-go-go-401914676",
+      "metroId": "washington-dc",
+      "date": "2026-12-11",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carefirst-arena",
+      "homeTeamId": "capital-city-go-go",
+      "home": {
+        "name": "Go-Go",
+        "score": 110
+      },
+      "away": {
+        "name": "Skyhawks",
+        "score": 141
+      },
+      "attendance": 455,
+      "capturedAt": "2026-12-13T00:05:41.808Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    },
+    {
+      "eventId": "2026-12-11-espn-maryland-wbb-401921855",
+      "metroId": "washington-dc",
+      "date": "2026-12-11",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "umd-xfinity-center",
+      "homeTeamId": "maryland-wbb",
+      "home": {
+        "name": "Maryland",
+        "score": 51
+      },
+      "away": {
+        "name": "Michigan Wolverines",
+        "score": 93
+      },
+      "attendance": 8450,
+      "capturedAt": "2026-12-13T00:05:41.808Z",
+      "duration": {
+        "minutes": 104,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

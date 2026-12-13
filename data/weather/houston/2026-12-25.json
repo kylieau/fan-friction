@@ -27,6 +27,18 @@
       "code": 81,
       "precipProbability": 19,
       "precipMm": 14.4
+    },
+    {
+      "metroId": "houston",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "forecast",
+      "capturedAt": "2026-12-12T23:52:38.803Z",
+      "feelsLikeHighF": 70.3,
+      "feelsLikeLowF": 49.5,
+      "code": 80,
+      "precipProbability": 26,
+      "precipMm": 2.8
     }
   ]
 }

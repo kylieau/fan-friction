@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-gsu-mbb-401929415",
+      "metroId": "atlanta",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gsu-convocation-center",
+      "homeTeamId": "gsu-mbb",
+      "home": {
+        "name": "Georgia St",
+        "score": 85
+      },
+      "away": {
+        "name": "Texas Southern Tigers",
+        "score": 80
+      },
+      "attendance": 1387,
+      "capturedAt": "2026-12-13T00:05:32.641Z",
+      "duration": {
+        "minutes": 130,
+        "kind": "estimated"
+      },
+      "startedAt": "15:28"
+    },
+    {
+      "eventId": "2026-12-12-espn-gsu-wbb-401929012",
+      "metroId": "atlanta",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gsu-convocation-center",
+      "homeTeamId": "gsu-wbb",
+      "home": {
+        "name": "Georgia St",
+        "score": 58
+      },
+      "away": {
+        "name": "Furman",
+        "score": 66
+      },
+      "attendance": 527,
+      "capturedAt": "2026-12-13T00:05:32.641Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

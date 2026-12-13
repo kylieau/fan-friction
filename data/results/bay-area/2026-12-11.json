@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-11",
+  "results": [
+    {
+      "eventId": "2026-12-11-espn-sharks-401892908",
+      "metroId": "bay-area",
+      "date": "2026-12-11",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "sap-center",
+      "homeTeamId": "sharks",
+      "home": {
+        "name": "Sharks",
+        "score": 5
+      },
+      "away": {
+        "name": "Kings",
+        "score": 2
+      },
+      "attendance": 17435,
+      "capturedAt": "2026-12-13T00:05:33.099Z",
+      "duration": {
+        "minutes": 159,
+        "kind": "estimated"
+      },
+      "startedAt": "22:16"
+    }
+  ]
+}

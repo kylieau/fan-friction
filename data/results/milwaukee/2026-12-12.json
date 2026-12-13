@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-uwm-mbb-401926871",
+      "metroId": "milwaukee",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "uwm-panther-arena",
+      "homeTeamId": "uwm-mbb",
+      "home": {
+        "name": "Milwaukee",
+        "score": 68
+      },
+      "away": {
+        "name": "UIC",
+        "score": 74
+      },
+      "attendance": 2029,
+      "capturedAt": "2026-12-13T00:05:34.769Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-cal-mbb-401918061",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "haas-pavilion",
+      "homeTeamId": "cal-mbb",
+      "home": {
+        "name": "California",
+        "score": 90
+      },
+      "away": {
+        "name": "UC Riverside",
+        "score": 72
+      },
+      "attendance": 3401,
+      "capturedAt": "2026-12-13T00:05:33.099Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "15:01"
+    },
+    {
+      "eventId": "2026-12-12-espn-sjsu-wbb-401927010",
+      "metroId": "bay-area",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "provident-event-center",
+      "homeTeamId": "sjsu-wbb",
+      "home": {
+        "name": "San José St",
+        "score": 60
+      },
+      "away": {
+        "name": "Southern Utah",
+        "score": 59
+      },
+      "attendance": 504,
+      "capturedAt": "2026-12-13T00:05:33.099Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "15:05"
+    }
+  ]
+}

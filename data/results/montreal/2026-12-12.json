@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "montreal",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-ht-victoire-379",
+      "metroId": "montreal",
+      "date": "2026-12-12",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "place-bell",
+      "homeTeamId": "victoire",
+      "home": {
+        "name": "Victoire",
+        "score": 4
+      },
+      "away": {
+        "name": "Sea Lions",
+        "score": 0
+      },
+      "attendance": 10172,
+      "capturedAt": "2026-12-13T00:05:34.490Z"
+    }
+  ]
+}

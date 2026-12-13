@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-vanderbilt-mbb-401917908",
+      "metroId": "nashville",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "vanderbilt-memorial-gymnasium",
+      "homeTeamId": "vanderbilt-mbb",
+      "home": {
+        "name": "Vanderbilt",
+        "score": 109
+      },
+      "away": {
+        "name": "West Georgia",
+        "score": 59
+      },
+      "attendance": 7036,
+      "capturedAt": "2026-12-13T00:05:37.356Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "14:01"
+    }
+  ]
+}

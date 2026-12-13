@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-uw-wbb-401926997",
+      "metroId": "seattle",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "alaska-airlines-arena",
+      "homeTeamId": "uw-wbb",
+      "home": {
+        "name": "Washington",
+        "score": 75
+      },
+      "away": {
+        "name": "N Colorado",
+        "score": 58
+      },
+      "attendance": 2202,
+      "capturedAt": "2026-12-13T00:05:31.660Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "17:01"
+    }
+  ]
+}

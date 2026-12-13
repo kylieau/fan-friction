@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "minneapolis",
   "teamId": "gophers-whockey",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-12",
   "games": [
     {
       "teamId": "gophers-whockey",
@@ -56,6 +56,17 @@
       "opponent": "Wisconsin",
       "venueId": "ridder-arena",
       "attendance": 2891,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gophers-whockey",
+      "season": 2027,
+      "date": "2026-12-11",
+      "start": null,
+      "opponent": "Minnesota St.",
+      "venueId": "mariucci-arena",
+      "attendance": 7578,
       "kind": "announced",
       "sourceId": "sidearm"
     }

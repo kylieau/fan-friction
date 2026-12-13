@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "uc-irvine-mbb",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-12",
   "games": [
     {
       "teamId": "uc-irvine-mbb",
@@ -551,6 +551,17 @@
       "opponent": "UC San Diego",
       "venueId": "bren-events-center",
       "attendance": 2540,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uc-irvine-mbb",
+      "season": 2027,
+      "date": "2026-12-11",
+      "start": null,
+      "opponent": "UNI",
+      "venueId": "bren-events-center",
+      "attendance": 1920,
       "kind": "announced",
       "sourceId": "sidearm"
     }

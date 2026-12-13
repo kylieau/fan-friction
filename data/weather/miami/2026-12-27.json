@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-27",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "miami",
+      "venueId": "city",
+      "date": "2026-12-27",
+      "basis": "forecast",
+      "capturedAt": "2026-12-12T23:48:20.371Z",
+      "feelsLikeHighF": 62,
+      "feelsLikeLowF": 51.3,
+      "code": 3,
+      "precipProbability": 39,
+      "precipMm": 0
+    }
+  ]
+}

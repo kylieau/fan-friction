@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-11",
+  "results": [
+    {
+      "eventId": "2026-12-11-espn-flyers-401892906",
+      "metroId": "philadelphia",
+      "date": "2026-12-11",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "flyers",
+      "home": {
+        "name": "Flyers",
+        "score": 4
+      },
+      "away": {
+        "name": "Flames",
+        "score": 0
+      },
+      "attendance": 18788,
+      "capturedAt": "2026-12-13T00:05:35.449Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

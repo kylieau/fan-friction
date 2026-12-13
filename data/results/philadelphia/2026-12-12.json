@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-temple-mbb-401925860",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "the-palestra",
+      "homeTeamId": "temple-mbb",
+      "home": {
+        "name": "Temple",
+        "score": 72
+      },
+      "away": {
+        "name": "St Bonaventure",
+        "score": 68
+      },
+      "attendance": 1714,
+      "capturedAt": "2026-12-13T00:05:35.449Z",
+      "duration": {
+        "minutes": 124,
+        "kind": "estimated"
+      },
+      "startedAt": "14:01"
+    },
+    {
+      "eventId": "2026-12-12-espn-villanova-mbb-401920897",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "villanova-mbb",
+      "home": {
+        "name": "Villanova",
+        "score": 60
+      },
+      "away": {
+        "name": "Wisconsin",
+        "score": 52
+      },
+      "attendance": 7830,
+      "capturedAt": "2026-12-13T00:05:35.449Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "12:05"
+    }
+  ]
+}

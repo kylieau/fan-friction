@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-blue-jackets-401892910",
+      "metroId": "columbus",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "nationwide-arena",
+      "homeTeamId": "blue-jackets",
+      "home": {
+        "name": "Blue Jackets",
+        "score": 2
+      },
+      "away": {
+        "name": "Canadiens",
+        "score": 5
+      },
+      "attendance": 17199,
+      "capturedAt": "2026-12-13T00:05:36.837Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "13:08"
+    }
+  ]
+}

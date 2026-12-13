@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-11",
+  "results": [
+    {
+      "eventId": "2026-12-11-espn-asu-hockey-401904924",
+      "metroId": "phoenix",
+      "date": "2026-12-11",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mullett-arena",
+      "homeTeamId": "asu-hockey",
+      "home": {
+        "name": "Arizona State",
+        "score": 4
+      },
+      "away": {
+        "name": "Western Michigan",
+        "score": 1
+      },
+      "capturedAt": "2026-12-13T00:05:37.917Z"
+    }
+  ]
+}

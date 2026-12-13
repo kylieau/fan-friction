@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-27",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "austin",
+      "venueId": "city",
+      "date": "2026-12-27",
+      "basis": "forecast",
+      "capturedAt": "2026-12-12T23:49:57.418Z",
+      "feelsLikeHighF": 52.1,
+      "feelsLikeLowF": 39.3,
+      "code": 0,
+      "precipProbability": 10,
+      "precipMm": 0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-unlv-mbb-401924915",
+      "metroId": "las-vegas",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lees-family-forum",
+      "homeTeamId": "unlv-mbb",
+      "home": {
+        "name": "UNLV",
+        "score": 66
+      },
+      "away": {
+        "name": "Washington St",
+        "score": 72
+      },
+      "capturedAt": "2026-12-13T00:05:39.027Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "15:51"
+    }
+  ]
+}

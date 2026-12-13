@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-georgetown-mbb-401909520",
+      "metroId": "washington-dc",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "capital-one-arena",
+      "homeTeamId": "georgetown-mbb",
+      "home": {
+        "name": "Georgetown",
+        "score": 71
+      },
+      "away": {
+        "name": "North Carolina",
+        "score": 79
+      },
+      "attendance": 16770,
+      "capturedAt": "2026-12-13T00:05:41.808Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    },
+    {
+      "eventId": "2026-12-12-espn-gmu-mbb-401920080",
+      "metroId": "washington-dc",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "eaglebank-arena",
+      "homeTeamId": "gmu-mbb",
+      "home": {
+        "name": "George Mason",
+        "score": 79
+      },
+      "away": {
+        "name": "Old Dominion",
+        "score": 70
+      },
+      "attendance": 4397,
+      "note": "OT",
+      "capturedAt": "2026-12-13T00:05:41.808Z",
+      "duration": {
+        "minutes": 156,
+        "kind": "estimated"
+      },
+      "startedAt": "12:31"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-rutgers-mbb-401920891",
+      "metroId": "new-york",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jersey-mikes-arena",
+      "homeTeamId": "rutgers-mbb",
+      "home": {
+        "name": "Rutgers",
+        "score": 64
+      },
+      "away": {
+        "name": "Seton Hall",
+        "score": 67
+      },
+      "attendance": 8000,
+      "capturedAt": "2026-12-13T00:05:32.122Z",
+      "duration": {
+        "minutes": 139,
+        "kind": "estimated"
+      },
+      "startedAt": "16:32"
+    }
+  ]
+}

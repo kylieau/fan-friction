@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-11",
+  "results": [
+    {
+      "eventId": "2026-12-11-ht-texas-stars-1029482",
+      "metroId": "austin",
+      "date": "2026-12-11",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "heb-center-cedar-park",
+      "homeTeamId": "texas-stars",
+      "home": {
+        "name": "Stars",
+        "score": 1
+      },
+      "away": {
+        "name": "Griffins",
+        "score": 3
+      },
+      "attendance": 6315,
+      "capturedAt": "2026-12-13T00:05:37.655Z"
+    }
+  ]
+}

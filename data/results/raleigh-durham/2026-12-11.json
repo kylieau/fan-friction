@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-11",
+  "results": [
+    {
+      "eventId": "2026-12-11-espn-hurricanes-401892907",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-11",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lenovo-center",
+      "homeTeamId": "hurricanes",
+      "home": {
+        "name": "Hurricanes",
+        "score": 3
+      },
+      "away": {
+        "name": "Islanders",
+        "score": 2
+      },
+      "attendance": 18800,
+      "note": "OT",
+      "capturedAt": "2026-12-13T00:05:42.872Z",
+      "duration": {
+        "minutes": 157,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-11-espn-nc-state-mbb-401918963",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-11",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "reynolds-coliseum",
+      "homeTeamId": "nc-state-mbb",
+      "home": {
+        "name": "NC State",
+        "score": 80
+      },
+      "away": {
+        "name": "UNC Greensboro",
+        "score": 49
+      },
+      "attendance": 5500,
+      "capturedAt": "2026-12-13T00:05:42.872Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

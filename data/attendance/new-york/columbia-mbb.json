@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "columbia-mbb",
-  "collectedOn": "2026-12-09",
+  "collectedOn": "2026-12-12",
   "games": [
     {
       "teamId": "columbia-mbb",
@@ -551,6 +551,17 @@
       "opponent": "Hofstra",
       "venueId": "levien-gymnasium",
       "attendance": 561,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "columbia-mbb",
+      "season": 2027,
+      "date": "2026-12-11",
+      "start": null,
+      "opponent": "Army West Point",
+      "venueId": "levien-gymnasium",
+      "attendance": 783,
       "kind": "announced",
       "sourceId": "sidearm"
     }

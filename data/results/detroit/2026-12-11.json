@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-11",
+  "results": [
+    {
+      "eventId": "2026-12-11-espn-red-wings-401892905",
+      "metroId": "detroit",
+      "date": "2026-12-11",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "red-wings",
+      "home": {
+        "name": "Red Wings",
+        "score": 4
+      },
+      "away": {
+        "name": "Rangers",
+        "score": 5
+      },
+      "attendance": 17637,
+      "note": "OT",
+      "capturedAt": "2026-12-13T00:05:34.110Z",
+      "duration": {
+        "minutes": 155,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

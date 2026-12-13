@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-11",
+  "results": [
+    {
+      "eventId": "2026-12-11-espn-robert-morris-wbb-401929112",
+      "metroId": "pittsburgh",
+      "date": "2026-12-11",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-events-center",
+      "homeTeamId": "robert-morris-wbb",
+      "home": {
+        "name": "Robert Morris",
+        "score": 73
+      },
+      "away": {
+        "name": "Shippensburg",
+        "score": 17
+      },
+      "attendance": 275,
+      "capturedAt": "2026-12-13T00:05:35.865Z",
+      "duration": {
+        "minutes": 102,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}
