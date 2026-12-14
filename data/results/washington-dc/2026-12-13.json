@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-maryland-wbb-401916170",
+      "metroId": "washington-dc",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "umd-xfinity-center",
+      "homeTeamId": "maryland-wbb",
+      "home": {
+        "name": "Maryland",
+        "score": 105
+      },
+      "away": {
+        "name": "Mount St Marys",
+        "score": 30
+      },
+      "attendance": 4634,
+      "capturedAt": "2026-12-13T23:57:02.797Z",
+      "duration": {
+        "minutes": 101,
+        "kind": "estimated"
+      },
+      "startedAt": "12:01"
+    },
+    {
+      "eventId": "2026-12-13-espn-washington-401873113",
+      "metroId": "washington-dc",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "northwest-stadium",
+      "homeTeamId": "washington",
+      "home": {
+        "name": "Commanders",
+        "score": 22
+      },
+      "away": {
+        "name": "Texans",
+        "score": 19
+      },
+      "attendance": 62581,
+      "note": "OT",
+      "capturedAt": "2026-12-13T23:57:02.797Z",
+      "duration": {
+        "minutes": 186,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

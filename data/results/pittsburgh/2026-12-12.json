@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-duquesne-mbb-401920283",
+      "metroId": "pittsburgh",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-cooper-fieldhouse",
+      "homeTeamId": "duquesne-mbb",
+      "home": {
+        "name": "Duquesne",
+        "score": 85
+      },
+      "away": {
+        "name": "Canisius",
+        "score": 67
+      },
+      "attendance": 2089,
+      "capturedAt": "2026-12-13T23:56:56.560Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "19:32"
+    }
+  ]
+}

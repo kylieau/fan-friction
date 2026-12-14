@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "ucsd-mbb",
-  "collectedOn": "2026-12-04",
+  "collectedOn": "2026-12-13",
   "games": [
     {
       "teamId": "ucsd-mbb",
@@ -562,6 +562,17 @@
       "opponent": "California Baptist",
       "venueId": "liontree-arena",
       "attendance": 1418,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-mbb",
+      "season": 2027,
+      "date": "2026-12-12",
+      "start": null,
+      "opponent": "Stanton",
+      "venueId": "liontree-arena",
+      "attendance": 1096,
       "kind": "announced",
       "sourceId": "sidearm"
     }

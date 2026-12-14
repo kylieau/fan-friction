@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-28",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "chicago",
+      "venueId": "city",
+      "date": "2026-12-28",
+      "basis": "forecast",
+      "capturedAt": "2026-12-13T23:32:47.055Z",
+      "feelsLikeHighF": 12.7,
+      "feelsLikeLowF": 7.3,
+      "code": 3,
+      "precipProbability": 6,
+      "precipMm": 0
+    }
+  ]
+}

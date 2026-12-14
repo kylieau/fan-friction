@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-maple-leafs-401892914",
+      "metroId": "toronto",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "scotiabank-arena",
+      "homeTeamId": "maple-leafs",
+      "home": {
+        "name": "Maple Leafs",
+        "score": 4
+      },
+      "away": {
+        "name": "Golden Knights",
+        "score": 3
+      },
+      "attendance": 18859,
+      "note": "OT",
+      "capturedAt": "2026-12-13T23:57:00.871Z",
+      "duration": {
+        "minutes": 172,
+        "kind": "estimated"
+      },
+      "startedAt": "19:15"
+    },
+    {
+      "eventId": "2026-12-12-ht-sceptres-380",
+      "metroId": "toronto",
+      "date": "2026-12-12",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "coca-cola-coliseum",
+      "homeTeamId": "sceptres",
+      "home": {
+        "name": "Sceptres",
+        "score": 1
+      },
+      "away": {
+        "name": "Fleet",
+        "score": 2
+      },
+      "attendance": 6476,
+      "note": "SO",
+      "capturedAt": "2026-12-13T23:57:00.871Z"
+    }
+  ]
+}

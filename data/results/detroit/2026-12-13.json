@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-detroit-mercy-mbb-401928805",
+      "metroId": "detroit",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "calihan-hall",
+      "homeTeamId": "detroit-mercy-mbb",
+      "home": {
+        "name": "Detroit Mercy",
+        "score": 90
+      },
+      "away": {
+        "name": "Cleary",
+        "score": 66
+      },
+      "attendance": 899,
+      "capturedAt": "2026-12-13T23:56:54.999Z",
+      "duration": {
+        "minutes": 102,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    },
+    {
+      "eventId": "2026-12-13-espn-lions-401873117",
+      "metroId": "detroit",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ford-field",
+      "homeTeamId": "lions",
+      "home": {
+        "name": "Lions",
+        "score": 31
+      },
+      "away": {
+        "name": "Titans",
+        "score": 24
+      },
+      "attendance": 63950,
+      "capturedAt": "2026-12-13T23:56:54.999Z",
+      "duration": {
+        "minutes": 180,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

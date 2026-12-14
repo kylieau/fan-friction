@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-blackhawks-401892917",
+      "metroId": "chicago",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "united-center",
+      "homeTeamId": "blackhawks",
+      "home": {
+        "name": "Blackhawks",
+        "score": 1
+      },
+      "away": {
+        "name": "Mammoth",
+        "score": 7
+      },
+      "attendance": 19631,
+      "capturedAt": "2026-12-13T23:56:54.301Z",
+      "duration": {
+        "minutes": 144,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-12-ht-chicago-wolves-1029487",
+      "metroId": "chicago",
+      "date": "2026-12-12",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "allstate-arena",
+      "homeTeamId": "chicago-wolves",
+      "home": {
+        "name": "Wolves",
+        "score": 1
+      },
+      "away": {
+        "name": "IceHogs",
+        "score": 5
+      },
+      "attendance": 10523,
+      "capturedAt": "2026-12-13T23:56:54.303Z"
+    }
+  ]
+}

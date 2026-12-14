@@ -4,6 +4,30 @@
   "date": "2026-12-12",
   "results": [
     {
+      "eventId": "2026-12-12-espn-marquette-mbb-401906797",
+      "metroId": "milwaukee",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fiserv-forum",
+      "homeTeamId": "marquette-mbb",
+      "home": {
+        "name": "Marquette",
+        "score": 73
+      },
+      "away": {
+        "name": "Mississippi St",
+        "score": 59
+      },
+      "attendance": 13049,
+      "capturedAt": "2026-12-13T23:56:55.649Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "18:45"
+    },
+    {
       "eventId": "2026-12-12-espn-uwm-mbb-401926871",
       "metroId": "milwaukee",
       "date": "2026-12-12",
@@ -20,7 +44,7 @@
         "score": 74
       },
       "attendance": 2029,
-      "capturedAt": "2026-12-13T00:05:34.769Z",
+      "capturedAt": "2026-12-13T23:56:55.649Z",
       "duration": {
         "minutes": 112,
         "kind": "estimated"

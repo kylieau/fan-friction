@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-valley-suns-401914696",
+      "metroId": "phoenix",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mullett-arena",
+      "homeTeamId": "valley-suns",
+      "home": {
+        "name": "Valley Suns",
+        "score": 134
+      },
+      "away": {
+        "name": "Stockton Kings",
+        "score": 116
+      },
+      "attendance": 1554,
+      "capturedAt": "2026-12-13T23:56:58.508Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "16:01"
+    }
+  ]
+}

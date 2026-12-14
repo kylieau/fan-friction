@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-vancouver-whitecaps-401938810",
+      "metroId": "vancouver",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bc-place",
+      "homeTeamId": "vancouver-whitecaps",
+      "home": {
+        "name": "Vancouver",
+        "score": 2
+      },
+      "away": {
+        "name": "CITY SC",
+        "score": 0
+      },
+      "attendance": 50240,
+      "capturedAt": "2026-12-13T23:56:58.822Z"
+    },
+    {
+      "eventId": "2026-12-12-ht-vancouver-giants-1023421",
+      "metroId": "vancouver",
+      "date": "2026-12-12",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "langley-events-centre",
+      "homeTeamId": "vancouver-giants",
+      "home": {
+        "name": "Giants",
+        "score": 5
+      },
+      "away": {
+        "name": "Vees",
+        "score": 2
+      },
+      "attendance": 4522,
+      "capturedAt": "2026-12-13T23:56:58.822Z"
+    },
+    {
+      "eventId": "2026-12-12-ht-vancouver-goldeneyes-381",
+      "metroId": "vancouver",
+      "date": "2026-12-12",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "pacific-coliseum",
+      "homeTeamId": "vancouver-goldeneyes",
+      "home": {
+        "name": "Goldeneyes",
+        "score": 2
+      },
+      "away": {
+        "name": "Vanguards",
+        "score": 0
+      },
+      "attendance": 8831,
+      "capturedAt": "2026-12-13T23:56:58.822Z"
+    }
+  ]
+}

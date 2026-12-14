@@ -4,6 +4,30 @@
   "date": "2026-12-12",
   "results": [
     {
+      "eventId": "2026-12-12-espn-sixers-401910092",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "sixers",
+      "home": {
+        "name": "76ers",
+        "score": 100
+      },
+      "away": {
+        "name": "Magic",
+        "score": 118
+      },
+      "attendance": 21086,
+      "capturedAt": "2026-12-13T23:56:56.228Z",
+      "duration": {
+        "minutes": 149,
+        "kind": "estimated"
+      },
+      "startedAt": "19:40"
+    },
+    {
       "eventId": "2026-12-12-espn-temple-mbb-401925860",
       "metroId": "philadelphia",
       "date": "2026-12-12",
@@ -20,7 +44,7 @@
         "score": 68
       },
       "attendance": 1714,
-      "capturedAt": "2026-12-13T00:05:35.449Z",
+      "capturedAt": "2026-12-13T23:56:56.228Z",
       "duration": {
         "minutes": 124,
         "kind": "estimated"
@@ -44,12 +68,36 @@
         "score": 52
       },
       "attendance": 7830,
-      "capturedAt": "2026-12-13T00:05:35.449Z",
+      "capturedAt": "2026-12-13T23:56:56.228Z",
       "duration": {
         "minutes": 118,
         "kind": "estimated"
       },
       "startedAt": "12:05"
+    },
+    {
+      "eventId": "2026-12-12-espn-villanova-wbb-401907171",
+      "metroId": "philadelphia",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "finneran-pavilion",
+      "homeTeamId": "villanova-wbb",
+      "home": {
+        "name": "Villanova",
+        "score": 61
+      },
+      "away": {
+        "name": "West Virginia",
+        "score": 81
+      },
+      "attendance": 2311,
+      "capturedAt": "2026-12-13T23:56:56.228Z",
+      "duration": {
+        "minutes": 107,
+        "kind": "estimated"
+      },
+      "startedAt": "18:03"
     }
   ]
 }

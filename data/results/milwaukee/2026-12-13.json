@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-marquette-wbb-401919080",
+      "metroId": "milwaukee",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "al-mcguire-center",
+      "homeTeamId": "marquette-wbb",
+      "home": {
+        "name": "Marquette",
+        "score": 76
+      },
+      "away": {
+        "name": "Wagner",
+        "score": 30
+      },
+      "attendance": 981,
+      "capturedAt": "2026-12-13T23:56:55.649Z",
+      "duration": {
+        "minutes": 102,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-12-13-espn-uwm-wbb-401918515",
+      "metroId": "milwaukee",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "klotsche-center",
+      "homeTeamId": "uwm-wbb",
+      "home": {
+        "name": "Milwaukee",
+        "score": 63
+      },
+      "away": {
+        "name": "E Kentucky",
+        "score": 70
+      },
+      "attendance": 321,
+      "capturedAt": "2026-12-13T23:56:55.649Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    }
+  ]
+}

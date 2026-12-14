@@ -4,6 +4,30 @@
   "date": "2026-12-12",
   "results": [
     {
+      "eventId": "2026-12-12-espn-blazers-401910097",
+      "metroId": "portland",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moda-center",
+      "homeTeamId": "blazers",
+      "home": {
+        "name": "Blazers",
+        "score": 114
+      },
+      "away": {
+        "name": "Hawks",
+        "score": 121
+      },
+      "attendance": 19461,
+      "capturedAt": "2026-12-13T23:57:03.349Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "22:11"
+    },
+    {
       "eventId": "2026-12-12-espn-psu-mbb-401925919",
       "metroId": "portland",
       "date": "2026-12-12",
@@ -20,12 +44,31 @@
         "score": 53
       },
       "attendance": 484,
-      "capturedAt": "2026-12-13T00:05:42.603Z",
+      "capturedAt": "2026-12-13T23:57:03.349Z",
       "duration": {
         "minutes": 111,
         "kind": "estimated"
       },
       "startedAt": "17:02"
+    },
+    {
+      "eventId": "2026-12-12-ht-portland-winterhawks-1023416",
+      "metroId": "portland",
+      "date": "2026-12-12",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "veterans-memorial-coliseum",
+      "homeTeamId": "portland-winterhawks",
+      "home": {
+        "name": "Winterhawks",
+        "score": 2
+      },
+      "away": {
+        "name": "Hitmen",
+        "score": 5
+      },
+      "attendance": 6788,
+      "capturedAt": "2026-12-13T23:57:03.350Z"
     }
   ]
 }

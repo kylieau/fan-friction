@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-browns-401873110",
+      "metroId": "cleveland",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "huntington-bank-field",
+      "homeTeamId": "browns",
+      "home": {
+        "name": "Browns",
+        "score": 27
+      },
+      "away": {
+        "name": "Falcons",
+        "score": 13
+      },
+      "attendance": 56176,
+      "capturedAt": "2026-12-13T23:56:57.723Z",
+      "duration": {
+        "minutes": 180,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

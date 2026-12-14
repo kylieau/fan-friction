@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-texas-state-wbb-401927474",
+      "metroId": "austin",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "strahan-arena",
+      "homeTeamId": "texas-state-wbb",
+      "home": {
+        "name": "Texas St",
+        "score": 71
+      },
+      "away": {
+        "name": "Prairie View",
+        "score": 42
+      },
+      "attendance": 814,
+      "capturedAt": "2026-12-13T23:56:58.265Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-12-13-espn-texas-wbb-401918847",
+      "metroId": "austin",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-center",
+      "homeTeamId": "texas-wbb",
+      "home": {
+        "name": "Texas Longhorns",
+        "score": 102
+      },
+      "away": {
+        "name": "UT Rio Grande",
+        "score": 51
+      },
+      "attendance": 9472,
+      "capturedAt": "2026-12-13T23:56:58.265Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "15:03"
+    }
+  ]
+}

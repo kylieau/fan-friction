@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-belmont-wbb-401919665",
+      "metroId": "nashville",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "curb-event-center",
+      "homeTeamId": "belmont-wbb",
+      "home": {
+        "name": "Belmont",
+        "score": 68
+      },
+      "away": {
+        "name": "MTSU",
+        "score": 45
+      },
+      "attendance": 1025,
+      "capturedAt": "2026-12-13T23:56:57.967Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "15:03"
+    }
+  ]
+}

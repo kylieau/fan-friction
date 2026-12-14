@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "northeastern-wbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-12-13",
   "games": [
     {
       "teamId": "northeastern-wbb",
@@ -430,6 +430,17 @@
       "opponent": "Merrimack",
       "venueId": "cabot-center",
       "attendance": 105,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-wbb",
+      "season": 2027,
+      "date": "2026-12-12",
+      "start": null,
+      "opponent": "Yale",
+      "venueId": "cabot-center",
+      "attendance": 117,
       "kind": "announced",
       "sourceId": "sidearm"
     }

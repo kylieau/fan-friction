@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "usd-wbb",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-13",
   "games": [
     {
       "teamId": "usd-wbb",
@@ -584,6 +584,17 @@
       "opponent": "Grambling",
       "venueId": "jenny-craig-pavilion",
       "attendance": 286,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-wbb",
+      "season": 2027,
+      "date": "2026-12-12",
+      "start": null,
+      "opponent": "Oral Roberts",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 161,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-psu-wbb-401927003",
+      "metroId": "portland",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "viking-pavilion",
+      "homeTeamId": "psu-wbb",
+      "home": {
+        "name": "Portland St",
+        "score": 80
+      },
+      "away": {
+        "name": "West Oregon",
+        "score": 49
+      },
+      "attendance": 390,
+      "capturedAt": "2026-12-13T23:57:03.349Z",
+      "duration": {
+        "minutes": 107,
+        "kind": "estimated"
+      },
+      "startedAt": "17:02"
+    },
+    {
+      "eventId": "2026-12-13-espn-up-pilots-mbb-401917572",
+      "metroId": "portland",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chiles-center",
+      "homeTeamId": "up-pilots-mbb",
+      "home": {
+        "name": "Portland",
+        "score": 72
+      },
+      "away": {
+        "name": "E Washington",
+        "score": 89
+      },
+      "attendance": 875,
+      "capturedAt": "2026-12-13T23:57:03.349Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "16:03"
+    }
+  ]
+}

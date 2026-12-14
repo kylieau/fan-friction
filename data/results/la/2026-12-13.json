@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-usc-wbb-401927110",
+      "metroId": "la",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "galen-center",
+      "homeTeamId": "usc-wbb",
+      "home": {
+        "name": "USC",
+        "score": 85
+      },
+      "away": {
+        "name": "Youngstown St",
+        "score": 46
+      },
+      "attendance": 7012,
+      "capturedAt": "2026-12-13T23:56:51.394Z",
+      "duration": {
+        "minutes": 96,
+        "kind": "estimated"
+      },
+      "startedAt": "17:01"
+    }
+  ]
+}

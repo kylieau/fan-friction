@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-texas-mbb-401906872",
+      "metroId": "austin",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "toyota-center",
+      "homeTeamId": "texas-mbb",
+      "home": {
+        "name": "Texas Longhorns",
+        "score": 85
+      },
+      "away": {
+        "name": "Miami",
+        "score": 80
+      },
+      "attendance": 8041,
+      "note": "OT",
+      "capturedAt": "2026-12-13T23:56:58.265Z",
+      "duration": {
+        "minutes": 151,
+        "kind": "estimated"
+      },
+      "startedAt": "17:52"
+    },
+    {
+      "eventId": "2026-12-12-ht-texas-stars-1029495",
+      "metroId": "austin",
+      "date": "2026-12-12",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "heb-center-cedar-park",
+      "homeTeamId": "texas-stars",
+      "home": {
+        "name": "Stars",
+        "score": 2
+      },
+      "away": {
+        "name": "Griffins",
+        "score": 4
+      },
+      "attendance": 6170,
+      "capturedAt": "2026-12-13T23:56:58.265Z"
+    }
+  ]
+}

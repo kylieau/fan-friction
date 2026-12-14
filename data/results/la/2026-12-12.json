@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-kings-401892920",
+      "metroId": "la",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crypto-com-arena",
+      "homeTeamId": "kings",
+      "home": {
+        "name": "Kings",
+        "score": 2
+      },
+      "away": {
+        "name": "Canucks",
+        "score": 3
+      },
+      "attendance": 18145,
+      "capturedAt": "2026-12-13T23:56:51.394Z",
+      "duration": {
+        "minutes": 142,
+        "kind": "estimated"
+      },
+      "startedAt": "22:11"
+    }
+  ]
+}

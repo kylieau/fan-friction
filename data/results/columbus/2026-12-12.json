@@ -20,12 +20,30 @@
         "score": 5
       },
       "attendance": 17199,
-      "capturedAt": "2026-12-13T00:05:36.837Z",
+      "capturedAt": "2026-12-13T23:56:57.485Z",
       "duration": {
         "minutes": 143,
         "kind": "estimated"
       },
       "startedAt": "13:08"
+    },
+    {
+      "eventId": "2026-12-12-espn-osu-mhockey-401913609",
+      "metroId": "columbus",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "value-city-arena",
+      "homeTeamId": "osu-mhockey",
+      "home": {
+        "name": "Ohio State Buckeyes",
+        "score": 4
+      },
+      "away": {
+        "name": "UConn",
+        "score": 1
+      },
+      "capturedAt": "2026-12-13T23:56:57.485Z"
     }
   ]
 }

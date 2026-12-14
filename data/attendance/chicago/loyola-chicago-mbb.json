@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "chicago",
   "teamId": "loyola-chicago-mbb",
-  "collectedOn": "2026-12-05",
+  "collectedOn": "2026-12-13",
   "games": [
     {
       "teamId": "loyola-chicago-mbb",
@@ -606,6 +606,17 @@
       "opponent": "Augustana (IL)",
       "venueId": "gentile-arena",
       "attendance": 1716,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-mbb",
+      "season": 2027,
+      "date": "2026-12-12",
+      "start": null,
+      "opponent": "IU Indy",
+      "venueId": "gentile-arena",
+      "attendance": 1701,
       "kind": "announced",
       "sourceId": "sidearm"
     }

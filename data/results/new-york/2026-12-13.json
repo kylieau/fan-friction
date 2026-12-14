@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-nets-401910098",
+      "metroId": "new-york",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "barclays-center",
+      "homeTeamId": "nets",
+      "home": {
+        "name": "Nets",
+        "score": 105
+      },
+      "away": {
+        "name": "Celtics",
+        "score": 115
+      },
+      "attendance": 17548,
+      "capturedAt": "2026-12-13T23:56:53.137Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "15:11"
+    },
+    {
+      "eventId": "2026-12-13-espn-ny-jets-401873112",
+      "metroId": "new-york",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "metlife-stadium",
+      "homeTeamId": "ny-jets",
+      "home": {
+        "name": "Jets",
+        "score": 22
+      },
+      "away": {
+        "name": "Broncos",
+        "score": 24
+      },
+      "attendance": 72926,
+      "capturedAt": "2026-12-13T23:56:53.137Z",
+      "duration": {
+        "minutes": 201,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-13-espn-rutgers-wbb-401913013",
+      "metroId": "new-york",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jersey-mikes-arena",
+      "homeTeamId": "rutgers-wbb",
+      "home": {
+        "name": "Rutgers",
+        "score": 76
+      },
+      "away": {
+        "name": "Coppin St",
+        "score": 45
+      },
+      "attendance": 1590,
+      "capturedAt": "2026-12-13T23:56:53.137Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "14:01"
+    }
+  ]
+}

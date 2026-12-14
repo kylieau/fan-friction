@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "st-louis",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-slu-mbb-401909510",
+      "metroId": "st-louis",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chaifetz-arena",
+      "homeTeamId": "slu-mbb",
+      "home": {
+        "name": "Saint Louis",
+        "score": 86
+      },
+      "away": {
+        "name": "DePaul",
+        "score": 84
+      },
+      "attendance": 6294,
+      "capturedAt": "2026-12-13T23:57:03.877Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "18:40"
+    }
+  ]
+}

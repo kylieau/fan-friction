@@ -20,12 +20,37 @@
         "score": 74
       },
       "attendance": 11149,
-      "capturedAt": "2026-12-13T00:05:34.110Z",
+      "capturedAt": "2026-12-13T23:56:54.999Z",
       "duration": {
         "minutes": 122,
         "kind": "estimated"
       },
       "startedAt": "16:31"
+    },
+    {
+      "eventId": "2026-12-12-espn-red-wings-401892916",
+      "metroId": "detroit",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "red-wings",
+      "home": {
+        "name": "Red Wings",
+        "score": 4
+      },
+      "away": {
+        "name": "Panthers",
+        "score": 5
+      },
+      "attendance": 17652,
+      "note": "SO",
+      "capturedAt": "2026-12-13T23:56:54.999Z",
+      "duration": {
+        "minutes": 168,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
     }
   ]
 }

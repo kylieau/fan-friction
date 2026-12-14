@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-unlv-wbb-401920494",
+      "metroId": "las-vegas",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lees-family-forum",
+      "homeTeamId": "unlv-wbb",
+      "home": {
+        "name": "UNLV WBB",
+        "score": 73
+      },
+      "away": {
+        "name": "Santa Barbara",
+        "score": 66
+      },
+      "capturedAt": "2026-12-13T23:56:59.831Z",
+      "duration": {
+        "minutes": 110,
+        "kind": "estimated"
+      },
+      "startedAt": "16:00"
+    }
+  ]
+}

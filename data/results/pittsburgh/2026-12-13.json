@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-duquesne-wbb-401915772",
+      "metroId": "pittsburgh",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-cooper-fieldhouse",
+      "homeTeamId": "duquesne-wbb",
+      "home": {
+        "name": "Duquesne",
+        "score": 66
+      },
+      "away": {
+        "name": "W Michigan",
+        "score": 48
+      },
+      "attendance": 712,
+      "capturedAt": "2026-12-13T23:56:56.560Z",
+      "duration": {
+        "minutes": 105,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-12-13-espn-robert-morris-mbb-401926832",
+      "metroId": "pittsburgh",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-events-center",
+      "homeTeamId": "robert-morris-mbb",
+      "home": {
+        "name": "Robert Morris",
+        "score": 76
+      },
+      "away": {
+        "name": "Monmouth",
+        "score": 57
+      },
+      "attendance": 757,
+      "capturedAt": "2026-12-13T23:56:56.560Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

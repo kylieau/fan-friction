@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-utah-mbb-401917972",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jon-m-huntsman-center",
+      "homeTeamId": "utah-mbb",
+      "home": {
+        "name": "Utah Utes",
+        "score": 100
+      },
+      "away": {
+        "name": "Abilene Chrstn",
+        "score": 96
+      },
+      "attendance": 5003,
+      "note": "OT",
+      "capturedAt": "2026-12-13T23:57:02.098Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "15:01"
+    }
+  ]
+}

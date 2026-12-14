@@ -4,6 +4,30 @@
   "date": "2026-12-12",
   "results": [
     {
+      "eventId": "2026-12-12-espn-utah-jazz-401910096",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-jazz",
+      "home": {
+        "name": "Jazz",
+        "score": 123
+      },
+      "away": {
+        "name": "Nuggets",
+        "score": 137
+      },
+      "attendance": 17867,
+      "capturedAt": "2026-12-13T23:57:02.098Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "21:41"
+    },
+    {
       "eventId": "2026-12-12-espn-utah-wbb-401918938",
       "metroId": "salt-lake-city",
       "date": "2026-12-12",
@@ -20,7 +44,7 @@
         "score": 70
       },
       "attendance": 1516,
-      "capturedAt": "2026-12-13T00:05:41.048Z",
+      "capturedAt": "2026-12-13T23:57:02.098Z",
       "duration": {
         "minutes": 112,
         "kind": "estimated"

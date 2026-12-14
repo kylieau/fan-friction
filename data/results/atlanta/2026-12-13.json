@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-gt-wbb-401918262",
+      "metroId": "atlanta",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mccamish-pavilion",
+      "homeTeamId": "gt-wbb",
+      "home": {
+        "name": "Georgia Tech",
+        "score": 67
+      },
+      "away": {
+        "name": "Pitt",
+        "score": 70
+      },
+      "attendance": 3674,
+      "capturedAt": "2026-12-13T23:56:53.640Z",
+      "duration": {
+        "minutes": 130,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

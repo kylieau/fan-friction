@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "iona-wbb",
-  "collectedOn": "2026-12-01",
+  "collectedOn": "2026-12-13",
   "games": [
     {
       "teamId": "iona-wbb",
@@ -518,6 +518,17 @@
       "opponent": "UMBC",
       "venueId": "hynes-athletics-center",
       "attendance": 565,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2027,
+      "date": "2026-12-12",
+      "start": null,
+      "opponent": "La Salle",
+      "venueId": "hynes-athletics-center",
+      "attendance": 890,
       "kind": "announced",
       "sourceId": "sidearm"
     }

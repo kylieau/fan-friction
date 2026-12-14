@@ -4,6 +4,30 @@
   "date": "2026-12-12",
   "results": [
     {
+      "eventId": "2026-12-12-espn-dallas-stars-401892918",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "american-airlines-center",
+      "homeTeamId": "dallas-stars",
+      "home": {
+        "name": "Stars",
+        "score": 8
+      },
+      "away": {
+        "name": "Blues",
+        "score": 4
+      },
+      "attendance": 18532,
+      "capturedAt": "2026-12-13T23:56:54.653Z",
+      "duration": {
+        "minutes": 153,
+        "kind": "estimated"
+      },
+      "startedAt": "20:11"
+    },
+    {
       "eventId": "2026-12-12-espn-tcu-mbb-401918079",
       "metroId": "dallas-fort-worth",
       "date": "2026-12-12",
@@ -20,7 +44,7 @@
         "score": 53
       },
       "attendance": 4886,
-      "capturedAt": "2026-12-13T00:05:33.766Z",
+      "capturedAt": "2026-12-13T23:56:54.653Z",
       "duration": {
         "minutes": 119,
         "kind": "estimated"

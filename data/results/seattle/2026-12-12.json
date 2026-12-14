@@ -4,6 +4,31 @@
   "date": "2026-12-12",
   "results": [
     {
+      "eventId": "2026-12-12-espn-kraken-401892921",
+      "metroId": "seattle",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "climate-pledge-arena",
+      "homeTeamId": "kraken",
+      "home": {
+        "name": "Kraken",
+        "score": 2
+      },
+      "away": {
+        "name": "Predators",
+        "score": 3
+      },
+      "attendance": 17151,
+      "note": "OT",
+      "capturedAt": "2026-12-13T23:56:52.535Z",
+      "duration": {
+        "minutes": 145,
+        "kind": "estimated"
+      },
+      "startedAt": "22:08"
+    },
+    {
       "eventId": "2026-12-12-espn-uw-wbb-401926997",
       "metroId": "seattle",
       "date": "2026-12-12",
@@ -20,12 +45,31 @@
         "score": 58
       },
       "attendance": 2202,
-      "capturedAt": "2026-12-13T00:05:31.660Z",
+      "capturedAt": "2026-12-13T23:56:52.535Z",
       "duration": {
         "minutes": 112,
         "kind": "estimated"
       },
       "startedAt": "17:01"
+    },
+    {
+      "eventId": "2026-12-12-ht-seattle-thunderbirds-1023419",
+      "metroId": "seattle",
+      "date": "2026-12-12",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "accesso-showare-center",
+      "homeTeamId": "seattle-thunderbirds",
+      "home": {
+        "name": "Thunderbirds",
+        "score": 2
+      },
+      "away": {
+        "name": "Americans",
+        "score": 4
+      },
+      "attendance": 5092,
+      "capturedAt": "2026-12-13T23:56:52.537Z"
     }
   ]
 }

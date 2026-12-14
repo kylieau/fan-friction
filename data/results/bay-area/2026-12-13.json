@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-cal-wbb-401918263",
+      "metroId": "bay-area",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "haas-pavilion",
+      "homeTeamId": "cal-wbb",
+      "home": {
+        "name": "California",
+        "score": 66
+      },
+      "away": {
+        "name": "Stanford",
+        "score": 57
+      },
+      "attendance": 5542,
+      "capturedAt": "2026-12-13T23:56:53.925Z",
+      "duration": {
+        "minutes": 124,
+        "kind": "estimated"
+      },
+      "startedAt": "16:03"
+    }
+  ]
+}

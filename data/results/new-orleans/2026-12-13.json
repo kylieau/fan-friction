@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-tulane-wbb-401916063",
+      "metroId": "new-orleans",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "devlin-fieldhouse",
+      "homeTeamId": "tulane-wbb",
+      "home": {
+        "name": "Tulane",
+        "score": 71
+      },
+      "away": {
+        "name": "Louisiana",
+        "score": 60
+      },
+      "attendance": 893,
+      "capturedAt": "2026-12-13T23:57:01.892Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    }
+  ]
+}

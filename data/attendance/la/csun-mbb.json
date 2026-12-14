@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "csun-mbb",
-  "collectedOn": "2026-12-04",
+  "collectedOn": "2026-12-13",
   "games": [
     {
       "teamId": "csun-mbb",
@@ -507,6 +507,17 @@
       "opponent": "Cal Poly",
       "venueId": "premier-america-credit-union-arena",
       "attendance": 923,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "csun-mbb",
+      "season": 2027,
+      "date": "2026-12-12",
+      "start": null,
+      "opponent": "North Dakota",
+      "venueId": "premier-america-credit-union-arena",
+      "attendance": 462,
       "kind": "announced",
       "sourceId": "sidearm"
     }

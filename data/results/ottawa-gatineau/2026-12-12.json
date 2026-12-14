@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "ottawa-gatineau",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-ottawa-senators-401892915",
+      "metroId": "ottawa-gatineau",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "canadian-tire-centre",
+      "homeTeamId": "ottawa-senators",
+      "home": {
+        "name": "Senators",
+        "score": 0
+      },
+      "away": {
+        "name": "Oilers",
+        "score": 1
+      },
+      "attendance": 18056,
+      "note": "OT",
+      "capturedAt": "2026-12-13T23:57:02.390Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "19:15"
+    }
+  ]
+}

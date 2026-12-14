@@ -20,7 +20,7 @@
         "score": 77
       },
       "attendance": 7883,
-      "capturedAt": "2026-12-13T00:05:35.063Z",
+      "capturedAt": "2026-12-13T23:56:55.946Z",
       "duration": {
         "minutes": 141,
         "kind": "estimated"
@@ -44,12 +44,30 @@
         "score": 5
       },
       "attendance": 17850,
-      "capturedAt": "2026-12-13T00:05:35.063Z",
+      "capturedAt": "2026-12-13T23:56:55.946Z",
       "duration": {
         "minutes": 155,
         "kind": "estimated"
       },
       "startedAt": "13:08"
+    },
+    {
+      "eventId": "2026-12-12-espn-revolution-401938766",
+      "metroId": "boston",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gillette-stadium",
+      "homeTeamId": "revolution",
+      "home": {
+        "name": "Revolution",
+        "score": 2
+      },
+      "away": {
+        "name": "Charlotte",
+        "score": 0
+      },
+      "capturedAt": "2026-12-13T23:56:55.946Z"
     }
   ]
 }

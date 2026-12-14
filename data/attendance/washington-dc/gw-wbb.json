@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "washington-dc",
   "teamId": "gw-wbb",
-  "collectedOn": "2026-12-09",
+  "collectedOn": "2026-12-13",
   "games": [
     {
       "teamId": "gw-wbb",
@@ -595,6 +595,17 @@
       "opponent": "Loyola Maryland",
       "venueId": "charles-e-smith-center",
       "attendance": 759,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gw-wbb",
+      "season": 2027,
+      "date": "2026-12-12",
+      "start": null,
+      "opponent": "Rider",
+      "venueId": "charles-e-smith-center",
+      "attendance": 798,
       "kind": "announced",
       "sourceId": "sidearm"
     }

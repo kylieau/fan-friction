@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "bu-mhockey",
-  "collectedOn": "2026-12-12",
+  "collectedOn": "2026-12-13",
   "games": [
     {
       "teamId": "bu-mhockey",
@@ -661,6 +661,17 @@
       "opponent": "Northeastern",
       "venueId": "agganis-arena",
       "attendance": 4471,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-mhockey",
+      "season": 2027,
+      "date": "2026-12-12",
+      "start": null,
+      "opponent": "Northeastern",
+      "venueId": "agganis-arena",
+      "attendance": 4498,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "indianapolis",
   "teamId": "uindy-mbb",
-  "collectedOn": "2026-12-10",
+  "collectedOn": "2026-12-13",
   "games": [
     {
       "teamId": "uindy-mbb",
@@ -518,6 +518,17 @@
       "opponent": "Franklin",
       "venueId": "nicoson-hall",
       "attendance": 309,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uindy-mbb",
+      "season": 2027,
+      "date": "2026-12-12",
+      "start": null,
+      "opponent": "Wis.-Parkside",
+      "venueId": "nicoson-hall",
+      "attendance": 278,
       "kind": "announced",
       "sourceId": "sidearm"
     }

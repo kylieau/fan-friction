@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "pepperdine-wbb",
-  "collectedOn": "2026-12-07",
+  "collectedOn": "2026-12-13",
   "games": [
     {
       "teamId": "pepperdine-wbb",
@@ -540,6 +540,17 @@
       "opponent": "Boise St.",
       "venueId": "the-mountain-at-mullin-park",
       "attendance": 1561,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "pepperdine-wbb",
+      "season": 2027,
+      "date": "2026-12-12",
+      "start": null,
+      "opponent": "Utah Valley",
+      "venueId": "the-mountain-at-mullin-park",
+      "attendance": 362,
       "kind": "announced",
       "sourceId": "sidearm"
     }

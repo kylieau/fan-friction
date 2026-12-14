@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-uh-mbb-401921705",
+      "metroId": "houston",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "toyota-center",
+      "homeTeamId": "uh-mbb",
+      "home": {
+        "name": "Houston",
+        "score": 63
+      },
+      "away": {
+        "name": "LSU",
+        "score": 76
+      },
+      "attendance": 11710,
+      "capturedAt": "2026-12-13T23:57:00.425Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "15:35"
+    },
+    {
+      "eventId": "2026-12-13-espn-uh-wbb-401912974",
+      "metroId": "houston",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "toyota-center",
+      "homeTeamId": "uh-wbb",
+      "home": {
+        "name": "Houston",
+        "score": 49
+      },
+      "away": {
+        "name": "LSU",
+        "score": 94
+      },
+      "capturedAt": "2026-12-13T23:57:00.425Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "dallas-fort-worth",
   "teamId": "uta-wbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-13",
   "games": [
     {
       "teamId": "uta-wbb",
@@ -452,6 +452,17 @@
       "opponent": "LSU-Shreveport",
       "venueId": "college-park-center",
       "attendance": 840,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uta-wbb",
+      "season": 2027,
+      "date": "2026-12-12",
+      "start": null,
+      "opponent": "Stetson",
+      "venueId": "college-park-center",
+      "attendance": 609,
       "kind": "announced",
       "sourceId": "sidearm"
     }

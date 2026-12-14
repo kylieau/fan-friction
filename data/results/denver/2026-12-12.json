@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-12",
+  "results": [
+    {
+      "eventId": "2026-12-12-espn-avalanche-401892919",
+      "metroId": "denver",
+      "date": "2026-12-12",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ball-arena",
+      "homeTeamId": "avalanche",
+      "home": {
+        "name": "Avalanche",
+        "score": 0
+      },
+      "away": {
+        "name": "Capitals",
+        "score": 2
+      },
+      "attendance": 18117,
+      "capturedAt": "2026-12-13T23:57:04.237Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "21:08"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "bu-wbb",
-  "collectedOn": "2026-12-10",
+  "collectedOn": "2026-12-13",
   "games": [
     {
       "teamId": "bu-wbb",
@@ -562,6 +562,17 @@
       "opponent": "New Haven",
       "venueId": "case-gym",
       "attendance": 325,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2027,
+      "date": "2026-12-12",
+      "start": null,
+      "opponent": "Marist",
+      "venueId": "case-gym",
+      "attendance": 362,
       "kind": "announced",
       "sourceId": "sidearm"
     }

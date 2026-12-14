@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-tcu-wbb-401918009",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "schollmaier-arena",
+      "homeTeamId": "tcu-wbb",
+      "home": {
+        "name": "TCU",
+        "score": 66
+      },
+      "away": {
+        "name": "Penn State",
+        "score": 43
+      },
+      "attendance": 2515,
+      "capturedAt": "2026-12-13T23:56:54.653Z",
+      "duration": {
+        "minutes": 106,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    }
+  ]
+}

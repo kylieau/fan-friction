@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "date": "2026-12-28",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "cleveland",
+      "venueId": "city",
+      "date": "2026-12-28",
+      "basis": "forecast",
+      "capturedAt": "2026-12-13T23:37:49.415Z",
+      "feelsLikeHighF": 27.1,
+      "feelsLikeLowF": 10.7,
+      "code": 85,
+      "precipProbability": 26,
+      "precipMm": 5.5
+    }
+  ]
+}
