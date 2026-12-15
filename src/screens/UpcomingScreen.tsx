@@ -1,10 +1,11 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { DEFAULT_METRO, METROS } from '../config/metros';
 import { SearchButton } from '../components/SearchButton';
-import { BookmarkIcon, PeopleIcon, TicketIcon } from '../components/Icons';
+import { PeopleIcon } from '../components/Icons';
 import { ListBand } from '../components/ListBand';
 import { FollowRow, LeadIcon, readPath } from '../components/FollowRow';
-import { PLAN_WORDS, PlanRow, planIcon, planKind, type PlanKind } from '../components/PlanRow';
+import { planIcon, planKind, type PlanKind } from '../components/PlanRow';
+import { SeasonPlayoffCard } from '../components/SeasonPlayoffCard';
 import { useFavoriteRows, type ScheduleRow } from '../components/useFavoriteRows';
 import { useArtistGenres } from '../components/useArtistGenres';
 import { CheckRow, FAVORITE_KINDS, FilterButton, FilterChips, FilterSheet, SheetHeading, favoriteSub, prunePicked, readPicked, toggleIn, writePicked, type Picked } from '../components/FilterSheet';
@@ -13,22 +14,16 @@ import { EditFavoritesSheet } from '../components/EditFavoritesSheet';
 import { favoriteName } from '../components/FavoriteBadge';
 import { friendStubState } from '../components/FeedRow';
 import {
-  answerSeasonPlayoff,
   favoriteDisplayName,
   favoriteKey,
   favoritesOf,
   followingFeedWithStatus,
   getAccount,
   getPersonalLog,
-  getTeamSchedule,
-  seasonPlanEventId,
-  seasonPlayoffGames,
-  TEAMS,
   isFurtherOut,
   isFurtherOutRoom,
   isOutsideGame,
   gameEventId,
-  eventFromGame,
   nightKey,
   scoresForNights,
   subscribeAccount,
@@ -36,8 +31,6 @@ import {
   type CrowdEvent,
   type Favorite,
   type FeedItem,
-  type Plan,
-  type TeamGame,
 } from '../data';
 import { addDays, clockTime, shortLocalDate, timelineGroup } from '../lib/dates';
 import { listTitle } from '../lib/eventTitle';
@@ -55,15 +48,15 @@ const SPAN_DAYS = 60;
 
 type DatePreset = 'all' | '7' | '30' | 'month' | 'custom';
 
-/** The Upcoming filter (build 7, §3.3; mock 12). Session only, like Following's picks were, so it resets when the app closes. */
+/**
+ * The Upcoming filter (build 7, §3.3; mock 12). Session only, like Following's picks were, so it resets when the app
+ * closes. Its Show rows and plan kinds left with the plans (Dec 14, 2026); the kinds row is on Your Plans now.
+ */
 interface UpcomingFilter {
   dates: { preset: DatePreset; from?: string; to?: string };
-  plans: boolean;
-  faves: boolean;
-  planKinds: PlanKind[] | null;
 }
 
-const DEFAULT_FILTER: UpcomingFilter = { dates: { preset: 'all' }, plans: true, faves: true, planKinds: null };
+const DEFAULT_FILTER: UpcomingFilter = { dates: { preset: 'all' } };
 const FILTER_KEY = 'fan-friction:upcoming-filter';
 const FAVES_KEY = 'fan-friction:following-faves-filter';
 
@@ -75,31 +68,21 @@ function readFilter(): UpcomingFilter {
     // Stored JSON is checked piece by piece (Codex, stage 3): a bad piece falls back, and one of the two Show rows stays on.
     const presets: DatePreset[] = ['all', '7', '30', 'month', 'custom'];
     const dates = saved.dates && typeof saved.dates === 'object' && presets.includes(saved.dates.preset) ? saved.dates : DEFAULT_FILTER.dates;
-    const plans = typeof saved.plans === 'boolean' ? saved.plans : true;
-    const faves = typeof saved.faves === 'boolean' ? saved.faves : true;
-    const kinds: PlanKind[] = ['attending', 'watching', 'interested'];
-    const planKinds = Array.isArray(saved.planKinds) ? saved.planKinds.filter((k): k is PlanKind => kinds.includes(k)) : null;
-    return { dates, plans: plans || !faves ? true : plans, faves: faves || !plans ? true : faves, planKinds: planKinds && planKinds.length > 0 && planKinds.length < kinds.length ? planKinds : null };
+    return { dates };
   } catch {
     return DEFAULT_FILTER;
   }
 }
 
-/** The plans window shows three full rows and half the fourth (item 16, Locked: 3.5 rows at the drawn ~69pt); the start value before the rows are measured. */
-const PLANS_WINDOW_PX = 240;
-/** The window scrolls inside itself only past this many plans; with fewer the box is as tall as its rows (mock 28). */
-const PLANS_WINDOW_ROWS = 3;
-
 /**
  * Upcoming (build 7, §3.3; Kylie, Oct 21, 2026: "faves should just be renamed to upcoming"; mocks 08–15; build 7.1,
- * M22 and items 1, 3, 5, 10, 11, 16, Kylie, Oct 23, 2026): what you plan and what you follow, future only. Top to
- * bottom: the YOUR PLANS band (its count when the box scrolls), the plans window (a 240pt box that scrolls inside
- * itself past three plans, season games included; a swipe that starts outside it moves the page), the helper line
- * until three plans, the Today divider, then the sticky YOUR FAVES band over the followed teams, artists and venues
- * by month, with friends' upcoming plans in the same dated list as "Friends · {name} Attending" rows (or a line under
- * the fave's row for the same event). A fave's game that is also a plan carries the plan's small mark. Nothing from
- * before today shows (history is You, Your Stubs and Activity). The filter button sits beside search at search's
- * size; its sheet is Dates, Show, Faves. Rows carry no log buttons (Kylie, Oct 22): they open the event page.
+ * M22 and items 1, 11, 16): what you follow, future only. Your plans moved to You's Your Plans page (Dec 14, 2026; Kylie:
+ * "keep faves on the main tab and then move plans onto You"), so the tab is the sticky YOUR FAVES band over the followed
+ * teams, artists and venues by month, with friends' upcoming plans in the same dated list as "Friends · {name}
+ * Attending" rows (or a line under the fave's row for the same event). A fave's game that is also a plan carries the
+ * plan's small mark. The home playoff card stays on top so a season playoff game still asks from the tab. Nothing from
+ * before today shows. The filter button sits beside search; its sheet is Dates and Faves. Rows carry no log buttons
+ * (Kylie, Oct 22): they open the event page.
  */
 export function UpcomingScreen() {
   const chipRow = useEdgeFade();
@@ -131,34 +114,10 @@ export function UpcomingScreen() {
   const favFilter = useMemo(() => prunePicked(favPicked, favKeys), [favPicked, favKeys.join('|')]);
 
   // Future only (M22): no past rows, so nothing to reach by scrolling up and no Today pill.
-  const { rows, today, events: listed, schedules } = useFavoriteRows(favorites, home, SPAN_DAYS, 0);
+  const { rows, today, events: listed } = useFavoriteRows(favorites, home, SPAN_DAYS, 0);
   const listedById = useMemo(() => new Map(listed.map((e) => [e.id, e])), [listed]);
-  // A schedule-only game's start, from the fave's loaded schedule, for plans the catalog window does not hold (Codex, stage 3).
-  const startByGame = useMemo(() => new Map(rows.flatMap((row) => (row.link && row.start ? [[row.link.game.eventId ?? gameEventId(row.link.game), row.start] as const] : []))), [rows]);
-  // A plan on a game the catalog window does not hold (build 7.3, A1): its event built from the followed team's own
-  // schedule, already loaded, so the row reads "vs Opponent · time · room" like any other, with no read of its own. A
-  // season or watching-season marker names the team and game; any other far-out game is found across the followed
-  // teams' schedules by its event id. A plan on a team she does not follow keeps its stored title.
-  const scheduleEventById = useMemo(() => {
-    const out = new Map<string, CrowdEvent>();
-    for (const plan of log.plans) {
-      if (!plan.eventId || out.has(plan.eventId)) continue;
-      const marker = plan.season ?? plan.watchSeason;
-      const candidates: { teamId: string; games: TeamGame[] | null | undefined }[] = marker ? [{ teamId: marker.teamId, games: schedules.get(marker.teamId) }] : [...schedules.entries()].map(([teamId, games]) => ({ teamId, games }));
-      // Two followed teams against each other both list the game: the home team's schedule wins, whatever the order
-      // of her favorites, since each schedule tells the time on its own team's clock (Codex, 7.3 group 1 review).
-      const matches = candidates.flatMap(({ teamId, games }) => {
-        const game = games?.find((g) => (marker ? g.id === marker.gameId : g.eventId === plan.eventId || gameEventId(g) === plan.eventId));
-        return game ? [{ teamId, game }] : [];
-      });
-      const pick = matches.find((m) => m.game.home) ?? matches[0];
-      const event = pick ? eventFromGame(pick) : null;
-      if (event) out.set(plan.eventId, event);
-    }
-    return out;
-  }, [log.plans, schedules]);
-  const farEventById = useMemo(() => new Map([...scheduleEventById].filter(([id]) => !listedById.has(id))), [scheduleEventById, listedById]);
-  const plans = useMemo(() => log.plans.filter((plan) => plan.date >= today).sort((a, b) => a.date.localeCompare(b.date) || (planStart(a, listedById, startByGame, farEventById) ?? '99').localeCompare(planStart(b, listedById, startByGame, farEventById) ?? '99') || a.title.localeCompare(b.title)), [log, today, listedById, startByGame, farEventById]);
+  // Your plans from today on, only for the plan marks on the faves rows (the list itself is Your Plans, under You).
+  const plans = useMemo(() => log.plans.filter((plan) => plan.date >= today), [log, today]);
 
   // Friends' upcoming plans (M22, item 1): what the feed already returns for approved followees, Interested included;
   // the privacy level is applied inside that read, exactly as Activity's was.
@@ -188,64 +147,33 @@ export function UpcomingScreen() {
     };
   }, [account?.id]);
 
-  // Season tickets (item 15): each season team's schedule, for the home playoff card above Your Plans (20-r2).
-  const seasonTeamIds = (log.seasonTickets ?? []).filter((t) => t.on).map((t) => t.teamId).join(',');
-  const [seasonSchedules, setSeasonSchedules] = useState<Map<string, TeamGame[]>>(new Map());
-  useEffect(() => {
-    let current = true;
-    const ids = seasonTeamIds ? seasonTeamIds.split(',') : [];
-    Promise.all(ids.map(async (teamId) => [teamId, (await getTeamSchedule(teamId)) ?? []] as const)).then((pairs) => current && setSeasonSchedules(new Map(pairs)));
-    return () => {
-      current = false;
-    };
-  }, [seasonTeamIds]);
-  // The earliest unanswered home playoff game across every season team (Codex, steps 9–10: it took the first team's).
-  const playoff = useMemo(() => {
-    const open: { teamId: string; game: TeamGame }[] = [];
-    for (const ticket of log.seasonTickets ?? []) {
-      if (!ticket.on) continue;
-      for (const g of seasonPlayoffGames(seasonSchedules.get(ticket.teamId) ?? [])) {
-        if (g.date >= today && !(ticket.declined ?? []).includes(g.id) && !log.plans.some((plan) => plan.eventId === seasonPlanEventId(g))) open.push({ teamId: ticket.teamId, game: g });
-      }
-    }
-    open.sort((a, b) => (a.game.date + (a.game.start ?? '99')).localeCompare(b.game.date + (b.game.start ?? '99')));
-    return open[0] ?? null;
-  }, [log, seasonSchedules, today]);
-
   // The date range the filter asks for; "All upcoming" is no range at all, so the past stays above the line.
   const range = useMemo(() => dateRange(filter.dates, today), [filter.dates, today]);
   const inRange = (date: string) => !range || (date >= range.from && (!range.to || date <= range.to));
 
-  const shownPlans = filter.plans ? plans.filter((plan) => inRange(plan.date) && (filter.planKinds === null || filter.planKinds.includes(planKind(plan)))) : [];
-  const shownRows = filter.faves ? rows.filter((row) => inRange(row.date) && (favFilter === null || favFilter.has(favoriteKey(row.fav)))) : [];
+  const shownRows = rows.filter((row) => inRange(row.date) && (favFilter === null || favFilter.has(favoriteKey(row.fav))));
 
   const [ratings, setRatings] = useState<Map<string, number>>(new Map());
   useEffect(() => {
     let current = true;
     scoresForNights([
       ...shownRows.flatMap((row) => (row.metroId ? [{ metroId: row.metroId, date: row.date }] : [])),
-      // A quiet Watching Season row shows no tile, so its night is never loaded for a verdict (a season is 162 nights).
-      ...shownPlans.filter((plan) => !(plan.watchSeason && planKind(plan) === 'watching')).map((plan) => ({ metroId: plan.metroId, date: plan.date })),
       ...friendPlans.flatMap((line) => (line.metroId ? [{ metroId: line.metroId, date: line.date }] : [])),
     ]).then((map) => current && setRatings(map));
     return () => {
       current = false;
     };
-  }, [rows, plans, friendPlans, filter, favFilter]);
+  }, [rows, friendPlans, filter, favFilter]);
 
   // What the filter button counts and the chip row names: one chip per thing picked.
   const chips: { key: string; label: string }[] = [];
   if (filter.dates.preset !== 'all') chips.push({ key: 'dates', label: dateLabel(filter.dates) });
-  if (!filter.plans || !filter.faves) chips.push({ key: 'show', label: filter.plans ? 'Your plans only' : 'Faves only' });
-  if (filter.plans && filter.planKinds !== null) chips.push({ key: 'kinds', label: filter.planKinds.map((k) => PLAN_WORDS[k]).join(' / ') });
-  if (filter.faves && favFilter !== null) for (const key of favFilter) {
+  if (favFilter !== null) for (const key of favFilter) {
     const fav = favorites.find((f) => favoriteKey(f) === key);
     if (fav) chips.push({ key: `fav:${key}`, label: favoriteDisplayName(fav) });
   }
   const drop = (key: string) => {
     if (key === 'dates') setFilter({ ...filter, dates: { preset: 'all' } });
-    else if (key === 'show') setFilter({ ...filter, plans: true, faves: true });
-    else if (key === 'kinds') setFilter({ ...filter, planKinds: null });
     else if (key.startsWith('fav:')) setFavPicked(toggleIn(favFilter, key.slice(4), favKeys));
   };
   const clear = () => {
@@ -276,8 +204,7 @@ export function UpcomingScreen() {
   const pressedPlan = pressed ? planByEvent.get(rowEventId(pressed.row) ?? '') : undefined;
   const pressedMark = pressedPlan ? planIcon(planKind(pressedPlan)) : null;
   type Dated = { key: string; date: string; start: string | null; node: ReactNode };
-  const faveItems: Dated[] = filter.faves
-    ? shownRows.map((row) => {
+  const faveItems: Dated[] = shownRows.map((row) => {
         const id = rowEventId(row);
         const plan = id ? planByEvent.get(id) : undefined;
         return {
@@ -295,10 +222,8 @@ export function UpcomingScreen() {
             />
           ),
         };
-      })
-    : [];
-  const friendItems: Dated[] = filter.faves
-    ? friendRows.filter((lines) => inRange(lines[0].date)).map((lines) => {
+      });
+  const friendItems: Dated[] = friendRows.filter((lines) => inRange(lines[0].date)).map((lines) => {
         const line = lines[0];
         const event = line.eventId ? listedById.get(line.eventId) : undefined;
         return {
@@ -307,8 +232,7 @@ export function UpcomingScreen() {
           start: event?.start ?? null,
           node: <FriendRow lines={lines} event={event} rating={line.metroId ? (ratings.get(nightKey(line.metroId, line.date)) ?? null) : null} home={home.id} />,
         };
-      })
-    : [];
+      });
   const dated = [...faveItems, ...friendItems].sort((a, b) => a.date.localeCompare(b.date) || (a.start ?? '99').localeCompare(b.start ?? '99'));
   const months: [string, Dated[]][] = [];
   for (const item of dated) {
@@ -318,40 +242,6 @@ export function UpcomingScreen() {
     else months.push([group, [item]]);
   }
 
-  // The plans window (item 16): the box is capped past three plans, and the cues (count, fades, end line) come on only
-  // when the rows really overrun the cap, measured, not counted (Codex, stage 3). Where it is comes from its scroll.
-  const windowCapped = shownPlans.length > PLANS_WINDOW_ROWS;
-  const box = useRef<HTMLDivElement>(null);
-  const planList = useRef<HTMLUListElement>(null);
-  const [listHeight, setListHeight] = useState(0);
-  // The window is three full plan rows and half the fourth (item 16, Locked: 3.5 rows), measured from the rows
-  // themselves, so a taller season row or a month label inside still leaves half a row showing (Codex, steps 9–10).
-  const [windowPx, setWindowPx] = useState(PLANS_WINDOW_PX);
-  const windowScrolls = windowCapped && listHeight > windowPx;
-  const [boxAt, setBoxAt] = useState<'top' | 'middle' | 'end'>('top');
-  const onBoxScroll = () => {
-    const el = box.current;
-    if (!el) return;
-    const atEnd = el.scrollTop + el.clientHeight >= el.scrollHeight - 2;
-    setBoxAt(el.scrollTop <= 2 ? 'top' : atEnd ? 'end' : 'middle');
-  };
-  useLayoutEffect(() => {
-    const list = planList.current;
-    const measure = () => {
-      setListHeight(list ? Math.round(list.getBoundingClientRect().height) : 0);
-      const rows = list ? ([...list.children].filter((li) => !li.classList.contains('plans-window-month')) as HTMLElement[]) : [];
-      const fourth = rows[PLANS_WINDOW_ROWS];
-      if (fourth) setWindowPx(Math.round(fourth.offsetTop + fourth.offsetHeight / 2));
-      // The box may come back at its top after a filter or a remount: the cues follow where it really is.
-      onBoxScroll();
-    };
-    measure();
-    // Rows that change height (a month label appearing once the box scrolls, a title loading) measure again (Codex, 11 (c)).
-    if (!list || typeof ResizeObserver === 'undefined') return;
-    const watch = new ResizeObserver(measure);
-    watch.observe(list);
-    return () => watch.disconnect();
-  }, [shownPlans.length, windowCapped, windowScrolls]);
   // The YOUR FAVES band pins at the top of the scroll area once the box is gone, with the month band under it
   // (mock 30): the month bands' sticky offset is the band's measured height, watched for changes.
   const scroller = useRef<HTMLDivElement>(null);
@@ -368,20 +258,6 @@ export function UpcomingScreen() {
     return () => watch.disconnect();
   });
 
-  const planRows: ReactNode[] = [];
-  let lastMonth = '';
-  for (const plan of shownPlans) {
-    const month = timelineGroup({ sort: plan.date, label: '', precision: 'day' });
-    // Slim month labels inside the window when the month changes (item 16).
-    if (windowScrolls && lastMonth && month !== lastMonth) planRows.push(<li key={`m:${month}`} className="plans-window-month">{month}</li>);
-    lastMonth = month;
-    planRows.push(
-      <li key={plan.id}>
-        <PlanBandRow plan={plan} event={plan.eventId ? (listedById.get(plan.eventId) ?? farEventById.get(plan.eventId)) : undefined} scheduleEvent={plan.eventId ? scheduleEventById.get(plan.eventId) : undefined} start={planStart(plan, listedById, startByGame, farEventById)} favorites={favorites} rating={ratings.get(nightKey(plan.metroId, plan.date)) ?? null} home={home.id} />
-      </li>,
-    );
-  }
-
   return (
     <div className="screen page timeline-page">
       <div className="you-header">
@@ -392,7 +268,7 @@ export function UpcomingScreen() {
         </span>
       </div>
       <FilterChips chips={chips} onDrop={drop} onClear={clear} scrollRef={chipRow} />
-      {dated.length === 0 && shownPlans.length === 0 && chips.length > 0 ? (
+      {dated.length === 0 && chips.length > 0 ? (
         <div className="card empty-card following-empty">
           <div className="card-title">Nothing matches this filter in the next {SPAN_DAYS} days.</div>
           <button type="button" className="following-empty-link" onClick={clear}>
@@ -402,61 +278,19 @@ export function UpcomingScreen() {
       ) : (
         <div className="timeline-body">
           <div ref={scroller} className="timeline-scroll upcoming-scroll" aria-label="Upcoming">
-            {playoff && filter.plans && (
-              <section className="card playoff-card" aria-label="Home playoff game set">
-                <span className="follow-lead playoff-lead">
-                  <TicketIcon size={13} />
-                  <span className="follow-lead-text">Season Tickets · Playoffs</span>
-                </span>
-                <h2 className="playoff-title">Home Playoff Game Set</h2>
-                <p className="playoff-sub">{[`${playoff.game.opponent} at ${TEAMS[playoff.teamId]?.shortName ?? playoff.teamId}`, [playoff.game.stakes?.round, playoff.game.stakes?.game ? `Game ${playoff.game.stakes.game}` : null].filter(Boolean).join(' '), shortLocalDate(playoff.game.date)].filter(Boolean).join(' · ')}</p>
-                <div className="playoff-actions">
-                  <button type="button" className="gold-button small" onClick={() => answerSeasonPlayoff(playoff.teamId, playoff.game, true)}>
-                    Add as Attending
-                  </button>
-                  <button type="button" className="season-outline-button" onClick={() => answerSeasonPlayoff(playoff.teamId, playoff.game, false)}>
-                    Not this one
-                  </button>
-                </div>
-                <p className="you-fine playoff-note">Seat prefilled from your default; no price (playoffs are billed apart).</p>
-              </section>
+            <SeasonPlayoffCard log={log} today={today} />
+            {favorites.length === 0 && (
+              <div className="card empty-card following-empty upcoming-add-fave">
+                <div className="card-title">No Faves yet</div>
+                <p className="following-empty-sub">Follow a team, artist, or venue to see their games and shows here.</p>
+                <button type="button" className="following-empty-button" onClick={() => setEditingFaves(true)}>
+                  Add a Fave
+                </button>
+              </div>
             )}
-            {filter.plans && (
-              <section className="upcoming-plans" aria-label="Your Plans">
-                {/* The 44pt band strip: a full touch target above the box; the count only when the box scrolls (item 16). */}
-                <div className="upcoming-plans-band">
-                  <ListBand as="h2" label={windowScrolls ? `Your Plans · ${shownPlans.length}` : 'Your Plans'} />
-                </div>
-                {shownPlans.length > 0 ? (
-                  <div className={`plans-window-frame${windowScrolls ? ` scrolls at-${boxAt}` : ''}`}>
-                    <div ref={box} className="plans-window" style={windowCapped ? { maxHeight: windowPx } : undefined} onScroll={windowCapped ? onBoxScroll : undefined}>
-                      <ul ref={planList} className="log-list plans-band-list">{planRows}</ul>
-                      {windowScrolls && <p className="plans-window-end">End of your plans</p>}
-                    </div>
-                  </div>
-                ) : plans.length > 0 ? (
-                  <p className="you-fine plans-band-note">No plans match the filter.</p>
-                ) : (
-                  // The empty line always shows, even with no Faves and no plans (item 3; Kylie, Oct 23, 2026).
-                  <div className="card plans-band-empty">
-                    <BookmarkIcon size={16} />
-                    <span>No upcoming plans. Mark events Attending, Watching, or Interested.</span>
-                  </div>
-                )}
-                {plans.length < 3 && plans.length > 0 && <p className="you-fine plans-band-note">Events you marked Attending, Watching, or Interested. Attending and Watching become stubs in You once they happen.</p>}
-                {favorites.length === 0 && (
-                  <div className="card empty-card following-empty upcoming-add-fave">
-                    <div className="card-title">No Faves yet</div>
-                    <p className="following-empty-sub">Follow a team, artist, or venue to see their games and shows here.</p>
-                    <button type="button" className="following-empty-button" onClick={() => setEditingFaves(true)}>
-                      Add a Fave
-                    </button>
-                  </div>
-                )}
-                {/* Resume Setup (build 7.2, F3): on the empty Upcoming while steps were skipped, behind the setup gate. */}
-                {favorites.length === 0 && plans.length === 0 && <SetupNudge />}
-              </section>
-            )}
+            {/* Resume Setup (build 7.2, F3): on the empty Upcoming while steps were skipped, behind the setup gate. Judged by
+                what this tab shows, since plans left it (Codex, Dec 14 review). */}
+            {favorites.length === 0 && friendItems.length === 0 && <SetupNudge />}
             {/* The Today line is gone (build 7.2, R5b, builder's lean; Kylie, A4: "i dont think we need the today line above
                 your faves"): the date tiles say when, and the YOUR FAVES band carries the swipe-outside-the-box zone (R5f). */}
             {friendsNote && (
@@ -465,7 +299,7 @@ export function UpcomingScreen() {
               </p>
             )}
             {/* Friends' rows stand on their own: the dated list shows with no Faves at all when friends have plans (Codex, stage 3). */}
-            {filter.faves && (favorites.length > 0 || friendItems.length > 0) && (
+            {(favorites.length > 0 || friendItems.length > 0) && (
               <section className="upcoming-faves" aria-label="Your Faves">
                 <div ref={favesBand} className="upcoming-faves-band">
                   <ListBand as="h2" label="Your Faves" />
@@ -523,12 +357,6 @@ export function UpcomingScreen() {
   );
 }
 
-/** A plan's start time: the listing's when the app holds it, else the fave's schedule game's, else what a hand-typed plan carries. */
-function planStart(plan: Plan, listed: ReadonlyMap<string, CrowdEvent>, byGame: ReadonlyMap<string, string>, far: ReadonlyMap<string, CrowdEvent>): string | null {
-  const fromEvent = plan.eventId ? (listed.get(plan.eventId)?.start ?? byGame.get(plan.eventId) ?? far.get(plan.eventId)?.start) : null;
-  return fromEvent ?? plan.manual?.start ?? null;
-}
-
 /**
  * "Friends · Sam R. Attending", "Friends · Sam R., Jo Attending · Priya Watching" (M22): the people by status, in the
  * ladder's order, the status words Title Case (Activity's sentences lowercase theirs; this is a label).
@@ -567,11 +395,6 @@ function FriendRow({ lines, event, rating, home }: { lines: readonly FeedItem[];
       spoken={`${text}, ${event ? listTitle(event) : line.title}, ${shortLocalDate(line.date)}`}
     />
   );
-}
-
-/** A plan in the window (build 7.2, R5a): the Activity row's shape, built in `PlanRow`. */
-function PlanBandRow(props: { plan: Plan; event?: CrowdEvent; scheduleEvent?: CrowdEvent; start: string | null; favorites: readonly Favorite[]; rating: number | null; home: string }) {
-  return <PlanRow {...props} />;
 }
 
 /** A Fave's row: the icon and display name lead (a link to its page), the title from its side, time and venue; a plan mark and a friends line when they apply. */
@@ -634,9 +457,7 @@ function dateLabel(dates: UpcomingFilter['dates']): string {
   }
 }
 
-const PLAN_KINDS: PlanKind[] = ['attending', 'watching', 'interested'];
-
-/** The Filter upcoming sheet (mock 12, Lean): Dates first, Show, Faves checklist, Manage faves ›. Changes apply as tapped. */
+/** The Filter upcoming sheet (mock 12, Lean): Dates first, the Faves checklist, Manage faves ›. Changes apply as tapped. */
 function UpcomingFilterSheet({
   filter,
   onFilter,
@@ -667,12 +488,6 @@ function UpcomingFilterSheet({
     { id: '30', label: 'Next 30 days' },
     { id: 'month', label: 'This month' },
   ];
-  const kinds = filter.planKinds;
-  const toggleKind = (kind: PlanKind) => {
-    if (kinds === null) return onFilter({ ...filter, planKinds: [kind] });
-    const next = kinds.includes(kind) ? kinds.filter((k) => k !== kind) : [...kinds, kind];
-    onFilter({ ...filter, planKinds: next.length === 0 || next.length === PLAN_KINDS.length ? null : next });
-  };
   const shownCount = favPicked === null ? favorites.length : [...favPicked].filter((k) => keys.includes(k)).length;
   return (
     <FilterSheet title="Filter Upcoming" onReset={onReset} onClose={onClose}>
@@ -707,26 +522,7 @@ function UpcomingFilterSheet({
         ))}
       </div>
 
-      <SheetHeading>Show</SheetHeading>
-      <ul className="log-list card sheet-list">
-        {/* One of the two always stays on: unchecking the last one checks the other. */}
-        <CheckRow on={filter.plans} title="Your Plans" sub="Attending, Watching, and Interested" onToggle={() => onFilter({ ...filter, plans: !filter.plans, faves: filter.plans ? true : filter.faves })} />
-        <CheckRow on={filter.faves} title="Faves" sub="Games and shows from what you follow" onToggle={() => onFilter({ ...filter, faves: !filter.faves, plans: filter.faves ? true : filter.plans })} />
-      </ul>
-      {filter.plans && (
-        <div className="pill-row filter-pills" role="group" aria-label="Plan kinds">
-          <button type="button" className="filter-chip" aria-pressed={kinds === null} onClick={() => onFilter({ ...filter, planKinds: null })}>
-            All plans
-          </button>
-          {PLAN_KINDS.map((kind) => (
-            <button key={kind} type="button" className="filter-chip" aria-pressed={kinds !== null && kinds.includes(kind)} onClick={() => toggleKind(kind)}>
-              {PLAN_WORDS[kind]}
-            </button>
-          ))}
-        </div>
-      )}
-
-      {filter.faves && favorites.length > 0 && (
+      {favorites.length > 0 && (
         <>
           <SheetHeading>Faves</SheetHeading>
           <ul className="log-list card sheet-list">

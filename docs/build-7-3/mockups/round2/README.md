@@ -8,3 +8,5 @@ Kylie, Nov 25: split what Upcoming holds (your plans and your faves), and "play 
 - `05` (D): **four tabs in a capsule and the + set apart** at the trailing end (the iOS 26 pattern for one primary action), with A's switch inside Upcoming.
 
 What each reverses: build 7 (Oct 21) put Your Plans on top of Your Faves in one tab (Kylie: "I agree that your plans goes on top of faves"); A and D keep the one tab and only add the switch. Build 7 also locked the center + after research, and rejected "four even tabs with no +" because every log would need a search or a browse; B, C, and D each keep a one-tap + somewhere. C brings back a floating button, which build 7 removed as redundant with the bar's +.
+
+**Decided Dec 14, 2026 (Kylie):** none of the four as drawn. Faves stay on Upcoming and plans move to You ("keep faves on the main tab and then move plans onto You... I don't know that plans makes sense as its own tab"); the tab bar keeps build 7's layout. Built the same day (gap report row 7); the screens are in `after/`.

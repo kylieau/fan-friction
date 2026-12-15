@@ -39,12 +39,12 @@ import { EditFavoritesSheet } from '../components/EditFavoritesSheet';
 import { levelFor } from './SettingsPrivacyScreen';
 
 /**
- * You (build 7, §3.6; Kylie, Oct 21–22, 2026; mocks 27–37): your personal record only, seven pieces top to bottom.
- * A compact header (the avatar opens Profile & Settings, the name, home city, who sees your profile); one Upcoming
- * row, the only place plans appear here; the Flighty-style year card (the fixed big number and four auto-picked
- * stats, no money) with Recap › and Ranks › in its footer and Your year › on its head; a four-stub preview with a
- * plain "See all ›"; the Faves row with "Seen N" each. Brand-new: the card at 0 with a nudge to the "+", no preview,
- * the Faves empty state (Locked). Signed out: the sign-in card on top (Locked).
+ * You (build 7, §3.6; Kylie, Oct 21–22, 2026; mocks 27–37): your personal record only, top to bottom. A compact header
+ * (the avatar opens Profile & Settings, the name, home city, who sees your profile); the Flighty-style year card (the
+ * fixed big number and four auto-picked stats, no money) with Recap › and Ranks › in its footer and Your year › on its
+ * head; a four-stub preview with a plain "See all ›"; the Your Plans row to its page (Dec 14, 2026: plans moved here
+ * from Upcoming); the Faves row. Brand-new: the card at 0 with a nudge to the "+", no preview, the Faves empty state
+ * (Locked). Signed out: the sign-in card on top (Locked).
  */
 export function YouScreen() {
   const log = useSyncExternalStore(subscribePersonalLog, getPersonalLog, getPersonalLog);
@@ -143,25 +143,6 @@ export function YouScreen() {
         </p>
       )}
 
-      {/* 1. The only place plans appear on You: one row to the Upcoming tab. */}
-      {(plans.length > 0 || interestedCount > 0) && (
-        <Link to="/upcoming" className="card you-upcoming-row">
-          <CalendarIcon />
-          {/* A count line, not a heading (build 7.1, item 5): "Upcoming · 2 plans · 1 interested"; one plan keeps its name. */}
-          <span className="you-upcoming-words">
-            <strong>Upcoming</strong>
-            {/* One plan keeps its name only when nothing else has to fit on the line (Codex, stage 3): with an Interested count beside it the title would push the count off the end. */}
-            {plans.length === 1 && interestedCount === 0 && ` · ${plans[0].title} · ${new Date(`${plans[0].date}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'short', timeZone: 'UTC' })}`}
-            {plans.length === 1 && interestedCount > 0 && ' · 1 plan'}
-            {plans.length > 1 && ` · ${plans.length} plans`}
-            {interestedCount > 0 && ` · ${interestedCount} interested`}
-          </span>
-          <span className="add-record-chev" aria-hidden>
-            ›
-          </span>
-        </Link>
-      )}
-
       {/* 3–4. The year card. */}
       <section className="you-block" aria-label="Your Year">
         <div className="you-heading-row year-head">
@@ -232,6 +213,24 @@ export function YouScreen() {
           </ul>
         </section>
       )}
+
+      {/* Your Plans, right under Your Stubs (Dec 14, 2026: plans moved off Upcoming): one row to the Your Plans page,
+          shown at zero too so the page's empty line is reachable once the last plan settles (Codex, Dec 14 review). */}
+      <Link to="/you/plans" className="card you-upcoming-row">
+        <CalendarIcon />
+        {/* A count line, not a heading (build 7.1, item 5): "Your Plans · 2 upcoming · 1 interested"; one plan keeps its name. */}
+        <span className="you-upcoming-words">
+          <strong>Your Plans</strong>
+          {/* One plan keeps its name only when nothing else has to fit on the line (Codex, stage 3): with an Interested count beside it the title would push the count off the end. */}
+          {plans.length === 1 && interestedCount === 0 && ` · ${plans[0].title} · ${new Date(`${plans[0].date}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'short', timeZone: 'UTC' })}`}
+          {plans.length === 1 && interestedCount > 0 && ' · 1 upcoming'}
+          {plans.length > 1 && ` · ${plans.length} upcoming`}
+          {interestedCount > 0 && ` · ${interestedCount} interested`}
+        </span>
+        <span className="add-record-chev" aria-hidden>
+          ›
+        </span>
+      </Link>
 
       {/* 6. Faves, most seen first, "Seen N" each; Edit › opens the favorites editor. */}
       <section className="you-block" aria-labelledby="faves-heading">

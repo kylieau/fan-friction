@@ -101,7 +101,7 @@ function amateurSport(event: CrowdEvent | undefined): string | null {
 }
 
 /**
- * A plan row on Upcoming (build 7.2, R5a, FINAL r3: `docs/build-7-2/mockups/upcoming-plan-rows/r3-final/`, the
+ * A plan row on Your Plans (on Upcoming until Dec 14, 2026; build 7.2, R5a, FINAL r3: `docs/build-7-2/mockups/upcoming-plan-rows/r3-final/`, the
  * detail line in column C of `r5-detail/`; Kylie, Nov 4). The Activity row's skeleton and classes: a date tile; a
  * header line with the status icon (ticket, TV, bookmark) and either the fave's name in blue (a link to its page)
  * or the category in grey; the title with its type icon, from the fave's side for a fave's game; the detail line
@@ -177,7 +177,7 @@ export function PlanRow({ plan, event, scheduleEvent, start, favorites, rating, 
 }
 
 /**
- * A Watching Season game on Upcoming (build 7.2, mock 04, FINAL option 1): one 44pt line, the date as text, the TV
+ * A Watching Season game on Your Plans (build 7.2, mock 04, FINAL option 1): one 44pt line, the date as text, the TV
  * icon, the team in blue (a link to its page) and the opponent from its side, then the time and the spot, Home in
  * grey and a place in bold ink. No tile, no verdict. The row opens the event; nothing is hidden.
  */

@@ -17,6 +17,7 @@ import { FavoritePage } from './screens/FavoritePage';
 import { SeasonTicketsScreen } from './screens/SeasonTicketsScreen';
 import { WatchingSeasonScreen } from './screens/WatchingSeasonScreen';
 import { StubsScreen } from './screens/StubsScreen';
+import { PlansScreen } from './screens/PlansScreen';
 import { TagScreen } from './screens/TagScreen';
 import { ActivityScreen } from './screens/ActivityScreen';
 import { UpcomingScreen } from './screens/UpcomingScreen';
@@ -171,6 +172,7 @@ function Shell() {
           <Route path="/upcoming" element={<UpcomingScreen />} />
           <Route path="/activity" element={<ActivityScreen />} />
           <Route path="/you/stubs" element={<StubsScreen />} />
+          <Route path="/you/plans" element={<PlansScreen />} />
           <Route path="/you/ranks" element={<RanksScreen />} />
           <Route path="/you/recap" element={<RecapScreen />} />
           <Route path="/you/year" element={<YourYearScreen />} />
