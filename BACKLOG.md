@@ -34,6 +34,7 @@ Built Oct 26, 2026 (Kylie: "let's aim for B"): the 39 Broadway houses not on fil
 - **School box-score attendance reader: built Nov 25, 2026 (build 7.3, B2;** `scripts/attendance-sidearm.mjs`, a nightly step; the gap report's row 5). Left from it:
   - **Done Nov 25 (Kylie: yes to the lean; build 7.3, gap report row 6):** a city-only box (hockey) takes the room the game's own listing shows, else, for games older than the listings, the program's one home rink when the box names the city this season's games did; SIDEARM's older layout is read too.
   - **Watch the first week:** the step's log line "Read N pages: kept …" in each nightly; the backfill should finish in about a week (136 programs, 74 sites at the first run). Then count the programs still logging "no stats page" (a third layout, or a site off SIDEARM).
+  - **Checked Dec 14, 2026 (run 49463194234):** the step runs green every night; that night read 244 pages, kept 11 crowds, skipped 4, and 9 sites stopped early (the budget or a refusal; read the per-site lines before changing anything). The ledger holds 124 programs; `data/attendance/` gained about 285 file changes since Nov 26. **14 programs still log "no stats page"** (among them chicago-state-wbb, liu-mbb, delaware-football, texas-state-softball, owu-football): open one of each site's stats pages by hand to see whether it is a third layout or off SIDEARM, then decide whether a reader is worth it.
 - **Ticketmaster paging:** a by-id query over 1,000 results now splits its window in two (New York's Broadway houses reach about 870 a window); one day alone over 1,000 still loses the rest and logs a warning. Watch the New York page count in the nightly log.
 
 ## Room former names, left after the Oct 23 fold
@@ -104,6 +105,12 @@ Kylie answered the open items on Oct 11 (`docs/reviews/build-notes-3-oct11.md`, 
 - **The Oct 13 city builds** (Miami, Ottawa–Gatineau, Indianapolis, Salt Lake City, Edmonton, Washington DC, Cleveland, San Antonio, Portland, Detroit, Pittsburgh, Raleigh–Durham, St. Louis, Denver, plus the Oct 12 ones) are live in `COVERED_METRO_IDS` (40 metros) but marked "not yet approved like K14" under Next. Each needs her approval of its scope.
 
 ## Next
+
+### Plans moved to You (Kylie, Dec 14, 2026; built the same day, `docs/build-7-3/gap-report-7-3.md` row 7)
+- **Builder's calls to show her:** Your Plans is a row on You (under Your Stubs) and its own page, the Your Stubs pattern, since You is one page with no tabs; friends' plans stay on Upcoming (Activity is backward only by M24); the home playoff card shows on both Upcoming and Your Plans; Upcoming's filter is Dates and Faves now (the plan kinds moved to a pill row on Your Plans).
+- **Open for her:** whether Your Plans should be a four-row preview on You (like Your Stubs) instead of a count row; whether "Your Faves" as a band title still earns its place on a tab that holds only faves (and friends' plans); the tab bar alternatives (round 2's B, C and D) are parked, not rejected.
+- **Phone check:** Upcoming with no plans section; You's "Your Plans" row; the Your Plans page with a season ticket on (the 38-game case) and a pending home playoff game.
+- **Older phone checks (moved here from the Nov 23 handoff on Dec 14):** the Nov 11 UCLA stub's one manual tap; on a coming UCLA game, Watching takes the $50 off and Attending brings it back; the first-open flow on a signed-out phone with no home set; hold a faves row on Upcoming for the quick menu; Watching Season on a followed team, then "Games & Spot ›" and This Game Only; a past event's weather card ("What it was at … · estimated"); the day card's sentence on an upcoming date; Crowd Size at a 5,000 minimum showing no 1k or 3k cap rows; the Favorite Cities minus buttons; Getting There on in Settings; the Event Types keys syncing; New York on the Map; with a keyboard, Tab inside About This Verdict, the season sheet, Stub it, Search, Log an Event and a filter sheet stays inside and Escape goes back to the opener; signed in, Settings › Privacy › Change past stubs… (Tab stays inside, Escape returns to the row).
 
 ### Kylie's Nov 19, 2026 notes (two to build, ten to consider)
 
