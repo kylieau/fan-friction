@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "columbia-wbb",
-  "collectedOn": "2026-12-04",
+  "collectedOn": "2026-12-14",
   "games": [
     {
       "teamId": "columbia-wbb",
@@ -474,6 +474,17 @@
       "opponent": "Old Dominion",
       "venueId": "levien-gymnasium",
       "attendance": 723,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "columbia-wbb",
+      "season": 2027,
+      "date": "2026-12-13",
+      "start": null,
+      "opponent": "Seton Hall",
+      "venueId": "levien-gymnasium",
+      "attendance": 842,
       "kind": "announced",
       "sourceId": "sidearm"
     }

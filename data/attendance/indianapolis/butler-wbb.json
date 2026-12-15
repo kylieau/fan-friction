@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "indianapolis",
   "teamId": "butler-wbb",
-  "collectedOn": "2026-12-09",
+  "collectedOn": "2026-12-14",
   "games": [
     {
       "teamId": "butler-wbb",
@@ -639,6 +639,17 @@
       "opponent": "Seton Hall",
       "venueId": "hinkle-fieldhouse",
       "attendance": 1949,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "butler-wbb",
+      "season": 2027,
+      "date": "2026-12-13",
+      "start": null,
+      "opponent": "Indiana St.",
+      "venueId": "hinkle-fieldhouse",
+      "attendance": 1147,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -20,12 +20,36 @@
         "score": 1
       },
       "attendance": 18800,
-      "capturedAt": "2026-12-13T23:57:03.577Z",
+      "capturedAt": "2026-12-15T04:51:07.959Z",
       "duration": {
         "minutes": 149,
         "kind": "estimated"
       },
       "startedAt": "13:08"
+    },
+    {
+      "eventId": "2026-12-13-espn-unc-wbb-401918261",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carmichael-arena",
+      "homeTeamId": "unc-wbb",
+      "home": {
+        "name": "North Carolina",
+        "score": 68
+      },
+      "away": {
+        "name": "NC State",
+        "score": 49
+      },
+      "attendance": 3078,
+      "capturedAt": "2026-12-15T04:51:07.959Z",
+      "duration": {
+        "minutes": 106,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
     }
   ]
 }

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-sac-state-mbb-401920352",
+      "metroId": "sacramento",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hornet-pavilion",
+      "homeTeamId": "sac-state-mbb",
+      "home": {
+        "name": "Sacramento St",
+        "score": 63
+      },
+      "away": {
+        "name": "Pepperdine",
+        "score": 76
+      },
+      "attendance": 1831,
+      "capturedAt": "2026-12-15T04:51:04.398Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "17:02"
+    },
+    {
+      "eventId": "2026-12-13-espn-sacramento-kings-401910103",
+      "metroId": "sacramento",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "golden-1-center",
+      "homeTeamId": "sacramento-kings",
+      "home": {
+        "name": "Sac Kings",
+        "score": 110
+      },
+      "away": {
+        "name": "Pelicans",
+        "score": 122
+      },
+      "attendance": 16244,
+      "capturedAt": "2026-12-15T04:51:04.398Z",
+      "duration": {
+        "minutes": 140,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    },
+    {
+      "eventId": "2026-12-13-espn-uc-davis-wbb-401920471",
+      "metroId": "sacramento",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "university-credit-union-center",
+      "homeTeamId": "uc-davis-wbb",
+      "home": {
+        "name": "UC Davis",
+        "score": 68
+      },
+      "away": {
+        "name": "Montana",
+        "score": 74
+      },
+      "attendance": 572,
+      "capturedAt": "2026-12-15T04:51:04.398Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "17:05"
+    }
+  ]
+}

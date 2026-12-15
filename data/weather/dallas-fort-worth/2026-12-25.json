@@ -51,6 +51,18 @@
       "code": 71,
       "precipProbability": 27,
       "precipMm": 1.5
+    },
+    {
+      "metroId": "dallas-fort-worth",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "forecast",
+      "capturedAt": "2026-12-15T04:31:36.517Z",
+      "feelsLikeHighF": 47.1,
+      "feelsLikeLowF": 35.1,
+      "code": 0,
+      "precipProbability": 6,
+      "precipMm": 0
     }
   ]
 }

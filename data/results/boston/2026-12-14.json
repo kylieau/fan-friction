@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "eventId": "2026-12-14-espn-celtics-401910107",
+      "metroId": "boston",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "celtics",
+      "home": {
+        "name": "Celtics",
+        "score": 134
+      },
+      "away": {
+        "name": "Wizards",
+        "score": 103
+      },
+      "attendance": 19156,
+      "capturedAt": "2026-12-15T04:51:01.384Z",
+      "duration": {
+        "minutes": 134,
+        "kind": "estimated"
+      },
+      "startedAt": "19:43"
+    }
+  ]
+}

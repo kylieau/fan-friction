@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "st-louis",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-blues-401892925",
+      "metroId": "st-louis",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "enterprise-center",
+      "homeTeamId": "blues",
+      "home": {
+        "name": "Blues",
+        "score": 2
+      },
+      "away": {
+        "name": "Lightning",
+        "score": 7
+      },
+      "attendance": 18096,
+      "capturedAt": "2026-12-15T04:51:08.229Z",
+      "duration": {
+        "minutes": 161,
+        "kind": "estimated"
+      },
+      "startedAt": "20:08"
+    }
+  ]
+}

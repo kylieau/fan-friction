@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "eventId": "2026-12-14-espn-belmont-mbb-401920764",
+      "metroId": "nashville",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "curb-event-center",
+      "homeTeamId": "belmont-mbb",
+      "home": {
+        "name": "Belmont",
+        "score": 81
+      },
+      "away": {
+        "name": "Charleston",
+        "score": 74
+      },
+      "attendance": 1174,
+      "capturedAt": "2026-12-15T04:51:03.433Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "19:34"
+    },
+    {
+      "eventId": "2026-12-14-espn-lipscomb-wbb-401916075",
+      "metroId": "nashville",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "allen-arena",
+      "homeTeamId": "lipscomb-wbb",
+      "home": {
+        "name": "Lipscomb",
+        "score": 60
+      },
+      "away": {
+        "name": "Samford",
+        "score": 64
+      },
+      "attendance": 807,
+      "capturedAt": "2026-12-15T04:51:03.433Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "19:03"
+    }
+  ]
+}

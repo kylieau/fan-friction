@@ -51,6 +51,18 @@
       "code": 61,
       "precipProbability": 34,
       "precipMm": 11.9
+    },
+    {
+      "metroId": "atlanta",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "forecast",
+      "capturedAt": "2026-12-15T04:30:16.345Z",
+      "feelsLikeHighF": 35,
+      "feelsLikeLowF": 23.9,
+      "code": 3,
+      "precipProbability": 24,
+      "precipMm": 0
     }
   ]
 }

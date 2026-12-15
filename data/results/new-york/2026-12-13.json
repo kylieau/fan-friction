@@ -20,7 +20,7 @@
         "score": 115
       },
       "attendance": 17548,
-      "capturedAt": "2026-12-13T23:56:53.137Z",
+      "capturedAt": "2026-12-15T04:50:58.820Z",
       "duration": {
         "minutes": 141,
         "kind": "estimated"
@@ -44,12 +44,36 @@
         "score": 24
       },
       "attendance": 72926,
-      "capturedAt": "2026-12-13T23:56:53.137Z",
+      "capturedAt": "2026-12-15T04:50:58.820Z",
       "duration": {
         "minutes": 201,
         "kind": "estimated"
       },
       "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-13-espn-ny-rangers-401892923",
+      "metroId": "new-york",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "ny-rangers",
+      "home": {
+        "name": "Rangers",
+        "score": 2
+      },
+      "away": {
+        "name": "Blue Jackets",
+        "score": 1
+      },
+      "attendance": 18006,
+      "capturedAt": "2026-12-15T04:50:58.820Z",
+      "duration": {
+        "minutes": 159,
+        "kind": "estimated"
+      },
+      "startedAt": "18:08"
     },
     {
       "eventId": "2026-12-13-espn-rutgers-wbb-401913013",
@@ -68,7 +92,7 @@
         "score": 45
       },
       "attendance": 1590,
-      "capturedAt": "2026-12-13T23:56:53.137Z",
+      "capturedAt": "2026-12-15T04:50:58.820Z",
       "duration": {
         "minutes": 109,
         "kind": "estimated"

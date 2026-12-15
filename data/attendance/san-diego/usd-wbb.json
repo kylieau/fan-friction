@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "usd-wbb",
-  "collectedOn": "2026-12-13",
+  "collectedOn": "2026-12-14",
   "games": [
     {
       "teamId": "usd-wbb",
@@ -595,6 +595,17 @@
       "opponent": "Oral Roberts",
       "venueId": "jenny-craig-pavilion",
       "attendance": 161,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-wbb",
+      "season": 2027,
+      "date": "2026-12-13",
+      "start": null,
+      "opponent": "Washington St.",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 225,
       "kind": "announced",
       "sourceId": "sidearm"
     }

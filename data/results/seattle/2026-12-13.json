@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-seahawks-401873121",
+      "metroId": "seattle",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lumen-field",
+      "homeTeamId": "seahawks",
+      "home": {
+        "name": "Seahawks",
+        "score": 38
+      },
+      "away": {
+        "name": "Giants",
+        "score": 10
+      },
+      "attendance": 68666,
+      "capturedAt": "2026-12-15T04:50:58.377Z",
+      "duration": {
+        "minutes": 182,
+        "kind": "estimated"
+      },
+      "startedAt": "16:26"
+    },
+    {
+      "eventId": "2026-12-13-espn-uw-mbb-401921890",
+      "metroId": "seattle",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "alaska-airlines-arena",
+      "homeTeamId": "uw-mbb",
+      "home": {
+        "name": "Washington",
+        "score": 78
+      },
+      "away": {
+        "name": "UCLA",
+        "score": 91
+      },
+      "attendance": 8425,
+      "capturedAt": "2026-12-15T04:50:58.377Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "20:07"
+    },
+    {
+      "eventId": "2026-12-13-ht-everett-silvertips-1023423",
+      "metroId": "seattle",
+      "date": "2026-12-13",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "angel-of-the-winds-arena",
+      "homeTeamId": "everett-silvertips",
+      "home": {
+        "name": "Silvertips",
+        "score": 2
+      },
+      "away": {
+        "name": "Vees",
+        "score": 5
+      },
+      "attendance": 5969,
+      "capturedAt": "2026-12-15T04:50:58.379Z"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "long-beach-state-wbb",
-  "collectedOn": "2026-12-10",
+  "collectedOn": "2026-12-14",
   "games": [
     {
       "teamId": "long-beach-state-wbb",
@@ -540,6 +540,17 @@
       "opponent": "Idaho",
       "venueId": "walter-pyramid",
       "attendance": 580,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "long-beach-state-wbb",
+      "season": 2027,
+      "date": "2026-12-13",
+      "start": null,
+      "opponent": "LMU (CA)",
+      "venueId": "walter-pyramid",
+      "attendance": 550,
       "kind": "announced",
       "sourceId": "sidearm"
     }

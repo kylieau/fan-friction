@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-lutheran-wbb",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-14",
   "games": [
     {
       "teamId": "cal-lutheran-wbb",
@@ -496,6 +496,17 @@
       "opponent": "Caltech",
       "venueId": "gilbert-arena",
       "attendance": 62,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2027,
+      "date": "2026-12-13",
+      "start": null,
+      "opponent": "McMurry",
+      "venueId": "gilbert-arena",
+      "attendance": 67,
       "kind": "announced",
       "sourceId": "sidearm"
     }

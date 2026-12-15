@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "eventId": "2026-12-14-espn-flyers-401892927",
+      "metroId": "philadelphia",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "flyers",
+      "home": {
+        "name": "Flyers",
+        "score": 4
+      },
+      "away": {
+        "name": "Panthers",
+        "score": 3
+      },
+      "attendance": 17843,
+      "note": "SO",
+      "capturedAt": "2026-12-15T04:51:01.669Z",
+      "duration": {
+        "minutes": 168,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

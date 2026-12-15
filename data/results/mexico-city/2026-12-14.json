@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "metroId": "mexico-city",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "eventId": "2026-12-14-espn-america-femenil-401932075",
+      "metroId": "mexico-city",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "estadio-banorte",
+      "homeTeamId": "america-femenil",
+      "home": {
+        "name": "América",
+        "score": 4
+      },
+      "away": {
+        "name": "Pumas",
+        "score": 0
+      },
+      "capturedAt": "2026-12-15T04:51:04.628Z"
+    },
+    {
+      "eventId": "2026-12-14-espn-capitanes-401914699",
+      "metroId": "mexico-city",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "arena-cdmx",
+      "homeTeamId": "capitanes",
+      "home": {
+        "name": "Mexico City Capitanes",
+        "score": 124
+      },
+      "away": {
+        "name": "Hustle",
+        "score": 120
+      },
+      "capturedAt": "2026-12-15T04:51:04.628Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "21:04"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "chicago",
   "teamId": "loyola-chicago-wbb",
-  "collectedOn": "2026-12-03",
+  "collectedOn": "2026-12-14",
   "games": [
     {
       "teamId": "loyola-chicago-wbb",
@@ -584,6 +584,17 @@
       "opponent": "Richmond",
       "venueId": "gentile-arena",
       "attendance": 307,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2027,
+      "date": "2026-12-13",
+      "start": null,
+      "opponent": "UIC",
+      "venueId": "gentile-arena",
+      "attendance": 261,
       "kind": "announced",
       "sourceId": "sidearm"
     }

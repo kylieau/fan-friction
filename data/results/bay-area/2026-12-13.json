@@ -20,12 +20,36 @@
         "score": 57
       },
       "attendance": 5542,
-      "capturedAt": "2026-12-13T23:56:53.925Z",
+      "capturedAt": "2026-12-15T04:50:59.440Z",
       "duration": {
         "minutes": 124,
         "kind": "estimated"
       },
       "startedAt": "16:03"
+    },
+    {
+      "eventId": "2026-12-13-espn-sf-49ers-401873120",
+      "metroId": "bay-area",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "levis-stadium",
+      "homeTeamId": "sf-49ers",
+      "home": {
+        "name": "49ers",
+        "score": 27
+      },
+      "away": {
+        "name": "Rams",
+        "score": 12
+      },
+      "attendance": 71873,
+      "capturedAt": "2026-12-15T04:50:59.440Z",
+      "duration": {
+        "minutes": 174,
+        "kind": "estimated"
+      },
+      "startedAt": "16:26"
     }
   ]
 }

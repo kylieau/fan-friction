@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-12-29",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "columbus",
+      "venueId": "city",
+      "date": "2026-12-29",
+      "basis": "forecast",
+      "capturedAt": "2026-12-15T04:35:12.637Z",
+      "feelsLikeHighF": 33.2,
+      "feelsLikeLowF": 27.9,
+      "code": 51,
+      "precipProbability": 16,
+      "precipMm": 0.5
+    }
+  ]
+}

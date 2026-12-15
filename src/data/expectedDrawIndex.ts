@@ -75118,8 +75118,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "bay-area",
     "teamId": "sf-49ers",
     "season": 2027,
-    "level": 1.007,
-    "games": 3
+    "level": 1.005,
+    "games": 4
   },
   {
     "metroId": "bay-area",
@@ -75263,6 +75263,13 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
   },
   {
     "metroId": "boston",
+    "teamId": "celtics",
+    "season": 2027,
+    "level": 1,
+    "games": 10
+  },
+  {
+    "metroId": "boston",
     "teamId": "patriots",
     "season": 2027,
     "level": 1,
@@ -75294,14 +75301,14 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "bulls",
     "season": 2027,
     "level": 0.974,
-    "games": 11
+    "games": 13
   },
   {
     "metroId": "chicago",
     "teamId": "chicago-wolves",
     "season": 2026,
-    "level": 0.872,
-    "games": 14
+    "level": 0.989,
+    "games": 15
   },
   {
     "metroId": "chicago",
@@ -75328,8 +75335,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "chicago",
     "teamId": "loyola-chicago-wbb",
     "season": 2027,
-    "level": 0.544,
-    "games": 6
+    "level": 0.612,
+    "games": 7
   },
   {
     "metroId": "chicago",
@@ -75440,8 +75447,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "dallas-fort-worth",
     "teamId": "mavericks",
     "season": 2027,
-    "level": 0.958,
-    "games": 13
+    "level": 0.956,
+    "games": 14
   },
   {
     "metroId": "dallas-fort-worth",
@@ -75504,7 +75511,7 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "avalanche",
     "season": 2028,
     "level": 1.001,
-    "games": 11
+    "games": 12
   },
   {
     "metroId": "denver",
@@ -75524,8 +75531,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "detroit",
     "teamId": "detroit-mercy-wbb",
     "season": 2027,
-    "level": 1.407,
-    "games": 5
+    "level": 1.307,
+    "games": 6
   },
   {
     "metroId": "detroit",
@@ -75560,7 +75567,7 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "pistons",
     "season": 2027,
     "level": 1.031,
-    "games": 11
+    "games": 12
   },
   {
     "metroId": "detroit",
@@ -75608,8 +75615,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "houston",
     "teamId": "rockets",
     "season": 2027,
-    "level": 1.05,
-    "games": 14
+    "level": 1,
+    "games": 15
   },
   {
     "metroId": "houston",
@@ -75650,8 +75657,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "indianapolis",
     "teamId": "butler-wbb",
     "season": 2027,
-    "level": 1.047,
-    "games": 6
+    "level": 0.906,
+    "games": 7
   },
   {
     "metroId": "indianapolis",
@@ -75666,6 +75673,13 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "season": 2027,
     "level": 1.001,
     "games": 3
+  },
+  {
+    "metroId": "la",
+    "teamId": "cal-state-fullerton-wbb",
+    "season": 2027,
+    "level": 0.987,
+    "games": 5
   },
   {
     "metroId": "la",
@@ -75701,6 +75715,13 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "season": 2027,
     "level": 1.003,
     "games": 11
+  },
+  {
+    "metroId": "la",
+    "teamId": "long-beach-state-wbb",
+    "season": 2027,
+    "level": 0.945,
+    "games": 5
   },
   {
     "metroId": "la",
@@ -75783,8 +75804,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "las-vegas",
     "teamId": "raiders",
     "season": 2027,
-    "level": 1.001,
-    "games": 3
+    "level": 1.004,
+    "games": 4
   },
   {
     "metroId": "las-vegas",
@@ -75952,7 +75973,7 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "canadiens",
     "season": 2028,
     "level": 0.997,
-    "games": 16
+    "games": 17
   },
   {
     "metroId": "montreal",
@@ -75965,8 +75986,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "nashville",
     "teamId": "belmont-mbb",
     "season": 2027,
-    "level": 0.823,
-    "games": 5
+    "level": 0.771,
+    "games": 6
   },
   {
     "metroId": "nashville",
@@ -75980,6 +76001,13 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "lipscomb-mbb",
     "season": 2027,
     "level": 0.801,
+    "games": 5
+  },
+  {
+    "metroId": "nashville",
+    "teamId": "lipscomb-wbb",
+    "season": 2027,
+    "level": 3.262,
     "games": 5
   },
   {
@@ -76096,6 +76124,13 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
   },
   {
     "metroId": "new-york",
+    "teamId": "columbia-wbb",
+    "season": 2027,
+    "level": 1.593,
+    "games": 5
+  },
+  {
+    "metroId": "new-york",
     "teamId": "devils",
     "season": 2028,
     "level": 1,
@@ -76169,7 +76204,7 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "ny-rangers",
     "season": 2028,
     "level": 1,
-    "games": 14
+    "games": 15
   },
   {
     "metroId": "new-york",
@@ -76210,8 +76245,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "ottawa-gatineau",
     "teamId": "ottawa-senators",
     "season": 2028,
-    "level": 0.95,
-    "games": 16
+    "level": 0.951,
+    "games": 17
   },
   {
     "metroId": "philadelphia",
@@ -76231,8 +76266,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "philadelphia",
     "teamId": "flyers",
     "season": 2028,
-    "level": 1.024,
-    "games": 13
+    "level": 1.022,
+    "games": 14
   },
   {
     "metroId": "philadelphia",
@@ -76337,7 +76372,7 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "suns",
     "season": 2027,
     "level": 1,
-    "games": 14
+    "games": 15
   },
   {
     "metroId": "phoenix",
@@ -76420,8 +76455,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "season": 2027,
-    "level": 0.963,
-    "games": 9
+    "level": 1.002,
+    "games": 10
   },
   {
     "metroId": "portland",
@@ -76511,8 +76546,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "raleigh-durham",
     "teamId": "unc-wbb",
     "season": 2027,
-    "level": 0.812,
-    "games": 7
+    "level": 0.843,
+    "games": 8
   },
   {
     "metroId": "sacramento",
@@ -76532,8 +76567,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "sacramento",
     "teamId": "sacramento-kings",
     "season": 2027,
-    "level": 0.868,
-    "games": 14
+    "level": 0.873,
+    "games": 15
   },
   {
     "metroId": "sacramento",
@@ -76546,7 +76581,14 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "sacramento",
     "teamId": "uc-davis-mbb",
     "season": 2027,
-    "level": 0.933,
+    "level": 0.899,
+    "games": 6
+  },
+  {
+    "metroId": "sacramento",
+    "teamId": "uc-davis-wbb",
+    "season": 2027,
+    "level": 0.827,
     "games": 5
   },
   {
@@ -76561,7 +76603,7 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "utah-jazz",
     "season": 2027,
     "level": 0.983,
-    "games": 14
+    "games": 15
   },
   {
     "metroId": "salt-lake-city",
@@ -76595,8 +76637,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "san-antonio",
     "teamId": "spurs",
     "season": 2027,
-    "level": 1.011,
-    "games": 12
+    "level": 1.01,
+    "games": 13
   },
   {
     "metroId": "san-antonio",
@@ -76658,15 +76700,15 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "san-diego",
     "teamId": "usd-wbb",
     "season": 2027,
-    "level": 0.822,
-    "games": 6
+    "level": 0.578,
+    "games": 7
   },
   {
     "metroId": "seattle",
     "teamId": "everett-silvertips",
     "season": 2027,
-    "level": 1.081,
-    "games": 10
+    "level": 1.087,
+    "games": 11
   },
   {
     "metroId": "seattle",
@@ -76679,8 +76721,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "seattle",
     "teamId": "seahawks",
     "season": 2027,
-    "level": 1,
-    "games": 5
+    "level": 0.999,
+    "games": 6
   },
   {
     "metroId": "seattle",
@@ -76698,6 +76740,13 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
   },
   {
     "metroId": "seattle",
+    "teamId": "uw-mbb",
+    "season": 2027,
+    "level": 0.928,
+    "games": 5
+  },
+  {
+    "metroId": "seattle",
     "teamId": "uw-wbb",
     "season": 2027,
     "level": 0.656,
@@ -76708,7 +76757,7 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "blues",
     "season": 2028,
     "level": 1,
-    "games": 16
+    "games": 17
   },
   {
     "metroId": "st-louis",
@@ -76728,8 +76777,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "st-louis",
     "teamId": "siue-mbb",
     "season": 2027,
-    "level": 0.799,
-    "games": 7
+    "level": 0.82,
+    "games": 8
   },
   {
     "metroId": "st-louis",
@@ -76756,15 +76805,15 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "toronto",
     "teamId": "maple-leafs",
     "season": 2028,
-    "level": 1.012,
-    "games": 15
+    "level": 1.009,
+    "games": 16
   },
   {
     "metroId": "toronto",
     "teamId": "marlies",
     "season": 2027,
-    "level": 0.965,
-    "games": 10
+    "level": 0.945,
+    "games": 11
   },
   {
     "metroId": "toronto",
@@ -76791,8 +76840,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "vancouver",
     "teamId": "vancouver-giants",
     "season": 2027,
-    "level": 1.044,
-    "games": 10
+    "level": 1.059,
+    "games": 11
   },
   {
     "metroId": "washington-dc",
@@ -76819,8 +76868,8 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "metroId": "washington-dc",
     "teamId": "georgetown-wbb",
     "season": 2027,
-    "level": 0.603,
-    "games": 5
+    "level": 0.579,
+    "games": 6
   },
   {
     "metroId": "washington-dc",
@@ -79000,8 +79049,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "bay-area",
     "teamId": "sf-49ers",
     "opponent": "rams",
-    "ratio": 1,
-    "games": 2
+    "ratio": 1.001,
+    "games": 3
   },
   {
     "metroId": "bay-area",
@@ -81150,7 +81199,7 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "teamId": "celtics",
     "opponent": "wizards",
     "ratio": 1,
-    "games": 3
+    "games": 4
   },
   {
     "metroId": "boston",
@@ -81835,8 +81884,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "chicago",
     "teamId": "bulls",
     "opponent": "heat",
-    "ratio": 1.031,
-    "games": 4
+    "ratio": 1.006,
+    "games": 5
   },
   {
     "metroId": "chicago",
@@ -81934,7 +81983,7 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "teamId": "bulls",
     "opponent": "rockets",
     "ratio": 1.016,
-    "games": 2
+    "games": 3
   },
   {
     "metroId": "chicago",
@@ -82157,8 +82206,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "chicago",
     "teamId": "chicago-wolves",
     "opponent": "admirals",
-    "ratio": 1.037,
-    "games": 20
+    "ratio": 1.043,
+    "games": 21
   },
   {
     "metroId": "chicago",
@@ -84831,8 +84880,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "dallas-fort-worth",
     "teamId": "mavericks",
     "opponent": "bucks",
-    "ratio": 0.988,
-    "games": 3
+    "ratio": 0.981,
+    "games": 4
   },
   {
     "metroId": "dallas-fort-worth",
@@ -85853,8 +85902,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "denver",
     "teamId": "avalanche",
     "opponent": "mammoth",
-    "ratio": 1.001,
-    "games": 2
+    "ratio": 1,
+    "games": 3
   },
   {
     "metroId": "denver",
@@ -87106,8 +87155,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "detroit",
     "teamId": "pistons",
     "opponent": "nets",
-    "ratio": 1,
-    "games": 3
+    "ratio": 1.008,
+    "games": 4
   },
   {
     "metroId": "detroit",
@@ -88555,8 +88604,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "houston",
     "teamId": "rockets",
     "opponent": "knicks",
-    "ratio": 1.003,
-    "games": 3
+    "ratio": 1.002,
+    "games": 4
   },
   {
     "metroId": "houston",
@@ -88989,8 +89038,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "indianapolis",
     "teamId": "butler-wbb",
     "opponent": "indiana-st",
-    "ratio": 1,
-    "games": 2
+    "ratio": 0.967,
+    "games": 3
   },
   {
     "metroId": "indianapolis",
@@ -93399,8 +93448,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "las-vegas",
     "teamId": "raiders",
     "opponent": "chargers",
-    "ratio": 0.999,
-    "games": 2
+    "ratio": 1.001,
+    "games": 3
   },
   {
     "metroId": "las-vegas",
@@ -97046,8 +97095,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "montreal",
     "teamId": "canadiens",
     "opponent": "oilers",
-    "ratio": 1.001,
-    "games": 2
+    "ratio": 1,
+    "games": 3
   },
   {
     "metroId": "montreal",
@@ -100763,8 +100812,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "new-york",
     "teamId": "ny-rangers",
     "opponent": "blue-jackets",
-    "ratio": 0.997,
-    "games": 3
+    "ratio": 0.998,
+    "games": 4
   },
   {
     "metroId": "new-york",
@@ -102072,8 +102121,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "ottawa-gatineau",
     "teamId": "ottawa-senators",
     "opponent": "sabres",
-    "ratio": 1.015,
-    "games": 4
+    "ratio": 1.007,
+    "games": 5
   },
   {
     "metroId": "ottawa-gatineau",
@@ -102422,8 +102471,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "philadelphia",
     "teamId": "flyers",
     "opponent": "panthers",
-    "ratio": 1.052,
-    "games": 3
+    "ratio": 1.028,
+    "games": 4
   },
   {
     "metroId": "philadelphia",
@@ -103977,7 +104026,7 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "teamId": "suns",
     "opponent": "hawks",
     "ratio": 1,
-    "games": 2
+    "games": 3
   },
   {
     "metroId": "phoenix",
@@ -105467,8 +105516,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "portland",
     "teamId": "portland-winterhawks",
     "opponent": "thunderbirds",
-    "ratio": 1.087,
-    "games": 9
+    "ratio": 1.086,
+    "games": 10
   },
   {
     "metroId": "portland",
@@ -106845,6 +106894,13 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
   {
     "metroId": "raleigh-durham",
     "teamId": "unc-wbb",
+    "opponent": "nc-state",
+    "ratio": 1.171,
+    "games": 2
+  },
+  {
+    "metroId": "raleigh-durham",
+    "teamId": "unc-wbb",
     "opponent": "unc-greensboro",
     "ratio": 0.933,
     "games": 2
@@ -107315,8 +107371,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "sacramento",
     "teamId": "sacramento-kings",
     "opponent": "pelicans",
-    "ratio": 0.954,
-    "games": 4
+    "ratio": 0.963,
+    "games": 5
   },
   {
     "metroId": "sacramento",
@@ -107973,8 +108029,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "salt-lake-city",
     "teamId": "utah-jazz",
     "opponent": "timberwolves",
-    "ratio": 1,
-    "games": 4
+    "ratio": 0.997,
+    "games": 5
   },
   {
     "metroId": "salt-lake-city",
@@ -108505,8 +108561,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "san-antonio",
     "teamId": "spurs",
     "opponent": "clippers",
-    "ratio": 1.016,
-    "games": 4
+    "ratio": 1.014,
+    "games": 5
   },
   {
     "metroId": "san-antonio",
@@ -109709,8 +109765,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "san-diego",
     "teamId": "usd-wbb",
     "opponent": "washington-st",
-    "ratio": 1.306,
-    "games": 2
+    "ratio": 1.095,
+    "games": 3
   },
   {
     "metroId": "san-diego",
@@ -109891,8 +109947,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "seattle",
     "teamId": "everett-silvertips",
     "opponent": "vees",
-    "ratio": 1.014,
-    "games": 2
+    "ratio": 1.03,
+    "games": 3
   },
   {
     "metroId": "seattle",
@@ -110380,6 +110436,13 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
   {
     "metroId": "seattle",
     "teamId": "seahawks",
+    "opponent": "giants",
+    "ratio": 0.999,
+    "games": 2
+  },
+  {
+    "metroId": "seattle",
+    "teamId": "seahawks",
     "opponent": "rams",
     "ratio": 1,
     "games": 2
@@ -110745,8 +110808,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "seattle",
     "teamId": "uw-mbb",
     "opponent": "ucla",
-    "ratio": 0.987,
-    "games": 3
+    "ratio": 1.019,
+    "games": 4
   },
   {
     "metroId": "seattle",
@@ -110927,8 +110990,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "st-louis",
     "teamId": "blues",
     "opponent": "lightning",
-    "ratio": 0.997,
-    "games": 2
+    "ratio": 1.003,
+    "games": 3
   },
   {
     "metroId": "st-louis",
@@ -111340,8 +111403,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "st-louis",
     "teamId": "siue-mbb",
     "opponent": "mo-baptist",
-    "ratio": 0.945,
-    "games": 2
+    "ratio": 0.961,
+    "games": 3
   },
   {
     "metroId": "st-louis",
@@ -112180,8 +112243,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "toronto",
     "teamId": "maple-leafs",
     "opponent": "ducks",
-    "ratio": 0.996,
-    "games": 2
+    "ratio": 0.995,
+    "games": 3
   },
   {
     "metroId": "toronto",
@@ -112369,8 +112432,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "toronto",
     "teamId": "marlies",
     "opponent": "crunch",
-    "ratio": 0.942,
-    "games": 5
+    "ratio": 0.919,
+    "games": 6
   },
   {
     "metroId": "toronto",
@@ -113167,8 +113230,8 @@ export const OPPONENT_RATIOS: OpponentRatioRow[] = [
     "metroId": "vancouver",
     "teamId": "vancouver-giants",
     "opponent": "wild",
-    "ratio": 0.982,
-    "games": 4
+    "ratio": 1.007,
+    "games": 5
   },
   {
     "metroId": "vancouver",

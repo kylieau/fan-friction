@@ -20,7 +20,7 @@
         "score": 49
       },
       "attendance": 390,
-      "capturedAt": "2026-12-13T23:57:03.349Z",
+      "capturedAt": "2026-12-15T04:51:07.722Z",
       "duration": {
         "minutes": 107,
         "kind": "estimated"
@@ -44,12 +44,31 @@
         "score": 89
       },
       "attendance": 875,
-      "capturedAt": "2026-12-13T23:57:03.349Z",
+      "capturedAt": "2026-12-15T04:51:07.722Z",
       "duration": {
         "minutes": 123,
         "kind": "estimated"
       },
       "startedAt": "16:03"
+    },
+    {
+      "eventId": "2026-12-13-ht-portland-winterhawks-1023424",
+      "metroId": "portland",
+      "date": "2026-12-13",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "veterans-memorial-coliseum",
+      "homeTeamId": "portland-winterhawks",
+      "home": {
+        "name": "Winterhawks",
+        "score": 1
+      },
+      "away": {
+        "name": "Thunderbirds",
+        "score": 3
+      },
+      "attendance": 8574,
+      "capturedAt": "2026-12-15T04:51:07.723Z"
     }
   ]
 }

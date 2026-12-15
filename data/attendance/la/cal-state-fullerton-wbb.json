@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-state-fullerton-wbb",
-  "collectedOn": "2026-11-30",
+  "collectedOn": "2026-12-14",
   "games": [
     {
       "teamId": "cal-state-fullerton-wbb",
@@ -518,6 +518,17 @@
       "opponent": "Weber St.",
       "venueId": "titan-gym",
       "attendance": 177,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-wbb",
+      "season": 2027,
+      "date": "2026-12-13",
+      "start": null,
+      "opponent": "Denver",
+      "venueId": "titan-gym",
+      "attendance": 162,
       "kind": "announced",
       "sourceId": "sidearm"
     }

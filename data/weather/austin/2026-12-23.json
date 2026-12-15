@@ -75,6 +75,18 @@
       "code": 80,
       "precipProbability": 13,
       "precipMm": 10.2
+    },
+    {
+      "metroId": "austin",
+      "venueId": "city",
+      "date": "2026-12-23",
+      "basis": "forecast",
+      "capturedAt": "2026-12-15T04:36:23.493Z",
+      "feelsLikeHighF": 64.7,
+      "feelsLikeLowF": 26.8,
+      "code": 95,
+      "precipProbability": 17,
+      "precipMm": 8
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "washington-dc",
   "teamId": "georgetown-wbb",
-  "collectedOn": "2026-12-07",
+  "collectedOn": "2026-12-14",
   "games": [
     {
       "teamId": "georgetown-wbb",
@@ -474,6 +474,17 @@
       "opponent": "DePaul",
       "venueId": "mcdonough-arena",
       "attendance": 217,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "georgetown-wbb",
+      "season": 2027,
+      "date": "2026-12-13",
+      "start": null,
+      "opponent": "Loyola Maryland",
+      "venueId": "mcdonough-arena",
+      "attendance": 319,
       "kind": "announced",
       "sourceId": "sidearm"
     }

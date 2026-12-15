@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "eventId": "2026-12-14-espn-suns-401910112",
+      "metroId": "phoenix",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mortgage-matchup-center",
+      "homeTeamId": "suns",
+      "home": {
+        "name": "Suns",
+        "score": 124
+      },
+      "away": {
+        "name": "Hawks",
+        "score": 106
+      },
+      "attendance": 17071,
+      "capturedAt": "2026-12-15T04:51:03.966Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    }
+  ]
+}

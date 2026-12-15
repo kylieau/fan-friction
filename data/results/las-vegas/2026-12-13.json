@@ -4,6 +4,30 @@
   "date": "2026-12-13",
   "results": [
     {
+      "eventId": "2026-12-13-espn-raiders-401873118",
+      "metroId": "las-vegas",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "allegiant-stadium",
+      "homeTeamId": "raiders",
+      "home": {
+        "name": "Raiders",
+        "score": 18
+      },
+      "away": {
+        "name": "Chargers",
+        "score": 41
+      },
+      "attendance": 62411,
+      "capturedAt": "2026-12-15T04:51:04.842Z",
+      "duration": {
+        "minutes": 184,
+        "kind": "estimated"
+      },
+      "startedAt": "16:05"
+    },
+    {
       "eventId": "2026-12-13-espn-unlv-wbb-401920494",
       "metroId": "las-vegas",
       "date": "2026-12-13",
@@ -19,7 +43,7 @@
         "name": "Santa Barbara",
         "score": 66
       },
-      "capturedAt": "2026-12-13T23:56:59.831Z",
+      "capturedAt": "2026-12-15T04:51:04.842Z",
       "duration": {
         "minutes": 110,
         "kind": "estimated"

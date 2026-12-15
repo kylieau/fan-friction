@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "eventId": "2026-12-14-espn-pistons-401910105",
+      "metroId": "detroit",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "pistons",
+      "home": {
+        "name": "Pistons",
+        "score": 106
+      },
+      "away": {
+        "name": "Nets",
+        "score": 108
+      },
+      "attendance": 18962,
+      "capturedAt": "2026-12-15T04:51:00.462Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "19:11"
+    }
+  ]
+}

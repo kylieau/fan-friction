@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-ht-vancouver-giants-1023426",
+      "metroId": "vancouver",
+      "date": "2026-12-13",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "langley-events-centre",
+      "homeTeamId": "vancouver-giants",
+      "home": {
+        "name": "Giants",
+        "score": 7
+      },
+      "away": {
+        "name": "Wild",
+        "score": 2
+      },
+      "attendance": 4022,
+      "capturedAt": "2026-12-15T04:51:04.187Z"
+    }
+  ]
+}

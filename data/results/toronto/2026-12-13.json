@@ -4,6 +4,30 @@
   "date": "2026-12-13",
   "results": [
     {
+      "eventId": "2026-12-13-espn-maple-leafs-401892924",
+      "metroId": "toronto",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "scotiabank-arena",
+      "homeTeamId": "maple-leafs",
+      "home": {
+        "name": "Maple Leafs",
+        "score": 3
+      },
+      "away": {
+        "name": "Ducks",
+        "score": 4
+      },
+      "attendance": 18343,
+      "capturedAt": "2026-12-15T04:51:05.912Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
       "eventId": "2026-12-13-espn-raptors-905-401914692",
       "metroId": "toronto",
       "date": "2026-12-13",
@@ -20,12 +44,31 @@
         "score": 107
       },
       "attendance": 2237,
-      "capturedAt": "2026-12-13T23:57:00.871Z",
+      "capturedAt": "2026-12-15T04:51:05.912Z",
       "duration": {
         "minutes": 137,
         "kind": "estimated"
       },
       "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-12-13-ht-marlies-1029504",
+      "metroId": "toronto",
+      "date": "2026-12-13",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "coca-cola-coliseum",
+      "homeTeamId": "marlies",
+      "home": {
+        "name": "Marlies",
+        "score": 3
+      },
+      "away": {
+        "name": "Crunch",
+        "score": 8
+      },
+      "attendance": 4147,
+      "capturedAt": "2026-12-15T04:51:05.912Z"
     }
   ]
 }

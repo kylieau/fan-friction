@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-butler-wbb-401919707",
+      "metroId": "indianapolis",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hinkle-fieldhouse",
+      "homeTeamId": "butler-wbb",
+      "home": {
+        "name": "Butler",
+        "score": 78
+      },
+      "away": {
+        "name": "Indiana St",
+        "score": 61
+      },
+      "attendance": 1147,
+      "capturedAt": "2026-12-15T04:51:05.715Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    },
+    {
+      "eventId": "2026-12-13-espn-pacers-401910100",
+      "metroId": "indianapolis",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gainbridge-fieldhouse",
+      "homeTeamId": "pacers",
+      "home": {
+        "name": "Pacers",
+        "score": 122
+      },
+      "away": {
+        "name": "Pistons",
+        "score": 108
+      },
+      "attendance": 17274,
+      "capturedAt": "2026-12-15T04:51:05.715Z",
+      "duration": {
+        "minutes": 140,
+        "kind": "estimated"
+      },
+      "startedAt": "17:10"
+    }
+  ]
+}

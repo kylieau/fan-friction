@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "san-antonio",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "eventId": "2026-12-13-espn-spurs-401910102",
+      "metroId": "san-antonio",
+      "date": "2026-12-13",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "frost-bank-center",
+      "homeTeamId": "spurs",
+      "home": {
+        "name": "Spurs",
+        "score": 111
+      },
+      "away": {
+        "name": "Clippers",
+        "score": 106
+      },
+      "attendance": 18481,
+      "note": "OT",
+      "capturedAt": "2026-12-15T04:51:07.478Z",
+      "duration": {
+        "minutes": 156,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    }
+  ]
+}

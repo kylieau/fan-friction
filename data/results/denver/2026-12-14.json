@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "eventId": "2026-12-14-espn-avalanche-401892929",
+      "metroId": "denver",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ball-arena",
+      "homeTeamId": "avalanche",
+      "home": {
+        "name": "Avalanche",
+        "score": 2
+      },
+      "away": {
+        "name": "Mammoth",
+        "score": 3
+      },
+      "attendance": 18097,
+      "note": "OT",
+      "capturedAt": "2026-12-15T04:51:08.519Z",
+      "duration": {
+        "minutes": 154,
+        "kind": "estimated"
+      },
+      "startedAt": "21:08"
+    }
+  ]
+}

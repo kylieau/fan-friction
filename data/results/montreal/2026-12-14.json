@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "montreal",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "eventId": "2026-12-14-espn-canadiens-401892928",
+      "metroId": "montreal",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bell-centre",
+      "homeTeamId": "canadiens",
+      "home": {
+        "name": "Canadiens",
+        "score": 4
+      },
+      "away": {
+        "name": "Oilers",
+        "score": 1
+      },
+      "attendance": 20962,
+      "capturedAt": "2026-12-15T04:51:00.976Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "19:43"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "eventId": "2026-12-14-espn-utah-jazz-401910113",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-jazz",
+      "home": {
+        "name": "Jazz",
+        "score": 115
+      },
+      "away": {
+        "name": "Timberwolves",
+        "score": 119
+      },
+      "attendance": 17867,
+      "capturedAt": "2026-12-15T04:51:06.630Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "21:11"
+    }
+  ]
+}

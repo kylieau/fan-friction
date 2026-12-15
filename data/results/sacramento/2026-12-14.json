@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "eventId": "2026-12-14-espn-uc-davis-mbb-401911527",
+      "metroId": "sacramento",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "university-credit-union-center",
+      "homeTeamId": "uc-davis-mbb",
+      "home": {
+        "name": "UC Davis",
+        "score": 71
+      },
+      "away": {
+        "name": "CA Baptist",
+        "score": 53
+      },
+      "attendance": 380,
+      "capturedAt": "2026-12-15T04:51:04.398Z",
+      "duration": {
+        "minutes": 105,
+        "kind": "estimated"
+      },
+      "startedAt": "21:05"
+    }
+  ]
+}
