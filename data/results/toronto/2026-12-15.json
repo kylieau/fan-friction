@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-ht-marlies-1029508",
+      "metroId": "toronto",
+      "date": "2026-12-15",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "coca-cola-coliseum",
+      "homeTeamId": "marlies",
+      "home": {
+        "name": "Marlies",
+        "score": 1
+      },
+      "away": {
+        "name": "Rocket",
+        "score": 4
+      },
+      "attendance": 3928,
+      "capturedAt": "2026-12-16T03:52:21.753Z"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-rip-city-remix-401914700",
+      "metroId": "portland",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chiles-center",
+      "homeTeamId": "rip-city-remix",
+      "home": {
+        "name": "Remix",
+        "score": 109
+      },
+      "away": {
+        "name": "San Diego Clippers",
+        "score": 136
+      },
+      "attendance": 1205,
+      "capturedAt": "2026-12-16T03:52:23.425Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "13:32"
+    }
+  ]
+}

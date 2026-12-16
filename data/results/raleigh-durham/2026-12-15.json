@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-duke-mbb-401909570",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "cameron-indoor-stadium",
+      "homeTeamId": "duke-mbb",
+      "home": {
+        "name": "Duke",
+        "score": 80
+      },
+      "away": {
+        "name": "Campbell",
+        "score": 69
+      },
+      "attendance": 9314,
+      "capturedAt": "2026-12-16T03:52:23.784Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    }
+  ]
+}

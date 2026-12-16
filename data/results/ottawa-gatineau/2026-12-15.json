@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "metroId": "ottawa-gatineau",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-ht-ottawa-charge-382",
+      "metroId": "ottawa-gatineau",
+      "date": "2026-12-15",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "canadian-tire-centre",
+      "homeTeamId": "ottawa-charge",
+      "home": {
+        "name": "Charge",
+        "score": 3
+      },
+      "away": {
+        "name": "Sea Lions",
+        "score": 2
+      },
+      "attendance": 5723,
+      "note": "SO",
+      "capturedAt": "2026-12-16T03:52:22.623Z"
+    }
+  ]
+}

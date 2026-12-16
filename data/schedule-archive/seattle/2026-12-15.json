@@ -1,0 +1,805 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "metroName": "Seattle",
+  "timeZone": "America/Los_Angeles",
+  "capturedOn": "2026-12-15",
+  "capturedAt": "2026-12-16T03:45:48.757Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-15",
+    "through": "2026-12-29"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 7
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 9
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 16
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 2
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-16-ht-everett-silvertips-1023432",
+      "metroId": "seattle",
+      "date": "2026-12-16",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Silvertips vs. Hitmen",
+      "place": {
+        "type": "venue",
+        "venueId": "angel-of-the-winds-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "everett-silvertips",
+        "away": "hitmen"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 4693,
+        "low": 4519,
+        "high": 5019,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-17-espn-uw-wbb-401917757",
+      "metroId": "seattle",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Washington vs. Santa Clara",
+      "place": {
+        "type": "venue",
+        "venueId": "alaska-airlines-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uw-wbb",
+        "away": "santa-clara",
+        "awayOpponent": "santa-clara"
+      },
+      "rank": {
+        "home": 15
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1227,
+        "low": 1161,
+        "high": 1635,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-ht-everett-silvertips-1023439",
+      "metroId": "seattle",
+      "date": "2026-12-18",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Silvertips vs. Cougars",
+      "place": {
+        "type": "venue",
+        "venueId": "angel-of-the-winds-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "everett-silvertips",
+        "away": "cougars"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 6280,
+        "low": 5750,
+        "high": 6461,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-18-ht-seattle-thunderbirds-1023446",
+      "metroId": "seattle",
+      "date": "2026-12-18",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Thunderbirds vs. Hitmen",
+      "place": {
+        "type": "venue",
+        "venueId": "accesso-showare-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "seattle-thunderbirds",
+        "away": "hitmen"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 4556,
+        "low": 4090,
+        "high": 5022,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in December: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-19-espn-uw-mbb-401909756",
+      "metroId": "seattle",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Washington vs. Baylor",
+      "broadcast": "FS1",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uw-mbb",
+        "away": "baylor",
+        "awayOpponent": "baylor"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-20-espn-uw-wbb-401927005",
+      "metroId": "seattle",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Washington vs. Portland St",
+      "place": {
+        "type": "venue",
+        "venueId": "alaska-airlines-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uw-wbb",
+        "away": "psu-wbb",
+        "awayOpponent": "portland-st"
+      },
+      "rank": {
+        "home": 15
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3117,
+        "low": 2274,
+        "high": 3316,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-ht-seattle-torrent-376",
+      "metroId": "seattle",
+      "date": "2026-12-20",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Torrent vs. Vanguards",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "seattle-torrent",
+        "away": "vanguards"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 12774,
+        "low": 11899,
+        "high": 14680,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 3 games, 2025."
+      }
+    },
+    {
+      "id": "2026-12-22-espn-kraken-401892992",
+      "metroId": "seattle",
+      "date": "2026-12-22",
+      "start": "18:40",
+      "kind": "game",
+      "title": "Kraken vs. Sharks",
+      "broadcast": "NBC Sports BA",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "kraken",
+        "away": "sharks",
+        "awayOpponent": "sharks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17151,
+        "low": 17151,
+        "high": 17151,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-23-ht-seattle-torrent-392",
+      "metroId": "seattle",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Torrent vs. Fleet",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "seattle-torrent",
+        "away": "fleet"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 9577,
+        "low": 9186,
+        "high": 10030,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025."
+      }
+    },
+    {
+      "id": "2026-12-25-espn-seahawks-401873143",
+      "metroId": "seattle",
+      "date": "2026-12-25",
+      "start": "17:15",
+      "kind": "game",
+      "title": "Seahawks vs. Rams",
+      "broadcast": "Fox",
+      "place": {
+        "type": "venue",
+        "venueId": "lumen-field"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "seahawks",
+        "away": "rams",
+        "awayOpponent": "rams"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 68645,
+        "low": 68576,
+        "high": 68700,
+        "fromCrowds": true,
+        "games": 16,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 16 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-27-ht-seattle-torrent-397",
+      "metroId": "seattle",
+      "date": "2026-12-27",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Torrent vs. Frost",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "seattle-torrent",
+        "away": "frost"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 13885,
+        "low": 12934,
+        "high": 15957,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 3 games, 2025."
+      }
+    },
+    {
+      "id": "2026-12-27-ht-everett-silvertips-1023455",
+      "metroId": "seattle",
+      "date": "2026-12-27",
+      "start": "16:05",
+      "kind": "game",
+      "title": "Silvertips vs. Oil Kings",
+      "place": {
+        "type": "venue",
+        "venueId": "angel-of-the-winds-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "everett-silvertips",
+        "away": "oil-kings"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 5969,
+        "low": 5333,
+        "high": 7896,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 10 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-27-ht-seattle-thunderbirds-1023460",
+      "metroId": "seattle",
+      "date": "2026-12-27",
+      "start": "16:05",
+      "kind": "game",
+      "title": "Thunderbirds vs. Chiefs",
+      "place": {
+        "type": "venue",
+        "venueId": "accesso-showare-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "seattle-thunderbirds",
+        "away": "chiefs"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 4526,
+        "low": 4384,
+        "high": 6124,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 5 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-28-espn-uw-mbb-401924726",
+      "metroId": "seattle",
+      "date": "2026-12-28",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Washington vs. Cornell",
+      "place": {
+        "type": "venue",
+        "venueId": "alaska-airlines-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uw-mbb",
+        "away": "cornell",
+        "awayOpponent": "cornell"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6812,
+        "low": 6065,
+        "high": 7202,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-espn-kraken-401893028",
+      "metroId": "seattle",
+      "date": "2026-12-29",
+      "start": "18:40",
+      "kind": "game",
+      "title": "Kraken vs. Flyers",
+      "broadcast": "NBC Sports Phil",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "kraken",
+        "away": "flyers",
+        "awayOpponent": "flyers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17151,
+        "low": 17151,
+        "high": 17151,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-ht-seattle-thunderbirds-1023469",
+      "metroId": "seattle",
+      "date": "2026-12-29",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Thunderbirds vs. Oil Kings",
+      "place": {
+        "type": "venue",
+        "venueId": "accesso-showare-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "seattle-thunderbirds",
+        "away": "oil-kings"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 3524,
+        "low": 3320,
+        "high": 3603,
+        "fromCrowds": true,
+        "games": 13,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 13 games, 2024–2025."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-16-ht-everett-silvertips-1023432",
+      "date": "2026-12-16",
+      "start": "19:05",
+      "draw": {
+        "count": 4693,
+        "low": 4519,
+        "high": 5019
+      }
+    },
+    {
+      "eventId": "2026-12-17-espn-uw-wbb-401917757",
+      "date": "2026-12-17",
+      "start": "19:00",
+      "draw": {
+        "count": 1227,
+        "low": 1161,
+        "high": 1635
+      }
+    },
+    {
+      "eventId": "2026-12-18-ht-everett-silvertips-1023439",
+      "date": "2026-12-18",
+      "start": "19:05",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6280,
+        "low": 5750,
+        "high": 6461
+      }
+    },
+    {
+      "eventId": "2026-12-18-ht-seattle-thunderbirds-1023446",
+      "date": "2026-12-18",
+      "start": "19:05",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4556,
+        "low": 4090,
+        "high": 5022
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-uw-mbb-401909756",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-uw-wbb-401927005",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3117,
+        "low": 2274,
+        "high": 3316
+      }
+    },
+    {
+      "eventId": "2026-12-20-ht-seattle-torrent-376",
+      "date": "2026-12-20",
+      "start": "16:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 12774,
+        "low": 11899,
+        "high": 14680
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-kraken-401892992",
+      "date": "2026-12-22",
+      "start": "18:40",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17151,
+        "low": 17151,
+        "high": 17151
+      }
+    },
+    {
+      "eventId": "2026-12-23-ht-seattle-torrent-392",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 9577,
+        "low": 9186,
+        "high": 10030
+      }
+    },
+    {
+      "eventId": "2026-12-25-espn-seahawks-401873143",
+      "date": "2026-12-25",
+      "start": "17:15",
+      "read": {
+        "rating": 5.1,
+        "friction": "Moderate",
+        "why": "Rain in the forecast at a 5:15 pm start.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 68645,
+        "low": 68576,
+        "high": 68700
+      }
+    },
+    {
+      "eventId": "2026-12-27-ht-seattle-torrent-397",
+      "date": "2026-12-27",
+      "start": "16:00",
+      "read": {
+        "rating": 1.9,
+        "friction": "Low",
+        "why": "Oil Kings at Silvertips 26 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 13885,
+        "low": 12934,
+        "high": 15957
+      }
+    },
+    {
+      "eventId": "2026-12-27-ht-everett-silvertips-1023455",
+      "date": "2026-12-27",
+      "start": "16:05",
+      "read": {
+        "rating": 1.9,
+        "friction": "Moderate",
+        "why": "Frost at Torrent 26 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5969,
+        "low": 5333,
+        "high": 7896
+      }
+    },
+    {
+      "eventId": "2026-12-27-ht-seattle-thunderbirds-1023460",
+      "date": "2026-12-27",
+      "start": "16:05",
+      "read": {
+        "rating": 1.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4526,
+        "low": 4384,
+        "high": 6124
+      }
+    },
+    {
+      "eventId": "2026-12-28-espn-uw-mbb-401924726",
+      "date": "2026-12-28",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6812,
+        "low": 6065,
+        "high": 7202
+      }
+    },
+    {
+      "eventId": "2026-12-29-espn-kraken-401893028",
+      "date": "2026-12-29",
+      "start": "18:40",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17151,
+        "low": 17151,
+        "high": 17151
+      }
+    },
+    {
+      "eventId": "2026-12-29-ht-seattle-thunderbirds-1023469",
+      "date": "2026-12-29",
+      "start": "19:05",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3524,
+        "low": 3320,
+        "high": 3603
+      }
+    }
+  ]
+}

@@ -20,6 +20,24 @@
       "shortwave": 0,
       "cloudCover": 100,
       "code": 3
+    },
+    {
+      "metroId": "new-orleans",
+      "venueId": "city",
+      "date": "2026-12-28",
+      "hour": 19,
+      "basis": "forecast",
+      "capturedAt": "2026-12-16T03:41:19.344Z",
+      "feelsLikeF": 49.6,
+      "tempF": 55.5,
+      "humidity": 48,
+      "windMph": 6.5,
+      "uvIndex": 0,
+      "precipProbability": 6,
+      "precipMm": 0,
+      "shortwave": 0,
+      "cloudCover": 90,
+      "code": 3
     }
   ],
   "days": [
@@ -45,6 +63,18 @@
       "feelsLikeLowF": 44.1,
       "code": 3,
       "precipProbability": 16,
+      "precipMm": 0
+    },
+    {
+      "metroId": "new-orleans",
+      "venueId": "city",
+      "date": "2026-12-28",
+      "basis": "forecast",
+      "capturedAt": "2026-12-16T03:41:19.344Z",
+      "feelsLikeHighF": 50.2,
+      "feelsLikeLowF": 41.1,
+      "code": 3,
+      "precipProbability": 6,
       "precipMm": 0
     }
   ]

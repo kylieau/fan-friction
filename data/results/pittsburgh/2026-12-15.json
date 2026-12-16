@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-duquesne-mbb-401920909",
+      "metroId": "pittsburgh",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-cooper-fieldhouse",
+      "homeTeamId": "duquesne-mbb",
+      "home": {
+        "name": "Duquesne",
+        "score": 68
+      },
+      "away": {
+        "name": "Delaware",
+        "score": 71
+      },
+      "attendance": 1926,
+      "capturedAt": "2026-12-16T03:52:17.425Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    },
+    {
+      "eventId": "2026-12-15-espn-penguins-401892935",
+      "metroId": "pittsburgh",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "penguins",
+      "home": {
+        "name": "Penguins",
+        "score": 6
+      },
+      "away": {
+        "name": "Lightning",
+        "score": 2
+      },
+      "attendance": 15229,
+      "capturedAt": "2026-12-16T03:52:17.425Z",
+      "duration": {
+        "minutes": 163,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-15-espn-pitt-mbb-401909713",
+      "metroId": "pittsburgh",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "petersen-events-center",
+      "homeTeamId": "pitt-mbb",
+      "home": {
+        "name": "Pitt",
+        "score": 93
+      },
+      "away": {
+        "name": "Drexel",
+        "score": 67
+      },
+      "attendance": 4437,
+      "capturedAt": "2026-12-16T03:52:17.425Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-gophers-wbb-401918913",
+      "metroId": "minneapolis",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "williams-arena",
+      "homeTeamId": "gophers-wbb",
+      "home": {
+        "name": "Minnesota",
+        "score": 92
+      },
+      "away": {
+        "name": "Mercyhurst",
+        "score": 62
+      },
+      "attendance": 3548,
+      "capturedAt": "2026-12-16T03:52:21.982Z",
+      "duration": {
+        "minutes": 103,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    },
+    {
+      "eventId": "2026-12-15-espn-st-thomas-mbb-401920375",
+      "metroId": "minneapolis",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "anderson-arena",
+      "homeTeamId": "st-thomas-mbb",
+      "home": {
+        "name": "St Thomas",
+        "score": 81
+      },
+      "away": {
+        "name": "UC San Diego",
+        "score": 63
+      },
+      "attendance": 1716,
+      "capturedAt": "2026-12-16T03:52:21.982Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "20:06"
+    },
+    {
+      "eventId": "2026-12-15-espn-wild-401892939",
+      "metroId": "minneapolis",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "grand-casino-arena",
+      "homeTeamId": "wild",
+      "home": {
+        "name": "Wild",
+        "score": 3
+      },
+      "away": {
+        "name": "Maple Leafs",
+        "score": 2
+      },
+      "attendance": 18686,
+      "note": "OT",
+      "capturedAt": "2026-12-16T03:52:21.982Z",
+      "duration": {
+        "minutes": 154,
+        "kind": "estimated"
+      },
+      "startedAt": "20:09"
+    }
+  ]
+}

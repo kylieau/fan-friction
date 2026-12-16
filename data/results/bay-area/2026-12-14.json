@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "eventId": "2026-12-14-espn-sharks-401892930",
+      "metroId": "bay-area",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "sap-center",
+      "homeTeamId": "sharks",
+      "home": {
+        "name": "Sharks",
+        "score": 5
+      },
+      "away": {
+        "name": "Canucks",
+        "score": 2
+      },
+      "attendance": 15852,
+      "capturedAt": "2026-12-16T03:52:13.999Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "22:12"
+    },
+    {
+      "eventId": "2026-12-14-espn-stanford-mbb-401921730",
+      "metroId": "bay-area",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "maples-pavilion",
+      "homeTeamId": "stanford-mbb",
+      "home": {
+        "name": "Stanford",
+        "score": 92
+      },
+      "away": {
+        "name": "N Colorado",
+        "score": 80
+      },
+      "attendance": 2138,
+      "capturedAt": "2026-12-16T03:52:13.999Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "22:01"
+    }
+  ]
+}

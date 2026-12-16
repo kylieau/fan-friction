@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "stony-brook-wbb",
-  "collectedOn": "2026-11-30",
+  "collectedOn": "2026-12-15",
   "games": [
     {
       "teamId": "stony-brook-wbb",
@@ -507,6 +507,17 @@
       "opponent": "Lehigh",
       "venueId": "island-federal-arena",
       "attendance": 319,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2027,
+      "date": "2026-12-14",
+      "start": null,
+      "opponent": "Georgian Court",
+      "venueId": "island-federal-arena",
+      "attendance": 329,
       "kind": "announced",
       "sourceId": "sidearm"
     }

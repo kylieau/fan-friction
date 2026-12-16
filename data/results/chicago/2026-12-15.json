@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-uic-mbb-401922512",
+      "metroId": "chicago",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "credit-union-1-arena",
+      "homeTeamId": "uic-mbb",
+      "home": {
+        "name": "UIC",
+        "score": 79
+      },
+      "away": {
+        "name": "Indiana St",
+        "score": 64
+      },
+      "attendance": 1005,
+      "capturedAt": "2026-12-16T03:52:14.515Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

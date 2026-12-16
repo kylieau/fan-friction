@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-capital-city-go-go-401914701",
+      "metroId": "washington-dc",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carefirst-arena",
+      "homeTeamId": "capital-city-go-go",
+      "home": {
+        "name": "Go-Go",
+        "score": 115
+      },
+      "away": {
+        "name": "Swarm",
+        "score": 130
+      },
+      "attendance": 278,
+      "capturedAt": "2026-12-16T03:52:22.905Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    },
+    {
+      "eventId": "2026-12-15-espn-maryland-mbb-401916300",
+      "metroId": "washington-dc",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "umd-xfinity-center",
+      "homeTeamId": "maryland-mbb",
+      "home": {
+        "name": "Maryland",
+        "score": 95
+      },
+      "away": {
+        "name": "Morgan St",
+        "score": 51
+      },
+      "attendance": 9735,
+      "capturedAt": "2026-12-16T03:52:22.905Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "20:04"
+    }
+  ]
+}

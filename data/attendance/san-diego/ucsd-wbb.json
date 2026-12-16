@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "ucsd-wbb",
-  "collectedOn": "2026-12-11",
+  "collectedOn": "2026-12-15",
   "games": [
     {
       "teamId": "ucsd-wbb",
@@ -584,6 +584,17 @@
       "opponent": "Cal St. San Marcos",
       "venueId": "liontree-arena",
       "attendance": 420,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-wbb",
+      "season": 2027,
+      "date": "2026-12-14",
+      "start": null,
+      "opponent": "Pacific",
+      "venueId": "liontree-arena",
+      "attendance": 386,
       "kind": "announced",
       "sourceId": "sidearm"
     }

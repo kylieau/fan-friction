@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "san-antonio",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-utsa-mbb-401929622",
+      "metroId": "san-antonio",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "utsa-convocation-center",
+      "homeTeamId": "utsa-mbb",
+      "home": {
+        "name": "UTSA",
+        "score": 85
+      },
+      "away": {
+        "name": "Lady of Lake",
+        "score": 55
+      },
+      "attendance": 785,
+      "capturedAt": "2026-12-16T03:52:23.248Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "19:32"
+    }
+  ]
+}

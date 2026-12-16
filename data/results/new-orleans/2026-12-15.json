@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-laketown-squadron-401914706",
+      "metroId": "new-orleans",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "pontchartrain-center",
+      "homeTeamId": "laketown-squadron",
+      "home": {
+        "name": "Squadron",
+        "score": 96
+      },
+      "away": {
+        "name": "Blue",
+        "score": 92
+      },
+      "attendance": 1907,
+      "capturedAt": "2026-12-16T03:52:22.258Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "19:32"
+    }
+  ]
+}

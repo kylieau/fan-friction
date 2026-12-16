@@ -75,6 +75,18 @@
       "code": 85,
       "precipProbability": 47,
       "precipMm": 5
+    },
+    {
+      "metroId": "nashville",
+      "venueId": "city",
+      "date": "2026-12-24",
+      "basis": "forecast",
+      "capturedAt": "2026-12-16T03:36:17.029Z",
+      "feelsLikeHighF": 64.6,
+      "feelsLikeLowF": 25.5,
+      "code": 80,
+      "precipProbability": 63,
+      "precipMm": 18.7
     }
   ]
 }

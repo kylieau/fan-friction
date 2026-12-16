@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "eventId": "2026-12-14-espn-lakers-401910114",
+      "metroId": "la",
+      "date": "2026-12-14",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crypto-com-arena",
+      "homeTeamId": "lakers",
+      "home": {
+        "name": "Lakers",
+        "score": 111
+      },
+      "away": {
+        "name": "Pelicans",
+        "score": 103
+      },
+      "attendance": 18717,
+      "capturedAt": "2026-12-16T03:52:11.988Z",
+      "duration": {
+        "minutes": 139,
+        "kind": "estimated"
+      },
+      "startedAt": "22:10"
+    }
+  ]
+}

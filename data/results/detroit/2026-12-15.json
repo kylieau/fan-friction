@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-red-wings-401892933",
+      "metroId": "detroit",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "red-wings",
+      "home": {
+        "name": "Red Wings",
+        "score": 3
+      },
+      "away": {
+        "name": "Kings",
+        "score": 0
+      },
+      "attendance": 17512,
+      "capturedAt": "2026-12-16T03:52:15.699Z",
+      "duration": {
+        "minutes": 159,
+        "kind": "estimated"
+      },
+      "startedAt": "19:38"
+    }
+  ]
+}

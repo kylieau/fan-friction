@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-blue-jackets-401892936",
+      "metroId": "columbus",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "nationwide-arena",
+      "homeTeamId": "blue-jackets",
+      "home": {
+        "name": "Blue Jackets",
+        "score": 2
+      },
+      "away": {
+        "name": "Hurricanes",
+        "score": 8
+      },
+      "attendance": 14730,
+      "capturedAt": "2026-12-16T03:52:18.298Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-15-espn-osu-mbb-401916322",
+      "metroId": "columbus",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "value-city-arena",
+      "homeTeamId": "osu-mbb",
+      "home": {
+        "name": "Ohio State Buckeyes",
+        "score": 99
+      },
+      "away": {
+        "name": "Stony Brook",
+        "score": 76
+      },
+      "attendance": 9229,
+      "capturedAt": "2026-12-16T03:52:18.298Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "18:01"
+    }
+  ]
+}

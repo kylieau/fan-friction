@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-predators-401892938",
+      "metroId": "nashville",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bridgestone-arena",
+      "homeTeamId": "predators",
+      "home": {
+        "name": "Predators",
+        "score": 2
+      },
+      "away": {
+        "name": "Kraken",
+        "score": 8
+      },
+      "attendance": 17159,
+      "capturedAt": "2026-12-16T03:52:18.840Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "20:09"
+    }
+  ]
+}
