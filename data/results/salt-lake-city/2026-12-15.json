@@ -4,6 +4,31 @@
   "date": "2026-12-15",
   "results": [
     {
+      "eventId": "2026-12-15-espn-utah-mammoth-401892940",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-mammoth",
+      "home": {
+        "name": "Mammoth",
+        "score": 2
+      },
+      "away": {
+        "name": "Islanders",
+        "score": 3
+      },
+      "attendance": 14111,
+      "note": "OT",
+      "capturedAt": "2026-12-16T18:54:44.646Z",
+      "duration": {
+        "minutes": 158,
+        "kind": "estimated"
+      },
+      "startedAt": "21:08"
+    },
+    {
       "eventId": "2026-12-15-espn-utah-wbb-401918939",
       "metroId": "salt-lake-city",
       "date": "2026-12-15",
@@ -20,7 +45,7 @@
         "score": 46
       },
       "attendance": 1508,
-      "capturedAt": "2026-12-16T03:52:22.415Z",
+      "capturedAt": "2026-12-16T18:54:44.646Z",
       "duration": {
         "minutes": 96,
         "kind": "estimated"

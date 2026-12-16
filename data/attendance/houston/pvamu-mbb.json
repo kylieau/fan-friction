@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "houston",
   "teamId": "pvamu-mbb",
-  "collectedOn": "2026-12-05",
+  "collectedOn": "2026-12-16",
   "games": [
     {
       "teamId": "pvamu-mbb",
@@ -386,6 +386,17 @@
       "opponent": "Jarvis Christian",
       "venueId": "william-j-nicks-building",
       "attendance": 246,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "pvamu-mbb",
+      "season": 2027,
+      "date": "2026-12-15",
+      "start": null,
+      "opponent": "Texas Col.",
+      "venueId": "william-j-nicks-building",
+      "attendance": 142,
       "kind": "announced",
       "sourceId": "sidearm"
     }

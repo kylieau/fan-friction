@@ -14349,6 +14349,30 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "20:10"
   },
   {
+    "eventId": "2026-12-15-espn-dallas-stars-401892941",
+    "metroId": "dallas-fort-worth",
+    "date": "2026-12-15",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "american-airlines-center",
+    "homeTeamId": "dallas-stars",
+    "home": {
+      "name": "Stars",
+      "score": 1
+    },
+    "away": {
+      "name": "Capitals",
+      "score": 3
+    },
+    "attendance": 18532,
+    "capturedAt": "2026-12-16T18:54:37.609Z",
+    "duration": {
+      "minutes": 151,
+      "kind": "estimated"
+    },
+    "startedAt": "21:48"
+  },
+  {
     "eventId": "2026-12-15-espn-uta-mbb-401929361",
     "metroId": "dallas-fort-worth",
     "date": "2026-12-15",
@@ -14365,7 +14389,7 @@ export const GAME_RESULTS: GameResult[] = [
       "score": 60
     },
     "attendance": 2702,
-    "capturedAt": "2026-12-16T03:52:15.339Z",
+    "capturedAt": "2026-12-16T18:54:37.609Z",
     "duration": {
       "minutes": 105,
       "kind": "estimated"
@@ -25152,6 +25176,30 @@ export const GAME_RESULTS: GameResult[] = [
     "capturedAt": "2026-12-15T04:51:04.628Z",
     "duration": {
       "minutes": 131,
+      "kind": "estimated"
+    },
+    "startedAt": "21:04"
+  },
+  {
+    "eventId": "2026-12-15-espn-capitanes-401914707",
+    "metroId": "mexico-city",
+    "date": "2026-12-15",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "arena-cdmx",
+    "homeTeamId": "capitanes",
+    "home": {
+      "name": "Mexico City Capitanes",
+      "score": 99
+    },
+    "away": {
+      "name": "Hustle",
+      "score": 94
+    },
+    "attendance": 6153,
+    "capturedAt": "2026-12-16T18:54:41.955Z",
+    "duration": {
+      "minutes": 144,
       "kind": "estimated"
     },
     "startedAt": "21:04"
@@ -42043,6 +42091,30 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "21:10"
   },
   {
+    "eventId": "2026-12-15-espn-valley-suns-401914708",
+    "metroId": "phoenix",
+    "date": "2026-12-15",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "mullett-arena",
+    "homeTeamId": "valley-suns",
+    "home": {
+      "name": "Valley Suns",
+      "score": 130
+    },
+    "away": {
+      "name": "Santa Cruz Warriors",
+      "score": 135
+    },
+    "attendance": 1036,
+    "capturedAt": "2026-12-16T18:54:41.235Z",
+    "duration": {
+      "minutes": 126,
+      "kind": "estimated"
+    },
+    "startedAt": "21:02"
+  },
+  {
     "eventId": "2026-10-10-espn-duquesne-football-401867911",
     "metroId": "pittsburgh",
     "date": "2026-10-10",
@@ -44938,6 +45010,54 @@ export const GAME_RESULTS: GameResult[] = [
     "capturedAt": "2026-12-15T04:51:07.723Z"
   },
   {
+    "eventId": "2026-12-15-espn-blazers-401910116",
+    "metroId": "portland",
+    "date": "2026-12-15",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "moda-center",
+    "homeTeamId": "blazers",
+    "home": {
+      "name": "Blazers",
+      "score": 111
+    },
+    "away": {
+      "name": "Nuggets",
+      "score": 120
+    },
+    "attendance": 19367,
+    "capturedAt": "2026-12-16T18:54:45.590Z",
+    "duration": {
+      "minutes": 162,
+      "kind": "estimated"
+    },
+    "startedAt": "23:12"
+  },
+  {
+    "eventId": "2026-12-15-espn-psu-wbb-401927004",
+    "metroId": "portland",
+    "date": "2026-12-15",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "viking-pavilion",
+    "homeTeamId": "psu-wbb",
+    "home": {
+      "name": "Portland St",
+      "score": 83
+    },
+    "away": {
+      "name": "Willamette",
+      "score": 44
+    },
+    "attendance": 292,
+    "capturedAt": "2026-12-16T18:54:45.590Z",
+    "duration": {
+      "minutes": 102,
+      "kind": "estimated"
+    },
+    "startedAt": "22:00"
+  },
+  {
     "eventId": "2026-12-15-espn-rip-city-remix-401914700",
     "metroId": "portland",
     "date": "2026-12-15",
@@ -44954,7 +45074,7 @@ export const GAME_RESULTS: GameResult[] = [
       "score": 136
     },
     "attendance": 1205,
-    "capturedAt": "2026-12-16T03:52:23.425Z",
+    "capturedAt": "2026-12-16T18:54:45.590Z",
     "duration": {
       "minutes": 121,
       "kind": "estimated"
@@ -49488,6 +49608,31 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "21:11"
   },
   {
+    "eventId": "2026-12-15-espn-utah-mammoth-401892940",
+    "metroId": "salt-lake-city",
+    "date": "2026-12-15",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "delta-center",
+    "homeTeamId": "utah-mammoth",
+    "home": {
+      "name": "Mammoth",
+      "score": 2
+    },
+    "away": {
+      "name": "Islanders",
+      "score": 3
+    },
+    "attendance": 14111,
+    "note": "OT",
+    "capturedAt": "2026-12-16T18:54:44.646Z",
+    "duration": {
+      "minutes": 158,
+      "kind": "estimated"
+    },
+    "startedAt": "21:08"
+  },
+  {
     "eventId": "2026-12-15-espn-utah-wbb-401918939",
     "metroId": "salt-lake-city",
     "date": "2026-12-15",
@@ -49504,7 +49649,7 @@ export const GAME_RESULTS: GameResult[] = [
       "score": 46
     },
     "attendance": 1508,
-    "capturedAt": "2026-12-16T03:52:22.415Z",
+    "capturedAt": "2026-12-16T18:54:44.646Z",
     "duration": {
       "minutes": 96,
       "kind": "estimated"

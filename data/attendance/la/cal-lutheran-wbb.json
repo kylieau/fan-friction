@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-lutheran-wbb",
-  "collectedOn": "2026-12-14",
+  "collectedOn": "2026-12-16",
   "games": [
     {
       "teamId": "cal-lutheran-wbb",
@@ -507,6 +507,17 @@
       "opponent": "McMurry",
       "venueId": "gilbert-arena",
       "attendance": 67,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2027,
+      "date": "2026-12-15",
+      "start": null,
+      "opponent": "UC Santa Cruz",
+      "venueId": "gilbert-arena",
+      "attendance": 55,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -4,6 +4,30 @@
   "date": "2026-12-15",
   "results": [
     {
+      "eventId": "2026-12-15-espn-dallas-stars-401892941",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "american-airlines-center",
+      "homeTeamId": "dallas-stars",
+      "home": {
+        "name": "Stars",
+        "score": 1
+      },
+      "away": {
+        "name": "Capitals",
+        "score": 3
+      },
+      "attendance": 18532,
+      "capturedAt": "2026-12-16T18:54:37.609Z",
+      "duration": {
+        "minutes": 151,
+        "kind": "estimated"
+      },
+      "startedAt": "21:48"
+    },
+    {
       "eventId": "2026-12-15-espn-uta-mbb-401929361",
       "metroId": "dallas-fort-worth",
       "date": "2026-12-15",
@@ -20,7 +44,7 @@
         "score": 60
       },
       "attendance": 2702,
-      "capturedAt": "2026-12-16T03:52:15.339Z",
+      "capturedAt": "2026-12-16T18:54:37.609Z",
       "duration": {
         "minutes": 105,
         "kind": "estimated"

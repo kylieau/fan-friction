@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-valley-suns-401914708",
+      "metroId": "phoenix",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mullett-arena",
+      "homeTeamId": "valley-suns",
+      "home": {
+        "name": "Valley Suns",
+        "score": 130
+      },
+      "away": {
+        "name": "Santa Cruz Warriors",
+        "score": 135
+      },
+      "attendance": 1036,
+      "capturedAt": "2026-12-16T18:54:41.235Z",
+      "duration": {
+        "minutes": 126,
+        "kind": "estimated"
+      },
+      "startedAt": "21:02"
+    }
+  ]
+}

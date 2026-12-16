@@ -87,6 +87,18 @@
       "code": 63,
       "precipProbability": 55,
       "precipMm": 37.8
+    },
+    {
+      "metroId": "vancouver",
+      "venueId": "city",
+      "date": "2026-12-24",
+      "basis": "forecast",
+      "capturedAt": "2026-12-16T18:47:26.377Z",
+      "feelsLikeHighF": 32.7,
+      "feelsLikeLowF": 27.7,
+      "code": 61,
+      "precipProbability": 55,
+      "precipMm": 11.4
     }
   ]
 }

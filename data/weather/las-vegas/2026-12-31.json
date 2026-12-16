@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-12-31",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "las-vegas",
+      "venueId": "city",
+      "date": "2026-12-31",
+      "basis": "forecast",
+      "capturedAt": "2026-12-16T18:48:02.723Z",
+      "feelsLikeHighF": 50.1,
+      "feelsLikeLowF": 43.4,
+      "code": 3,
+      "precipProbability": 7,
+      "precipMm": 0
+    }
+  ]
+}

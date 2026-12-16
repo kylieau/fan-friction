@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "mexico-city",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "eventId": "2026-12-15-espn-capitanes-401914707",
+      "metroId": "mexico-city",
+      "date": "2026-12-15",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "arena-cdmx",
+      "homeTeamId": "capitanes",
+      "home": {
+        "name": "Mexico City Capitanes",
+        "score": 99
+      },
+      "away": {
+        "name": "Hustle",
+        "score": 94
+      },
+      "attendance": 6153,
+      "capturedAt": "2026-12-16T18:54:41.955Z",
+      "duration": {
+        "minutes": 144,
+        "kind": "estimated"
+      },
+      "startedAt": "21:04"
+    }
+  ]
+}
