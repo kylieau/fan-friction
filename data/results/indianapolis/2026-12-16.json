@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-butler-mbb-401902285",
+      "metroId": "indianapolis",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hinkle-fieldhouse",
+      "homeTeamId": "butler-mbb",
+      "home": {
+        "name": "Butler",
+        "score": 88
+      },
+      "away": {
+        "name": "SC Upstate",
+        "score": 48
+      },
+      "attendance": 5023,
+      "capturedAt": "2026-12-17T15:14:48.322Z",
+      "duration": {
+        "minutes": 116,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    },
+    {
+      "eventId": "2026-12-16-espn-pacers-401910120",
+      "metroId": "indianapolis",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gainbridge-fieldhouse",
+      "homeTeamId": "pacers",
+      "home": {
+        "name": "Pacers",
+        "score": 129
+      },
+      "away": {
+        "name": "Warriors",
+        "score": 106
+      },
+      "attendance": 17274,
+      "capturedAt": "2026-12-17T15:14:48.322Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "19:11"
+    }
+  ]
+}

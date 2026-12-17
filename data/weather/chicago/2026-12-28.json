@@ -51,6 +51,18 @@
       "code": 73,
       "precipProbability": 10,
       "precipMm": 2.2
+    },
+    {
+      "metroId": "chicago",
+      "venueId": "city",
+      "date": "2026-12-28",
+      "basis": "forecast",
+      "capturedAt": "2026-12-17T14:54:33.252Z",
+      "feelsLikeHighF": 43.6,
+      "feelsLikeLowF": 26.6,
+      "code": 3,
+      "precipProbability": 9,
+      "precipMm": 0
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-unt-mbb-401925834",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "unt-coliseum",
+      "homeTeamId": "unt-mbb",
+      "home": {
+        "name": "North Texas",
+        "score": 74
+      },
+      "away": {
+        "name": "Winthrop",
+        "score": 67
+      },
+      "attendance": 2312,
+      "capturedAt": "2026-12-17T15:14:43.366Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-osu-wbb-401927085",
+      "metroId": "columbus",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "value-city-arena",
+      "homeTeamId": "osu-wbb",
+      "home": {
+        "name": "Ohio State Buckeyes",
+        "score": 79
+      },
+      "away": {
+        "name": "Miami OH",
+        "score": 68
+      },
+      "attendance": 4400,
+      "capturedAt": "2026-12-17T15:14:45.563Z",
+      "duration": {
+        "minutes": 110,
+        "kind": "estimated"
+      },
+      "startedAt": "18:31"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-miami-hurricanes-mbb-401921725",
+      "metroId": "miami",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "watsco-center",
+      "homeTeamId": "miami-hurricanes-mbb",
+      "home": {
+        "name": "Miami",
+        "score": 119
+      },
+      "away": {
+        "name": "Alcorn St",
+        "score": 56
+      },
+      "attendance": 4181,
+      "capturedAt": "2026-12-17T15:14:45.412Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

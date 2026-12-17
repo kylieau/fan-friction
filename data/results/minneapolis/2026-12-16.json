@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-gophers-mbb-401916310",
+      "metroId": "minneapolis",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "williams-arena",
+      "homeTeamId": "gophers-mbb",
+      "home": {
+        "name": "Minnesota",
+        "score": 72
+      },
+      "away": {
+        "name": "Texas Southern Tigers",
+        "score": 55
+      },
+      "attendance": 6903,
+      "capturedAt": "2026-12-17T15:14:48.926Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "20:34"
+    },
+    {
+      "eventId": "2026-12-16-espn-timberwolves-401910129",
+      "metroId": "minneapolis",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "target-center",
+      "homeTeamId": "timberwolves",
+      "home": {
+        "name": "Timberwolves",
+        "score": 118
+      },
+      "away": {
+        "name": "Lakers",
+        "score": 121
+      },
+      "attendance": 18978,
+      "capturedAt": "2026-12-17T15:14:48.926Z",
+      "duration": {
+        "minutes": 142,
+        "kind": "estimated"
+      },
+      "startedAt": "21:47"
+    }
+  ]
+}

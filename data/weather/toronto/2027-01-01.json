@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2027-01-01",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "toronto",
+      "venueId": "city",
+      "date": "2027-01-01",
+      "basis": "forecast",
+      "capturedAt": "2026-12-17T15:03:58.081Z",
+      "feelsLikeHighF": 32.9,
+      "feelsLikeLowF": 30.4,
+      "code": 61,
+      "precipProbability": 32,
+      "precipMm": 15
+    }
+  ]
+}

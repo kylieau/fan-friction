@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2027-01-01",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "new-orleans",
+      "venueId": "city",
+      "date": "2027-01-01",
+      "basis": "forecast",
+      "capturedAt": "2026-12-17T15:04:53.740Z",
+      "feelsLikeHighF": 71.8,
+      "feelsLikeLowF": 61.8,
+      "code": 55,
+      "precipProbability": 29,
+      "precipMm": 1.1
+    }
+  ]
+}

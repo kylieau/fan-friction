@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-pelicans-401910126",
+      "metroId": "new-orleans",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "smoothie-king-center",
+      "homeTeamId": "pelicans",
+      "home": {
+        "name": "Pelicans",
+        "score": 113
+      },
+      "away": {
+        "name": "Knicks",
+        "score": 114
+      },
+      "attendance": 16554,
+      "capturedAt": "2026-12-17T15:14:49.210Z",
+      "duration": {
+        "minutes": 160,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

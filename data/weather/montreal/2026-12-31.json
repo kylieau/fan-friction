@@ -2,7 +2,44 @@
   "schema": 1,
   "metroId": "montreal",
   "date": "2026-12-31",
-  "rows": [],
+  "rows": [
+    {
+      "metroId": "montreal",
+      "venueId": "city",
+      "date": "2026-12-31",
+      "hour": 19,
+      "basis": "forecast",
+      "capturedAt": "2026-12-17T14:56:09.544Z",
+      "feelsLikeF": 27.6,
+      "tempF": 36.1,
+      "humidity": 62,
+      "windMph": 8.8,
+      "uvIndex": 0,
+      "precipProbability": 23,
+      "precipMm": 0,
+      "shortwave": 0,
+      "cloudCover": 3,
+      "code": 0
+    },
+    {
+      "metroId": "montreal",
+      "venueId": "city",
+      "date": "2026-12-31",
+      "hour": 23,
+      "basis": "forecast",
+      "capturedAt": "2026-12-17T14:56:09.544Z",
+      "feelsLikeF": 25.9,
+      "tempF": 34.9,
+      "humidity": 77,
+      "windMph": 11,
+      "uvIndex": 0,
+      "precipProbability": 25,
+      "precipMm": 0,
+      "shortwave": 0,
+      "cloudCover": 39,
+      "code": 1
+    }
+  ],
   "days": [
     {
       "metroId": "montreal",
@@ -15,6 +52,18 @@
       "code": 73,
       "precipProbability": 23,
       "precipMm": 6.5
+    },
+    {
+      "metroId": "montreal",
+      "venueId": "city",
+      "date": "2026-12-31",
+      "basis": "forecast",
+      "capturedAt": "2026-12-17T14:56:09.544Z",
+      "feelsLikeHighF": 27.6,
+      "feelsLikeLowF": 23.3,
+      "code": 3,
+      "precipProbability": 25,
+      "precipMm": 0
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-usf-mbb-401906766",
+      "metroId": "tampa",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "yuengling-center",
+      "homeTeamId": "usf-mbb",
+      "home": {
+        "name": "South Florida",
+        "score": 91
+      },
+      "away": {
+        "name": "Alabama",
+        "score": 102
+      },
+      "attendance": 5852,
+      "capturedAt": "2026-12-17T15:14:45.134Z",
+      "duration": {
+        "minutes": 126,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    }
+  ]
+}

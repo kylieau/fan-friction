@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-avalanche-401892943",
+      "metroId": "denver",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ball-arena",
+      "homeTeamId": "avalanche",
+      "home": {
+        "name": "Avalanche",
+        "score": 5
+      },
+      "away": {
+        "name": "Islanders",
+        "score": 3
+      },
+      "attendance": 18101,
+      "capturedAt": "2026-12-17T15:14:51.006Z",
+      "duration": {
+        "minutes": 156,
+        "kind": "estimated"
+      },
+      "startedAt": "21:08"
+    },
+    {
+      "eventId": "2026-12-16-espn-du-mbb-401926232",
+      "metroId": "denver",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hamilton-gymnasium",
+      "homeTeamId": "du-mbb",
+      "home": {
+        "name": "Denver",
+        "score": 71
+      },
+      "away": {
+        "name": "CO Christian",
+        "score": 40
+      },
+      "attendance": 573,
+      "capturedAt": "2026-12-17T15:14:51.006Z",
+      "duration": {
+        "minutes": 95,
+        "kind": "estimated"
+      },
+      "startedAt": "21:02"
+    }
+  ]
+}

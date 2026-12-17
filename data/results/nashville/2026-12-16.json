@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-lipscomb-wbb-401916076",
+      "metroId": "nashville",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "allen-arena",
+      "homeTeamId": "lipscomb-wbb",
+      "home": {
+        "name": "Lipscomb",
+        "score": 58
+      },
+      "away": {
+        "name": "Austin Peay",
+        "score": 68
+      },
+      "attendance": 757,
+      "capturedAt": "2026-12-17T15:14:45.972Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "19:03"
+    }
+  ]
+}

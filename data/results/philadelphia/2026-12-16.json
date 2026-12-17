@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-flyers-401892942",
+      "metroId": "philadelphia",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "flyers",
+      "home": {
+        "name": "Flyers",
+        "score": 4
+      },
+      "away": {
+        "name": "Rangers",
+        "score": 2
+      },
+      "attendance": 18619,
+      "capturedAt": "2026-12-17T15:14:44.648Z",
+      "duration": {
+        "minutes": 155,
+        "kind": "estimated"
+      },
+      "startedAt": "19:38"
+    },
+    {
+      "eventId": "2026-12-16-espn-temple-mbb-401920242",
+      "metroId": "philadelphia",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "liacouras-center",
+      "homeTeamId": "temple-mbb",
+      "home": {
+        "name": "Temple",
+        "score": 81
+      },
+      "away": {
+        "name": "Dartmouth",
+        "score": 66
+      },
+      "attendance": 1822,
+      "capturedAt": "2026-12-17T15:14:44.648Z",
+      "duration": {
+        "minutes": 120,
+        "kind": "estimated"
+      },
+      "startedAt": "18:32"
+    }
+  ]
+}

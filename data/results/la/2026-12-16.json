@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-ducks-401892944",
+      "metroId": "la",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "honda-center",
+      "homeTeamId": "ducks",
+      "home": {
+        "name": "Ducks",
+        "score": 4
+      },
+      "away": {
+        "name": "Canucks",
+        "score": 2
+      },
+      "attendance": 17174,
+      "capturedAt": "2026-12-17T15:14:40.208Z",
+      "duration": {
+        "minutes": 151,
+        "kind": "estimated"
+      },
+      "startedAt": "21:15"
+    },
+    {
+      "eventId": "2026-12-16-espn-ucla-wbb-401915912",
+      "metroId": "la",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mortgage-matchup-center",
+      "homeTeamId": "ucla-wbb",
+      "home": {
+        "name": "UCLA",
+        "score": 56
+      },
+      "away": {
+        "name": "Duke",
+        "score": 65
+      },
+      "capturedAt": "2026-12-17T15:14:40.208Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    },
+    {
+      "eventId": "2026-12-16-espn-usc-wbb-401913732",
+      "metroId": "la",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mortgage-matchup-center",
+      "homeTeamId": "usc-wbb",
+      "home": {
+        "name": "USC",
+        "score": 68
+      },
+      "away": {
+        "name": "Miami",
+        "score": 50
+      },
+      "attendance": 3293,
+      "capturedAt": "2026-12-17T15:14:40.208Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "21:45"
+    }
+  ]
+}

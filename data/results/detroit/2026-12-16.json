@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-pistons-401910119",
+      "metroId": "detroit",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "pistons",
+      "home": {
+        "name": "Pistons",
+        "score": 108
+      },
+      "away": {
+        "name": "Suns",
+        "score": 120
+      },
+      "attendance": 19307,
+      "capturedAt": "2026-12-17T15:14:43.630Z",
+      "duration": {
+        "minutes": 134,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-ht-everett-silvertips-1023432",
+      "metroId": "seattle",
+      "date": "2026-12-16",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "angel-of-the-winds-arena",
+      "homeTeamId": "everett-silvertips",
+      "home": {
+        "name": "Silvertips",
+        "score": 7
+      },
+      "away": {
+        "name": "Hitmen",
+        "score": 1
+      },
+      "attendance": 4414,
+      "capturedAt": "2026-12-17T15:14:41.320Z"
+    }
+  ]
+}

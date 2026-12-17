@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "st-louis",
+  "date": "2027-01-01",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "st-louis",
+      "venueId": "city",
+      "date": "2027-01-01",
+      "basis": "forecast",
+      "capturedAt": "2026-12-17T15:07:01.008Z",
+      "feelsLikeHighF": 53.9,
+      "feelsLikeLowF": 44.6,
+      "code": 80,
+      "precipProbability": 16,
+      "precipMm": 36
+    }
+  ]
+}

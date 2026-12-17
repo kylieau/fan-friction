@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-texas-mbb-401906873",
+      "metroId": "austin",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-center",
+      "homeTeamId": "texas-mbb",
+      "home": {
+        "name": "Texas Longhorns",
+        "score": 88
+      },
+      "away": {
+        "name": "Memphis",
+        "score": 76
+      },
+      "attendance": 11080,
+      "capturedAt": "2026-12-17T15:14:46.211Z",
+      "duration": {
+        "minutes": 144,
+        "kind": "estimated"
+      },
+      "startedAt": "21:11"
+    },
+    {
+      "eventId": "2026-12-16-espn-texas-state-mbb-401921069",
+      "metroId": "austin",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "strahan-arena",
+      "homeTeamId": "texas-state-mbb",
+      "home": {
+        "name": "Texas St",
+        "score": 52
+      },
+      "away": {
+        "name": "San Francisco",
+        "score": 64
+      },
+      "attendance": 837,
+      "capturedAt": "2026-12-17T15:14:46.211Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "20:31"
+    },
+    {
+      "eventId": "2026-12-16-espn-texas-state-wbb-401926949",
+      "metroId": "austin",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "strahan-arena",
+      "homeTeamId": "texas-state-wbb",
+      "home": {
+        "name": "Texas St",
+        "score": 58
+      },
+      "away": {
+        "name": "UTSA",
+        "score": 53
+      },
+      "attendance": 837,
+      "capturedAt": "2026-12-17T15:14:46.211Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    },
+    {
+      "eventId": "2026-12-16-espn-texas-wbb-401918848",
+      "metroId": "austin",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-center",
+      "homeTeamId": "texas-wbb",
+      "home": {
+        "name": "Texas Longhorns",
+        "score": 99
+      },
+      "away": {
+        "name": "Little Rock",
+        "score": 49
+      },
+      "attendance": 9776,
+      "capturedAt": "2026-12-17T15:14:46.211Z",
+      "duration": {
+        "minutes": 120,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

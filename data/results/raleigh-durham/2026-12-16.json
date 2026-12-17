@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "eventId": "2026-12-16-espn-nccu-wbb-401925627",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-16",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mcdougald-mclendon-arena",
+      "homeTeamId": "nccu-wbb",
+      "home": {
+        "name": "NC Central",
+        "score": 57
+      },
+      "away": {
+        "name": "NC A&T",
+        "score": 61
+      },
+      "attendance": 627,
+      "capturedAt": "2026-12-17T15:14:50.608Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    }
+  ]
+}
