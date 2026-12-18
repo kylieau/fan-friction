@@ -99,6 +99,18 @@
       "code": 71,
       "precipProbability": 10,
       "precipMm": 1.2
+    },
+    {
+      "metroId": "edmonton",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "forecast",
+      "capturedAt": "2026-12-18T14:54:52.898Z",
+      "feelsLikeHighF": -1.6,
+      "feelsLikeLowF": -14.2,
+      "code": 71,
+      "precipProbability": 22,
+      "precipMm": 0.1
     }
   ]
 }

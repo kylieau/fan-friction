@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-pacers-401910130",
+      "metroId": "indianapolis",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gainbridge-fieldhouse",
+      "homeTeamId": "pacers",
+      "home": {
+        "name": "Pacers",
+        "score": 100
+      },
+      "away": {
+        "name": "Blazers",
+        "score": 108
+      },
+      "attendance": 16846,
+      "capturedAt": "2026-12-18T15:05:47.235Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    }
+  ]
+}

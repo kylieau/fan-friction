@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "edmonton",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-oilers-401892952",
+      "metroId": "edmonton",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rogers-place",
+      "homeTeamId": "oilers",
+      "home": {
+        "name": "Oilers",
+        "score": 5
+      },
+      "away": {
+        "name": "Stars",
+        "score": 1
+      },
+      "attendance": 18188,
+      "capturedAt": "2026-12-18T15:05:48.689Z",
+      "duration": {
+        "minutes": 157,
+        "kind": "estimated"
+      },
+      "startedAt": "20:08"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-uw-wbb-401917757",
+      "metroId": "seattle",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "alaska-airlines-arena",
+      "homeTeamId": "uw-wbb",
+      "home": {
+        "name": "Washington",
+        "score": 96
+      },
+      "away": {
+        "name": "Santa Clara",
+        "score": 47
+      },
+      "attendance": 2286,
+      "capturedAt": "2026-12-18T15:05:39.823Z",
+      "duration": {
+        "minutes": 94,
+        "kind": "estimated"
+      },
+      "startedAt": "22:01"
+    }
+  ]
+}

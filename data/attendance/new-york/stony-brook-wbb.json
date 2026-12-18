@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "stony-brook-wbb",
-  "collectedOn": "2026-12-15",
+  "collectedOn": "2026-12-18",
   "games": [
     {
       "teamId": "stony-brook-wbb",
@@ -518,6 +518,17 @@
       "opponent": "Georgian Court",
       "venueId": "island-federal-arena",
       "attendance": 329,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2027,
+      "date": "2026-12-17",
+      "start": null,
+      "opponent": "Delaware",
+      "venueId": "island-federal-arena",
+      "attendance": 763,
       "kind": "announced",
       "sourceId": "sidearm"
     }

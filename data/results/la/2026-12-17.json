@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-chargers-401873124",
+      "metroId": "la",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "sofi-stadium",
+      "homeTeamId": "chargers",
+      "home": {
+        "name": "Chargers",
+        "score": 21
+      },
+      "away": {
+        "name": "49ers",
+        "score": 31
+      },
+      "attendance": 72740,
+      "capturedAt": "2026-12-18T15:05:38.897Z",
+      "duration": {
+        "minutes": 188,
+        "kind": "estimated"
+      },
+      "startedAt": "20:16"
+    }
+  ]
+}

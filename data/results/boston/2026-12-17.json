@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-bruins-401892946",
+      "metroId": "boston",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "bruins",
+      "home": {
+        "name": "Bruins",
+        "score": 3
+      },
+      "away": {
+        "name": "Blues",
+        "score": 5
+      },
+      "attendance": 17850,
+      "capturedAt": "2026-12-18T15:05:42.840Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

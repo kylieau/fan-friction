@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-lightning-401892947",
+      "metroId": "tampa",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "benchmark-international-arena",
+      "homeTeamId": "lightning",
+      "home": {
+        "name": "Lightning",
+        "score": 4
+      },
+      "away": {
+        "name": "Flames",
+        "score": 3
+      },
+      "attendance": 19092,
+      "note": "OT",
+      "capturedAt": "2026-12-18T15:05:43.976Z",
+      "duration": {
+        "minutes": 162,
+        "kind": "estimated"
+      },
+      "startedAt": "19:09"
+    }
+  ]
+}

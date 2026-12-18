@@ -15,6 +15,18 @@
       "code": 80,
       "precipProbability": 16,
       "precipMm": 36
+    },
+    {
+      "metroId": "st-louis",
+      "venueId": "city",
+      "date": "2027-01-01",
+      "basis": "forecast",
+      "capturedAt": "2026-12-18T14:57:00.056Z",
+      "feelsLikeHighF": 40.2,
+      "feelsLikeLowF": 26.9,
+      "code": 3,
+      "precipProbability": 19,
+      "precipMm": 0
     }
   ]
 }

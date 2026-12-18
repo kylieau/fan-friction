@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-sixers-401910131",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "sixers",
+      "home": {
+        "name": "76ers",
+        "score": 111
+      },
+      "away": {
+        "name": "Mavericks",
+        "score": 108
+      },
+      "attendance": 21297,
+      "capturedAt": "2026-12-18T15:05:43.203Z",
+      "duration": {
+        "minutes": 138,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    },
+    {
+      "eventId": "2026-12-17-espn-temple-wbb-401926056",
+      "metroId": "philadelphia",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "liacouras-center",
+      "homeTeamId": "temple-wbb",
+      "home": {
+        "name": "Temple",
+        "score": 122
+      },
+      "away": {
+        "name": "Cheyney (PA)",
+        "score": 57
+      },
+      "attendance": 1104,
+      "capturedAt": "2026-12-18T15:05:43.203Z",
+      "duration": {
+        "minutes": 120,
+        "kind": "estimated"
+      },
+      "startedAt": "18:32"
+    }
+  ]
+}

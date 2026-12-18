@@ -99,6 +99,18 @@
       "code": 3,
       "precipProbability": 7,
       "precipMm": 0
+    },
+    {
+      "metroId": "toronto",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "forecast",
+      "capturedAt": "2026-12-18T14:52:56.703Z",
+      "feelsLikeHighF": 29.2,
+      "feelsLikeLowF": 19.9,
+      "code": 73,
+      "precipProbability": 9,
+      "precipMm": 1.5
     }
   ]
 }

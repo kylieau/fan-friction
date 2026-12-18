@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-blue-jackets-401892951",
+      "metroId": "columbus",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "nationwide-arena",
+      "homeTeamId": "blue-jackets",
+      "home": {
+        "name": "Blue Jackets",
+        "score": 4
+      },
+      "away": {
+        "name": "Kraken",
+        "score": 3
+      },
+      "attendance": 14033,
+      "note": "OT",
+      "capturedAt": "2026-12-18T15:05:44.513Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

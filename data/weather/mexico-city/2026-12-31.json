@@ -27,6 +27,18 @@
       "code": 3,
       "precipProbability": 2,
       "precipMm": 0
+    },
+    {
+      "metroId": "mexico-city",
+      "venueId": "city",
+      "date": "2026-12-31",
+      "basis": "forecast",
+      "capturedAt": "2026-12-18T14:50:40.773Z",
+      "feelsLikeHighF": 59,
+      "feelsLikeLowF": 40.4,
+      "code": 1,
+      "precipProbability": 2,
+      "precipMm": 0
     }
   ]
 }

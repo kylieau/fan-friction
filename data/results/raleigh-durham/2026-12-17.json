@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-duke-mbb-401909691",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "cameron-indoor-stadium",
+      "homeTeamId": "duke-mbb",
+      "home": {
+        "name": "Duke",
+        "score": 99
+      },
+      "away": {
+        "name": "Grambling",
+        "score": 64
+      },
+      "attendance": 9314,
+      "capturedAt": "2026-12-18T15:05:49.680Z",
+      "duration": {
+        "minutes": 126,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    },
+    {
+      "eventId": "2026-12-17-espn-unc-wbb-401918264",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carmichael-arena",
+      "homeTeamId": "unc-wbb",
+      "home": {
+        "name": "North Carolina",
+        "score": 90
+      },
+      "away": {
+        "name": "Georgia Tech",
+        "score": 61
+      },
+      "attendance": 1942,
+      "capturedAt": "2026-12-18T15:05:49.680Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    }
+  ]
+}

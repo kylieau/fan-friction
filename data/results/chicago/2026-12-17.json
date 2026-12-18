@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-depaul-wbb-401913053",
+      "metroId": "chicago",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wintrust-arena",
+      "homeTeamId": "depaul-wbb",
+      "home": {
+        "name": "DePaul",
+        "score": 65
+      },
+      "away": {
+        "name": "E Illinois",
+        "score": 51
+      },
+      "attendance": 8139,
+      "capturedAt": "2026-12-18T15:05:41.275Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

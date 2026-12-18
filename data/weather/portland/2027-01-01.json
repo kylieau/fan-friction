@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2027-01-01",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "portland",
+      "venueId": "city",
+      "date": "2027-01-01",
+      "basis": "forecast",
+      "capturedAt": "2026-12-18T14:56:02.821Z",
+      "feelsLikeHighF": 34.7,
+      "feelsLikeLowF": 30,
+      "code": 53,
+      "precipProbability": 65,
+      "precipMm": 1.6
+    }
+  ]
+}

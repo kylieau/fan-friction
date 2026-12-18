@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-mtsu-wbb-401913840",
+      "metroId": "nashville",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "murphy-center",
+      "homeTeamId": "mtsu-wbb",
+      "home": {
+        "name": "MTSU",
+        "score": 62
+      },
+      "away": {
+        "name": "Rice Owls",
+        "score": 51
+      },
+      "attendance": 3203,
+      "capturedAt": "2026-12-18T15:05:44.939Z",
+      "duration": {
+        "minutes": 106,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

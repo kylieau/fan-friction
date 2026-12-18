@@ -1,0 +1,2988 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "metroName": "Chicago",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2026-12-18",
+  "capturedAt": "2026-12-18T15:00:40.267Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-18",
+    "through": "2027-01-01"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 14
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 1
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 76
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 10
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-18-espn-northwestern-wbb-401913673",
+      "metroId": "chicago",
+      "date": "2026-12-18",
+      "start": "11:00",
+      "kind": "game",
+      "title": "Northwestern vs. G Washington",
+      "place": {
+        "type": "venue",
+        "venueId": "welsh-ryan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "northwestern-wbb",
+        "away": "g-washington",
+        "awayOpponent": "g-washington"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 969,
+        "low": 732,
+        "high": 1217,
+        "fromCrowds": true,
+        "games": 30,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 30 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-espn-uic-mbb-401925825",
+      "metroId": "chicago",
+      "date": "2026-12-18",
+      "start": "11:00",
+      "kind": "game",
+      "title": "UIC vs. Charlotte",
+      "place": {
+        "type": "venue",
+        "venueId": "credit-union-1-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uic-mbb",
+        "away": "charlotte",
+        "awayOpponent": "charlotte"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1016,
+        "low": 798,
+        "high": 1448,
+        "fromCrowds": true,
+        "games": 38,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 38 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vv1a7Zkf7a0ufZe28",
+      "metroId": "chicago",
+      "date": "2026-12-18",
+      "start": "17:30",
+      "kind": "show",
+      "title": "Into It. Over It.",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-chicago"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Into It. Over It.",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1a7Zkf7a0ufZe28",
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vv17jZ_AGkRI2nMc",
+      "metroId": "chicago",
+      "date": "2026-12-18",
+      "start": "18:00",
+      "kind": "special",
+      "title": "Bluey's Big Play (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "cadillac-palace-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Children's Theatre"
+      },
+      "performer": "Bluey's Big Play (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_AGkRI2nMc",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vvG1jZ_CMj1frJ",
+      "metroId": "chicago",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Dancenter North Presents The Magic Of The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "genesee-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMj1frJ"
+    },
+    {
+      "id": "2026-12-18-tm-vv1A6Zk4pGkd9MFwt",
+      "metroId": "chicago",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Nutcracker - The Midwest Ballet Collective",
+      "place": {
+        "type": "venue",
+        "venueId": "rialto-square-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Civic"
+      },
+      "performer": "The Nutcracker - The Midwest Ballet Collective",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A6Zk4pGkd9MFwt"
+    },
+    {
+      "id": "2026-12-18-tm-vv1A7ZkfdGkd2ZjNJ",
+      "metroId": "chicago",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Svdden Death",
+      "place": {
+        "type": "venue",
+        "venueId": "salt-shed"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Svdden Death",
+      "act": true,
+      "performerIds": [
+        "K8vZ917pNl7",
+        "K8vZ9178b47",
+        "K8vZ917QgkV",
+        "K8vZ917hYU0",
+        "K8vZ917pk_V",
+        "K8vZ917h0jV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A7ZkfdGkd2ZjNJ",
+      "expectedDraw": {
+        "count": 5000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-vvG1jZ_CMvgSb_",
+      "metroId": "chicago",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMvgSb_",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-18-tm-Z7r9jZ1AA7Ioe",
+      "metroId": "chicago",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Pandora's Box",
+      "place": {
+        "type": "venue",
+        "venueId": "des-plaines-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Pandora's Box",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7Ioe",
+      "expectedDraw": {
+        "count": 998,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-18-tm-rZ7HnEZ1A4v8pd",
+      "metroId": "chicago",
+      "date": "2026-12-18",
+      "start": "20:30",
+      "kind": "show",
+      "title": "The Boy Band Night",
+      "place": {
+        "type": "venue",
+        "venueId": "joes-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "The Boy Band Night",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1A4v8pd",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1jZ_CMvMKbJ",
+      "metroId": "chicago",
+      "date": "2026-12-19",
+      "start": "10:30",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMvMKbJ",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vv17jZ_AGkRIoQMs",
+      "metroId": "chicago",
+      "date": "2026-12-19",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Bluey's Big Play (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "cadillac-palace-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Children's Theatre"
+      },
+      "performer": "Bluey's Big Play (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_AGkRIoQMs",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1jZ_CMvyNbM",
+      "metroId": "chicago",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMvyNbM",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vv17jZ_AGkRI3BMg",
+      "metroId": "chicago",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Bluey's Big Play (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "cadillac-palace-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Children's Theatre"
+      },
+      "performer": "Bluey's Big Play (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_AGkRI3BMg",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vv178Z_3GkTruwos",
+      "metroId": "chicago",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Bruce in the USA",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-chicago"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Bruce in the USA",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv178Z_3GkTruwos",
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG18Z_26EhPpx",
+      "metroId": "chicago",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Ratboys",
+      "officialTitle": "93XRT Winter Jam Presents - Ratboys w/ special guests Friko and Florry",
+      "place": {
+        "type": "venue",
+        "venueId": "salt-shed"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Ratboys",
+      "act": true,
+      "performerIds": [
+        "K8vZ917KzI0",
+        "K8vZ917hvZV",
+        "K8vZ917jZQf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG18Z_26EhPpx",
+      "expectedDraw": {
+        "count": 5000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1jZ_CMvzNbR",
+      "metroId": "chicago",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMvzNbR",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-19-tm-rZ7HnEZ1AfG6J7",
+      "metroId": "chicago",
+      "date": "2026-12-19",
+      "start": "20:30",
+      "kind": "show",
+      "title": "Mike and Joe",
+      "place": {
+        "type": "venue",
+        "venueId": "joes-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Mike and Joe",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1AfG6J7",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vv17jZ_AGkRI4Bzk",
+      "metroId": "chicago",
+      "date": "2026-12-20",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Bluey's Big Play (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "cadillac-palace-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Children's Theatre"
+      },
+      "performer": "Bluey's Big Play (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_AGkRI4Bzk",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1jZ_CMvHdbX",
+      "metroId": "chicago",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMvHdbX",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-20-espn-depaul-wbb-401923018",
+      "metroId": "chicago",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "game",
+      "title": "DePaul vs. Creighton",
+      "place": {
+        "type": "venue",
+        "venueId": "wintrust-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "depaul-wbb",
+        "away": "creighton",
+        "awayOpponent": "creighton"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1518,
+        "low": 1306,
+        "high": 1695,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-sa-uicflames-com-21630",
+      "metroId": "chicago",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UIC vs. Indiana State",
+      "place": {
+        "type": "venue",
+        "venueId": "credit-union-1-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uic-wbb",
+        "away": "Indiana State",
+        "awayOpponent": "indiana-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 485,
+        "low": 416,
+        "high": 510,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 3 games, 2025."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vv1A6ZkfUGkeMgNDD",
+      "metroId": "chicago",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Joliet Symphony",
+      "place": {
+        "type": "venue",
+        "venueId": "rialto-square-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Classical"
+      },
+      "performer": "Joliet Symphony",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A6ZkfUGkeMgNDD"
+    },
+    {
+      "id": "2026-12-20-tm-vv1k8Z_okKG7MPc6",
+      "metroId": "chicago",
+      "date": "2026-12-20",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Rockford IceHogs vs. Grand Rapids Griffins",
+      "place": {
+        "type": "venue",
+        "venueId": "bmo-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Rockford IceHogs",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1k8Z_okKG7MPc6",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vv178Z_3Gkluum-U",
+      "metroId": "chicago",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "kind": "show",
+      "title": "Baby Smoove",
+      "officialTitle": "Baby Smoove Live!",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-chicago"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Baby Smoove",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv178Z_3Gkluum-U",
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1jZ_CMvBSbH",
+      "metroId": "chicago",
+      "date": "2026-12-20",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMvBSbH",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-20-tm-rZ7HnEZ1Af1oq0",
+      "metroId": "chicago",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "kind": "show",
+      "title": "2026 ONEUS World Tour: Full Moon",
+      "place": {
+        "type": "venue",
+        "venueId": "copernicus-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "2026 ONEUS World Tour: Full Moon",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Af1oq0",
+      "expectedDraw": {
+        "count": 1852,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-21-espn-northwestern-wbb-401921445",
+      "metroId": "chicago",
+      "date": "2026-12-21",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Northwestern vs. E Illinois",
+      "place": {
+        "type": "venue",
+        "venueId": "welsh-ryan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "northwestern-wbb",
+        "away": "e-illinois",
+        "awayOpponent": "e-illinois"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 687,
+        "low": 651,
+        "high": 1026,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-sa-uicflames-com-21631",
+      "metroId": "chicago",
+      "date": "2026-12-22",
+      "start": "12:00",
+      "kind": "game",
+      "title": "UIC vs. Valparaiso",
+      "place": {
+        "type": "venue",
+        "venueId": "credit-union-1-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uic-wbb",
+        "away": "Valparaiso",
+        "awayOpponent": "valparaiso"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1274,
+        "low": 824,
+        "high": 2798,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-espn-depaul-mbb-401909511",
+      "metroId": "chicago",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "game",
+      "title": "DePaul vs. Canisius",
+      "place": {
+        "type": "venue",
+        "venueId": "wintrust-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "depaul-mbb",
+        "away": "canisius",
+        "awayOpponent": "canisius"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3188,
+        "low": 2779,
+        "high": 3696,
+        "fromCrowds": true,
+        "games": 22,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 22 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-vvG1jZ_CMvWK_d",
+      "metroId": "chicago",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMvWK_d",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-22-tm-vvG1jZ_ukiW9br",
+      "metroId": "chicago",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Sound of Music (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "cadillac-palace-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Sound of Music (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_ukiW9br",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vvG1jZ_CMvXN_5",
+      "metroId": "chicago",
+      "date": "2026-12-23",
+      "start": "10:30",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMvXN_5",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-23-sa-loyolaramblers-com-7306",
+      "metroId": "chicago",
+      "date": "2026-12-23",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Loyola Chicago vs. Colorado State",
+      "place": {
+        "type": "venue",
+        "venueId": "gentile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "loyola-chicago-wbb",
+        "away": "Colorado State",
+        "awayOpponent": "colorado-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1232,
+        "low": 295,
+        "high": 2210,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vvG1jZ_ukcZEbm",
+      "metroId": "chicago",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "kind": "special",
+      "title": "The Sound of Music (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "cadillac-palace-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Sound of Music (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_ukcZEbm",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vv1A7ZkffGkdsxaxx",
+      "metroId": "chicago",
+      "date": "2026-12-23",
+      "start": "14:45",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "allstate-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A7ZkffGkdsxaxx",
+      "expectedDraw": {
+        "count": 10545,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vvG1jZ_CMevN_p",
+      "metroId": "chicago",
+      "date": "2026-12-23",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMevN_p",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vvG1jZ_CMeZK_8",
+      "metroId": "chicago",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMeZK_8",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vvG1jZ_ukiT9bP",
+      "metroId": "chicago",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "kind": "special",
+      "title": "The Sound of Music (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "cadillac-palace-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Sound of Music (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_ukiT9bP",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vv1A7ZkffGkdsNtxU",
+      "metroId": "chicago",
+      "date": "2026-12-23",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "allstate-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A7ZkffGkdsNtxU",
+      "expectedDraw": {
+        "count": 10545,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-24-tm-vvG1jZ_CMedK_r",
+      "metroId": "chicago",
+      "date": "2026-12-24",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMedK_r",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-24-tm-vvG1jZ_ukcvMbS",
+      "metroId": "chicago",
+      "date": "2026-12-24",
+      "start": "13:00",
+      "kind": "special",
+      "title": "The Sound of Music (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "cadillac-palace-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Sound of Music (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_ukcvMbS",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-25-espn-bears-401873141",
+      "metroId": "chicago",
+      "date": "2026-12-25",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Bears vs. Packers",
+      "place": {
+        "type": "venue",
+        "venueId": "soldier-field"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "bears",
+        "away": "packers",
+        "awayOpponent": "packers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 60615,
+        "low": 59179,
+        "high": 61195,
+        "fromCrowds": true,
+        "games": 16,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 16 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-26-espn-northwestern-football-401874417",
+      "metroId": "new-york",
+      "date": "2026-12-26",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Northwestern vs. Virginia",
+      "broadcast": "ABC",
+      "place": {
+        "type": "venue",
+        "venueId": "yankee-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "northwestern-football",
+        "away": "virginia",
+        "awayOpponent": "virginia"
+      },
+      "neutralSite": true,
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-26-tm-vv1FvZvP1vqeZ7u581",
+      "metroId": "chicago",
+      "date": "2026-12-26",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+      "place": {
+        "type": "venue",
+        "venueId": "credit-union-1-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Family"
+      },
+      "performer": "Harlem Globetrotters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1FvZvP1vqeZ7u581"
+    },
+    {
+      "id": "2026-12-26-tm-vvG1jZ_ukcA6bT",
+      "metroId": "chicago",
+      "date": "2026-12-26",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Sound of Music (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "cadillac-palace-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Sound of Music (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_ukcA6bT",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-26-tm-vvG1jZ_CMekK_n",
+      "metroId": "chicago",
+      "date": "2026-12-26",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMekK_n",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-26-espn-bulls-401910192",
+      "metroId": "chicago",
+      "date": "2026-12-26",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Bulls vs. Pistons",
+      "place": {
+        "type": "venue",
+        "venueId": "united-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "bulls",
+        "away": "pistons",
+        "awayOpponent": "pistons"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20447,
+        "low": 20067,
+        "high": 20789,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-26-tm-rZ7HnEZ1A4vP-S",
+      "metroId": "chicago",
+      "date": "2026-12-26",
+      "start": "19:30",
+      "kind": "show",
+      "title": "7th Heaven",
+      "officialTitle": "7th Heaven with Serendipity",
+      "place": {
+        "type": "venue",
+        "venueId": "joes-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "7th Heaven",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1A4vP-S",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-26-tm-vvG1jZ_CMe7N_0",
+      "metroId": "chicago",
+      "date": "2026-12-26",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMe7N_0",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-26-tm-vvG1jZ_ukcdMbB",
+      "metroId": "chicago",
+      "date": "2026-12-26",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Sound of Music (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "cadillac-palace-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Sound of Music (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_ukcdMbB",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-27-tm-vvG18Z_CEFquET",
+      "metroId": "chicago",
+      "date": "2026-12-27",
+      "start": "10:00",
+      "kind": "show",
+      "title": "House of Blues Gospel Brunch",
+      "officialTitle": "World Famous Gospel Brunch at House of Blues (CHI)",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-chicago"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Religious"
+      },
+      "performer": "House of Blues Gospel Brunch",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG18Z_CEFquET",
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-27-tm-vvG1jZ_CMeaN_g",
+      "metroId": "chicago",
+      "date": "2026-12-27",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_CMeaN_g",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-27-tm-vvG1jZ_ukc6M_Q",
+      "metroId": "chicago",
+      "date": "2026-12-27",
+      "start": "13:00",
+      "kind": "special",
+      "title": "The Sound of Music (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "cadillac-palace-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Sound of Music (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_ukc6M_Q",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-27-espn-blackhawks-401893005",
+      "metroId": "chicago",
+      "date": "2026-12-27",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Blackhawks vs. Flyers",
+      "broadcast": "NBC Sports Phil",
+      "place": {
+        "type": "venue",
+        "venueId": "united-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "blackhawks",
+        "away": "flyers",
+        "awayOpponent": "flyers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19716,
+        "low": 18793,
+        "high": 20284,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-27-ht-chicago-wolves-1029555",
+      "metroId": "chicago",
+      "date": "2026-12-27",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Wolves vs. Griffins",
+      "place": {
+        "type": "venue",
+        "venueId": "allstate-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "chicago-wolves",
+        "away": "griffins"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 5515,
+        "low": 5388,
+        "high": 6171,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2023–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 5 games, 2023–2025."
+      }
+    },
+    {
+      "id": "2026-12-27-tm-vv1k8Z_okKG7yAc2",
+      "metroId": "chicago",
+      "date": "2026-12-27",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Rockford IceHogs vs. Iowa Wild",
+      "place": {
+        "type": "venue",
+        "venueId": "bmo-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Rockford IceHogs",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1k8Z_okKG7yAc2",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-27-tm-vvG1jZ_ukckE_1",
+      "metroId": "chicago",
+      "date": "2026-12-27",
+      "start": "18:30",
+      "kind": "special",
+      "title": "The Sound of Music (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "cadillac-palace-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Sound of Music (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1jZ_ukckE_1",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-29-sa-gocsucougars-com-8000",
+      "metroId": "chicago",
+      "date": "2026-12-29",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Chicago State vs. Howard University",
+      "place": {
+        "type": "venue",
+        "venueId": "jones-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "chicago-state-wbb",
+        "away": "Howard University",
+        "awayOpponent": "howard-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-29-tm-vv1kvZvPv6GA2oNJI",
+      "metroId": "chicago",
+      "date": "2026-12-29",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+      "place": {
+        "type": "venue",
+        "venueId": "allstate-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Family"
+      },
+      "performer": "Harlem Globetrotters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kvZvPv6GA2oNJI"
+    },
+    {
+      "id": "2026-12-29-espn-blackhawks-401893024",
+      "metroId": "chicago",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blackhawks vs. Golden Knights",
+      "broadcast": "CHSN",
+      "place": {
+        "type": "venue",
+        "venueId": "united-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "blackhawks",
+        "away": "golden-knights",
+        "awayOpponent": "golden-knights"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18928,
+        "low": 18584,
+        "high": 19213,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-espn-northwestern-mbb-401919743",
+      "metroId": "chicago",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Northwestern vs. Chicago St",
+      "place": {
+        "type": "venue",
+        "venueId": "welsh-ryan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "northwestern-mbb",
+        "away": "chicago-state-mbb",
+        "awayOpponent": "chicago-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3729,
+        "low": 3575,
+        "high": 3921,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-sa-uicflames-com-21632",
+      "metroId": "chicago",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "UIC vs. Evansville",
+      "place": {
+        "type": "venue",
+        "venueId": "credit-union-1-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uic-wbb",
+        "away": "Evansville",
+        "awayOpponent": "evansville"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1427,
+        "low": 923,
+        "high": 3134,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-tm-vv1kvZvPv6GA24SEo",
+      "metroId": "chicago",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+      "place": {
+        "type": "venue",
+        "venueId": "allstate-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Family"
+      },
+      "performer": "Harlem Globetrotters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kvZvPv6GA24SEo"
+    },
+    {
+      "id": "2026-12-30-espn-depaul-mbb-401920580",
+      "metroId": "chicago",
+      "date": "2026-12-30",
+      "start": "15:00",
+      "kind": "game",
+      "title": "DePaul vs. Seton Hall",
+      "broadcast": "truTV",
+      "place": {
+        "type": "venue",
+        "venueId": "wintrust-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "depaul-mbb",
+        "away": "seton-hall-mbb",
+        "awayOpponent": "seton-hall"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3111,
+        "low": 2712,
+        "high": 3607,
+        "fromCrowds": true,
+        "games": 22,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 22 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-espn-bulls-401910222",
+      "metroId": "chicago",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Bulls vs. Celtics",
+      "place": {
+        "type": "venue",
+        "venueId": "united-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "bulls",
+        "away": "celtics",
+        "awayOpponent": "celtics"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19971,
+        "low": 18518,
+        "high": 20553,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-sa-loyolaramblers-com-7332",
+      "metroId": "chicago",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Loyola Chicago vs. George Washington",
+      "place": {
+        "type": "venue",
+        "venueId": "gentile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "loyola-chicago-mbb",
+        "away": "George Washington",
+        "awayOpponent": "george-washington"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1520,
+        "low": 1456,
+        "high": 1561,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-tm-vv1kvZvPAaGA2OB06",
+      "metroId": "chicago",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+      "place": {
+        "type": "venue",
+        "venueId": "bmo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Family"
+      },
+      "performer": "Harlem Globetrotters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kvZvPAaGA2OB06"
+    },
+    {
+      "id": "2026-12-30-tm-vvG18Z_CM8zcsl",
+      "metroId": "chicago",
+      "date": "2026-12-30",
+      "start": "20:30",
+      "kind": "show",
+      "title": "Greensky Bluegrass",
+      "place": {
+        "type": "venue",
+        "venueId": "salt-shed"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Greensky Bluegrass",
+      "act": true,
+      "performerIds": [
+        "K8vZ917GiAV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG18Z_CM8zcsl",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 5000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vv1k8Z_okKG7B4c-",
+      "metroId": "chicago",
+      "date": "2026-12-31",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Rockford IceHogs vs. Chicago Wolves",
+      "place": {
+        "type": "venue",
+        "venueId": "bmo-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Rockford IceHogs",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1k8Z_okKG7B4c-",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-31-tm-LvZ18QINUMuSogX_zVUT0",
+      "metroId": "chicago",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "kind": "show",
+      "title": "R&B ONLY",
+      "officialTitle": "R&B ONLY LIVE",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-chicago"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "R&B ONLY",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QINUMuSogX_zVUT0",
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vv1A6Zk4eGkeyrpK6",
+      "metroId": "chicago",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "kind": "special",
+      "title": "DeRay Davis' Funny And Famous Chi Town Comedy Countdown",
+      "place": {
+        "type": "venue",
+        "venueId": "arie-crown-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "DeRay Davis",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A6Zk4eGkeyrpK6"
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1AAASQp",
+      "metroId": "chicago",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Roy Davis Jr - Ages 21+",
+      "place": {
+        "type": "venue",
+        "venueId": "ramova-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Roy Davis Jr",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAASQp"
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1AAAdPz",
+      "metroId": "chicago",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "kind": "show",
+      "title": "DJ LEX",
+      "officialTitle": "DJ LEX (18 and Over)",
+      "place": {
+        "type": "venue",
+        "venueId": "park-west"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "DJ LEX",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAdPz",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-rZ7HnEZ1AfCvF7",
+      "metroId": "chicago",
+      "date": "2026-12-31",
+      "start": "21:30",
+      "kind": "show",
+      "title": "Sixteen Candles",
+      "officialTitle": "New Year's Eve with Sixteen Candles",
+      "place": {
+        "type": "venue",
+        "venueId": "joes-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Sixteen Candles",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1AfCvF7",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vvG18Z_CM8BqsV",
+      "metroId": "chicago",
+      "date": "2026-12-31",
+      "start": "21:30",
+      "kind": "show",
+      "title": "Greensky Bluegrass",
+      "place": {
+        "type": "venue",
+        "venueId": "salt-shed"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Greensky Bluegrass",
+      "act": true,
+      "performerIds": [
+        "K8vZ917GiAV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG18Z_CM8BqsV",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 5000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vv1Fv8vPQ7PtZ7CCuF",
+      "metroId": "chicago",
+      "date": "2026-12-31",
+      "start": "22:00",
+      "kind": "show",
+      "title": "En Vogue",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-northern-indiana"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "En Vogue",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1Fv8vPQ7PtZ7CCuF",
+      "expectedDraw": {
+        "count": 1894,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-espn-blackhawks-401893043",
+      "metroId": "chicago",
+      "date": "2027-01-01",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Blackhawks vs. Bruins",
+      "broadcast": "CHSN",
+      "place": {
+        "type": "venue",
+        "venueId": "united-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "blackhawks",
+        "away": "bruins",
+        "awayOpponent": "bruins"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19361,
+        "low": 18933,
+        "high": 19764,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in January: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-Z7r9jZ1AAvwqt",
+      "metroId": "chicago",
+      "date": "2027-01-01",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Notre Dame Fighting Irish Hockey vs. Stonehill Skyhawks Mens Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "compton-family-ice-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Notre Dame Men's Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvwqt",
+      "occasionFacts": {
+        "run": 2
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-18-espn-northwestern-wbb-401913673",
+      "date": "2026-12-18",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 969,
+        "low": 732,
+        "high": 1217
+      }
+    },
+    {
+      "eventId": "2026-12-18-espn-uic-mbb-401925825",
+      "date": "2026-12-18",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1016,
+        "low": 798,
+        "high": 1448
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv1a7Zkf7a0ufZe28",
+      "date": "2026-12-18",
+      "start": "17:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv17jZ_AGkRI2nMc",
+      "date": "2026-12-18",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1jZ_CMj1frJ",
+      "date": "2026-12-18",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv1A6Zk4pGkd9MFwt",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vv1A7ZkfdGkd2ZjNJ",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5000
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-vvG1jZ_CMvgSb_",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-Z7r9jZ1AA7Ioe",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 998
+      }
+    },
+    {
+      "eventId": "2026-12-18-tm-rZ7HnEZ1A4v8pd",
+      "date": "2026-12-18",
+      "start": "20:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1jZ_CMvMKbJ",
+      "date": "2026-12-19",
+      "start": "10:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vv17jZ_AGkRIoQMs",
+      "date": "2026-12-19",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1jZ_CMvyNbM",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vv17jZ_AGkRI3BMg",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vv178Z_3GkTruwos",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG18Z_26EhPpx",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1jZ_CMvzNbR",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-rZ7HnEZ1AfG6J7",
+      "date": "2026-12-19",
+      "start": "20:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vv17jZ_AGkRI4Bzk",
+      "date": "2026-12-20",
+      "start": "11:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1jZ_CMvHdbX",
+      "date": "2026-12-20",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-20-espn-depaul-wbb-401923018",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "draw": {
+        "count": 1518,
+        "low": 1306,
+        "high": 1695
+      }
+    },
+    {
+      "eventId": "2026-12-20-sa-uicflames-com-21630",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "draw": {
+        "count": 485,
+        "low": 416,
+        "high": 510
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vv1A6ZkfUGkeMgNDD",
+      "date": "2026-12-20",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-vv1k8Z_okKG7MPc6",
+      "date": "2026-12-20",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-vv178Z_3Gkluum-U",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1jZ_CMvBSbH",
+      "date": "2026-12-20",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2026-12-20-tm-rZ7HnEZ1Af1oq0",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "draw": {
+        "count": 1852
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-northwestern-wbb-401921445",
+      "date": "2026-12-21",
+      "start": "18:00",
+      "draw": {
+        "count": 687,
+        "low": 651,
+        "high": 1026
+      }
+    },
+    {
+      "eventId": "2026-12-22-sa-uicflames-com-21631",
+      "date": "2026-12-22",
+      "start": "12:00",
+      "draw": {
+        "count": 1274,
+        "low": 824,
+        "high": 2798
+      }
+    },
+    {
+      "eventId": "2026-12-22-espn-depaul-mbb-401909511",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "draw": {
+        "count": 3188,
+        "low": 2779,
+        "high": 3696
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-vvG1jZ_CMvWK_d",
+      "date": "2026-12-22",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-22-tm-vvG1jZ_ukiW9br",
+      "date": "2026-12-22",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-23-tm-vvG1jZ_CMvXN_5",
+      "date": "2026-12-23",
+      "start": "10:30",
+      "read": {
+        "rating": 4.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-sa-loyolaramblers-com-7306",
+      "date": "2026-12-23",
+      "start": "12:00",
+      "read": {
+        "rating": 4.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1232,
+        "low": 295,
+        "high": 2210
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-vvG1jZ_ukcZEbm",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "read": {
+        "rating": 4.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-vv1A7ZkffGkdsxaxx",
+      "date": "2026-12-23",
+      "start": "14:45",
+      "read": {
+        "rating": 4.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10545
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-vvG1jZ_CMevN_p",
+      "date": "2026-12-23",
+      "start": "15:00",
+      "read": {
+        "rating": 4.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-vvG1jZ_CMeZK_8",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "read": {
+        "rating": 4.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-vvG1jZ_ukiT9bP",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "read": {
+        "rating": 4.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-vv1A7ZkffGkdsNtxU",
+      "date": "2026-12-23",
+      "start": "20:00",
+      "read": {
+        "rating": 4.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10545
+      }
+    },
+    {
+      "eventId": "2026-12-24-tm-vvG1jZ_CMedK_r",
+      "date": "2026-12-24",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-24-tm-vvG1jZ_ukcvMbS",
+      "date": "2026-12-24",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-25-espn-bears-401873141",
+      "date": "2026-12-25",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 60615,
+        "low": 59179,
+        "high": 61195
+      }
+    },
+    {
+      "eventId": "2026-12-26-espn-northwestern-football-401874417",
+      "date": "2026-12-26",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-26-tm-vv1FvZvP1vqeZ7u581",
+      "date": "2026-12-26",
+      "start": "14:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Pistons at Bulls 1.0 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-26-tm-vvG1jZ_ukcA6bT",
+      "date": "2026-12-26",
+      "start": "14:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-26-tm-vvG1jZ_CMekK_n",
+      "date": "2026-12-26",
+      "start": "15:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-26-espn-bulls-401910192",
+      "date": "2026-12-26",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Harlem Globetrotters 1.0 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20447,
+        "low": 20067,
+        "high": 20789
+      }
+    },
+    {
+      "eventId": "2026-12-26-tm-rZ7HnEZ1A4vP-S",
+      "date": "2026-12-26",
+      "start": "19:30",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-26-tm-vvG1jZ_CMe7N_0",
+      "date": "2026-12-26",
+      "start": "19:30",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-26-tm-vvG1jZ_ukcdMbB",
+      "date": "2026-12-26",
+      "start": "19:30",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-27-tm-vvG18Z_CEFquET",
+      "date": "2026-12-27",
+      "start": "10:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2026-12-27-tm-vvG1jZ_CMeaN_g",
+      "date": "2026-12-27",
+      "start": "13:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-27-tm-vvG1jZ_ukc6M_Q",
+      "date": "2026-12-27",
+      "start": "13:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-27-espn-blackhawks-401893005",
+      "date": "2026-12-27",
+      "start": "14:00",
+      "read": {
+        "rating": 2,
+        "friction": "Low",
+        "why": "Griffins at Wolves 14 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19716,
+        "low": 18793,
+        "high": 20284
+      }
+    },
+    {
+      "eventId": "2026-12-27-ht-chicago-wolves-1029555",
+      "date": "2026-12-27",
+      "start": "15:00",
+      "read": {
+        "rating": 2,
+        "friction": "Moderate",
+        "why": "Flyers at Blackhawks 14 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5515,
+        "low": 5388,
+        "high": 6171
+      }
+    },
+    {
+      "eventId": "2026-12-27-tm-vv1k8Z_okKG7yAc2",
+      "date": "2026-12-27",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2026-12-27-tm-vvG1jZ_ukckE_1",
+      "date": "2026-12-27",
+      "start": "18:30",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-29-sa-gocsucougars-com-8000",
+      "date": "2026-12-29",
+      "start": "14:00",
+      "read": {
+        "rating": 10,
+        "friction": "Moderate",
+        "why": "Harlem Globetrotters 25 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-vv1kvZvPv6GA2oNJI",
+      "date": "2026-12-29",
+      "start": "14:00",
+      "read": {
+        "rating": 10,
+        "friction": "Low",
+        "why": "Golden Knights at Blackhawks 14 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-29-espn-blackhawks-401893024",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 10,
+        "friction": "Moderate",
+        "why": "Harlem Globetrotters 14 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18928,
+        "low": 18584,
+        "high": 19213
+      }
+    },
+    {
+      "eventId": "2026-12-29-espn-northwestern-mbb-401919743",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 10,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3729,
+        "low": 3575,
+        "high": 3921
+      }
+    },
+    {
+      "eventId": "2026-12-29-sa-uicflames-com-21632",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 10,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1427,
+        "low": 923,
+        "high": 3134
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-vv1kvZvPv6GA24SEo",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 10,
+        "friction": "Low",
+        "why": "Golden Knights at Blackhawks 14 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-30-espn-depaul-mbb-401920580",
+      "date": "2026-12-30",
+      "start": "15:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3111,
+        "low": 2712,
+        "high": 3607
+      }
+    },
+    {
+      "eventId": "2026-12-30-espn-bulls-401910222",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "Greensky Bluegrass 2.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19971,
+        "low": 18518,
+        "high": 20553
+      }
+    },
+    {
+      "eventId": "2026-12-30-sa-loyolaramblers-com-7332",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1520,
+        "low": 1456,
+        "high": 1561
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-vv1kvZvPAaGA2OB06",
+      "date": "2026-12-30",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-30-tm-vvG18Z_CM8zcsl",
+      "date": "2026-12-30",
+      "start": "20:30",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "Celtics at Bulls 2.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5000
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vv1k8Z_okKG7B4c-",
+      "date": "2026-12-31",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2026-12-31-tm-LvZ18QINUMuSogX_zVUT0",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vv1A6Zk4eGkeyrpK6",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1AAASQp",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1AAAdPz",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-rZ7HnEZ1AfCvF7",
+      "date": "2026-12-31",
+      "start": "21:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vvG18Z_CM8BqsV",
+      "date": "2026-12-31",
+      "start": "21:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5000
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vv1Fv8vPQ7PtZ7CCuF",
+      "date": "2026-12-31",
+      "start": "22:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1894
+      }
+    },
+    {
+      "eventId": "2027-01-01-espn-blackhawks-401893043",
+      "date": "2027-01-01",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19361,
+        "low": 18933,
+        "high": 19764
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-Z7r9jZ1AAvwqt",
+      "date": "2027-01-01",
+      "start": "18:00"
+    }
+  ]
+}

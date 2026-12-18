@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-penguins-401892949",
+      "metroId": "pittsburgh",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "penguins",
+      "home": {
+        "name": "Penguins",
+        "score": 2
+      },
+      "away": {
+        "name": "Kings",
+        "score": 3
+      },
+      "attendance": 15515,
+      "note": "OT",
+      "capturedAt": "2026-12-18T15:05:43.538Z",
+      "duration": {
+        "minutes": 161,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-17-espn-pitt-wbb-401913752",
+      "metroId": "pittsburgh",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "petersen-events-center",
+      "homeTeamId": "pitt-wbb",
+      "home": {
+        "name": "Pitt",
+        "score": 73
+      },
+      "away": {
+        "name": "Mercyhurst",
+        "score": 61
+      },
+      "attendance": 716,
+      "capturedAt": "2026-12-18T15:05:43.538Z",
+      "duration": {
+        "minutes": 103,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

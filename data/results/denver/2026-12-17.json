@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-nuggets-401910132",
+      "metroId": "denver",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ball-arena",
+      "homeTeamId": "nuggets",
+      "home": {
+        "name": "Nuggets",
+        "score": 115
+      },
+      "away": {
+        "name": "Hawks",
+        "score": 122
+      },
+      "attendance": 19520,
+      "capturedAt": "2026-12-18T15:05:50.231Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    }
+  ]
+}

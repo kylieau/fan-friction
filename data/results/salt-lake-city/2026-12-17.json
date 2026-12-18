@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-utah-mammoth-401892953",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-mammoth",
+      "home": {
+        "name": "Mammoth",
+        "score": 1
+      },
+      "away": {
+        "name": "Hurricanes",
+        "score": 0
+      },
+      "attendance": 14111,
+      "capturedAt": "2026-12-18T15:05:48.298Z",
+      "duration": {
+        "minutes": 155,
+        "kind": "estimated"
+      },
+      "startedAt": "21:08"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-stanford-wbb-401915988",
+      "metroId": "bay-area",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "maples-pavilion",
+      "homeTeamId": "stanford-wbb",
+      "home": {
+        "name": "Stanford",
+        "score": 53
+      },
+      "away": {
+        "name": "Arizona St",
+        "score": 74
+      },
+      "attendance": 2330,
+      "capturedAt": "2026-12-18T15:05:40.983Z",
+      "duration": {
+        "minutes": 111,
+        "kind": "estimated"
+      },
+      "startedAt": "22:02"
+    }
+  ]
+}

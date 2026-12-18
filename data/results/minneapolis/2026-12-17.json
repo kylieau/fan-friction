@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-ht-minnesota-frost-385",
+      "metroId": "minneapolis",
+      "date": "2026-12-17",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "grand-casino-arena",
+      "homeTeamId": "minnesota-frost",
+      "home": {
+        "name": "Frost",
+        "score": 2
+      },
+      "away": {
+        "name": "Goldeneyes",
+        "score": 0
+      },
+      "attendance": 5745,
+      "capturedAt": "2026-12-18T15:05:47.700Z"
+    }
+  ]
+}

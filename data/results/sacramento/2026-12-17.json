@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-17",
+  "results": [
+    {
+      "eventId": "2026-12-17-espn-uc-davis-mbb-401911528",
+      "metroId": "sacramento",
+      "date": "2026-12-17",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "university-credit-union-center",
+      "homeTeamId": "uc-davis-mbb",
+      "home": {
+        "name": "UC Davis",
+        "score": 83
+      },
+      "away": {
+        "name": "Idaho St",
+        "score": 58
+      },
+      "capturedAt": "2026-12-18T15:05:46.055Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "21:05"
+    }
+  ]
+}
