@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-raptors-401910139",
+      "metroId": "toronto",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "scotiabank-arena",
+      "homeTeamId": "raptors",
+      "home": {
+        "name": "Raptors",
+        "score": 115
+      },
+      "away": {
+        "name": "Warriors",
+        "score": 112
+      },
+      "attendance": 19800,
+      "capturedAt": "2026-12-19T14:12:36.097Z",
+      "duration": {
+        "minutes": 159,
+        "kind": "estimated"
+      },
+      "startedAt": "19:12"
+    }
+  ]
+}

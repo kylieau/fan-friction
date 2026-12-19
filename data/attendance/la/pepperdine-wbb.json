@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "pepperdine-wbb",
-  "collectedOn": "2026-12-13",
+  "collectedOn": "2026-12-19",
   "games": [
     {
       "teamId": "pepperdine-wbb",
@@ -551,6 +551,17 @@
       "opponent": "Utah Valley",
       "venueId": "the-mountain-at-mullin-park",
       "attendance": 362,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "pepperdine-wbb",
+      "season": 2027,
+      "date": "2026-12-18",
+      "start": null,
+      "opponent": "Air Force",
+      "venueId": "the-mountain-at-mullin-park",
+      "attendance": 348,
       "kind": "announced",
       "sourceId": "sidearm"
     }

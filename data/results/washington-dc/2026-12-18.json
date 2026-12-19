@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-maryland-wbb-401916042",
+      "metroId": "washington-dc",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "umd-xfinity-center",
+      "homeTeamId": "maryland-wbb",
+      "home": {
+        "name": "Maryland",
+        "score": 83
+      },
+      "away": {
+        "name": "UMBC",
+        "score": 54
+      },
+      "attendance": 17300,
+      "capturedAt": "2026-12-19T14:12:37.331Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "11:00"
+    },
+    {
+      "eventId": "2026-12-18-espn-wizards-401910135",
+      "metroId": "washington-dc",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "capital-one-arena",
+      "homeTeamId": "wizards",
+      "home": {
+        "name": "Wizards",
+        "score": 108
+      },
+      "away": {
+        "name": "Knicks",
+        "score": 105
+      },
+      "attendance": 16958,
+      "capturedAt": "2026-12-19T14:12:37.331Z",
+      "duration": {
+        "minutes": 140,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    }
+  ]
+}

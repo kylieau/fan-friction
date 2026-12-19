@@ -1,0 +1,1421 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "metroName": "Sacramento",
+  "timeZone": "America/Los_Angeles",
+  "capturedOn": "2026-12-19",
+  "capturedAt": "2026-12-19T14:10:06.145Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-19",
+    "through": "2027-01-02"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 11
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 35
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 7
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-19-tm-G5vYZ_8m5bzuV",
+      "metroId": "sacramento",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Sacramento Ballet - Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Sacramento Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8m5bzuV",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5vYZ_2qGSLqz",
+      "metroId": "sacramento",
+      "date": "2026-12-19",
+      "start": "18:00",
+      "kind": "show",
+      "title": "Set Your Goals",
+      "place": {
+        "type": "venue",
+        "venueId": "ace-of-spades"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Set Your Goals",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_2qGSLqz",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5vYZ_1xgDb2f",
+      "metroId": "sacramento",
+      "date": "2026-12-19",
+      "start": "18:30",
+      "kind": "show",
+      "title": "Beartooth",
+      "officialTitle": "Beartooth: Pure Ecstasy World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-sacramento"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Metal"
+      },
+      "performer": "Beartooth",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_1xgDb2f",
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-1A9ZkffGkdZd2jH",
+      "metroId": "sacramento",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Tahoe Knight Monsters vs. Wichita Thunder",
+      "place": {
+        "type": "venue",
+        "venueId": "tahoe-blue-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Tahoe Knight Monsters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkdZd2jH",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5vYZ_8m5_zCd",
+      "metroId": "sacramento",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Sacramento Ballet - Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Sacramento Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8m5_zCd",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-19-tm-G5vYZ_CBEcjI8",
+      "metroId": "sacramento",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "A Magical Cirque Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "thunder-valley-venue"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "A Magical Cirque Christmas (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_CBEcjI8"
+    },
+    {
+      "id": "2026-12-20-espn-sac-state-wbb-401921602",
+      "metroId": "sacramento",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Sacramento St vs. Simpson (CA)",
+      "place": {
+        "type": "venue",
+        "venueId": "hornet-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sac-state-wbb",
+        "away": "simpson-ca",
+        "awayOpponent": "simpson-ca"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 449,
+        "low": 345,
+        "high": 536,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 12 games, 2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5vYZ_8m5QzCu",
+      "metroId": "sacramento",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Sacramento Ballet - Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Sacramento Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8m5QzCu",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-20-tm-G5vYZ_o3oRW6s",
+      "metroId": "sacramento",
+      "date": "2026-12-20",
+      "start": "14:09",
+      "kind": "game",
+      "title": "Stockton Thunder vs. Fresno Falcons",
+      "place": {
+        "type": "venue",
+        "venueId": "adventist-health-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Stockton Thunder",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_o3oRW6s",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-1A9ZkffGkdZdTqG",
+      "metroId": "sacramento",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Tahoe Knight Monsters vs. Wichita Thunder",
+      "place": {
+        "type": "venue",
+        "venueId": "tahoe-blue-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Tahoe Knight Monsters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkdZdTqG",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-22-tm-G5vYZ_8m5hzCp",
+      "metroId": "sacramento",
+      "date": "2026-12-22",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Sacramento Ballet - Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Sacramento Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8m5hzCp",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-22-espn-sac-state-mbb-401917586",
+      "metroId": "sacramento",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sacramento St vs. Pacific",
+      "place": {
+        "type": "venue",
+        "venueId": "hornet-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sac-state-mbb",
+        "away": "pacific",
+        "awayOpponent": "pacific"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2749,
+        "low": 2713,
+        "high": 2823,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 7 games, 2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-G5vYZ_8m5jICr",
+      "metroId": "sacramento",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Sacramento Ballet - Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Sacramento Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8m5jICr",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-23-tm-G5vYZ_8m5qIC0",
+      "metroId": "sacramento",
+      "date": "2026-12-23",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Sacramento Ballet - Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Sacramento Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8m5qIC0",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-23-espn-sacramento-kings-401910185",
+      "metroId": "sacramento",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sac Kings vs. Mavericks",
+      "broadcast": "KFAA-TV",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-1-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sacramento-kings",
+        "away": "mavericks",
+        "awayOpponent": "mavericks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14812,
+        "low": 14028,
+        "high": 15194,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-23-tm-G5vYZ_8m5rICg",
+      "metroId": "sacramento",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Sacramento Ballet - Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Sacramento Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8m5rICg",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-24-tm-G5vYZ_8m5LICW",
+      "metroId": "sacramento",
+      "date": "2026-12-24",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Sacramento Ballet - Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Sacramento Ballet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8m5LICW",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-26-tm-G5vYZ_o3oYWF9",
+      "metroId": "sacramento",
+      "date": "2026-12-26",
+      "start": "18:11",
+      "kind": "game",
+      "title": "Stockton Thunder vs. Oceanside HC",
+      "place": {
+        "type": "venue",
+        "venueId": "adventist-health-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Stockton Thunder",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_o3oYWF9",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-26-tm-G5vYZ_3EeQe05",
+      "metroId": "sacramento",
+      "date": "2026-12-26",
+      "start": "19:30",
+      "kind": "show",
+      "title": "George Lam & Sally Yeh",
+      "officialTitle": "George Lam & Sally Yeh - \"We Are One\" Concert",
+      "place": {
+        "type": "venue",
+        "venueId": "thunder-valley-venue"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "World"
+      },
+      "performer": "George Lam & Sally Yeh",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_3EeQe05",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 4500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-27-espn-sacramento-kings-401910200",
+      "metroId": "sacramento",
+      "date": "2026-12-27",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Sac Kings vs. Jazz",
+      "broadcast": "KJZZ-TV",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-1-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sacramento-kings",
+        "away": "utah-jazz",
+        "awayOpponent": "jazz"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14038,
+        "low": 13922,
+        "high": 14536,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-27-tm-G5vYZ_3EeHwIw",
+      "metroId": "sacramento",
+      "date": "2026-12-27",
+      "start": "19:30",
+      "kind": "show",
+      "title": "George Lam & Sally Yeh",
+      "officialTitle": "George Lam & Sally Yeh - \"We Are One\" Concert - 12/27/26",
+      "place": {
+        "type": "venue",
+        "venueId": "thunder-valley-venue"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "World"
+      },
+      "performer": "George Lam & Sally Yeh",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_3EeHwIw",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 4500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-28-espn-uc-davis-mbb-401911530",
+      "metroId": "sacramento",
+      "date": "2026-12-28",
+      "start": "18:00",
+      "kind": "game",
+      "title": "UC Davis vs. Pacific Union",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uc-davis-mbb",
+        "away": "pacific-union",
+        "awayOpponent": "pacific-union"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 980,
+        "low": 850,
+        "high": 1133,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-espn-sacramento-kings-401910218",
+      "metroId": "sacramento",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sac Kings vs. 76ers",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-1-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sacramento-kings",
+        "away": "sixers",
+        "awayOpponent": "76ers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14827,
+        "low": 14042,
+        "high": 15209,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-tm-G5vYZ_8UsOTFT",
+      "metroId": "sacramento",
+      "date": "2026-12-29",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsOTFT",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-30-tm-G5vYZ_8Us-La8",
+      "metroId": "sacramento",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8Us-La8",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-31-espn-sac-state-mbb-401917391",
+      "metroId": "sacramento",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Sacramento St vs. CSU Northridge",
+      "place": {
+        "type": "venue",
+        "venueId": "hornet-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sac-state-mbb",
+        "away": "csu-northridge",
+        "awayOpponent": "csu-northridge"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2956,
+        "low": 2820,
+        "high": 3041,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 4 games, 2026."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-G5vYZ_8Us-Ta9",
+      "metroId": "sacramento",
+      "date": "2026-12-31",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8Us-Ta9",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-31-espn-sacramento-kings-401910231",
+      "metroId": "sacramento",
+      "date": "2026-12-31",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Sac Kings vs. Nets",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-1-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sacramento-kings",
+        "away": "nets",
+        "awayOpponent": "nets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 15988,
+        "low": 15150,
+        "high": 15988,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-G5vYZ_9MJAWqP",
+      "metroId": "sacramento",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Cozy Worldwide",
+      "officialTitle": "Cozy Worldwide NYE  21+",
+      "place": {
+        "type": "venue",
+        "venueId": "ace-of-spades"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Cozy Worldwide",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_9MJAWqP",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-G5vYZ_oCNJv0Q",
+      "metroId": "sacramento",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Turn The Beat: The Gloria Estefan Experience",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-sacramento"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Turn The Beat: The Gloria Estefan Experience",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_oCNJv0Q",
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-G5vYZ_8UsxLaN",
+      "metroId": "sacramento",
+      "date": "2027-01-01",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsxLaN",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2027-01-02-tm-G5vYZ_8UsN21v",
+      "metroId": "sacramento",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsN21v",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2027-01-02-espn-uc-davis-wbb-401920474",
+      "metroId": "sacramento",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UC Davis vs. Hawai'i",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uc-davis-wbb",
+        "away": "hawai-i",
+        "awayOpponent": "hawai-i"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 649,
+        "low": 642,
+        "high": 667,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-uc-davis-mbb-401911403",
+      "metroId": "sacramento",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "game",
+      "title": "UC Davis vs. Grand Canyon",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uc-davis-mbb",
+        "away": "gcu-mbb",
+        "awayOpponent": "grand-canyon"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1311,
+        "low": 1128,
+        "high": 1961,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-G5vYZ_o3osWFM",
+      "metroId": "sacramento",
+      "date": "2027-01-02",
+      "start": "18:11",
+      "kind": "game",
+      "title": "Stockton Thunder vs. Oceanside HC",
+      "place": {
+        "type": "venue",
+        "venueId": "adventist-health-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Stockton Thunder",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_o3osWFM",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-espn-sac-state-mbb-401917392",
+      "metroId": "sacramento",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sacramento St vs. Bakersfield",
+      "place": {
+        "type": "venue",
+        "venueId": "hornet-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sac-state-mbb",
+        "away": "bakersfield",
+        "awayOpponent": "bakersfield"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2956,
+        "low": 2820,
+        "high": 3041,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 4 games, 2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-G5vYZ_8UsNR1j",
+      "metroId": "sacramento",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsNR1j",
+      "occasionFacts": {
+        "run": 11
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_8m5bzuV",
+      "date": "2026-12-19",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_2qGSLqz",
+      "date": "2026-12-19",
+      "start": "18:00",
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_1xgDb2f",
+      "date": "2026-12-19",
+      "start": "18:30",
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-1A9ZkffGkdZd2jH",
+      "date": "2026-12-19",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_8m5_zCd",
+      "date": "2026-12-19",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-G5vYZ_CBEcjI8",
+      "date": "2026-12-19",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-20-espn-sac-state-wbb-401921602",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 449,
+        "low": 345,
+        "high": 536
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5vYZ_8m5QzCu",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-G5vYZ_o3oRW6s",
+      "date": "2026-12-20",
+      "start": "14:09",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-1A9ZkffGkdZdTqG",
+      "date": "2026-12-20",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2026-12-22-tm-G5vYZ_8m5hzCp",
+      "date": "2026-12-22",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-22-espn-sac-state-mbb-401917586",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "draw": {
+        "count": 2749,
+        "low": 2713,
+        "high": 2823
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-G5vYZ_8m5jICr",
+      "date": "2026-12-22",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-23-tm-G5vYZ_8m5qIC0",
+      "date": "2026-12-23",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-espn-sacramento-kings-401910185",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14812,
+        "low": 14028,
+        "high": 15194
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-G5vYZ_8m5rICg",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-24-tm-G5vYZ_8m5LICW",
+      "date": "2026-12-24",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-26-tm-G5vYZ_o3oYWF9",
+      "date": "2026-12-26",
+      "start": "18:11",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-26-tm-G5vYZ_3EeQe05",
+      "date": "2026-12-26",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4500
+      }
+    },
+    {
+      "eventId": "2026-12-27-espn-sacramento-kings-401910200",
+      "date": "2026-12-27",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14038,
+        "low": 13922,
+        "high": 14536
+      }
+    },
+    {
+      "eventId": "2026-12-27-tm-G5vYZ_3EeHwIw",
+      "date": "2026-12-27",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4500
+      }
+    },
+    {
+      "eventId": "2026-12-28-espn-uc-davis-mbb-401911530",
+      "date": "2026-12-28",
+      "start": "18:00",
+      "draw": {
+        "count": 980,
+        "low": 850,
+        "high": 1133
+      }
+    },
+    {
+      "eventId": "2026-12-29-espn-sacramento-kings-401910218",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14827,
+        "low": 14042,
+        "high": 15209
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-G5vYZ_8UsOTFT",
+      "date": "2026-12-29",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-G5vYZ_8Us-La8",
+      "date": "2026-12-30",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-31-espn-sac-state-mbb-401917391",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2956,
+        "low": 2820,
+        "high": 3041
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-G5vYZ_8Us-Ta9",
+      "date": "2026-12-31",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-31-espn-sacramento-kings-401910231",
+      "date": "2026-12-31",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15988,
+        "low": 15150,
+        "high": 15988
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-G5vYZ_9MJAWqP",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-G5vYZ_oCNJv0Q",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-G5vYZ_8UsxLaN",
+      "date": "2027-01-01",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-02-tm-G5vYZ_8UsN21v",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-uc-davis-wbb-401920474",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 649,
+        "low": 642,
+        "high": 667
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-uc-davis-mbb-401911403",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1311,
+        "low": 1128,
+        "high": 1961
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-G5vYZ_o3osWFM",
+      "date": "2027-01-02",
+      "start": "18:11",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-sac-state-mbb-401917392",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2956,
+        "low": 2820,
+        "high": 3041
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-G5vYZ_8UsNR1j",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-penguins-401892957",
+      "metroId": "pittsburgh",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "penguins",
+      "home": {
+        "name": "Penguins",
+        "score": 5
+      },
+      "away": {
+        "name": "Kraken",
+        "score": 4
+      },
+      "attendance": 16369,
+      "note": "OT",
+      "capturedAt": "2026-12-19T14:12:32.821Z",
+      "duration": {
+        "minutes": 155,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-18-espn-pitt-mbb-401909714",
+      "metroId": "pittsburgh",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "petersen-events-center",
+      "homeTeamId": "pitt-mbb",
+      "home": {
+        "name": "Pitt",
+        "score": 77
+      },
+      "away": {
+        "name": "Georgia St",
+        "score": 70
+      },
+      "attendance": 4942,
+      "capturedAt": "2026-12-19T14:12:32.821Z",
+      "duration": {
+        "minutes": 116,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    }
+  ]
+}

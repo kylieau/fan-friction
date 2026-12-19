@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2027-01-03",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "new-york",
+      "venueId": "city",
+      "date": "2027-01-03",
+      "basis": "forecast",
+      "capturedAt": "2026-12-19T13:51:28.307Z",
+      "feelsLikeHighF": 29.9,
+      "feelsLikeLowF": 23,
+      "code": 0,
+      "precipProbability": 23,
+      "precipMm": 0
+    }
+  ]
+}

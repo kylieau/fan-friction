@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-ht-everett-silvertips-1023439",
+      "metroId": "seattle",
+      "date": "2026-12-18",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "angel-of-the-winds-arena",
+      "homeTeamId": "everett-silvertips",
+      "home": {
+        "name": "Silvertips",
+        "score": 6
+      },
+      "away": {
+        "name": "Cougars",
+        "score": 2
+      },
+      "attendance": 7162,
+      "capturedAt": "2026-12-19T14:12:29.941Z"
+    },
+    {
+      "eventId": "2026-12-18-ht-seattle-thunderbirds-1023446",
+      "metroId": "seattle",
+      "date": "2026-12-18",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "accesso-showare-center",
+      "homeTeamId": "seattle-thunderbirds",
+      "home": {
+        "name": "Thunderbirds",
+        "score": 4
+      },
+      "away": {
+        "name": "Hitmen",
+        "score": 5
+      },
+      "attendance": 4446,
+      "capturedAt": "2026-12-19T14:12:29.941Z"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-golden-knights-401892960",
+      "metroId": "las-vegas",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "t-mobile-arena",
+      "homeTeamId": "golden-knights",
+      "home": {
+        "name": "Golden Knights",
+        "score": 2
+      },
+      "away": {
+        "name": "Islanders",
+        "score": 3
+      },
+      "attendance": 16731,
+      "note": "OT",
+      "capturedAt": "2026-12-19T14:12:35.157Z",
+      "duration": {
+        "minutes": 158,
+        "kind": "estimated"
+      },
+      "startedAt": "22:08"
+    }
+  ]
+}

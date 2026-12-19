@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-state-la-mbb",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-12-19",
   "games": [
     {
       "teamId": "cal-state-la-mbb",
@@ -474,6 +474,17 @@
       "opponent": "Saint Martin's",
       "venueId": "cal-state-la-university-gym",
       "attendance": 77,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-la-mbb",
+      "season": 2027,
+      "date": "2026-12-18",
+      "start": null,
+      "opponent": "Cal St. East Bay",
+      "venueId": "cal-state-la-university-gym",
+      "attendance": 227,
       "kind": "announced",
       "sourceId": "sidearm"
     }

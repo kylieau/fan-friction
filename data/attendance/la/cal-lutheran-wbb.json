@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-lutheran-wbb",
-  "collectedOn": "2026-12-16",
+  "collectedOn": "2026-12-19",
   "games": [
     {
       "teamId": "cal-lutheran-wbb",
@@ -518,6 +518,17 @@
       "opponent": "UC Santa Cruz",
       "venueId": "gilbert-arena",
       "attendance": 55,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2027,
+      "date": "2026-12-18",
+      "start": null,
+      "opponent": "LIFE Pacific",
+      "venueId": "gilbert-arena",
+      "attendance": 76,
       "kind": "announced",
       "sourceId": "sidearm"
     }

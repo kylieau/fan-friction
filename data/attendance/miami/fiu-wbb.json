@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "miami",
   "teamId": "fiu-wbb",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-19",
   "games": [
     {
       "teamId": "fiu-wbb",
@@ -650,6 +650,17 @@
       "opponent": "Fla. Atlantic",
       "venueId": "ocean-bank-convocation-center",
       "attendance": 71,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fiu-wbb",
+      "season": 2027,
+      "date": "2026-12-18",
+      "start": null,
+      "opponent": "Morgan St.",
+      "venueId": "ocean-bank-convocation-center",
+      "attendance": 182,
       "kind": "announced",
       "sourceId": "sidearm"
     }

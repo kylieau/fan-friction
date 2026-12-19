@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-pelicans-401910143",
+      "metroId": "new-orleans",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "smoothie-king-center",
+      "homeTeamId": "pelicans",
+      "home": {
+        "name": "Pelicans",
+        "score": 112
+      },
+      "away": {
+        "name": "Sac Kings",
+        "score": 123
+      },
+      "attendance": 16599,
+      "capturedAt": "2026-12-19T14:12:36.569Z",
+      "duration": {
+        "minutes": 140,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    },
+    {
+      "eventId": "2026-12-18-espn-tulane-mbb-401919012",
+      "metroId": "new-orleans",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "devlin-fieldhouse",
+      "homeTeamId": "tulane-mbb",
+      "home": {
+        "name": "Tulane",
+        "score": 69
+      },
+      "away": {
+        "name": "Miss Valley St",
+        "score": 60
+      },
+      "attendance": 806,
+      "capturedAt": "2026-12-19T14:12:36.569Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "19:32"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-ht-texas-stars-1029529",
+      "metroId": "austin",
+      "date": "2026-12-18",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "heb-center-cedar-park",
+      "homeTeamId": "texas-stars",
+      "home": {
+        "name": "Stars",
+        "score": 1
+      },
+      "away": {
+        "name": "Wolves",
+        "score": 4
+      },
+      "attendance": 5733,
+      "capturedAt": "2026-12-19T14:12:34.192Z"
+    }
+  ]
+}

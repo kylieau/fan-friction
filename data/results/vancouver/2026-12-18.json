@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-vancouver-whitecaps-401938809",
+      "metroId": "vancouver",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bc-place",
+      "homeTeamId": "vancouver-whitecaps",
+      "home": {
+        "name": "Vancouver",
+        "score": 1
+      },
+      "away": {
+        "name": "Revolution",
+        "score": 0
+      },
+      "capturedAt": "2026-12-19T14:12:34.512Z"
+    },
+    {
+      "eventId": "2026-12-18-ht-vancouver-giants-1023447",
+      "metroId": "vancouver",
+      "date": "2026-12-18",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "langley-events-centre",
+      "homeTeamId": "vancouver-giants",
+      "home": {
+        "name": "Giants",
+        "score": 2
+      },
+      "away": {
+        "name": "Royals",
+        "score": 3
+      },
+      "attendance": 3536,
+      "capturedAt": "2026-12-19T14:12:34.513Z"
+    }
+  ]
+}

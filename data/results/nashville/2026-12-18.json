@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-vanderbilt-mbb-401921828",
+      "metroId": "nashville",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "vanderbilt-memorial-gymnasium",
+      "homeTeamId": "vanderbilt-mbb",
+      "home": {
+        "name": "Vanderbilt",
+        "score": 93
+      },
+      "away": {
+        "name": "S Indiana",
+        "score": 66
+      },
+      "attendance": 7229,
+      "capturedAt": "2026-12-19T14:12:33.919Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "17:01"
+    },
+    {
+      "eventId": "2026-12-18-espn-vanderbilt-wbb-401918837",
+      "metroId": "nashville",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bridgestone-arena",
+      "homeTeamId": "vanderbilt-wbb",
+      "home": {
+        "name": "Vanderbilt",
+        "score": 85
+      },
+      "away": {
+        "name": "Belmont",
+        "score": 52
+      },
+      "capturedAt": "2026-12-19T14:12:33.919Z",
+      "duration": {
+        "minutes": 101,
+        "kind": "estimated"
+      },
+      "startedAt": "20:38"
+    }
+  ]
+}

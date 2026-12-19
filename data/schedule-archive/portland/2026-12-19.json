@@ -1,0 +1,1618 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "metroName": "Portland",
+  "timeZone": "America/Los_Angeles",
+  "capturedOn": "2026-12-19",
+  "capturedAt": "2026-12-19T14:11:58.541Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-19",
+    "through": "2027-01-02"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 9
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 2
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 38
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 6
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-19-sa-portlandpilots-com-13460",
+      "metroId": "portland",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Portland vs. Wyoming",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "up-pilots-wbb",
+        "away": "Wyoming",
+        "awayOpponent": "wyoming"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1666,
+        "low": 1164,
+        "high": 2295,
+        "fromCrowds": true,
+        "games": 14,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 14 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1HZ_fkrP6sb",
+      "metroId": "portland",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Oregon Women's Basketball vs. Montana State Women's Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "matthew-knight-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Oregon Women's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1HZ_fkrP6sb"
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAAkPg",
+      "metroId": "portland",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Oregon Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAkPg",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAAZp_",
+      "metroId": "portland",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "show",
+      "title": "Oregon Symphony",
+      "officialTitle": "Oregon Symphony w/ Home Alone in Concert",
+      "place": {
+        "type": "venue",
+        "venueId": "arlene-schnitzer-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Oregon Symphony",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAZp_",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2776,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAvzk_",
+      "metroId": "portland",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzk_",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-espn-up-pilots-mbb-401917580",
+      "metroId": "portland",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Portland vs. Wyoming",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "up-pilots-mbb",
+        "away": "wyoming",
+        "awayOpponent": "wyoming"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1597,
+        "low": 1221,
+        "high": 1935,
+        "fromCrowds": true,
+        "games": 16,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 16 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7J38-",
+      "metroId": "portland",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Oregon Symphony",
+      "officialTitle": "Oregon Symphony w/ Home Alone in Concert",
+      "place": {
+        "type": "venue",
+        "venueId": "arlene-schnitzer-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Oregon Symphony",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J38-",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2776,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAAkPU",
+      "metroId": "portland",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Oregon Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAkPU",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1AAvzFZ",
+      "metroId": "portland",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "special",
+      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzFZ",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1HZ_KBZ3VeS",
+      "metroId": "portland",
+      "date": "2026-12-20",
+      "start": "13:30",
+      "kind": "game",
+      "title": "Oregon Ducks Men's Basketball vs. Portland State Men's Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "matthew-knight-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Oregon Ducks Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1HZ_KBZ3VeS"
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7J38x",
+      "metroId": "portland",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "show",
+      "title": "Oregon Symphony",
+      "officialTitle": "Oregon Symphony w/ Home Alone in Concert",
+      "place": {
+        "type": "venue",
+        "venueId": "arlene-schnitzer-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Oregon Symphony",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J38x",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2776,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAAkPM",
+      "metroId": "portland",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Oregon Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAkPM",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAvzFv",
+      "metroId": "portland",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "special",
+      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzFv",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAAkPz",
+      "metroId": "portland",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Oregon Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAkPz",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAvzFA",
+      "metroId": "portland",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "kind": "special",
+      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzFA",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1AAAkPy",
+      "metroId": "portland",
+      "date": "2026-12-21",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Oregon Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAkPy",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1AAvzFk",
+      "metroId": "portland",
+      "date": "2026-12-21",
+      "start": "14:00",
+      "kind": "special",
+      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzFk",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1AAAkJZ",
+      "metroId": "portland",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Oregon Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAkJZ",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-21-tm-Z7r9jZ1AAvzF6",
+      "metroId": "portland",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "kind": "special",
+      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzF6",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1AAAkJv",
+      "metroId": "portland",
+      "date": "2026-12-22",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Oregon Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAkJv",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1AAvzFF",
+      "metroId": "portland",
+      "date": "2026-12-22",
+      "start": "14:00",
+      "kind": "special",
+      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzFF",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1AAAkJe",
+      "metroId": "portland",
+      "date": "2026-12-22",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Oregon Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAkJe",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1AAvzF7",
+      "metroId": "portland",
+      "date": "2026-12-22",
+      "start": "19:30",
+      "kind": "special",
+      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzF7",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1AAvzr7",
+      "metroId": "portland",
+      "date": "2026-12-23",
+      "start": "10:30",
+      "kind": "special",
+      "title": "Dominic Walsh's Storybook Nutcracker w/ Oregon Ballet",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Dominic Walsh's Storybook Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzr7"
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1AAAkJd",
+      "metroId": "portland",
+      "date": "2026-12-23",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Oregon Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAkJd",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1AAvzF8",
+      "metroId": "portland",
+      "date": "2026-12-23",
+      "start": "14:00",
+      "kind": "special",
+      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzF8",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1AAAkJ7",
+      "metroId": "portland",
+      "date": "2026-12-23",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Oregon Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAkJ7",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1AAvzFo",
+      "metroId": "portland",
+      "date": "2026-12-23",
+      "start": "19:30",
+      "kind": "special",
+      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzFo",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-24-tm-Z7r9jZ1AAAkJA",
+      "metroId": "portland",
+      "date": "2026-12-24",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "Oregon Ballet Theatre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAkJA",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-24-tm-Z7r9jZ1AAvzFK",
+      "metroId": "portland",
+      "date": "2026-12-24",
+      "start": "12:00",
+      "kind": "special",
+      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzFK",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-27-ht-portland-winterhawks-1023458",
+      "metroId": "portland",
+      "date": "2026-12-27",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Winterhawks vs. Americans",
+      "place": {
+        "type": "venue",
+        "venueId": "veterans-memorial-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "portland-winterhawks",
+        "away": "americans"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 7896,
+        "low": 6312,
+        "high": 9027,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-28-espn-up-pilots-mbb-401917590",
+      "metroId": "portland",
+      "date": "2026-12-28",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Portland vs. Evergreen",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "up-pilots-mbb",
+        "away": "evergreen",
+        "awayOpponent": "evergreen"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 757,
+        "low": 725,
+        "high": 966,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-espn-rip-city-remix-401914736",
+      "metroId": "portland",
+      "date": "2026-12-29",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Remix vs. Skyforce",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "rip-city-remix",
+        "away": "skyforce",
+        "awayOpponent": "skyforce"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 466,
+        "low": 378,
+        "high": 521,
+        "fromCrowds": true,
+        "games": 20,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 20 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-espn-blazers-401910217",
+      "metroId": "portland",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blazers vs. Nets",
+      "broadcast": "KUNP 16",
+      "place": {
+        "type": "venue",
+        "venueId": "moda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "blazers",
+        "away": "nets",
+        "awayOpponent": "nets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19068,
+        "low": 18846,
+        "high": 19784,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-tm-Z7r9jZ1AAeF-K",
+      "metroId": "portland",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Oregon State Beavers Mens Basketball vs. Western Oregon Wolves Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "gill-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Oregon State Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAeF-K",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-30-tm-Z7r9jZ1A7JAjA",
+      "metroId": "portland",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Oregon Symphony",
+      "officialTitle": "Oregon Symphony presents New Year???s Eve with Beethoven???s Ninth",
+      "place": {
+        "type": "venue",
+        "venueId": "arlene-schnitzer-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Oregon Symphony",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7JAjA",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2776,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-30-tm-Z7r9jZ1AAvzQ9",
+      "metroId": "portland",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "kind": "special",
+      "title": "A Magical Cirque Christmas",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "A Magical Cirque Christmas (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvzQ9"
+    },
+    {
+      "id": "2026-12-30-tm-Z7r9jZ1AA7fJF",
+      "metroId": "portland",
+      "date": "2026-12-30",
+      "start": "19:50",
+      "kind": "show",
+      "title": "High On Fire",
+      "place": {
+        "type": "venue",
+        "venueId": "roseland-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "High On Fire",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7fJF",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-espn-rip-city-remix-401914750",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Remix vs. Skyforce",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "rip-city-remix",
+        "away": "skyforce",
+        "awayOpponent": "skyforce"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 839,
+        "low": 758,
+        "high": 1008,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 9 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-espn-psu-wbb-401914362",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Portland St vs. Montana St",
+      "place": {
+        "type": "venue",
+        "venueId": "viking-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "psu-wbb",
+        "away": "montana-st",
+        "awayOpponent": "montana-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 537,
+        "low": 421,
+        "high": 626,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 12 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-ht-portland-winterhawks-1023477",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Winterhawks vs. Oil Kings",
+      "place": {
+        "type": "venue",
+        "venueId": "veterans-memorial-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "portland-winterhawks",
+        "away": "oil-kings"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 5689,
+        "low": 4773,
+        "high": 7127,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in December: 6 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1A7JAj-",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Oregon Symphony",
+      "officialTitle": "Oregon Symphony presents New Year???s Eve with Beethoven???s Ninth",
+      "place": {
+        "type": "venue",
+        "venueId": "arlene-schnitzer-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Oregon Symphony",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7JAj-",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 2776,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1AA7fJa",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "kind": "special",
+      "title": "The Bridge City Sinners w/ Riley Downing",
+      "place": {
+        "type": "venue",
+        "venueId": "roseland-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "The Bridge City Sinners",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7fJa"
+    },
+    {
+      "id": "2027-01-02-espn-psu-wbb-401914367",
+      "metroId": "portland",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Portland St vs. Montana",
+      "place": {
+        "type": "venue",
+        "venueId": "viking-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "psu-wbb",
+        "away": "montana",
+        "awayOpponent": "montana"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 453,
+        "low": 345,
+        "high": 550,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-up-pilots-mbb-401917598",
+      "metroId": "portland",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Portland vs. Pepperdine",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "up-pilots-mbb",
+        "away": "pepperdine",
+        "awayOpponent": "pepperdine"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1672,
+        "low": 1671,
+        "high": 1886,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-blazers-401910250",
+      "metroId": "portland",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blazers vs. Celtics",
+      "broadcast": "NBA TV",
+      "place": {
+        "type": "venue",
+        "venueId": "moda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "blazers",
+        "away": "celtics",
+        "awayOpponent": "celtics"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19991,
+        "low": 19746,
+        "high": 21036,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2025–2026."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-19-sa-portlandpilots-com-13460",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "draw": {
+        "count": 1666,
+        "low": 1164,
+        "high": 2295
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1HZ_fkrP6sb",
+      "date": "2026-12-19",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAAkPg",
+      "date": "2026-12-19",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAAZp_",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "draw": {
+        "count": 2776
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAvzk_",
+      "date": "2026-12-19",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-19-espn-up-pilots-mbb-401917580",
+      "date": "2026-12-19",
+      "start": "17:00",
+      "draw": {
+        "count": 1597,
+        "low": 1221,
+        "high": 1935
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7J38-",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "draw": {
+        "count": 2776
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAAkPU",
+      "date": "2026-12-19",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1AAvzFZ",
+      "date": "2026-12-19",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1HZ_KBZ3VeS",
+      "date": "2026-12-20",
+      "start": "13:30"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7J38x",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "draw": {
+        "count": 2776
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAAkPM",
+      "date": "2026-12-20",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAvzFv",
+      "date": "2026-12-20",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAAkPz",
+      "date": "2026-12-20",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAvzFA",
+      "date": "2026-12-20",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1AAAkPy",
+      "date": "2026-12-21",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1AAvzFk",
+      "date": "2026-12-21",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1AAAkJZ",
+      "date": "2026-12-21",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-21-tm-Z7r9jZ1AAvzF6",
+      "date": "2026-12-21",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1AAAkJv",
+      "date": "2026-12-22",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1AAvzFF",
+      "date": "2026-12-22",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1AAAkJe",
+      "date": "2026-12-22",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1AAvzF7",
+      "date": "2026-12-22",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1AAvzr7",
+      "date": "2026-12-23",
+      "start": "10:30"
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1AAAkJd",
+      "date": "2026-12-23",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1AAvzF8",
+      "date": "2026-12-23",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1AAAkJ7",
+      "date": "2026-12-23",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1AAvzFo",
+      "date": "2026-12-23",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-24-tm-Z7r9jZ1AAAkJA",
+      "date": "2026-12-24",
+      "start": "12:00"
+    },
+    {
+      "eventId": "2026-12-24-tm-Z7r9jZ1AAvzFK",
+      "date": "2026-12-24",
+      "start": "12:00"
+    },
+    {
+      "eventId": "2026-12-27-ht-portland-winterhawks-1023458",
+      "date": "2026-12-27",
+      "start": "16:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7896,
+        "low": 6312,
+        "high": 9027
+      }
+    },
+    {
+      "eventId": "2026-12-28-espn-up-pilots-mbb-401917590",
+      "date": "2026-12-28",
+      "start": "14:00",
+      "draw": {
+        "count": 757,
+        "low": 725,
+        "high": 966
+      }
+    },
+    {
+      "eventId": "2026-12-29-espn-rip-city-remix-401914736",
+      "date": "2026-12-29",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 466,
+        "low": 378,
+        "high": 521
+      }
+    },
+    {
+      "eventId": "2026-12-29-espn-blazers-401910217",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19068,
+        "low": 18846,
+        "high": 19784
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-Z7r9jZ1AAeF-K",
+      "date": "2026-12-30",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-30-tm-Z7r9jZ1A7JAjA",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "draw": {
+        "count": 2776
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-Z7r9jZ1AAvzQ9",
+      "date": "2026-12-30",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-30-tm-Z7r9jZ1AA7fJF",
+      "date": "2026-12-30",
+      "start": "19:50",
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2026-12-31-espn-rip-city-remix-401914750",
+      "date": "2026-12-31",
+      "start": "12:00",
+      "draw": {
+        "count": 839,
+        "low": 758,
+        "high": 1008
+      }
+    },
+    {
+      "eventId": "2026-12-31-espn-psu-wbb-401914362",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "draw": {
+        "count": 537,
+        "low": 421,
+        "high": 626
+      }
+    },
+    {
+      "eventId": "2026-12-31-ht-portland-winterhawks-1023477",
+      "date": "2026-12-31",
+      "start": "17:00",
+      "draw": {
+        "count": 5689,
+        "low": 4773,
+        "high": 7127
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1A7JAj-",
+      "date": "2026-12-31",
+      "start": "19:30",
+      "draw": {
+        "count": 2776
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1AA7fJa",
+      "date": "2026-12-31",
+      "start": "21:00"
+    },
+    {
+      "eventId": "2027-01-02-espn-psu-wbb-401914367",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 453,
+        "low": 345,
+        "high": 550
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-up-pilots-mbb-401917598",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1672,
+        "low": 1671,
+        "high": 1886
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-blazers-401910250",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19991,
+        "low": 19746,
+        "high": 21036
+      }
+    }
+  ]
+}

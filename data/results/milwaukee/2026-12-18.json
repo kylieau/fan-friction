@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-bucks-401910141",
+      "metroId": "milwaukee",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fiserv-forum",
+      "homeTeamId": "bucks",
+      "home": {
+        "name": "Bucks",
+        "score": 113
+      },
+      "away": {
+        "name": "Suns",
+        "score": 119
+      },
+      "attendance": 15086,
+      "capturedAt": "2026-12-19T14:12:32.180Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "20:09"
+    }
+  ]
+}

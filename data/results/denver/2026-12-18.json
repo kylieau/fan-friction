@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-avalanche-401892959",
+      "metroId": "denver",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ball-arena",
+      "homeTeamId": "avalanche",
+      "home": {
+        "name": "Avalanche",
+        "score": 3
+      },
+      "away": {
+        "name": "Hurricanes",
+        "score": 4
+      },
+      "attendance": 18107,
+      "note": "OT",
+      "capturedAt": "2026-12-19T14:12:38.408Z",
+      "duration": {
+        "minutes": 167,
+        "kind": "estimated"
+      },
+      "startedAt": "21:12"
+    }
+  ]
+}

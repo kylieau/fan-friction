@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-state-la-wbb",
-  "collectedOn": "2026-12-01",
+  "collectedOn": "2026-12-19",
   "games": [
     {
       "teamId": "cal-state-la-wbb",
@@ -452,6 +452,17 @@
       "opponent": "CUI",
       "venueId": "cal-state-la-university-gym",
       "attendance": 164,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-la-wbb",
+      "season": 2027,
+      "date": "2026-12-18",
+      "start": null,
+      "opponent": "Cal St. East Bay",
+      "venueId": "cal-state-la-university-gym",
+      "attendance": 182,
       "kind": "announced",
       "sourceId": "sidearm"
     }

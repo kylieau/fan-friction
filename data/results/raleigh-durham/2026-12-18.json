@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-nccu-wbb-401925628",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ocean-bank-convocation-center",
+      "homeTeamId": "nccu-wbb",
+      "home": {
+        "name": "NC Central",
+        "score": 72
+      },
+      "away": {
+        "name": "Hampton",
+        "score": 67
+      },
+      "attendance": 182,
+      "capturedAt": "2026-12-19T14:12:37.984Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "13:42"
+    }
+  ]
+}

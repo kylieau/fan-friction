@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "san-antonio",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-spurs-401910144",
+      "metroId": "san-antonio",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "frost-bank-center",
+      "homeTeamId": "spurs",
+      "home": {
+        "name": "Spurs",
+        "score": 107
+      },
+      "away": {
+        "name": "Bulls",
+        "score": 111
+      },
+      "attendance": 18682,
+      "capturedAt": "2026-12-19T14:12:37.606Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

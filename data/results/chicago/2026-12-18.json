@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-northwestern-wbb-401913673",
+      "metroId": "chicago",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "welsh-ryan-arena",
+      "homeTeamId": "northwestern-wbb",
+      "home": {
+        "name": "Northwestern",
+        "score": 76
+      },
+      "away": {
+        "name": "G Washington",
+        "score": 65
+      },
+      "attendance": 2927,
+      "capturedAt": "2026-12-19T14:12:31.195Z",
+      "duration": {
+        "minutes": 101,
+        "kind": "estimated"
+      },
+      "startedAt": "12:01"
+    },
+    {
+      "eventId": "2026-12-18-espn-uic-mbb-401925825",
+      "metroId": "chicago",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "credit-union-1-arena",
+      "homeTeamId": "uic-mbb",
+      "home": {
+        "name": "UIC",
+        "score": 63
+      },
+      "away": {
+        "name": "Charlotte",
+        "score": 67
+      },
+      "attendance": 1541,
+      "capturedAt": "2026-12-19T14:12:31.195Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

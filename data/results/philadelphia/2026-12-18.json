@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-flyers-401892956",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "flyers",
+      "home": {
+        "name": "Flyers",
+        "score": 5
+      },
+      "away": {
+        "name": "Red Wings",
+        "score": 2
+      },
+      "attendance": 19172,
+      "capturedAt": "2026-12-19T14:12:32.570Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-18-espn-penn-wbb-401927984",
+      "metroId": "philadelphia",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "the-palestra",
+      "homeTeamId": "penn-wbb",
+      "home": {
+        "name": "Penn",
+        "score": 73
+      },
+      "away": {
+        "name": "William & Mary",
+        "score": 57
+      },
+      "attendance": 351,
+      "capturedAt": "2026-12-19T14:12:32.570Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "11:02"
+    }
+  ]
+}

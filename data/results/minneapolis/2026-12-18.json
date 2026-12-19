@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-timberwolves-401910142",
+      "metroId": "minneapolis",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "target-center",
+      "homeTeamId": "timberwolves",
+      "home": {
+        "name": "Timberwolves",
+        "score": 116
+      },
+      "away": {
+        "name": "Lakers",
+        "score": 131
+      },
+      "attendance": 18978,
+      "capturedAt": "2026-12-19T14:12:36.323Z",
+      "duration": {
+        "minutes": 140,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    },
+    {
+      "eventId": "2026-12-18-espn-wild-401892958",
+      "metroId": "minneapolis",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "grand-casino-arena",
+      "homeTeamId": "wild",
+      "home": {
+        "name": "Wild",
+        "score": 3
+      },
+      "away": {
+        "name": "Ducks",
+        "score": 2
+      },
+      "attendance": 18646,
+      "capturedAt": "2026-12-19T14:12:36.323Z",
+      "duration": {
+        "minutes": 153,
+        "kind": "estimated"
+      },
+      "startedAt": "20:08"
+    }
+  ]
+}

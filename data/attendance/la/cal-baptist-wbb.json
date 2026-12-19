@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-baptist-wbb",
-  "collectedOn": "2026-11-29",
+  "collectedOn": "2026-12-19",
   "games": [
     {
       "teamId": "cal-baptist-wbb",
@@ -507,6 +507,17 @@
       "opponent": "St. Thomas (MN)",
       "venueId": "fowler-events-center",
       "attendance": 470,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-baptist-wbb",
+      "season": 2027,
+      "date": "2026-12-18",
+      "start": null,
+      "opponent": "Howard",
+      "venueId": "fowler-events-center",
+      "attendance": 503,
       "kind": "announced",
       "sourceId": "sidearm"
     }

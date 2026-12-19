@@ -1,0 +1,637 @@
+{
+  "schema": 1,
+  "metroId": "montreal",
+  "metroName": "Montreal",
+  "timeZone": "America/Toronto",
+  "capturedOn": "2026-12-19",
+  "capturedAt": "2026-12-19T14:08:11.784Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-19",
+    "through": "2027-01-02"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 3
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 4
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 14
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 0
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-19-tm-17G8v0G6C2A4Jhj",
+      "metroId": "montreal",
+      "date": "2026-12-19",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Disney Sur Glace présente La Magie en Famille - FRANÇAIS",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17G8v0G6C2A4Jhj",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-17G8v0G6C2AbpjG",
+      "metroId": "montreal",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Disney Sur Glace présente La Magie en Famille - FRANÇAIS",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17G8v0G6C2AbpjG",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-19-tm-17G8v0G6C2Ajkjn",
+      "metroId": "montreal",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Disney Sur Glace présente La Magie en Famille - FRANÇAIS",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17G8v0G6C2Ajkjn",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-17G8v0G6C2ApJhU",
+      "metroId": "montreal",
+      "date": "2026-12-20",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Disney Sur Glace présente La Magie en Famille - FRANÇAIS",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17G8v0G6C2ApJhU",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-17G8v0G6C2A_pjC",
+      "metroId": "montreal",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Disney On Ice presents The Magic of Family - ENGLISH",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17G8v0G6C2A_pjC",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-17G8v0G6C2AjUjM",
+      "metroId": "montreal",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Disney Sur Glace présente La Magie en Famille - FRANÇAIS",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17G8v0G6C2AjUjM",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-1AsZkpdGke-OAMP",
+      "metroId": "montreal",
+      "date": "2026-12-20",
+      "start": null,
+      "kind": "special",
+      "title": "Visite Découverte Du Centre Bell - Bell Centre Discovery Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "bell-centre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Visites Guidées Centre Bell - Bell Centre",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AsZkpdGke-OAMP"
+    },
+    {
+      "id": "2026-12-26-ht-victoire-393",
+      "metroId": "montreal",
+      "date": "2026-12-26",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Victoire vs. Charge",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "victoire",
+        "away": "charge"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 9962,
+        "low": 9550,
+        "high": 10030,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-26-espn-canadiens-401892997",
+      "metroId": "montreal",
+      "date": "2026-12-26",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Canadiens vs. Maple Leafs",
+      "place": {
+        "type": "venue",
+        "venueId": "bell-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "canadiens",
+        "away": "maple-leafs",
+        "awayOpponent": "maple-leafs"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 21042,
+        "low": 20971,
+        "high": 21042,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-27-espn-canadiens-401893008",
+      "metroId": "montreal",
+      "date": "2026-12-27",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Canadiens vs. Stars",
+      "place": {
+        "type": "venue",
+        "venueId": "bell-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "canadiens",
+        "away": "dallas-stars",
+        "awayOpponent": "stars"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20899,
+        "low": 20899,
+        "high": 21006,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-espn-canadiens-401893019",
+      "metroId": "montreal",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Canadiens vs. Blue Jackets",
+      "broadcast": "CBJNHL",
+      "place": {
+        "type": "venue",
+        "venueId": "bell-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "canadiens",
+        "away": "blue-jackets",
+        "awayOpponent": "blue-jackets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20950,
+        "low": 20878,
+        "high": 21021,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-ht-victoire-399",
+      "metroId": "montreal",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Victoire vs. Havoc",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "victoire",
+        "away": "havoc"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 8408,
+        "low": 6833,
+        "high": 9113,
+        "fromCrowds": true,
+        "games": 14,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 14 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-30-ht-laval-rocket-1029578",
+      "metroId": "montreal",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Rocket vs. Senators",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "laval-rocket",
+        "away": "senators"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 8930,
+        "low": 8907,
+        "high": 8981,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-02-ht-laval-rocket-1029598",
+      "metroId": "montreal",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Rocket vs. Wolf Pack",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "laval-rocket",
+        "away": "wolf-pack"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 10151,
+        "low": 10151,
+        "high": 10151,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2024–2025."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-19-tm-17G8v0G6C2A4Jhj",
+      "date": "2026-12-19",
+      "start": "11:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-17G8v0G6C2AbpjG",
+      "date": "2026-12-19",
+      "start": "15:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-17G8v0G6C2Ajkjn",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 3.8,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-17G8v0G6C2ApJhU",
+      "date": "2026-12-20",
+      "start": "11:00",
+      "read": {
+        "rating": 4.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-17G8v0G6C2A_pjC",
+      "date": "2026-12-20",
+      "start": "15:00",
+      "read": {
+        "rating": 4.2,
+        "friction": "Low",
+        "why": "Visite Découverte Du Centre Bel… 8.5 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-17G8v0G6C2AjUjM",
+      "date": "2026-12-20",
+      "start": "19:00",
+      "read": {
+        "rating": 4.2,
+        "friction": "Low",
+        "why": "Visite Découverte Du Centre Bel… 8.5 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-1AsZkpdGke-OAMP",
+      "date": "2026-12-20",
+      "start": null,
+      "read": {
+        "rating": 4.2,
+        "friction": "Low",
+        "why": "Disney On Ice and Disney Sur Glace présente La Ma… 8.5 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-26-ht-victoire-393",
+      "date": "2026-12-26",
+      "start": "14:00",
+      "read": {
+        "rating": 1.9,
+        "friction": "Moderate",
+        "why": "Maple Leafs at Canadiens 8.5 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 9962,
+        "low": 9550,
+        "high": 10030
+      }
+    },
+    {
+      "eventId": "2026-12-26-espn-canadiens-401892997",
+      "date": "2026-12-26",
+      "start": "19:00",
+      "read": {
+        "rating": 1.9,
+        "friction": "Low",
+        "why": "Charge at Victoire 8.5 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 21042,
+        "low": 20971,
+        "high": 21042
+      }
+    },
+    {
+      "eventId": "2026-12-27-espn-canadiens-401893008",
+      "date": "2026-12-27",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20899,
+        "low": 20899,
+        "high": 21006
+      }
+    },
+    {
+      "eventId": "2026-12-29-espn-canadiens-401893019",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "Havoc at Victoire 8.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20950,
+        "low": 20878,
+        "high": 21021
+      }
+    },
+    {
+      "eventId": "2026-12-29-ht-victoire-399",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Moderate",
+        "why": "Blue Jackets at Canadiens 8.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8408,
+        "low": 6833,
+        "high": 9113
+      }
+    },
+    {
+      "eventId": "2026-12-30-ht-laval-rocket-1029578",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8930,
+        "low": 8907,
+        "high": 8981
+      }
+    },
+    {
+      "eventId": "2027-01-02-ht-laval-rocket-1029598",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10151,
+        "low": 10151,
+        "high": 10151
+      }
+    }
+  ]
+}

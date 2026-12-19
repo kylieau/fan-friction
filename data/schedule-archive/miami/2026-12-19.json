@@ -1,0 +1,2659 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "metroName": "Miami",
+  "timeZone": "America/New_York",
+  "capturedOn": "2026-12-19",
+  "capturedAt": "2026-12-19T14:09:14.018Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-19",
+    "through": "2027-01-02"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 16
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 62
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 5
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-19-sa-fiusports-com-15625",
+      "metroId": "miami",
+      "date": "2026-12-19",
+      "start": "11:00",
+      "kind": "game",
+      "title": "FIU vs. North Carolina Central",
+      "place": {
+        "type": "venue",
+        "venueId": "ocean-bank-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "fiu-wbb",
+        "away": "North Carolina Central",
+        "awayOpponent": "north-carolina-central"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 159,
+        "low": 100,
+        "high": 166,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-espn-panthers-401892962",
+      "metroId": "miami",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Panthers vs. Flames",
+      "broadcast": "NHL Net",
+      "place": {
+        "type": "venue",
+        "venueId": "amerant-bank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "panthers",
+        "away": "flames",
+        "awayOpponent": "flames"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19365,
+        "low": 19176,
+        "high": 19580,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1VZ_drV9GVk",
+      "metroId": "miami",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_drV9GVk",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-sa-fiusports-com-15624",
+      "metroId": "miami",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "kind": "game",
+      "title": "FIU vs. Hampton vs Morgan State",
+      "place": {
+        "type": "venue",
+        "venueId": "ocean-bank-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "fiu-wbb",
+        "away": "Hampton vs Morgan State",
+        "awayOpponent": "hampton-vs-morgan-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 159,
+        "low": 100,
+        "high": 166,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7J71K",
+      "metroId": "miami",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J71K",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1VZ_4hr6lOc",
+      "metroId": "miami",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Take this to Your Grave",
+      "officialTitle": "EMO CHRISTMAS",
+      "place": {
+        "type": "venue",
+        "venueId": "revolution-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Take this to Your Grave",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_4hr6lOc",
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1VZ_drVbjVK",
+      "metroId": "miami",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_drVbjVK",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-tm-Z7r9jZ1A7J71F",
+      "metroId": "miami",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J71F",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-19-espn-miami-hurricanes-football-401874298",
+      "metroId": "miami",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Miami vs. Texas Tech",
+      "stakes": {
+        "round": "CFP"
+      },
+      "broadcast": "TNT",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "miami-hurricanes-football",
+        "away": "texas-tech",
+        "awayOpponent": "texas-tech"
+      },
+      "rank": {
+        "home": 7,
+        "away": 10
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2026-12-19-tm-vvG1VZ_5wnssJJ",
+      "metroId": "miami",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "kind": "show",
+      "title": "David Bisbal",
+      "officialTitle": "David Bisbal - Tour Eternos 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "james-l-knight-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "David Bisbal",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_5wnssJJ",
+      "expectedDraw": {
+        "count": 4650,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-vvG1VZ_KjKMTP4",
+      "metroId": "miami",
+      "date": "2026-12-19",
+      "start": "20:30",
+      "kind": "show",
+      "title": "Ryan Castro",
+      "officialTitle": "RYAN CASTRO PRESENTS: LOS CHORROS CON RICHY TOUR",
+      "place": {
+        "type": "venue",
+        "venueId": "kaseya-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Ryan Castro",
+      "act": true,
+      "performerIds": [
+        "K8vZ917Q4fV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_KjKMTP4",
+      "expectedDraw": {
+        "count": 10913,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-19-tm-rZ7HnEZ1A4vOed",
+      "metroId": "miami",
+      "date": "2026-12-19",
+      "start": "23:30",
+      "kind": "show",
+      "title": "Joel Corry",
+      "place": {
+        "type": "venue",
+        "venueId": "liv"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Joel Corry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1A4vOed",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7J719",
+      "metroId": "miami",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J719",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-20-espn-fiu-mbb-401926760",
+      "metroId": "miami",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "game",
+      "title": "FIU vs. Lehigh",
+      "place": {
+        "type": "venue",
+        "venueId": "ocean-bank-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "fiu-mbb",
+        "away": "lehigh",
+        "awayOpponent": "lehigh"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 399,
+        "low": 361,
+        "high": 577,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1VZ_drV_iVx",
+      "metroId": "miami",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_drV_iVx",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1VZ_Kqc3xIb",
+      "metroId": "miami",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Miami Hurricanes Women's Basketball vs. Morgan State Bears",
+      "place": {
+        "type": "venue",
+        "venueId": "watsco-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Miami Hurricanes Women's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_Kqc3xIb",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1A7J7Gv",
+      "metroId": "miami",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J7Gv",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AA7UZa",
+      "metroId": "miami",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Lukas and Frank - Ages 21+",
+      "place": {
+        "type": "venue",
+        "venueId": "zeyzey-miami"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Lukas and Frank",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7UZa"
+    },
+    {
+      "id": "2026-12-20-espn-heat-401910153",
+      "metroId": "miami",
+      "date": "2026-12-20",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Heat vs. Sac Kings",
+      "place": {
+        "type": "venue",
+        "venueId": "kaseya-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "heat",
+        "away": "sacramento-kings",
+        "awayOpponent": "kings"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19786,
+        "low": 19779,
+        "high": 19881,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-20-tm-vvG1VZ_bSSSznt",
+      "metroId": "miami",
+      "date": "2026-12-20",
+      "start": "18:00",
+      "kind": "special",
+      "title": "PEANUTS Night Lunch Cooler Bag: HEAT vs. Kings",
+      "place": {
+        "type": "venue",
+        "venueId": "kaseya-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "PEANUTS Night Lunch Cooler Bag: HEAT vs. Kings",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_bSSSznt"
+    },
+    {
+      "id": "2026-12-20-tm-Z7r9jZ1AAZp83",
+      "metroId": "miami",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "kind": "show",
+      "title": "The Tenors",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-knight-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "The Tenors",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZp83",
+      "expectedDraw": {
+        "count": 2200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-21-espn-miami-hurricanes-mbb-401921726",
+      "metroId": "miami",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Miami vs. SC Upstate",
+      "place": {
+        "type": "venue",
+        "venueId": "watsco-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "miami-hurricanes-mbb",
+        "away": "sc-upstate",
+        "awayOpponent": "sc-upstate"
+      },
+      "rank": {
+        "home": 19
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4532,
+        "low": 3979,
+        "high": 4695,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-21-espn-fiu-mbb-401932195",
+      "metroId": "miami",
+      "date": "2026-12-21",
+      "start": "14:00",
+      "kind": "game",
+      "title": "FIU vs. Trinity Co Jax",
+      "place": {
+        "type": "venue",
+        "venueId": "ocean-bank-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "fiu-mbb",
+        "away": "trinity-co-jax",
+        "awayOpponent": "trinity-co-jax"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 623,
+        "low": 605,
+        "high": 690,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-21-espn-panthers-401892979",
+      "metroId": "miami",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Panthers vs. Blues",
+      "place": {
+        "type": "venue",
+        "venueId": "amerant-bank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "panthers",
+        "away": "blues",
+        "awayOpponent": "blues"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19426,
+        "low": 19264,
+        "high": 19466,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-21-espn-heat-401910163",
+      "metroId": "miami",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Heat vs. Bulls",
+      "place": {
+        "type": "venue",
+        "venueId": "kaseya-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "heat",
+        "away": "bulls",
+        "awayOpponent": "bulls"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19696,
+        "low": 19639,
+        "high": 19856,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-22-tm-vvG1VZ_Kqc3wIj",
+      "metroId": "miami",
+      "date": "2026-12-22",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Miami Hurricanes Women's Basketball vs. Boston College Eagles",
+      "place": {
+        "type": "venue",
+        "venueId": "watsco-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Miami Hurricanes Women's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_Kqc3wIj",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-22-tm-vvG1VZ_drVQiVS",
+      "metroId": "miami",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_drVQiVS",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-22-tm-Z7r9jZ1A7J71a",
+      "metroId": "miami",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J71a",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1A7J7G6",
+      "metroId": "miami",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J7G6",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-23-tm-vvG1VZ_drVhHgk",
+      "metroId": "miami",
+      "date": "2026-12-23",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_drVhHgk",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-23-tm-Z7r9jZ1A7J718",
+      "metroId": "miami",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J718",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-23-espn-heat-401910177",
+      "metroId": "miami",
+      "date": "2026-12-23",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Heat vs. Bulls",
+      "place": {
+        "type": "venue",
+        "venueId": "kaseya-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "heat",
+        "away": "bulls",
+        "awayOpponent": "bulls"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19696,
+        "low": 19639,
+        "high": 19856,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-24-tm-Z7r9jZ1A7J71b",
+      "metroId": "miami",
+      "date": "2026-12-24",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J71b",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-24-tm-rZ7HnEZ1A47pJK",
+      "metroId": "miami",
+      "date": "2026-12-24",
+      "start": "23:00",
+      "kind": "show",
+      "title": "Matzoball x Disco Dreidel",
+      "place": {
+        "type": "venue",
+        "venueId": "liv"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Matzoball x Disco Dreidel",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1A47pJK",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-25-tm-vvG1VZ_drVqGgo",
+      "metroId": "miami",
+      "date": "2026-12-25",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_drVqGgo",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-26-tm-vvG1VZ_drVrGgL",
+      "metroId": "miami",
+      "date": "2026-12-26",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_drVrGgL",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-26-tm-Z7r9jZ1A7J713",
+      "metroId": "miami",
+      "date": "2026-12-26",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J713",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-26-espn-panthers-401892994",
+      "metroId": "miami",
+      "date": "2026-12-26",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Panthers vs. Lightning",
+      "broadcast": "The Spot - MTN",
+      "place": {
+        "type": "venue",
+        "venueId": "amerant-bank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "panthers",
+        "away": "lightning",
+        "awayOpponent": "lightning"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19443,
+        "low": 19253,
+        "high": 19659,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-26-tm-vvG1VZ_drVLjgt",
+      "metroId": "miami",
+      "date": "2026-12-26",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_drVLjgt",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-26-tm-Z7r9jZ1A7J71o",
+      "metroId": "miami",
+      "date": "2026-12-26",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J71o",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-26-tm-vvG1VZ_2DaWz6f",
+      "metroId": "miami",
+      "date": "2026-12-26",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Marcello Hernández",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-hollywood"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Marcello Hernández",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_2DaWz6f",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-26-tm-vvG1VZ_9vY0s0X",
+      "metroId": "miami",
+      "date": "2026-12-26",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Bebeshito",
+      "officialTitle": "BEBESHITO EN CONCIERTO - El Comboy Tour USA",
+      "place": {
+        "type": "venue",
+        "venueId": "kaseya-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Latin"
+      },
+      "performer": "Bebeshito",
+      "act": true,
+      "performerIds": [
+        "K8vZ917qIr0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_9vY0s0X",
+      "expectedDraw": {
+        "count": 10913,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-27-tm-Z7r9jZ1A7J71_",
+      "metroId": "miami",
+      "date": "2026-12-27",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J71_",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-27-espn-dolphins-401873150",
+      "metroId": "miami",
+      "date": "2026-12-27",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Dolphins vs. Chargers",
+      "broadcast": "Fox",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "dolphins",
+        "away": "chargers",
+        "awayOpponent": "chargers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 61617,
+        "low": 61382,
+        "high": 61879,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in December: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-27-tm-vvG1VZ_drVOjgz",
+      "metroId": "miami",
+      "date": "2026-12-27",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_drVOjgz",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-27-tm-Z7r9jZ1A7J7GZ",
+      "metroId": "miami",
+      "date": "2026-12-27",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Arts & Theatre"
+      },
+      "performer": "George Balanchine's The Nutcracker",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J7GZ",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-27-espn-heat-401910197",
+      "metroId": "miami",
+      "date": "2026-12-27",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Heat vs. Hornets",
+      "place": {
+        "type": "venue",
+        "venueId": "kaseya-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "heat",
+        "away": "hornets",
+        "awayOpponent": "hornets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19746,
+        "low": 19739,
+        "high": 19841,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-27-tm-vvG1VZ_f6-RJdh",
+      "metroId": "miami",
+      "date": "2026-12-27",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Marcello Hernández",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-hollywood"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Marcello Hernández",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_f6-RJdh",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-28-espn-panthers-401893014",
+      "metroId": "miami",
+      "date": "2026-12-28",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Panthers vs. Predators",
+      "place": {
+        "type": "venue",
+        "venueId": "amerant-bank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "panthers",
+        "away": "predators",
+        "awayOpponent": "predators"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19504,
+        "low": 19342,
+        "high": 19544,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-28-tm-vvG1VZ_KqcKeIJ",
+      "metroId": "miami",
+      "date": "2026-12-28",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Miami Hurricanes Women's Basketball vs. Bethune-Cookman Wildcats",
+      "place": {
+        "type": "venue",
+        "venueId": "watsco-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Miami Hurricanes Women's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_KqcKeIJ",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-28-tm-vvG1VZ_K1-WzgQ",
+      "metroId": "miami",
+      "date": "2026-12-28",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Maroon 5",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-hollywood"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Maroon 5",
+      "act": true,
+      "performerIds": [
+        "K8vZ917544V"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_K1-WzgQ",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 7000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-29-tm-vvG1VZ_fM5WyM0",
+      "metroId": "miami",
+      "date": "2026-12-29",
+      "start": "18:00",
+      "kind": "special",
+      "title": "Christmas Family Ball",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Children's Theatre"
+      },
+      "performer": "Christmas Family Ball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_fM5WyM0"
+    },
+    {
+      "id": "2026-12-29-espn-miami-hurricanes-mbb-401918094",
+      "metroId": "miami",
+      "date": "2026-12-29",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Miami vs. NC State",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "watsco-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "miami-hurricanes-mbb",
+        "away": "nc-state-mbb",
+        "awayOpponent": "nc-state"
+      },
+      "rank": {
+        "home": 19
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4532,
+        "low": 3979,
+        "high": 4695,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-tm-vvG1VZ_K10ky6Q",
+      "metroId": "miami",
+      "date": "2026-12-29",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Maroon 5",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-hollywood"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Maroon 5",
+      "act": true,
+      "performerIds": [
+        "K8vZ917544V"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_K10ky6Q",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 7000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-29-tm-rZ7HnEZ1A47eaS",
+      "metroId": "miami",
+      "date": "2026-12-29",
+      "start": "23:30",
+      "kind": "show",
+      "title": "Tiësto",
+      "officialTitle": "Tiesto",
+      "place": {
+        "type": "venue",
+        "venueId": "liv"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Tiësto",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1A47eaS",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-30-espn-panthers-401893031",
+      "metroId": "miami",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Panthers vs. Sabres",
+      "broadcast": "MSGB",
+      "place": {
+        "type": "venue",
+        "venueId": "amerant-bank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "panthers",
+        "away": "sabres",
+        "awayOpponent": "sabres"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19701,
+        "low": 19536,
+        "high": 19741,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-tm-Z7r9jZ1AA74qV",
+      "metroId": "miami",
+      "date": "2026-12-30",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Chromeo",
+      "officialTitle": "Chromeo - Ages 18+",
+      "place": {
+        "type": "venue",
+        "venueId": "zeyzey-miami"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Chromeo",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA74qV",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1AAZbk3",
+      "metroId": "miami",
+      "date": "2026-12-31",
+      "start": "20:30",
+      "kind": "show",
+      "title": "Lettuce",
+      "place": {
+        "type": "venue",
+        "venueId": "miami-beach-bandshell"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Lettuce",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZbk3",
+      "expectedDraw": {
+        "count": 800,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1AAAJuJ",
+      "metroId": "miami",
+      "date": "2026-12-31",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Popcaan",
+      "officialTitle": "POPCAAN NEW YEARS EVE CONCERT",
+      "place": {
+        "type": "venue",
+        "venueId": "amerant-bank-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Popcaan",
+      "act": true,
+      "performerIds": [
+        "Z7r9jZaGuP"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAJuJ",
+      "expectedDraw": {
+        "count": 13110,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-rZ7HnEZ1Afuae7",
+      "metroId": "miami",
+      "date": "2026-12-31",
+      "start": "23:30",
+      "kind": "show",
+      "title": "Adriatique",
+      "place": {
+        "type": "venue",
+        "venueId": "liv"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Adriatique",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Afuae7",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-rZ7HnEZ1A4vOeK",
+      "metroId": "miami",
+      "date": "2027-01-01",
+      "start": "23:30",
+      "kind": "show",
+      "title": "Steve Aoki",
+      "place": {
+        "type": "venue",
+        "venueId": "liv"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Steve Aoki",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1A4vOeK",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-fiusports-com-15035",
+      "metroId": "miami",
+      "date": "2027-01-02",
+      "start": "12:00",
+      "kind": "game",
+      "title": "FIU vs. New Mexico State",
+      "place": {
+        "type": "venue",
+        "venueId": "ocean-bank-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "fiu-wbb",
+        "away": "New Mexico State",
+        "awayOpponent": "new-mexico-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 61,
+        "low": 48,
+        "high": 125,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-panthers-401893048",
+      "metroId": "miami",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Panthers vs. Canadiens",
+      "place": {
+        "type": "venue",
+        "venueId": "amerant-bank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "panthers",
+        "away": "canadiens",
+        "awayOpponent": "canadiens"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19658,
+        "low": 19460,
+        "high": 19858,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1VZ_fM6LtL8",
+      "metroId": "miami",
+      "date": "2027-01-02",
+      "start": "18:30",
+      "kind": "show",
+      "title": "CRAWLING A Tribute To Early Linkin Park",
+      "officialTitle": "Crawling: Tribute to Linkin Park w/ With Arms Wide Open",
+      "place": {
+        "type": "venue",
+        "venueId": "revolution-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "CRAWLING A Tribute To Early Linkin Park",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_fM6LtL8",
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1VZ_pKIH1yH",
+      "metroId": "miami",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Marcello Hernández",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-hollywood"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Marcello Hernández",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_pKIH1yH",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1VZ_pMjRmHn",
+      "metroId": "miami",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "kind": "special",
+      "title": "#AnniFLO'etry A27",
+      "place": {
+        "type": "venue",
+        "venueId": "abdo-new-river-room"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "AnniFLOetry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_pMjRmHn"
+    },
+    {
+      "id": "2027-01-02-tm-rZ7HnEZ1Af8KP0",
+      "metroId": "miami",
+      "date": "2027-01-02",
+      "start": "23:00",
+      "kind": "show",
+      "title": "Loud Luxury",
+      "place": {
+        "type": "venue",
+        "venueId": "liv"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Loud Luxury",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Af8KP0",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-19-sa-fiusports-com-15625",
+      "date": "2026-12-19",
+      "start": "11:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 159,
+        "low": 100,
+        "high": 166
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-panthers-401892962",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19365,
+        "low": 19176,
+        "high": 19580
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1VZ_drV9GVk",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-sa-fiusports-com-15624",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 159,
+        "low": 100,
+        "high": 166
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7J71K",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1VZ_4hr6lOc",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1VZ_drVbjVK",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-Z7r9jZ1A7J71F",
+      "date": "2026-12-19",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-19-espn-miami-hurricanes-football-401874298",
+      "date": "2026-12-19",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1VZ_5wnssJJ",
+      "date": "2026-12-19",
+      "start": "20:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4650
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-vvG1VZ_KjKMTP4",
+      "date": "2026-12-19",
+      "start": "20:30",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "Texas Tech at Miami (FB · CFP) 13 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10913
+      }
+    },
+    {
+      "eventId": "2026-12-19-tm-rZ7HnEZ1A4vOed",
+      "date": "2026-12-19",
+      "start": "23:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7J719",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "read": {
+        "rating": 4.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-fiu-mbb-401926760",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 4.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 399,
+        "low": 361,
+        "high": 577
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1VZ_drV_iVx",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 4.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1VZ_Kqc3xIb",
+      "date": "2026-12-20",
+      "start": "14:00",
+      "read": {
+        "rating": 4.3,
+        "friction": "Moderate",
+        "why": "Sac Kings at Heat 7.3 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1A7J7Gv",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "read": {
+        "rating": 4.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AA7UZa",
+      "date": "2026-12-20",
+      "start": "17:00",
+      "read": {
+        "rating": 4.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-20-espn-heat-401910153",
+      "date": "2026-12-20",
+      "start": "18:00",
+      "read": {
+        "rating": 4.3,
+        "friction": "Moderate",
+        "why": "Morgan State Bears at Miami Hurricanes Women's Basketball and PEANUTS Night Lunch Cooler Bag:… 7.3 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19786,
+        "low": 19779,
+        "high": 19881
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-vvG1VZ_bSSSznt",
+      "date": "2026-12-20",
+      "start": "18:00",
+      "read": {
+        "rating": 4.3,
+        "friction": "Low",
+        "why": "Sac Kings at Heat next door, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-20-tm-Z7r9jZ1AAZp83",
+      "date": "2026-12-20",
+      "start": "19:30",
+      "read": {
+        "rating": 4.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2200
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-miami-hurricanes-mbb-401921726",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "read": {
+        "rating": 1.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4532,
+        "low": 3979,
+        "high": 4695
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-fiu-mbb-401932195",
+      "date": "2026-12-21",
+      "start": "14:00",
+      "read": {
+        "rating": 1.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 623,
+        "low": 605,
+        "high": 690
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-panthers-401892979",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "read": {
+        "rating": 1.9,
+        "friction": "Low",
+        "why": "Bulls at Heat 27 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19426,
+        "low": 19264,
+        "high": 19466
+      }
+    },
+    {
+      "eventId": "2026-12-21-espn-heat-401910163",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "read": {
+        "rating": 1.9,
+        "friction": "Low",
+        "why": "Blues at Panthers 27 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19696,
+        "low": 19639,
+        "high": 19856
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-vvG1VZ_Kqc3wIj",
+      "date": "2026-12-22",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-vvG1VZ_drVQiVS",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-22-tm-Z7r9jZ1A7J71a",
+      "date": "2026-12-22",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1A7J7G6",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-vvG1VZ_drVhHgk",
+      "date": "2026-12-23",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-tm-Z7r9jZ1A7J718",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-23-espn-heat-401910177",
+      "date": "2026-12-23",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19696,
+        "low": 19639,
+        "high": 19856
+      }
+    },
+    {
+      "eventId": "2026-12-24-tm-Z7r9jZ1A7J71b",
+      "date": "2026-12-24",
+      "start": "12:00"
+    },
+    {
+      "eventId": "2026-12-24-tm-rZ7HnEZ1A47pJK",
+      "date": "2026-12-24",
+      "start": "23:00",
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-25-tm-vvG1VZ_drVqGgo",
+      "date": "2026-12-25",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-26-tm-vvG1VZ_drVrGgL",
+      "date": "2026-12-26",
+      "start": "13:00",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-26-tm-Z7r9jZ1A7J713",
+      "date": "2026-12-26",
+      "start": "14:00",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-26-espn-panthers-401892994",
+      "date": "2026-12-26",
+      "start": "18:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Low",
+        "why": "BEBESHITO EN CONCIERTO - El Com… 27 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19443,
+        "low": 19253,
+        "high": 19659
+      }
+    },
+    {
+      "eventId": "2026-12-26-tm-vvG1VZ_drVLjgt",
+      "date": "2026-12-26",
+      "start": "19:00",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-26-tm-Z7r9jZ1A7J71o",
+      "date": "2026-12-26",
+      "start": "19:00",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-26-tm-vvG1VZ_2DaWz6f",
+      "date": "2026-12-26",
+      "start": "20:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "Lightning at Panthers and BEBESHITO EN CONCIERTO - El Com… 10 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-26-tm-vvG1VZ_9vY0s0X",
+      "date": "2026-12-26",
+      "start": "20:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Low",
+        "why": "Lightning at Panthers 27 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10913
+      }
+    },
+    {
+      "eventId": "2026-12-27-tm-Z7r9jZ1A7J71_",
+      "date": "2026-12-27",
+      "start": "12:00",
+      "read": {
+        "rating": 2.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-27-espn-dolphins-401873150",
+      "date": "2026-12-27",
+      "start": "13:00",
+      "read": {
+        "rating": 2.6,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 61617,
+        "low": 61382,
+        "high": 61879
+      }
+    },
+    {
+      "eventId": "2026-12-27-tm-vvG1VZ_drVOjgz",
+      "date": "2026-12-27",
+      "start": "14:00",
+      "read": {
+        "rating": 2.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-27-tm-Z7r9jZ1A7J7GZ",
+      "date": "2026-12-27",
+      "start": "17:00",
+      "read": {
+        "rating": 2.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-27-espn-heat-401910197",
+      "date": "2026-12-27",
+      "start": "18:00",
+      "read": {
+        "rating": 2.6,
+        "friction": "Low",
+        "why": "Chargers at Dolphins 13 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19746,
+        "low": 19739,
+        "high": 19841
+      }
+    },
+    {
+      "eventId": "2026-12-27-tm-vvG1VZ_f6-RJdh",
+      "date": "2026-12-27",
+      "start": "20:00",
+      "read": {
+        "rating": 2.6,
+        "friction": "Moderate",
+        "why": "Hornets at Heat 19 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-28-espn-panthers-401893014",
+      "date": "2026-12-28",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "Bethune-Cookman Wildcats at Miami Hurricanes Women's Basketball and Maroon 5 31 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19504,
+        "low": 19342,
+        "high": 19544
+      }
+    },
+    {
+      "eventId": "2026-12-28-tm-vvG1VZ_KqcKeIJ",
+      "date": "2026-12-28",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Moderate",
+        "why": "Predators at Panthers 31 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-28-tm-vvG1VZ_K1-WzgQ",
+      "date": "2026-12-28",
+      "start": "20:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Moderate",
+        "why": "Predators at Panthers 10 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7000
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-vvG1VZ_fM5WyM0",
+      "date": "2026-12-29",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-29-espn-miami-hurricanes-mbb-401918094",
+      "date": "2026-12-29",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4532,
+        "low": 3979,
+        "high": 4695
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-vvG1VZ_K10ky6Q",
+      "date": "2026-12-29",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7000
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-rZ7HnEZ1A47eaS",
+      "date": "2026-12-29",
+      "start": "23:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2026-12-30-espn-panthers-401893031",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19701,
+        "low": 19536,
+        "high": 19741
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-Z7r9jZ1AA74qV",
+      "date": "2026-12-30",
+      "start": "20:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1AAZbk3",
+      "date": "2026-12-31",
+      "start": "20:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 800
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1AAAJuJ",
+      "date": "2026-12-31",
+      "start": "22:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 13110
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-rZ7HnEZ1Afuae7",
+      "date": "2026-12-31",
+      "start": "23:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-rZ7HnEZ1A4vOeK",
+      "date": "2027-01-01",
+      "start": "23:30",
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-fiusports-com-15035",
+      "date": "2027-01-02",
+      "start": "12:00",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 61,
+        "low": 48,
+        "high": 125
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-panthers-401893048",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "read": {
+        "rating": 1.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19658,
+        "low": 19460,
+        "high": 19858
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1VZ_fM6LtL8",
+      "date": "2027-01-02",
+      "start": "18:30",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1VZ_pKIH1yH",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "read": {
+        "rating": 1.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1VZ_pMjRmHn",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-rZ7HnEZ1Af8KP0",
+      "date": "2027-01-02",
+      "start": "23:00",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    }
+  ]
+}

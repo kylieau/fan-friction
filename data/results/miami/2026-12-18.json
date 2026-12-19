@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-heat-401910134",
+      "metroId": "miami",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "kaseya-center",
+      "homeTeamId": "heat",
+      "home": {
+        "name": "Heat",
+        "score": 117
+      },
+      "away": {
+        "name": "Clippers",
+        "score": 106
+      },
+      "attendance": 19746,
+      "capturedAt": "2026-12-19T14:12:33.248Z",
+      "duration": {
+        "minutes": 138,
+        "kind": "estimated"
+      },
+      "startedAt": "20:12"
+    }
+  ]
+}

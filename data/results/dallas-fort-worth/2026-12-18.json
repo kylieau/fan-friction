@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-18",
+  "results": [
+    {
+      "eventId": "2026-12-18-espn-smu-wbb-401915969",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-18",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-coliseum",
+      "homeTeamId": "smu-wbb",
+      "home": {
+        "name": "SMU",
+        "score": 78
+      },
+      "away": {
+        "name": "Coppin St",
+        "score": 48
+      },
+      "attendance": 1045,
+      "capturedAt": "2026-12-19T14:12:31.408Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "19:32"
+    }
+  ]
+}
