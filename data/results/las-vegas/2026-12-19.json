@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-unlv-mbb-401918975",
+      "metroId": "las-vegas",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mortgage-matchup-center",
+      "homeTeamId": "unlv-mbb",
+      "home": {
+        "name": "UNLV",
+        "score": 68
+      },
+      "away": {
+        "name": "SMU",
+        "score": 73
+      },
+      "capturedAt": "2026-12-20T14:31:21.614Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "15:41"
+    },
+    {
+      "eventId": "2026-12-19-ht-henderson-silver-knights-1029537",
+      "metroId": "las-vegas",
+      "date": "2026-12-19",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "lees-family-forum",
+      "homeTeamId": "henderson-silver-knights",
+      "home": {
+        "name": "Silver Knights",
+        "score": 2
+      },
+      "away": {
+        "name": "Reign",
+        "score": 1
+      },
+      "attendance": 3288,
+      "capturedAt": "2026-12-20T14:31:21.615Z"
+    }
+  ]
+}

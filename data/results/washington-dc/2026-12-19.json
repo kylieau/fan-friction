@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-capitals-401892965",
+      "metroId": "washington-dc",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "capital-one-arena",
+      "homeTeamId": "capitals",
+      "home": {
+        "name": "Capitals",
+        "score": 2
+      },
+      "away": {
+        "name": "Blues",
+        "score": 5
+      },
+      "attendance": 18347,
+      "capturedAt": "2026-12-20T14:31:25.044Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-19-espn-georgetown-mbb-401920571",
+      "metroId": "washington-dc",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "capital-one-arena",
+      "homeTeamId": "georgetown-mbb",
+      "home": {
+        "name": "Georgetown",
+        "score": 66
+      },
+      "away": {
+        "name": "Seton Hall",
+        "score": 69
+      },
+      "attendance": 4409,
+      "capturedAt": "2026-12-20T14:31:25.044Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

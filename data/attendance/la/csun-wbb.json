@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "csun-wbb",
-  "collectedOn": "2026-12-11",
+  "collectedOn": "2026-12-20",
   "games": [
     {
       "teamId": "csun-wbb",
@@ -540,6 +540,17 @@
       "opponent": "Westcliff",
       "venueId": "premier-america-credit-union-arena",
       "attendance": 253,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "csun-wbb",
+      "season": 2027,
+      "date": "2026-12-19",
+      "start": null,
+      "opponent": "New Mexico St.",
+      "venueId": "premier-america-credit-union-arena",
+      "attendance": 184,
       "kind": "announced",
       "sourceId": "sidearm"
     }

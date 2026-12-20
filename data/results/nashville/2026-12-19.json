@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-lipscomb-mbb-401920714",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "allen-arena",
+      "homeTeamId": "lipscomb-mbb",
+      "home": {
+        "name": "Lipscomb",
+        "score": 81
+      },
+      "away": {
+        "name": "SE Missouri",
+        "score": 84
+      },
+      "attendance": 887,
+      "capturedAt": "2026-12-20T14:31:17.723Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "17:14"
+    },
+    {
+      "eventId": "2026-12-19-espn-lipscomb-wbb-401916077",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "allen-arena",
+      "homeTeamId": "lipscomb-wbb",
+      "home": {
+        "name": "Lipscomb",
+        "score": 60
+      },
+      "away": {
+        "name": "E Kentucky",
+        "score": 70
+      },
+      "attendance": 532,
+      "capturedAt": "2026-12-20T14:31:17.723Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "14:33"
+    },
+    {
+      "eventId": "2026-12-19-espn-tsu-mbb-401920768",
+      "metroId": "nashville",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gentry-center",
+      "homeTeamId": "tsu-mbb",
+      "home": {
+        "name": "Tennessee St",
+        "score": 81
+      },
+      "away": {
+        "name": "Alabama A&M",
+        "score": 63
+      },
+      "attendance": 571,
+      "capturedAt": "2026-12-20T14:31:17.723Z",
+      "duration": {
+        "minutes": 120,
+        "kind": "estimated"
+      },
+      "startedAt": "16:32"
+    }
+  ]
+}

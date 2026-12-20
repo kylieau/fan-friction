@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-texas-football-401874297",
+      "metroId": "austin",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "dkr-texas-memorial-stadium",
+      "homeTeamId": "texas-football",
+      "home": {
+        "name": "Texas Longhorns",
+        "score": 44
+      },
+      "away": {
+        "name": "Boise St",
+        "score": 18
+      },
+      "attendance": 101150,
+      "capturedAt": "2026-12-20T14:31:18.631Z",
+      "duration": {
+        "minutes": 220,
+        "kind": "estimated"
+      },
+      "startedAt": "15:38"
+    },
+    {
+      "eventId": "2026-12-19-espn-texas-state-mbb-401929203",
+      "metroId": "austin",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "strahan-arena",
+      "homeTeamId": "texas-state-mbb",
+      "home": {
+        "name": "Texas St",
+        "score": 102
+      },
+      "away": {
+        "name": "Texas Southern Tigers",
+        "score": 55
+      },
+      "attendance": 1187,
+      "capturedAt": "2026-12-20T14:31:18.631Z",
+      "duration": {
+        "minutes": 200,
+        "kind": "estimated"
+      },
+      "startedAt": "14:31"
+    },
+    {
+      "eventId": "2026-12-19-espn-texas-state-wbb-401928570",
+      "metroId": "austin",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "devlin-fieldhouse",
+      "homeTeamId": "texas-state-wbb",
+      "home": {
+        "name": "Texas St",
+        "score": 70
+      },
+      "away": {
+        "name": "AR-Pine Bluff",
+        "score": 60
+      },
+      "attendance": 565,
+      "capturedAt": "2026-12-20T14:31:18.631Z",
+      "duration": {
+        "minutes": 116,
+        "kind": "estimated"
+      },
+      "startedAt": "15:33"
+    },
+    {
+      "eventId": "2026-12-19-ht-texas-stars-1029543",
+      "metroId": "austin",
+      "date": "2026-12-19",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "heb-center-cedar-park",
+      "homeTeamId": "texas-stars",
+      "home": {
+        "name": "Stars",
+        "score": 2
+      },
+      "away": {
+        "name": "Wolves",
+        "score": 3
+      },
+      "attendance": 6115,
+      "capturedAt": "2026-12-20T14:31:18.631Z"
+    }
+  ]
+}

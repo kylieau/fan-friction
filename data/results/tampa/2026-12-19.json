@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-usf-mbb-401918999",
+      "metroId": "tampa",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "yuengling-center",
+      "homeTeamId": "usf-mbb",
+      "home": {
+        "name": "South Florida",
+        "score": 82
+      },
+      "away": {
+        "name": "Kennesaw St",
+        "score": 90
+      },
+      "attendance": 3178,
+      "capturedAt": "2026-12-20T14:31:16.927Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

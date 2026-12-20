@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "edmonton",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-oilers-401892963",
+      "metroId": "edmonton",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rogers-place",
+      "homeTeamId": "oilers",
+      "home": {
+        "name": "Oilers",
+        "score": 3
+      },
+      "away": {
+        "name": "Mammoth",
+        "score": 2
+      },
+      "attendance": 18044,
+      "note": "OT",
+      "capturedAt": "2026-12-20T14:31:24.909Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "15:45"
+    }
+  ]
+}

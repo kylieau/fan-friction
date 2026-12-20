@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-maple-leafs-401892964",
+      "metroId": "toronto",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "scotiabank-arena",
+      "homeTeamId": "maple-leafs",
+      "home": {
+        "name": "Maple Leafs",
+        "score": 1
+      },
+      "away": {
+        "name": "Lightning",
+        "score": 5
+      },
+      "attendance": 18838,
+      "capturedAt": "2026-12-20T14:31:22.682Z",
+      "duration": {
+        "minutes": 154,
+        "kind": "estimated"
+      },
+      "startedAt": "19:15"
+    },
+    {
+      "eventId": "2026-12-19-ht-marlies-1029544",
+      "metroId": "toronto",
+      "date": "2026-12-19",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "coca-cola-coliseum",
+      "homeTeamId": "marlies",
+      "home": {
+        "name": "Marlies",
+        "score": 2
+      },
+      "away": {
+        "name": "Rocket",
+        "score": 4
+      },
+      "attendance": 5964,
+      "capturedAt": "2026-12-20T14:31:22.683Z"
+    }
+  ]
+}

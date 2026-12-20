@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-tulane-wbb-401916064",
+      "metroId": "new-orleans",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "devlin-fieldhouse",
+      "homeTeamId": "tulane-wbb",
+      "home": {
+        "name": "Tulane",
+        "score": 56
+      },
+      "away": {
+        "name": "Stonehill",
+        "score": 37
+      },
+      "capturedAt": "2026-12-20T14:31:23.328Z",
+      "duration": {
+        "minutes": 101,
+        "kind": "estimated"
+      },
+      "startedAt": "13:03"
+    }
+  ]
+}

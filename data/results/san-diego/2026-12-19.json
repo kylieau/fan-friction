@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "san-diego",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-ht-san-diego-gulls-1029542",
+      "metroId": "san-diego",
+      "date": "2026-12-19",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "pechanga-arena",
+      "homeTeamId": "san-diego-gulls",
+      "home": {
+        "name": "Gulls",
+        "score": 6
+      },
+      "away": {
+        "name": "Firebirds",
+        "score": 3
+      },
+      "attendance": 10023,
+      "capturedAt": "2026-12-20T14:31:09.934Z"
+    }
+  ]
+}

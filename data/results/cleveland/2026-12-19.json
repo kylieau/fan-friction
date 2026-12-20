@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-ht-cleveland-monsters-1029534",
+      "metroId": "cleveland",
+      "date": "2026-12-19",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "rocket-arena",
+      "homeTeamId": "cleveland-monsters",
+      "home": {
+        "name": "Monsters",
+        "score": 3
+      },
+      "away": {
+        "name": "Crunch",
+        "score": 2
+      },
+      "attendance": 18652,
+      "note": "OT",
+      "capturedAt": "2026-12-20T14:31:17.559Z"
+    }
+  ]
+}

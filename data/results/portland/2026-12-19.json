@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-up-pilots-mbb-401917580",
+      "metroId": "portland",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chiles-center",
+      "homeTeamId": "up-pilots-mbb",
+      "home": {
+        "name": "Portland",
+        "score": 59
+      },
+      "away": {
+        "name": "Wyoming",
+        "score": 63
+      },
+      "capturedAt": "2026-12-20T14:31:26.376Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    }
+  ]
+}

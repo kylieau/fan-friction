@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-vancouver-canucks-401892969",
+      "metroId": "vancouver",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rogers-arena",
+      "homeTeamId": "vancouver-canucks",
+      "home": {
+        "name": "Canucks",
+        "score": 1
+      },
+      "away": {
+        "name": "Sharks",
+        "score": 2
+      },
+      "attendance": 17459,
+      "capturedAt": "2026-12-20T14:31:20.288Z",
+      "duration": {
+        "minutes": 158,
+        "kind": "estimated"
+      },
+      "startedAt": "22:10"
+    }
+  ]
+}

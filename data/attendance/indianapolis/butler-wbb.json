@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "indianapolis",
   "teamId": "butler-wbb",
-  "collectedOn": "2026-12-14",
+  "collectedOn": "2026-12-20",
   "games": [
     {
       "teamId": "butler-wbb",
@@ -650,6 +650,17 @@
       "opponent": "Indiana St.",
       "venueId": "hinkle-fieldhouse",
       "attendance": 1147,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "butler-wbb",
+      "season": 2027,
+      "date": "2026-12-19",
+      "start": null,
+      "opponent": "Wright St.",
+      "venueId": "hinkle-fieldhouse",
+      "attendance": 1314,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "portland",
   "teamId": "up-pilots-wbb",
-  "collectedOn": "2026-12-03",
+  "collectedOn": "2026-12-20",
   "games": [
     {
       "teamId": "up-pilots-wbb",
@@ -595,6 +595,17 @@
       "opponent": "South Carolina St.",
       "venueId": "chiles-center",
       "attendance": 602,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "up-pilots-wbb",
+      "season": 2027,
+      "date": "2026-12-19",
+      "start": null,
+      "opponent": "Wyoming",
+      "venueId": "chiles-center",
+      "attendance": 697,
       "kind": "announced",
       "sourceId": "sidearm"
     }

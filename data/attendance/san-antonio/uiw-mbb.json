@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-antonio",
   "teamId": "uiw-mbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-12-20",
   "games": [
     {
       "teamId": "uiw-mbb",
@@ -441,6 +441,17 @@
       "opponent": "Central Baptist",
       "venueId": "mcdermott-convocation-center",
       "attendance": 136,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-mbb",
+      "season": 2027,
+      "date": "2026-12-19",
+      "start": null,
+      "opponent": "Nicholls",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 227,
       "kind": "announced",
       "sourceId": "sidearm"
     }

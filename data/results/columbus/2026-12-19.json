@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-blue-jackets-401892966",
+      "metroId": "columbus",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "nationwide-arena",
+      "homeTeamId": "blue-jackets",
+      "home": {
+        "name": "Blue Jackets",
+        "score": 6
+      },
+      "away": {
+        "name": "Kings",
+        "score": 5
+      },
+      "attendance": 15969,
+      "note": "SO",
+      "capturedAt": "2026-12-20T14:31:17.348Z",
+      "duration": {
+        "minutes": 176,
+        "kind": "estimated"
+      },
+      "startedAt": "19:09"
+    },
+    {
+      "eventId": "2026-12-19-espn-osu-mbb-401909793",
+      "metroId": "columbus",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "osu-mbb",
+      "home": {
+        "name": "Ohio State Buckeyes",
+        "score": 82
+      },
+      "away": {
+        "name": "Kansas",
+        "score": 90
+      },
+      "capturedAt": "2026-12-20T14:31:17.348Z",
+      "duration": {
+        "minutes": 130,
+        "kind": "estimated"
+      },
+      "startedAt": "12:08"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-butler-mbb-401902286",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gainbridge-fieldhouse",
+      "homeTeamId": "butler-mbb",
+      "home": {
+        "name": "Butler",
+        "score": 76
+      },
+      "away": {
+        "name": "Georgia Tech",
+        "score": 68
+      },
+      "capturedAt": "2026-12-20T14:31:22.510Z",
+      "duration": {
+        "minutes": 134,
+        "kind": "estimated"
+      },
+      "startedAt": "15:07"
+    },
+    {
+      "eventId": "2026-12-19-espn-butler-wbb-401920256",
+      "metroId": "indianapolis",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hinkle-fieldhouse",
+      "homeTeamId": "butler-wbb",
+      "home": {
+        "name": "Butler",
+        "score": 97
+      },
+      "away": {
+        "name": "Wright St",
+        "score": 58
+      },
+      "attendance": 1314,
+      "capturedAt": "2026-12-20T14:31:22.510Z",
+      "duration": {
+        "minutes": 111,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

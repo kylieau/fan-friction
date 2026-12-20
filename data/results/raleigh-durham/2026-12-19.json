@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-duke-wbb-401915935",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "michelob-ultra-arena",
+      "homeTeamId": "duke-wbb",
+      "home": {
+        "name": "Duke",
+        "score": 80
+      },
+      "away": {
+        "name": "Texas Longhorns",
+        "score": 84
+      },
+      "capturedAt": "2026-12-20T14:31:26.586Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    },
+    {
+      "eventId": "2026-12-19-espn-unc-mbb-401912714",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "unc-mbb",
+      "home": {
+        "name": "North Carolina",
+        "score": 74
+      },
+      "away": {
+        "name": "Kentucky",
+        "score": 105
+      },
+      "attendance": 19812,
+      "capturedAt": "2026-12-20T14:31:26.586Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "14:49"
+    }
+  ]
+}

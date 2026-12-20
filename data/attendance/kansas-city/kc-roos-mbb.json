@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "kansas-city",
   "teamId": "kc-roos-mbb",
-  "collectedOn": "2026-12-10",
+  "collectedOn": "2026-12-20",
   "games": [
     {
       "teamId": "kc-roos-mbb",
@@ -529,6 +529,17 @@
       "opponent": "Eastern Ill.",
       "venueId": "municipal-auditorium-arena",
       "attendance": 1805,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "kc-roos-mbb",
+      "season": 2027,
+      "date": "2026-12-19",
+      "start": null,
+      "opponent": "Lindenwood",
+      "venueId": "swinney-recreation-center",
+      "attendance": 1942,
       "kind": "announced",
       "sourceId": "sidearm"
     }

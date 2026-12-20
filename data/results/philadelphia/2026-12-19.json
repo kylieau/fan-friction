@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-eagles-401873125",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lincoln-financial-field",
+      "homeTeamId": "eagles",
+      "home": {
+        "name": "Eagles",
+        "score": 17
+      },
+      "away": {
+        "name": "Seahawks",
+        "score": 25
+      },
+      "attendance": 69879,
+      "capturedAt": "2026-12-20T14:31:14.904Z",
+      "duration": {
+        "minutes": 172,
+        "kind": "estimated"
+      },
+      "startedAt": "17:02"
+    },
+    {
+      "eventId": "2026-12-19-espn-penn-mbb-401921189",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "the-palestra",
+      "homeTeamId": "penn-mbb",
+      "home": {
+        "name": "Penn",
+        "score": 73
+      },
+      "away": {
+        "name": "Monmouth",
+        "score": 59
+      },
+      "attendance": 1475,
+      "capturedAt": "2026-12-20T14:31:14.904Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-19-espn-penn-wbb-401925998",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "the-palestra",
+      "homeTeamId": "penn-wbb",
+      "home": {
+        "name": "Penn",
+        "score": 63
+      },
+      "away": {
+        "name": "Binghamton",
+        "score": 53
+      },
+      "attendance": 204,
+      "capturedAt": "2026-12-20T14:31:14.904Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    },
+    {
+      "eventId": "2026-12-19-espn-temple-mbb-401925861",
+      "metroId": "philadelphia",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "liacouras-center",
+      "homeTeamId": "temple-mbb",
+      "home": {
+        "name": "Temple",
+        "score": 85
+      },
+      "away": {
+        "name": "Wright St",
+        "score": 78
+      },
+      "attendance": 2060,
+      "capturedAt": "2026-12-20T14:31:14.904Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "14:01"
+    }
+  ]
+}

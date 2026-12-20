@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "csun-mbb",
-  "collectedOn": "2026-12-13",
+  "collectedOn": "2026-12-20",
   "games": [
     {
       "teamId": "csun-mbb",
@@ -518,6 +518,17 @@
       "opponent": "North Dakota",
       "venueId": "premier-america-credit-union-arena",
       "attendance": 462,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "csun-mbb",
+      "season": 2027,
+      "date": "2026-12-19",
+      "start": null,
+      "opponent": "La Sierra",
+      "venueId": "premier-america-credit-union-arena",
+      "attendance": 273,
       "kind": "announced",
       "sourceId": "sidearm"
     }

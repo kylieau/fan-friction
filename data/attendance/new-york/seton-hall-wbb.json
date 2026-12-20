@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "seton-hall-wbb",
-  "collectedOn": "2026-12-03",
+  "collectedOn": "2026-12-20",
   "games": [
     {
       "teamId": "seton-hall-wbb",
@@ -595,6 +595,17 @@
       "opponent": "Princeton",
       "venueId": "walsh-gymnasium",
       "attendance": 717,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "seton-hall-wbb",
+      "season": 2027,
+      "date": "2026-12-19",
+      "start": null,
+      "opponent": "Wagner",
+      "venueId": "walsh-gymnasium",
+      "attendance": 80,
       "kind": "announced",
       "sourceId": "sidearm"
     }

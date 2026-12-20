@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-gsu-wbb-401912195",
+      "metroId": "atlanta",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gsu-convocation-center",
+      "homeTeamId": "gsu-wbb",
+      "home": {
+        "name": "Georgia St",
+        "score": 84
+      },
+      "away": {
+        "name": "Troy",
+        "score": 88
+      },
+      "attendance": 467,
+      "capturedAt": "2026-12-20T14:31:11.389Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-12-19-espn-hawks-401910146",
+      "metroId": "atlanta",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "state-farm-arena",
+      "homeTeamId": "hawks",
+      "home": {
+        "name": "Hawks",
+        "score": 99
+      },
+      "away": {
+        "name": "Magic",
+        "score": 91
+      },
+      "attendance": 15019,
+      "capturedAt": "2026-12-20T14:31:11.389Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    }
+  ]
+}

@@ -123,6 +123,18 @@
       "code": 3,
       "precipProbability": 73,
       "precipMm": 0
+    },
+    {
+      "metroId": "raleigh-durham",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "forecast",
+      "capturedAt": "2026-12-20T14:21:57.610Z",
+      "feelsLikeHighF": 38.3,
+      "feelsLikeLowF": 26.9,
+      "code": 3,
+      "precipProbability": 45,
+      "precipMm": 0
     }
   ]
 }

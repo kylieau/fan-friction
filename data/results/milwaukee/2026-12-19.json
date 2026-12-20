@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-marquette-mbb-401920573",
+      "metroId": "milwaukee",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fiserv-forum",
+      "homeTeamId": "marquette-mbb",
+      "home": {
+        "name": "Marquette",
+        "score": 75
+      },
+      "away": {
+        "name": "Xavier",
+        "score": 53
+      },
+      "attendance": 13702,
+      "capturedAt": "2026-12-20T14:31:13.565Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "18:32"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-du-mbb-401921102",
+      "metroId": "denver",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hamilton-gymnasium",
+      "homeTeamId": "du-mbb",
+      "home": {
+        "name": "Denver",
+        "score": 83
+      },
+      "away": {
+        "name": "Rice Owls",
+        "score": 81
+      },
+      "attendance": 951,
+      "capturedAt": "2026-12-20T14:31:27.793Z",
+      "duration": {
+        "minutes": 110,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-12-19-espn-nuggets-401910148",
+      "metroId": "denver",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ball-arena",
+      "homeTeamId": "nuggets",
+      "home": {
+        "name": "Nuggets",
+        "score": 106
+      },
+      "away": {
+        "name": "Lakers",
+        "score": 114
+      },
+      "attendance": 19520,
+      "capturedAt": "2026-12-20T14:31:27.793Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    }
+  ]
+}

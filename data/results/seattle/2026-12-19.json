@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-19",
+  "results": [
+    {
+      "eventId": "2026-12-19-espn-uw-mbb-401909756",
+      "metroId": "seattle",
+      "date": "2026-12-19",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "climate-pledge-arena",
+      "homeTeamId": "uw-mbb",
+      "home": {
+        "name": "Washington",
+        "score": 70
+      },
+      "away": {
+        "name": "Baylor",
+        "score": 79
+      },
+      "attendance": 5672,
+      "capturedAt": "2026-12-20T14:31:10.501Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "22:02"
+    }
+  ]
+}

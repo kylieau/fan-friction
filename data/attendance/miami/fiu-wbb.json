@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "miami",
   "teamId": "fiu-wbb",
-  "collectedOn": "2026-12-19",
+  "collectedOn": "2026-12-20",
   "games": [
     {
       "teamId": "fiu-wbb",
@@ -661,6 +661,17 @@
       "opponent": "Morgan St.",
       "venueId": "ocean-bank-convocation-center",
       "attendance": 182,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fiu-wbb",
+      "season": 2027,
+      "date": "2026-12-19",
+      "start": null,
+      "opponent": "N.C. Central",
+      "venueId": "ocean-bank-convocation-center",
+      "attendance": 175,
       "kind": "announced",
       "sourceId": "sidearm"
     }

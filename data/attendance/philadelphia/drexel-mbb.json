@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "philadelphia",
   "teamId": "drexel-mbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2026-12-20",
   "games": [
     {
       "teamId": "drexel-mbb",
@@ -518,6 +518,17 @@
       "opponent": "Saint Joseph's",
       "venueId": "daskalakis-athletic-center",
       "attendance": 2058,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "drexel-mbb",
+      "season": 2027,
+      "date": "2026-12-19",
+      "start": null,
+      "opponent": "UAlbany",
+      "venueId": "daskalakis-athletic-center",
+      "attendance": 803,
       "kind": "announced",
       "sourceId": "sidearm"
     }

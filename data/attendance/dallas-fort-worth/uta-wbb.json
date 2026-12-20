@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "dallas-fort-worth",
   "teamId": "uta-wbb",
-  "collectedOn": "2026-12-13",
+  "collectedOn": "2026-12-20",
   "games": [
     {
       "teamId": "uta-wbb",
@@ -463,6 +463,17 @@
       "opponent": "Stetson",
       "venueId": "college-park-center",
       "attendance": 609,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uta-wbb",
+      "season": 2027,
+      "date": "2026-12-19",
+      "start": null,
+      "opponent": "FGCU",
+      "venueId": "college-park-center",
+      "attendance": 808,
       "kind": "announced",
       "sourceId": "sidearm"
     }
