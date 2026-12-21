@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-mtsu-mbb-401926014",
+      "metroId": "nashville",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "murphy-center",
+      "homeTeamId": "mtsu-mbb",
+      "home": {
+        "name": "MTSU",
+        "score": 97
+      },
+      "away": {
+        "name": "UT Southern",
+        "score": 49
+      },
+      "attendance": 2207,
+      "capturedAt": "2026-12-21T17:58:56.525Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-12-20-espn-titans-401873131",
+      "metroId": "nashville",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "nissan-stadium",
+      "homeTeamId": "titans",
+      "home": {
+        "name": "Titans",
+        "score": 20
+      },
+      "away": {
+        "name": "Colts",
+        "score": 14
+      },
+      "attendance": 58076,
+      "capturedAt": "2026-12-21T17:58:56.525Z",
+      "duration": {
+        "minutes": 186,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "washington-dc",
   "teamId": "georgetown-wbb",
-  "collectedOn": "2026-12-18",
+  "collectedOn": "2026-12-21",
   "games": [
     {
       "teamId": "georgetown-wbb",
@@ -496,6 +496,17 @@
       "opponent": "Davidson",
       "venueId": "mcdonough-arena",
       "attendance": 227,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "georgetown-wbb",
+      "season": 2027,
+      "date": "2026-12-20",
+      "start": null,
+      "opponent": "Xavier",
+      "venueId": "mcdonough-arena",
+      "attendance": 245,
       "kind": "announced",
       "sourceId": "sidearm"
     }

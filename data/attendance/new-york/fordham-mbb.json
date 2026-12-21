@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "fordham-mbb",
-  "collectedOn": "2026-12-11",
+  "collectedOn": "2026-12-21",
   "games": [
     {
       "teamId": "fordham-mbb",
@@ -650,6 +650,17 @@
       "opponent": "Bryant",
       "venueId": "rose-hill-gymnasium",
       "attendance": 1016,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "fordham-mbb",
+      "season": 2027,
+      "date": "2026-12-20",
+      "start": null,
+      "opponent": "Central Conn. St.",
+      "venueId": "rose-hill-gymnasium",
+      "attendance": 1119,
       "kind": "announced",
       "sourceId": "sidearm"
     }

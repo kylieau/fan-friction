@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-texas-wbb-401915938",
+      "metroId": "austin",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "michelob-ultra-arena",
+      "homeTeamId": "texas-wbb",
+      "home": {
+        "name": "Texas Longhorns",
+        "score": 63
+      },
+      "away": {
+        "name": "UCLA",
+        "score": 52
+      },
+      "capturedAt": "2026-12-21T17:58:56.818Z",
+      "duration": {
+        "minutes": 116,
+        "kind": "estimated"
+      },
+      "startedAt": "17:07"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-sac-state-wbb-401921602",
+      "metroId": "sacramento",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hornet-pavilion",
+      "homeTeamId": "sac-state-wbb",
+      "home": {
+        "name": "Sacramento St",
+        "score": 100
+      },
+      "away": {
+        "name": "Simpson (CA)",
+        "score": 39
+      },
+      "attendance": 425,
+      "capturedAt": "2026-12-21T17:58:57.435Z",
+      "duration": {
+        "minutes": 111,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

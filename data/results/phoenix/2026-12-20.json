@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-arizona-cardinals-401873135",
+      "metroId": "phoenix",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "state-farm-stadium",
+      "homeTeamId": "arizona-cardinals",
+      "home": {
+        "name": "Cardinals",
+        "score": 14
+      },
+      "away": {
+        "name": "Jets",
+        "score": 35
+      },
+      "attendance": 52699,
+      "capturedAt": "2026-12-21T17:58:57.015Z",
+      "duration": {
+        "minutes": 186,
+        "kind": "estimated"
+      },
+      "startedAt": "16:05"
+    },
+    {
+      "eventId": "2026-12-20-espn-asu-mbb-401917582",
+      "metroId": "phoenix",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "desert-financial-arena",
+      "homeTeamId": "asu-mbb",
+      "home": {
+        "name": "Arizona St",
+        "score": 78
+      },
+      "away": {
+        "name": "San Diego",
+        "score": 59
+      },
+      "attendance": 5936,
+      "capturedAt": "2026-12-21T17:58:57.015Z",
+      "duration": {
+        "minutes": 120,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

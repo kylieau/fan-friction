@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2027-01-05",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "boston",
+      "venueId": "city",
+      "date": "2027-01-05",
+      "basis": "forecast",
+      "capturedAt": "2026-12-21T17:39:31.027Z",
+      "feelsLikeHighF": 50.4,
+      "feelsLikeLowF": 40.7,
+      "code": 81,
+      "precipProbability": 32,
+      "precipMm": 6.4
+    }
+  ]
+}

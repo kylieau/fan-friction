@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "st-louis",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-slu-mbb-401911259",
+      "metroId": "st-louis",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chaifetz-arena",
+      "homeTeamId": "slu-mbb",
+      "home": {
+        "name": "Saint Louis",
+        "score": 79
+      },
+      "away": {
+        "name": "Jackson St",
+        "score": 63
+      },
+      "attendance": 5019,
+      "capturedAt": "2026-12-21T17:59:02.225Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "15:05"
+    }
+  ]
+}

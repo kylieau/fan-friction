@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-bucks-401910157",
+      "metroId": "milwaukee",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fiserv-forum",
+      "homeTeamId": "bucks",
+      "home": {
+        "name": "Bucks",
+        "score": 101
+      },
+      "away": {
+        "name": "Warriors",
+        "score": 116
+      },
+      "attendance": 17341,
+      "capturedAt": "2026-12-21T17:58:53.441Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "20:09"
+    },
+    {
+      "eventId": "2026-12-20-espn-marquette-wbb-401923019",
+      "metroId": "milwaukee",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "al-mcguire-center",
+      "homeTeamId": "marquette-wbb",
+      "home": {
+        "name": "Marquette",
+        "score": 41
+      },
+      "away": {
+        "name": "St John's",
+        "score": 61
+      },
+      "attendance": 1153,
+      "capturedAt": "2026-12-21T17:58:53.441Z",
+      "duration": {
+        "minutes": 105,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-12-20-espn-uwm-wbb-401929029",
+      "metroId": "milwaukee",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "klotsche-center",
+      "homeTeamId": "uwm-wbb",
+      "home": {
+        "name": "Milwaukee",
+        "score": 66
+      },
+      "away": {
+        "name": "Viterbo",
+        "score": 51
+      },
+      "attendance": 407,
+      "capturedAt": "2026-12-21T17:58:53.441Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "15:01"
+    }
+  ]
+}

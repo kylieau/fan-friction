@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-buccaneers-401873134",
+      "metroId": "tampa",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "raymond-james-stadium",
+      "homeTeamId": "buccaneers",
+      "home": {
+        "name": "Buccaneers",
+        "score": 20
+      },
+      "away": {
+        "name": "Saints",
+        "score": 32
+      },
+      "attendance": 60881,
+      "capturedAt": "2026-12-21T17:58:54.729Z",
+      "duration": {
+        "minutes": 198,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

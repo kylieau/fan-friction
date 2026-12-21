@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-fiu-mbb-401926760",
+      "metroId": "miami",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ocean-bank-convocation-center",
+      "homeTeamId": "fiu-mbb",
+      "home": {
+        "name": "FIU",
+        "score": 93
+      },
+      "away": {
+        "name": "Lehigh",
+        "score": 71
+      },
+      "attendance": 502,
+      "capturedAt": "2026-12-21T17:58:55.507Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-12-20-espn-heat-401910153",
+      "metroId": "miami",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "kaseya-center",
+      "homeTeamId": "heat",
+      "home": {
+        "name": "Heat",
+        "score": 119
+      },
+      "away": {
+        "name": "Sac Kings",
+        "score": 107
+      },
+      "attendance": 19743,
+      "capturedAt": "2026-12-21T17:58:55.507Z",
+      "duration": {
+        "minutes": 134,
+        "kind": "estimated"
+      },
+      "startedAt": "18:11"
+    }
+  ]
+}

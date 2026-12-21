@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "washington-dc",
   "teamId": "gmu-wbb",
-  "collectedOn": "2026-11-28",
+  "collectedOn": "2026-12-21",
   "games": [
     {
       "teamId": "gmu-wbb",
@@ -529,6 +529,17 @@
       "opponent": "James Madison",
       "venueId": "eaglebank-arena",
       "attendance": 1182,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "gmu-wbb",
+      "season": 2027,
+      "date": "2026-12-20",
+      "start": null,
+      "opponent": "UMES",
+      "venueId": "eaglebank-arena",
+      "attendance": 1071,
       "kind": "announced",
       "sourceId": "sidearm"
     }

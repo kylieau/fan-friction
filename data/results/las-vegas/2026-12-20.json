@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-raiders-401873137",
+      "metroId": "las-vegas",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "allegiant-stadium",
+      "homeTeamId": "raiders",
+      "home": {
+        "name": "Raiders",
+        "score": 30
+      },
+      "away": {
+        "name": "Broncos",
+        "score": 31
+      },
+      "attendance": 62553,
+      "capturedAt": "2026-12-21T17:58:58.015Z",
+      "duration": {
+        "minutes": 181,
+        "kind": "estimated"
+      },
+      "startedAt": "16:25"
+    },
+    {
+      "eventId": "2026-12-20-ht-henderson-silver-knights-1029551",
+      "metroId": "las-vegas",
+      "date": "2026-12-20",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "lees-family-forum",
+      "homeTeamId": "henderson-silver-knights",
+      "home": {
+        "name": "Silver Knights",
+        "score": 1
+      },
+      "away": {
+        "name": "Reign",
+        "score": 2
+      },
+      "attendance": 3703,
+      "capturedAt": "2026-12-21T17:58:58.016Z"
+    }
+  ]
+}

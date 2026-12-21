@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-rice-wbb-401913841",
+      "metroId": "houston",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "tudor-fieldhouse",
+      "homeTeamId": "rice-wbb",
+      "home": {
+        "name": "Rice Owls",
+        "score": 84
+      },
+      "away": {
+        "name": "Prairie View",
+        "score": 47
+      },
+      "attendance": 791,
+      "capturedAt": "2026-12-21T17:58:58.622Z",
+      "duration": {
+        "minutes": 106,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-12-20-espn-texans-401873132",
+      "metroId": "houston",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "reliant-stadium",
+      "homeTeamId": "texans",
+      "home": {
+        "name": "Texans",
+        "score": 10
+      },
+      "away": {
+        "name": "Jaguars",
+        "score": 16
+      },
+      "attendance": 70730,
+      "capturedAt": "2026-12-21T17:58:58.622Z",
+      "duration": {
+        "minutes": 194,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

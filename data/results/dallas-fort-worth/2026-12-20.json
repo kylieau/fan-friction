@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-smu-wbb-401915970",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-coliseum",
+      "homeTeamId": "smu-wbb",
+      "home": {
+        "name": "SMU",
+        "score": 36
+      },
+      "away": {
+        "name": "UTSA",
+        "score": 46
+      },
+      "attendance": 1079,
+      "capturedAt": "2026-12-21T17:58:52.551Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    },
+    {
+      "eventId": "2026-12-20-espn-tcu-wbb-401922858",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "schollmaier-arena",
+      "homeTeamId": "tcu-wbb",
+      "home": {
+        "name": "TCU",
+        "score": 71
+      },
+      "away": {
+        "name": "Cincinnati",
+        "score": 64
+      },
+      "attendance": 2820,
+      "capturedAt": "2026-12-21T17:58:52.551Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-12-20-espn-unt-mbb-401925835",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "unt-coliseum",
+      "homeTeamId": "unt-mbb",
+      "home": {
+        "name": "North Texas",
+        "score": 62
+      },
+      "away": {
+        "name": "Bethune",
+        "score": 66
+      },
+      "attendance": 2340,
+      "capturedAt": "2026-12-21T17:58:52.551Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

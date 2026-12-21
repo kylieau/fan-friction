@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-cal-mbb-401918062",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "haas-pavilion",
+      "homeTeamId": "cal-mbb",
+      "home": {
+        "name": "California",
+        "score": 101
+      },
+      "away": {
+        "name": "Southern",
+        "score": 57
+      },
+      "attendance": 3711,
+      "capturedAt": "2026-12-21T17:58:51.532Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "15:01"
+    },
+    {
+      "eventId": "2026-12-20-espn-cal-wbb-401906071",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chase-center",
+      "homeTeamId": "cal-wbb",
+      "home": {
+        "name": "California",
+        "score": 49
+      },
+      "away": {
+        "name": "Nebraska",
+        "score": 77
+      },
+      "attendance": 3902,
+      "capturedAt": "2026-12-21T17:58:51.532Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "18:09"
+    },
+    {
+      "eventId": "2026-12-20-espn-stanford-wbb-401915989",
+      "metroId": "bay-area",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chase-center",
+      "homeTeamId": "stanford-wbb",
+      "home": {
+        "name": "Stanford",
+        "score": 63
+      },
+      "away": {
+        "name": "Ohio State Buckeyes",
+        "score": 77
+      },
+      "attendance": 4201,
+      "capturedAt": "2026-12-21T17:58:51.532Z",
+      "duration": {
+        "minutes": 105,
+        "kind": "estimated"
+      },
+      "startedAt": "20:36"
+    }
+  ]
+}

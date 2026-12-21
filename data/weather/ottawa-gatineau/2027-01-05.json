@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "ottawa-gatineau",
+  "date": "2027-01-05",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "ottawa-gatineau",
+      "venueId": "city",
+      "date": "2027-01-05",
+      "basis": "forecast",
+      "capturedAt": "2026-12-21T17:48:18.541Z",
+      "feelsLikeHighF": 27.7,
+      "feelsLikeLowF": 24.7,
+      "code": 45,
+      "precipProbability": 30,
+      "precipMm": 0
+    }
+  ]
+}

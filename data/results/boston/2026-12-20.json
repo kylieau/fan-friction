@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-bc-mbb-401909560",
+      "metroId": "boston",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "conte-forum",
+      "homeTeamId": "bc-mbb",
+      "home": {
+        "name": "Boston College",
+        "score": 82
+      },
+      "away": {
+        "name": "New Haven",
+        "score": 46
+      },
+      "attendance": 2376,
+      "capturedAt": "2026-12-21T17:58:53.713Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "12:01"
+    },
+    {
+      "eventId": "2026-12-20-espn-bruins-401892970",
+      "metroId": "boston",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "bruins",
+      "home": {
+        "name": "Bruins",
+        "score": 1
+      },
+      "away": {
+        "name": "Flyers",
+        "score": 4
+      },
+      "attendance": 17850,
+      "capturedAt": "2026-12-21T17:58:53.713Z",
+      "duration": {
+        "minutes": 149,
+        "kind": "estimated"
+      },
+      "startedAt": "13:08"
+    },
+    {
+      "eventId": "2026-12-20-espn-celtics-401910156",
+      "metroId": "boston",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "celtics",
+      "home": {
+        "name": "Celtics",
+        "score": 118
+      },
+      "away": {
+        "name": "Pistons",
+        "score": 115
+      },
+      "attendance": 19156,
+      "capturedAt": "2026-12-21T17:58:53.713Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

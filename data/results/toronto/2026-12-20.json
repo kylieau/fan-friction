@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-raptors-401910150",
+      "metroId": "toronto",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "scotiabank-arena",
+      "homeTeamId": "raptors",
+      "home": {
+        "name": "Raptors",
+        "score": 108
+      },
+      "away": {
+        "name": "Rockets",
+        "score": 106
+      },
+      "attendance": 19800,
+      "capturedAt": "2026-12-21T17:58:59.359Z",
+      "duration": {
+        "minutes": 144,
+        "kind": "estimated"
+      },
+      "startedAt": "15:42"
+    },
+    {
+      "eventId": "2026-12-20-ht-sceptres-544",
+      "metroId": "toronto",
+      "date": "2026-12-20",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "coca-cola-coliseum",
+      "homeTeamId": "sceptres",
+      "home": {
+        "name": "Sceptres",
+        "score": 3
+      },
+      "away": {
+        "name": "Sea Lions",
+        "score": 5
+      },
+      "attendance": 7692,
+      "capturedAt": "2026-12-21T17:58:59.360Z"
+    }
+  ]
+}

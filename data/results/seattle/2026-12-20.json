@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-uw-wbb-401927005",
+      "metroId": "seattle",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "alaska-airlines-arena",
+      "homeTeamId": "uw-wbb",
+      "home": {
+        "name": "Washington",
+        "score": 91
+      },
+      "away": {
+        "name": "Portland St",
+        "score": 36
+      },
+      "attendance": 2622,
+      "capturedAt": "2026-12-21T17:58:45.476Z",
+      "duration": {
+        "minutes": 98,
+        "kind": "estimated"
+      },
+      "startedAt": "17:01"
+    },
+    {
+      "eventId": "2026-12-20-ht-seattle-torrent-376",
+      "metroId": "seattle",
+      "date": "2026-12-20",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "climate-pledge-arena",
+      "homeTeamId": "seattle-torrent",
+      "home": {
+        "name": "Torrent",
+        "score": 4
+      },
+      "away": {
+        "name": "Vanguards",
+        "score": 1
+      },
+      "attendance": 14014,
+      "capturedAt": "2026-12-21T17:58:45.478Z"
+    }
+  ]
+}

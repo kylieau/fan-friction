@@ -147,6 +147,18 @@
       "code": 63,
       "precipProbability": 98,
       "precipMm": 20.9
+    },
+    {
+      "metroId": "montreal",
+      "venueId": "city",
+      "date": "2026-12-24",
+      "basis": "forecast",
+      "capturedAt": "2026-12-21T17:38:56.393Z",
+      "feelsLikeHighF": 49.5,
+      "feelsLikeLowF": 31.1,
+      "code": 63,
+      "precipProbability": 100,
+      "precipMm": 24.3
     }
   ]
 }

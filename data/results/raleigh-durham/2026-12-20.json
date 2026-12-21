@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-nc-state-wbb-401913743",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "reynolds-coliseum",
+      "homeTeamId": "nc-state-wbb",
+      "home": {
+        "name": "NC State",
+        "score": 96
+      },
+      "away": {
+        "name": "Navy",
+        "score": 57
+      },
+      "attendance": 4519,
+      "capturedAt": "2026-12-21T17:59:01.956Z",
+      "duration": {
+        "minutes": 107,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

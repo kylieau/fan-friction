@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-washington-401873127",
+      "metroId": "washington-dc",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "northwest-stadium",
+      "homeTeamId": "washington",
+      "home": {
+        "name": "Commanders",
+        "score": 21
+      },
+      "away": {
+        "name": "Falcons",
+        "score": 22
+      },
+      "attendance": 62581,
+      "capturedAt": "2026-12-21T17:59:01.045Z",
+      "duration": {
+        "minutes": 177,
+        "kind": "estimated"
+      },
+      "startedAt": "13:03"
+    }
+  ]
+}

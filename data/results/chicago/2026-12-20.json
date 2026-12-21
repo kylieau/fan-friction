@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-depaul-wbb-401923018",
+      "metroId": "chicago",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wintrust-arena",
+      "homeTeamId": "depaul-wbb",
+      "home": {
+        "name": "DePaul",
+        "score": 71
+      },
+      "away": {
+        "name": "Creighton",
+        "score": 91
+      },
+      "attendance": 2072,
+      "capturedAt": "2026-12-21T17:58:51.894Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    }
+  ]
+}

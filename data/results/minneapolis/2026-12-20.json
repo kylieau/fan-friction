@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-gophers-mbb-401916311",
+      "metroId": "minneapolis",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "williams-arena",
+      "homeTeamId": "gophers-mbb",
+      "home": {
+        "name": "Minnesota",
+        "score": 113
+      },
+      "away": {
+        "name": "Alcorn St",
+        "score": 59
+      },
+      "attendance": 8290,
+      "capturedAt": "2026-12-21T17:58:59.794Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "14:03"
+    },
+    {
+      "eventId": "2026-12-20-espn-gophers-wbb-401918914",
+      "metroId": "minneapolis",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "williams-arena",
+      "homeTeamId": "gophers-wbb",
+      "home": {
+        "name": "Minnesota",
+        "score": 122
+      },
+      "away": {
+        "name": "Grambling",
+        "score": 52
+      },
+      "attendance": 8837,
+      "capturedAt": "2026-12-21T17:58:59.794Z",
+      "duration": {
+        "minutes": 102,
+        "kind": "estimated"
+      },
+      "startedAt": "11:01"
+    },
+    {
+      "eventId": "2026-12-20-espn-vikings-401873138",
+      "metroId": "minneapolis",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "us-bank-stadium",
+      "homeTeamId": "vikings",
+      "home": {
+        "name": "Vikings",
+        "score": 24
+      },
+      "away": {
+        "name": "Lions",
+        "score": 27
+      },
+      "attendance": 66940,
+      "capturedAt": "2026-12-21T17:58:59.794Z",
+      "duration": {
+        "minutes": 173,
+        "kind": "estimated"
+      },
+      "startedAt": "20:23"
+    },
+    {
+      "eventId": "2026-12-20-ht-minnesota-frost-388",
+      "metroId": "minneapolis",
+      "date": "2026-12-20",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "grand-casino-arena",
+      "homeTeamId": "minnesota-frost",
+      "home": {
+        "name": "Frost",
+        "score": 5
+      },
+      "away": {
+        "name": "Victoire",
+        "score": 3
+      },
+      "attendance": 7389,
+      "capturedAt": "2026-12-21T17:58:59.795Z"
+    }
+  ]
+}

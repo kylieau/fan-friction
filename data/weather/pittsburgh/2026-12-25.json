@@ -135,6 +135,18 @@
       "code": 3,
       "precipProbability": 5,
       "precipMm": 0
+    },
+    {
+      "metroId": "pittsburgh",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "forecast",
+      "capturedAt": "2026-12-21T17:40:20.932Z",
+      "feelsLikeHighF": 26.2,
+      "feelsLikeLowF": 17.8,
+      "code": 85,
+      "precipProbability": 16,
+      "precipMm": 0.7
     }
   ]
 }

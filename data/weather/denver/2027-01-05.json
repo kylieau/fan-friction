@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2027-01-05",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "denver",
+      "venueId": "city",
+      "date": "2027-01-05",
+      "basis": "forecast",
+      "capturedAt": "2026-12-21T17:50:32.150Z",
+      "feelsLikeHighF": 21.6,
+      "feelsLikeLowF": 11.6,
+      "code": 85,
+      "precipProbability": 6,
+      "precipMm": 12.3
+    }
+  ]
+}

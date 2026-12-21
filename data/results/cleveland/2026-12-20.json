@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "date": "2026-12-20",
+  "results": [
+    {
+      "eventId": "2026-12-20-espn-cavaliers-401910152",
+      "metroId": "cleveland",
+      "date": "2026-12-20",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rocket-arena",
+      "homeTeamId": "cavaliers",
+      "home": {
+        "name": "Cavaliers",
+        "score": 119
+      },
+      "away": {
+        "name": "Jazz",
+        "score": 115
+      },
+      "attendance": 19432,
+      "capturedAt": "2026-12-21T17:58:56.190Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "18:10"
+    }
+  ]
+}
