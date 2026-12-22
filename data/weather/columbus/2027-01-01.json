@@ -63,6 +63,18 @@
       "code": 3,
       "precipProbability": 11,
       "precipMm": 0
+    },
+    {
+      "metroId": "columbus",
+      "venueId": "city",
+      "date": "2027-01-01",
+      "basis": "forecast",
+      "capturedAt": "2026-12-22T15:40:55.684Z",
+      "feelsLikeHighF": 33.7,
+      "feelsLikeLowF": 23.7,
+      "code": 61,
+      "precipProbability": 10,
+      "precipMm": 2
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2027-01-06",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "tampa",
+      "venueId": "city",
+      "date": "2027-01-06",
+      "basis": "forecast",
+      "capturedAt": "2026-12-22T15:39:56.333Z",
+      "feelsLikeHighF": 59.2,
+      "feelsLikeLowF": 45.6,
+      "code": 3,
+      "precipProbability": 13,
+      "precipMm": 0
+    }
+  ]
+}

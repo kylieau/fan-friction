@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-21",
+  "results": [
+    {
+      "eventId": "2026-12-21-espn-uh-wbb-401922862",
+      "metroId": "houston",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fertitta-center",
+      "homeTeamId": "uh-wbb",
+      "home": {
+        "name": "Houston",
+        "score": 73
+      },
+      "away": {
+        "name": "Baylor",
+        "score": 82
+      },
+      "attendance": 1294,
+      "capturedAt": "2026-12-22T16:00:53.778Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "20:03"
+    }
+  ]
+}

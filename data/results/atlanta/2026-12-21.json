@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-21",
+  "results": [
+    {
+      "eventId": "2026-12-21-espn-gt-wbb-401913722",
+      "metroId": "atlanta",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mccamish-pavilion",
+      "homeTeamId": "gt-wbb",
+      "home": {
+        "name": "Georgia Tech",
+        "score": 75
+      },
+      "away": {
+        "name": "West Georgia",
+        "score": 60
+      },
+      "attendance": 2986,
+      "capturedAt": "2026-12-22T16:00:35.375Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-21-espn-ksu-mbb-401926791",
+      "metroId": "atlanta",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ksu-convocation-center",
+      "homeTeamId": "ksu-mbb",
+      "home": {
+        "name": "Kennesaw St",
+        "score": 118
+      },
+      "away": {
+        "name": "Reinhardt",
+        "score": 50
+      },
+      "attendance": 1185,
+      "capturedAt": "2026-12-22T16:00:35.375Z",
+      "duration": {
+        "minutes": 95,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

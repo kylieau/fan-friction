@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-21",
+  "results": [
+    {
+      "eventId": "2026-12-21-espn-michigan-mbb-401925735",
+      "metroId": "detroit",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crisler-center",
+      "homeTeamId": "michigan-mbb",
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 106
+      },
+      "away": {
+        "name": "Detroit Mercy",
+        "score": 74
+      },
+      "attendance": 10873,
+      "capturedAt": "2026-12-22T16:00:40.544Z",
+      "duration": {
+        "minutes": 126,
+        "kind": "estimated"
+      },
+      "startedAt": "16:01"
+    },
+    {
+      "eventId": "2026-12-21-espn-michigan-wbb-401927074",
+      "metroId": "detroit",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crisler-center",
+      "homeTeamId": "michigan-wbb",
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 81
+      },
+      "away": {
+        "name": "Detroit Mercy",
+        "score": 44
+      },
+      "attendance": 5544,
+      "capturedAt": "2026-12-22T16:00:40.544Z",
+      "duration": {
+        "minutes": 110,
+        "kind": "estimated"
+      },
+      "startedAt": "12:01"
+    }
+  ]
+}

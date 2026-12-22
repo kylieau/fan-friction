@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-21",
+  "results": [
+    {
+      "eventId": "2026-12-21-espn-pelicans-401910165",
+      "metroId": "new-orleans",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "smoothie-king-center",
+      "homeTeamId": "pelicans",
+      "home": {
+        "name": "Pelicans",
+        "score": 90
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "score": 102
+      },
+      "attendance": 16355,
+      "capturedAt": "2026-12-22T16:00:56.352Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

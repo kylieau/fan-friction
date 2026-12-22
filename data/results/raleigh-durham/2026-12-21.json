@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-21",
+  "results": [
+    {
+      "eventId": "2026-12-21-espn-unc-mbb-401913103",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "dean-smith-center",
+      "homeTeamId": "unc-mbb",
+      "home": {
+        "name": "North Carolina",
+        "score": 85
+      },
+      "away": {
+        "name": "The Citadel",
+        "score": 54
+      },
+      "attendance": 17317,
+      "capturedAt": "2026-12-22T16:01:04.558Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "20:07"
+    },
+    {
+      "eventId": "2026-12-21-espn-unc-wbb-401906100",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carmichael-arena",
+      "homeTeamId": "unc-wbb",
+      "home": {
+        "name": "North Carolina",
+        "score": 91
+      },
+      "away": {
+        "name": "Norfolk St",
+        "score": 39
+      },
+      "attendance": 2238,
+      "capturedAt": "2026-12-22T16:01:04.558Z",
+      "duration": {
+        "minutes": 99,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

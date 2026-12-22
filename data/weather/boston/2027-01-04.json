@@ -27,6 +27,18 @@
       "code": 81,
       "precipProbability": 20,
       "precipMm": 3.8
+    },
+    {
+      "metroId": "boston",
+      "venueId": "city",
+      "date": "2027-01-04",
+      "basis": "forecast",
+      "capturedAt": "2026-12-22T15:38:42.413Z",
+      "feelsLikeHighF": 38.6,
+      "feelsLikeLowF": 34.4,
+      "code": 53,
+      "precipProbability": 20,
+      "precipMm": 3.6
     }
   ]
 }

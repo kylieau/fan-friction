@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "santa-clara-wbb",
-  "collectedOn": "2026-12-07",
+  "collectedOn": "2026-12-22",
   "games": [
     {
       "teamId": "santa-clara-wbb",
@@ -518,6 +518,17 @@
       "opponent": "UC Santa Cruz",
       "venueId": "leavey-center",
       "attendance": 1135,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2027,
+      "date": "2026-12-21",
+      "start": null,
+      "opponent": "Montana St.",
+      "venueId": "leavey-center",
+      "attendance": 562,
       "kind": "announced",
       "sourceId": "sidearm"
     }

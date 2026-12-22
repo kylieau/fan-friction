@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "usd-wbb",
-  "collectedOn": "2026-12-14",
+  "collectedOn": "2026-12-22",
   "games": [
     {
       "teamId": "usd-wbb",
@@ -606,6 +606,17 @@
       "opponent": "Washington St.",
       "venueId": "jenny-craig-pavilion",
       "attendance": 225,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-wbb",
+      "season": 2027,
+      "date": "2026-12-21",
+      "start": null,
+      "opponent": "San Jose St.",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 464,
       "kind": "announced",
       "sourceId": "sidearm"
     }

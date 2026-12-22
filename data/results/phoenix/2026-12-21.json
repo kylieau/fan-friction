@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-21",
+  "results": [
+    {
+      "eventId": "2026-12-21-espn-asu-wbb-401922863",
+      "metroId": "phoenix",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "desert-financial-arena",
+      "homeTeamId": "asu-wbb",
+      "home": {
+        "name": "Arizona St",
+        "score": 63
+      },
+      "away": {
+        "name": "Utah Utes",
+        "score": 56
+      },
+      "attendance": 3150,
+      "capturedAt": "2026-12-22T16:00:51.103Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-21",
+  "results": [
+    {
+      "eventId": "2026-12-21-espn-fiu-mbb-401932195",
+      "metroId": "miami",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ocean-bank-convocation-center",
+      "homeTeamId": "fiu-mbb",
+      "home": {
+        "name": "FIU",
+        "score": 123
+      },
+      "away": {
+        "name": "Trinity Co Jax",
+        "score": 48
+      },
+      "attendance": 408,
+      "capturedAt": "2026-12-22T16:00:46.942Z",
+      "duration": {
+        "minutes": 126,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-12-21-espn-heat-401910163",
+      "metroId": "miami",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "kaseya-center",
+      "homeTeamId": "heat",
+      "home": {
+        "name": "Heat",
+        "score": 128
+      },
+      "away": {
+        "name": "Bulls",
+        "score": 122
+      },
+      "attendance": 19775,
+      "capturedAt": "2026-12-22T16:00:46.942Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "19:41"
+    },
+    {
+      "eventId": "2026-12-21-espn-miami-hurricanes-mbb-401921726",
+      "metroId": "miami",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "watsco-center",
+      "homeTeamId": "miami-hurricanes-mbb",
+      "home": {
+        "name": "Miami",
+        "score": 97
+      },
+      "away": {
+        "name": "SC Upstate",
+        "score": 69
+      },
+      "attendance": 4114,
+      "capturedAt": "2026-12-22T16:00:46.942Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-21-espn-panthers-401892979",
+      "metroId": "miami",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "amerant-bank-arena",
+      "homeTeamId": "panthers",
+      "home": {
+        "name": "Panthers",
+        "score": 5
+      },
+      "away": {
+        "name": "Blues",
+        "score": 7
+      },
+      "attendance": 19862,
+      "capturedAt": "2026-12-22T16:00:46.942Z",
+      "duration": {
+        "minutes": 157,
+        "kind": "estimated"
+      },
+      "startedAt": "19:09"
+    }
+  ]
+}

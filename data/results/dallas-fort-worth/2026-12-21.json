@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-21",
+  "results": [
+    {
+      "eventId": "2026-12-21-espn-uta-mbb-401929363",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-21",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "college-park-center",
+      "homeTeamId": "uta-mbb",
+      "home": {
+        "name": "UT Arlington",
+        "score": 91
+      },
+      "away": {
+        "name": "Arlington Bapt",
+        "score": 63
+      },
+      "attendance": 565,
+      "capturedAt": "2026-12-22T16:00:39.145Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

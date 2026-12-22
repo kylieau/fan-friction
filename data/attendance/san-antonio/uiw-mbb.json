@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-antonio",
   "teamId": "uiw-mbb",
-  "collectedOn": "2026-12-20",
+  "collectedOn": "2026-12-22",
   "games": [
     {
       "teamId": "uiw-mbb",
@@ -452,6 +452,17 @@
       "opponent": "Nicholls",
       "venueId": "mcdermott-convocation-center",
       "attendance": 227,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-mbb",
+      "season": 2027,
+      "date": "2026-12-21",
+      "start": null,
+      "opponent": "LSU New Orleans",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 131,
       "kind": "announced",
       "sourceId": "sidearm"
     }
