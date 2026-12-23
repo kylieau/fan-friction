@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-bc-mbb-401909561",
+      "metroId": "boston",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "conte-forum",
+      "homeTeamId": "bc-mbb",
+      "home": {
+        "name": "Boston College",
+        "score": 57
+      },
+      "away": {
+        "name": "Stonehill",
+        "score": 55
+      },
+      "attendance": 3026,
+      "capturedAt": "2026-12-23T15:54:29.690Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    }
+  ]
+}

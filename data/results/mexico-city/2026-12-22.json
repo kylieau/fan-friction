@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "metroId": "mexico-city",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-america-femenil-401944636",
+      "metroId": "mexico-city",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "estadio-banorte",
+      "homeTeamId": "america-femenil",
+      "home": {
+        "name": "América",
+        "score": 3
+      },
+      "away": {
+        "name": "Monterrey",
+        "score": 3
+      },
+      "capturedAt": "2026-12-23T15:54:43.112Z"
+    }
+  ]
+}

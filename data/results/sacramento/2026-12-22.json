@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-sac-state-mbb-401917586",
+      "metroId": "sacramento",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hornet-pavilion",
+      "homeTeamId": "sac-state-mbb",
+      "home": {
+        "name": "Sacramento St",
+        "score": 75
+      },
+      "away": {
+        "name": "Pacific",
+        "score": 83
+      },
+      "attendance": 2543,
+      "capturedAt": "2026-12-23T15:54:42.773Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "22:02"
+    }
+  ]
+}

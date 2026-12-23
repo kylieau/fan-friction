@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-marquette-wbb-401919081",
+      "metroId": "milwaukee",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "al-mcguire-center",
+      "homeTeamId": "marquette-wbb",
+      "home": {
+        "name": "Marquette",
+        "score": 58
+      },
+      "away": {
+        "name": "Alabama A&M",
+        "score": 47
+      },
+      "attendance": 1112,
+      "capturedAt": "2026-12-23T15:54:29.354Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

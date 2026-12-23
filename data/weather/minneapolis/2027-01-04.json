@@ -39,6 +39,18 @@
       "code": 3,
       "precipProbability": 23,
       "precipMm": 0
+    },
+    {
+      "metroId": "minneapolis",
+      "venueId": "city",
+      "date": "2027-01-04",
+      "basis": "forecast",
+      "capturedAt": "2026-12-23T15:43:28.001Z",
+      "feelsLikeHighF": 28.4,
+      "feelsLikeLowF": 23.1,
+      "code": 3,
+      "precipProbability": 45,
+      "precipMm": 0
     }
   ]
 }

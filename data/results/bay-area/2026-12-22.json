@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-cal-mbb-401918063",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "haas-pavilion",
+      "homeTeamId": "cal-mbb",
+      "home": {
+        "name": "California",
+        "score": 73
+      },
+      "away": {
+        "name": "Northeastern",
+        "score": 57
+      },
+      "attendance": 4266,
+      "capturedAt": "2026-12-23T15:54:25.591Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "18:01"
+    },
+    {
+      "eventId": "2026-12-22-espn-cal-wbb-401906072",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "haas-pavilion",
+      "homeTeamId": "cal-wbb",
+      "home": {
+        "name": "California",
+        "score": 90
+      },
+      "away": {
+        "name": "Southern Utah",
+        "score": 61
+      },
+      "attendance": 3711,
+      "capturedAt": "2026-12-23T15:54:25.591Z",
+      "duration": {
+        "minutes": 104,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-12-22-espn-sjsu-mbb-401911478",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "provident-event-center",
+      "homeTeamId": "sjsu-mbb",
+      "home": {
+        "name": "San José St",
+        "score": 83
+      },
+      "away": {
+        "name": "UC San Diego",
+        "score": 67
+      },
+      "attendance": 3076,
+      "capturedAt": "2026-12-23T15:54:25.591Z",
+      "duration": {
+        "minutes": 99,
+        "kind": "estimated"
+      },
+      "startedAt": "19:35"
+    },
+    {
+      "eventId": "2026-12-22-espn-stanford-mbb-401920854",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "maples-pavilion",
+      "homeTeamId": "stanford-mbb",
+      "home": {
+        "name": "Stanford",
+        "score": 72
+      },
+      "away": {
+        "name": "St Thomas",
+        "score": 59
+      },
+      "attendance": 2343,
+      "capturedAt": "2026-12-23T15:54:25.591Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    },
+    {
+      "eventId": "2026-12-22-espn-warriors-401910171",
+      "metroId": "bay-area",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chase-center",
+      "homeTeamId": "warriors",
+      "home": {
+        "name": "Warriors",
+        "score": 118
+      },
+      "away": {
+        "name": "Mavericks",
+        "score": 128
+      },
+      "attendance": 18064,
+      "capturedAt": "2026-12-23T15:54:25.591Z",
+      "duration": {
+        "minutes": 134,
+        "kind": "estimated"
+      },
+      "startedAt": "22:46"
+    }
+  ]
+}

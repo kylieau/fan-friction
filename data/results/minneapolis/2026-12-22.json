@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-st-thomas-wbb-401918734",
+      "metroId": "minneapolis",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "anderson-arena",
+      "homeTeamId": "st-thomas-wbb",
+      "home": {
+        "name": "St Thomas",
+        "score": 47
+      },
+      "away": {
+        "name": "Green Bay",
+        "score": 84
+      },
+      "attendance": 925,
+      "capturedAt": "2026-12-23T15:54:47.750Z",
+      "duration": {
+        "minutes": 96,
+        "kind": "estimated"
+      },
+      "startedAt": "19:06"
+    },
+    {
+      "eventId": "2026-12-22-espn-wild-401892991",
+      "metroId": "minneapolis",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "grand-casino-arena",
+      "homeTeamId": "wild",
+      "home": {
+        "name": "Wild",
+        "score": 3
+      },
+      "away": {
+        "name": "Kings",
+        "score": 9
+      },
+      "attendance": 19055,
+      "capturedAt": "2026-12-23T15:54:47.750Z",
+      "duration": {
+        "minutes": 156,
+        "kind": "estimated"
+      },
+      "startedAt": "20:09"
+    }
+  ]
+}

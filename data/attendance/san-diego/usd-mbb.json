@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "usd-mbb",
-  "collectedOn": "2026-12-12",
+  "collectedOn": "2026-12-23",
   "games": [
     {
       "teamId": "usd-mbb",
@@ -672,6 +672,17 @@
       "opponent": "Prairie View",
       "venueId": "jenny-craig-pavilion",
       "attendance": 808,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usd-mbb",
+      "season": 2027,
+      "date": "2026-12-22",
+      "start": null,
+      "opponent": "CSU Bakersfield",
+      "venueId": "jenny-craig-pavilion",
+      "attendance": 1076,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-belmont-wbb-401922358",
+      "metroId": "nashville",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "curb-event-center",
+      "homeTeamId": "belmont-wbb",
+      "home": {
+        "name": "Belmont",
+        "score": 55
+      },
+      "away": {
+        "name": "Bradley",
+        "score": 58
+      },
+      "attendance": 705,
+      "capturedAt": "2026-12-23T15:54:35.702Z",
+      "duration": {
+        "minutes": 110,
+        "kind": "estimated"
+      },
+      "startedAt": "14:03"
+    },
+    {
+      "eventId": "2026-12-22-espn-predators-401892989",
+      "metroId": "nashville",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bridgestone-arena",
+      "homeTeamId": "predators",
+      "home": {
+        "name": "Predators",
+        "score": 2
+      },
+      "away": {
+        "name": "Winnipeg Jets",
+        "score": 3
+      },
+      "attendance": 17305,
+      "note": "SO",
+      "capturedAt": "2026-12-23T15:54:35.702Z",
+      "duration": {
+        "minutes": 159,
+        "kind": "estimated"
+      },
+      "startedAt": "20:08"
+    }
+  ]
+}

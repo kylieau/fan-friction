@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-dallas-stars-401892990",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "american-airlines-center",
+      "homeTeamId": "dallas-stars",
+      "home": {
+        "name": "Stars",
+        "score": 5
+      },
+      "away": {
+        "name": "Flames",
+        "score": 2
+      },
+      "attendance": 18532,
+      "capturedAt": "2026-12-23T15:54:27.836Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "20:09"
+    },
+    {
+      "eventId": "2026-12-22-espn-smu-mbb-401906813",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-coliseum",
+      "homeTeamId": "smu-mbb",
+      "home": {
+        "name": "SMU",
+        "score": 73
+      },
+      "away": {
+        "name": "Oklahoma",
+        "score": 51
+      },
+      "attendance": 5879,
+      "capturedAt": "2026-12-23T15:54:27.836Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "20:31"
+    },
+    {
+      "eventId": "2026-12-22-espn-tcu-mbb-401919054",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "schollmaier-arena",
+      "homeTeamId": "tcu-mbb",
+      "home": {
+        "name": "TCU",
+        "score": 99
+      },
+      "away": {
+        "name": "Hou Christian",
+        "score": 79
+      },
+      "attendance": 4488,
+      "capturedAt": "2026-12-23T15:54:27.836Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    },
+    {
+      "eventId": "2026-12-22-espn-unt-mbb-401925836",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "unt-coliseum",
+      "homeTeamId": "unt-mbb",
+      "home": {
+        "name": "North Texas",
+        "score": 116
+      },
+      "away": {
+        "name": "Southwest",
+        "score": 54
+      },
+      "attendance": 2314,
+      "capturedAt": "2026-12-23T15:54:27.836Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

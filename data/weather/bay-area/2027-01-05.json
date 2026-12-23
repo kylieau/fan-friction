@@ -20,6 +20,24 @@
       "shortwave": 0,
       "cloudCover": 100,
       "code": 3
+    },
+    {
+      "metroId": "bay-area",
+      "venueId": "city",
+      "date": "2027-01-05",
+      "hour": 19,
+      "basis": "forecast",
+      "capturedAt": "2026-12-23T15:32:43.290Z",
+      "feelsLikeF": 47.2,
+      "tempF": 50,
+      "humidity": 80,
+      "windMph": 2.9,
+      "uvIndex": 0,
+      "precipProbability": 26,
+      "precipMm": 0,
+      "shortwave": 0,
+      "cloudCover": 100,
+      "code": 3
     }
   ],
   "days": [
@@ -34,6 +52,18 @@
       "code": 3,
       "precipProbability": 26,
       "precipMm": 0
+    },
+    {
+      "metroId": "bay-area",
+      "venueId": "city",
+      "date": "2027-01-05",
+      "basis": "forecast",
+      "capturedAt": "2026-12-23T15:32:43.290Z",
+      "feelsLikeHighF": 49.1,
+      "feelsLikeLowF": 44.4,
+      "code": 55,
+      "precipProbability": 32,
+      "precipMm": 3.3
     }
   ]
 }

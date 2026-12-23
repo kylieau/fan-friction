@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-gsu-mbb-401929451",
+      "metroId": "atlanta",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gsu-convocation-center",
+      "homeTeamId": "gsu-mbb",
+      "home": {
+        "name": "Georgia St",
+        "score": 94
+      },
+      "away": {
+        "name": "Coastal GA",
+        "score": 62
+      },
+      "attendance": 1109,
+      "capturedAt": "2026-12-23T15:54:24.446Z",
+      "duration": {
+        "minutes": 104,
+        "kind": "estimated"
+      },
+      "startedAt": "13:03"
+    },
+    {
+      "eventId": "2026-12-22-espn-gt-mbb-401920314",
+      "metroId": "atlanta",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mccamish-pavilion",
+      "homeTeamId": "gt-mbb",
+      "home": {
+        "name": "Georgia Tech",
+        "score": 84
+      },
+      "away": {
+        "name": "Longwood",
+        "score": 74
+      },
+      "attendance": 5515,
+      "capturedAt": "2026-12-23T15:54:24.446Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "19:01"
+    }
+  ]
+}

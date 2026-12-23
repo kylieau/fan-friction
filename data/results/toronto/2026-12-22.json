@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-ht-sceptres-389",
+      "metroId": "toronto",
+      "date": "2026-12-22",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "coca-cola-coliseum",
+      "homeTeamId": "sceptres",
+      "home": {
+        "name": "Sceptres",
+        "score": 4
+      },
+      "away": {
+        "name": "Sirens",
+        "score": 2
+      },
+      "attendance": 7268,
+      "capturedAt": "2026-12-23T15:54:46.769Z"
+    }
+  ]
+}

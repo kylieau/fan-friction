@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2027-01-07",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "washington-dc",
+      "venueId": "city",
+      "date": "2027-01-07",
+      "basis": "forecast",
+      "capturedAt": "2026-12-23T15:44:05.011Z",
+      "feelsLikeHighF": 34.4,
+      "feelsLikeLowF": 29.9,
+      "code": 81,
+      "precipProbability": 33,
+      "precipMm": 29.1
+    }
+  ]
+}

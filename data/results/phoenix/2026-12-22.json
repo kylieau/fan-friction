@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-gcu-mbb-401911354",
+      "metroId": "phoenix",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "global-credit-union-arena",
+      "homeTeamId": "gcu-mbb",
+      "home": {
+        "name": "Grand Canyon",
+        "score": 94
+      },
+      "away": {
+        "name": "UMBC",
+        "score": 54
+      },
+      "attendance": 7317,
+      "capturedAt": "2026-12-23T15:54:41.634Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "20:04"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-penguins-401892986",
+      "metroId": "pittsburgh",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "penguins",
+      "home": {
+        "name": "Penguins",
+        "score": 3
+      },
+      "away": {
+        "name": "Sabres",
+        "score": 4
+      },
+      "attendance": 18103,
+      "capturedAt": "2026-12-23T15:54:31.567Z",
+      "duration": {
+        "minutes": 151,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "san-antonio",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-utsa-mbb-401929623",
+      "metroId": "san-antonio",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "utsa-convocation-center",
+      "homeTeamId": "utsa-mbb",
+      "home": {
+        "name": "UTSA",
+        "score": 107
+      },
+      "away": {
+        "name": "Huston Till",
+        "score": 62
+      },
+      "attendance": 776,
+      "capturedAt": "2026-12-23T15:54:52.660Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

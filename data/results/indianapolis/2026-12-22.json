@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-iu-indy-mbb-401911387",
+      "metroId": "indianapolis",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "iu-indy-jungle",
+      "homeTeamId": "iu-indy-mbb",
+      "home": {
+        "name": "IU Indy",
+        "score": 98
+      },
+      "away": {
+        "name": "Charleston So",
+        "score": 78
+      },
+      "attendance": 1089,
+      "capturedAt": "2026-12-23T15:54:46.287Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

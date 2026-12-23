@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-rice-mbb-401921103",
+      "metroId": "houston",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "tudor-fieldhouse",
+      "homeTeamId": "rice-mbb",
+      "home": {
+        "name": "Rice Owls",
+        "score": 79
+      },
+      "away": {
+        "name": "Texas Southern Tigers",
+        "score": 83
+      },
+      "attendance": 1643,
+      "note": "OT",
+      "capturedAt": "2026-12-23T15:54:45.502Z",
+      "duration": {
+        "minutes": 156,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

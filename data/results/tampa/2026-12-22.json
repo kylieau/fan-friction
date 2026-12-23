@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-lightning-401892983",
+      "metroId": "tampa",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "benchmark-international-arena",
+      "homeTeamId": "lightning",
+      "home": {
+        "name": "Lightning",
+        "score": 1
+      },
+      "away": {
+        "name": "Blues",
+        "score": 2
+      },
+      "attendance": 19092,
+      "note": "SO",
+      "capturedAt": "2026-12-23T15:54:32.553Z",
+      "duration": {
+        "minutes": 173,
+        "kind": "estimated"
+      },
+      "startedAt": "19:09"
+    }
+  ]
+}

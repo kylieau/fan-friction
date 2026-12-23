@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2027-01-07",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "nashville",
+      "venueId": "city",
+      "date": "2027-01-07",
+      "basis": "forecast",
+      "capturedAt": "2026-12-23T15:39:01.120Z",
+      "feelsLikeHighF": 31.2,
+      "feelsLikeLowF": 24.1,
+      "code": 85,
+      "precipProbability": 26,
+      "precipMm": 11.7
+    }
+  ]
+}

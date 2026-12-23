@@ -171,6 +171,18 @@
       "code": 80,
       "precipProbability": 92,
       "precipMm": 29.43
+    },
+    {
+      "metroId": "tampa",
+      "venueId": "city",
+      "date": "2026-12-24",
+      "basis": "forecast",
+      "capturedAt": "2026-12-23T15:36:54.187Z",
+      "feelsLikeHighF": 77.2,
+      "feelsLikeLowF": 43.4,
+      "code": 63,
+      "precipProbability": 74,
+      "precipMm": 8.7
     }
   ]
 }

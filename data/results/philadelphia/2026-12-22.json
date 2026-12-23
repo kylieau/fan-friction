@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-penn-mbb-401912219",
+      "metroId": "philadelphia",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "the-palestra",
+      "homeTeamId": "penn-mbb",
+      "home": {
+        "name": "Penn",
+        "score": 73
+      },
+      "away": {
+        "name": "American",
+        "score": 57
+      },
+      "attendance": 1144,
+      "capturedAt": "2026-12-23T15:54:30.463Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    },
+    {
+      "eventId": "2026-12-22-espn-villanova-mbb-401920575",
+      "metroId": "philadelphia",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "finneran-pavilion",
+      "homeTeamId": "villanova-mbb",
+      "home": {
+        "name": "Villanova",
+        "score": 73
+      },
+      "away": {
+        "name": "Providence",
+        "score": 64
+      },
+      "attendance": 6278,
+      "capturedAt": "2026-12-23T15:54:30.463Z",
+      "duration": {
+        "minutes": 142,
+        "kind": "estimated"
+      },
+      "startedAt": "18:32"
+    }
+  ]
+}

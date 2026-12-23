@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-blue-jackets-401892987",
+      "metroId": "columbus",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "nationwide-arena",
+      "homeTeamId": "blue-jackets",
+      "home": {
+        "name": "Blue Jackets",
+        "score": 4
+      },
+      "away": {
+        "name": "Canadiens",
+        "score": 3
+      },
+      "attendance": 16648,
+      "note": "OT",
+      "capturedAt": "2026-12-23T15:54:33.958Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "19:09"
+    },
+    {
+      "eventId": "2026-12-22-espn-osu-mbb-401916323",
+      "metroId": "columbus",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "value-city-arena",
+      "homeTeamId": "osu-mbb",
+      "home": {
+        "name": "Ohio State Buckeyes",
+        "score": 74
+      },
+      "away": {
+        "name": "Miss Valley St",
+        "score": 55
+      },
+      "attendance": 9374,
+      "capturedAt": "2026-12-23T15:54:33.958Z",
+      "duration": {
+        "minutes": 104,
+        "kind": "estimated"
+      },
+      "startedAt": "16:01"
+    }
+  ]
+}

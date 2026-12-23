@@ -75,6 +75,18 @@
       "code": 61,
       "precipProbability": 7,
       "precipMm": 11.3
+    },
+    {
+      "metroId": "indianapolis",
+      "venueId": "city",
+      "date": "2027-01-01",
+      "basis": "forecast",
+      "capturedAt": "2026-12-23T15:42:33.852Z",
+      "feelsLikeHighF": 33.6,
+      "feelsLikeLowF": 24,
+      "code": 3,
+      "precipProbability": 9,
+      "precipMm": 0
     }
   ]
 }

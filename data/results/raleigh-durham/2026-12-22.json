@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-22",
+  "results": [
+    {
+      "eventId": "2026-12-22-espn-nc-state-mbb-401918965",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lenovo-center",
+      "homeTeamId": "nc-state-mbb",
+      "home": {
+        "name": "NC State",
+        "score": 88
+      },
+      "away": {
+        "name": "Alabama A&M",
+        "score": 42
+      },
+      "attendance": 13279,
+      "capturedAt": "2026-12-23T15:54:54.131Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "13:01"
+    },
+    {
+      "eventId": "2026-12-22-espn-nccu-wbb-401913894",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-22",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mcdougald-mclendon-arena",
+      "homeTeamId": "nccu-wbb",
+      "home": {
+        "name": "NC Central",
+        "score": 59
+      },
+      "away": {
+        "name": "Queens",
+        "score": 69
+      },
+      "attendance": 392,
+      "capturedAt": "2026-12-23T15:54:54.131Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "13:01"
+    }
+  ]
+}
