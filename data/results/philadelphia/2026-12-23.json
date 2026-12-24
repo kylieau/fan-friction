@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-espn-sixers-401910179",
+      "metroId": "philadelphia",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "xfinity-mobile-arena",
+      "homeTeamId": "sixers",
+      "home": {
+        "name": "76ers",
+        "score": 97
+      },
+      "away": {
+        "name": "Rockets",
+        "score": 124
+      },
+      "attendance": 21597,
+      "capturedAt": "2026-12-24T15:47:45.985Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "19:42"
+    },
+    {
+      "eventId": "2026-12-23-espn-villanova-wbb-401923024",
+      "metroId": "philadelphia",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "finneran-pavilion",
+      "homeTeamId": "villanova-wbb",
+      "home": {
+        "name": "Villanova",
+        "score": 79
+      },
+      "away": {
+        "name": "UConn",
+        "score": 99
+      },
+      "attendance": 3139,
+      "capturedAt": "2026-12-24T15:47:45.985Z",
+      "duration": {
+        "minutes": 101,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

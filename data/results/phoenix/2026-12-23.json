@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-espn-asu-mbb-401921738",
+      "metroId": "phoenix",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "desert-financial-arena",
+      "homeTeamId": "asu-mbb",
+      "home": {
+        "name": "Arizona St",
+        "score": 72
+      },
+      "away": {
+        "name": "Idaho",
+        "score": 60
+      },
+      "attendance": 5315,
+      "capturedAt": "2026-12-24T15:47:48.492Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    },
+    {
+      "eventId": "2026-12-23-espn-suns-401910183",
+      "metroId": "phoenix",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mortgage-matchup-center",
+      "homeTeamId": "suns",
+      "home": {
+        "name": "Suns",
+        "score": 82
+      },
+      "away": {
+        "name": "Pacers",
+        "score": 111
+      },
+      "attendance": 17071,
+      "capturedAt": "2026-12-24T15:47:48.492Z",
+      "duration": {
+        "minutes": 134,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    }
+  ]
+}

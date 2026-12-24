@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2027-01-08",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "philadelphia",
+      "venueId": "city",
+      "date": "2027-01-08",
+      "basis": "forecast",
+      "capturedAt": "2026-12-24T15:30:20.482Z",
+      "feelsLikeHighF": 52.9,
+      "feelsLikeLowF": 38.6,
+      "code": 55,
+      "precipProbability": 32,
+      "precipMm": 4.2
+    }
+  ]
+}

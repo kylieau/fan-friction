@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-espn-wizards-401910174",
+      "metroId": "washington-dc",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "capital-one-arena",
+      "homeTeamId": "wizards",
+      "home": {
+        "name": "Wizards",
+        "score": 112
+      },
+      "away": {
+        "name": "Cavaliers",
+        "score": 125
+      },
+      "attendance": 18905,
+      "capturedAt": "2026-12-24T15:47:52.164Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-espn-smu-wbb-401915971",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-coliseum",
+      "homeTeamId": "smu-wbb",
+      "home": {
+        "name": "SMU",
+        "score": 79
+      },
+      "away": {
+        "name": "Incarnate Word",
+        "score": 69
+      },
+      "attendance": 1033,
+      "capturedAt": "2026-12-24T15:47:44.280Z",
+      "duration": {
+        "minutes": 120,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

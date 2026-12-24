@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-espn-pelicans-401910182",
+      "metroId": "new-orleans",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "smoothie-king-center",
+      "homeTeamId": "pelicans",
+      "home": {
+        "name": "Pelicans",
+        "score": 98
+      },
+      "away": {
+        "name": "Thunder",
+        "score": 108
+      },
+      "attendance": 16421,
+      "capturedAt": "2026-12-24T15:47:51.292Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

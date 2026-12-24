@@ -171,6 +171,18 @@
       "code": 63,
       "precipProbability": 78,
       "precipMm": 3.6
+    },
+    {
+      "metroId": "portland",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "forecast",
+      "capturedAt": "2026-12-24T15:39:04.666Z",
+      "feelsLikeHighF": 44.6,
+      "feelsLikeLowF": 32.6,
+      "code": 63,
+      "precipProbability": 78,
+      "precipMm": 5.7
     }
   ]
 }

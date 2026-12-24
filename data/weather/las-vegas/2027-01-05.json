@@ -39,6 +39,18 @@
       "code": 3,
       "precipProbability": 13,
       "precipMm": 0
+    },
+    {
+      "metroId": "las-vegas",
+      "venueId": "city",
+      "date": "2027-01-05",
+      "basis": "forecast",
+      "capturedAt": "2026-12-24T15:34:07.150Z",
+      "feelsLikeHighF": 44.6,
+      "feelsLikeLowF": 37.5,
+      "code": 80,
+      "precipProbability": 9,
+      "precipMm": 7.1
     }
   ]
 }

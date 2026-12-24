@@ -159,6 +159,18 @@
       "code": 55,
       "precipProbability": 87,
       "precipMm": 3.1
+    },
+    {
+      "metroId": "seattle",
+      "venueId": "city",
+      "date": "2026-12-26",
+      "basis": "forecast",
+      "capturedAt": "2026-12-24T15:25:56.818Z",
+      "feelsLikeHighF": 37.4,
+      "feelsLikeLowF": 31,
+      "code": 63,
+      "precipProbability": 92,
+      "precipMm": 10.2
     }
   ]
 }

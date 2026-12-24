@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-ht-seattle-torrent-392",
+      "metroId": "seattle",
+      "date": "2026-12-23",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "climate-pledge-arena",
+      "homeTeamId": "seattle-torrent",
+      "home": {
+        "name": "Torrent",
+        "score": 5
+      },
+      "away": {
+        "name": "Fleet",
+        "score": 0
+      },
+      "attendance": 11094,
+      "capturedAt": "2026-12-24T15:47:42.138Z"
+    }
+  ]
+}

@@ -171,6 +171,18 @@
       "code": 73,
       "precipProbability": 98,
       "precipMm": 5.5
+    },
+    {
+      "metroId": "washington-dc",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "forecast",
+      "capturedAt": "2026-12-24T15:38:22.502Z",
+      "feelsLikeHighF": 33.8,
+      "feelsLikeLowF": 25.3,
+      "code": 75,
+      "precipProbability": 89,
+      "precipMm": 6.8
     }
   ]
 }

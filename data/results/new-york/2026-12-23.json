@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-espn-knicks-401910178",
+      "metroId": "new-york",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "knicks",
+      "home": {
+        "name": "Knicks",
+        "score": 114
+      },
+      "away": {
+        "name": "Jazz",
+        "score": 127
+      },
+      "attendance": 19812,
+      "capturedAt": "2026-12-24T15:47:42.711Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "19:41"
+    },
+    {
+      "eventId": "2026-12-23-espn-nets-401910176",
+      "metroId": "new-york",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "barclays-center",
+      "homeTeamId": "nets",
+      "home": {
+        "name": "Nets",
+        "score": 90
+      },
+      "away": {
+        "name": "Spurs",
+        "score": 94
+      },
+      "attendance": 17548,
+      "capturedAt": "2026-12-24T15:47:42.711Z",
+      "duration": {
+        "minutes": 145,
+        "kind": "estimated"
+      },
+      "startedAt": "19:42"
+    },
+    {
+      "eventId": "2026-12-23-espn-seton-hall-mbb-401920577",
+      "metroId": "new-york",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "prudential-center",
+      "homeTeamId": "seton-hall-mbb",
+      "home": {
+        "name": "Seton Hall",
+        "score": 68
+      },
+      "away": {
+        "name": "St John's",
+        "score": 75
+      },
+      "attendance": 11153,
+      "capturedAt": "2026-12-24T15:47:42.711Z",
+      "duration": {
+        "minutes": 139,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

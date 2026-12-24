@@ -38,6 +38,24 @@
       "shortwave": 0,
       "cloudCover": 100,
       "code": 3
+    },
+    {
+      "metroId": "pittsburgh",
+      "venueId": "city",
+      "date": "2027-01-05",
+      "hour": 19,
+      "basis": "forecast",
+      "capturedAt": "2026-12-24T15:30:53.664Z",
+      "feelsLikeF": 43.2,
+      "tempF": 48.1,
+      "humidity": 72,
+      "windMph": 5.7,
+      "uvIndex": 0,
+      "precipProbability": 23,
+      "precipMm": 0,
+      "shortwave": 0,
+      "cloudCover": 100,
+      "code": 3
     }
   ],
   "days": [
@@ -76,6 +94,18 @@
       "code": 3,
       "precipProbability": 48,
       "precipMm": 0
+    },
+    {
+      "metroId": "pittsburgh",
+      "venueId": "city",
+      "date": "2027-01-05",
+      "basis": "forecast",
+      "capturedAt": "2026-12-24T15:30:53.664Z",
+      "feelsLikeHighF": 47.9,
+      "feelsLikeLowF": 42.2,
+      "code": 53,
+      "precipProbability": 39,
+      "precipMm": 2.1
     }
   ]
 }

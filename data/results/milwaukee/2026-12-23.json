@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-espn-bucks-401910181",
+      "metroId": "milwaukee",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fiserv-forum",
+      "homeTeamId": "bucks",
+      "home": {
+        "name": "Bucks",
+        "score": 96
+      },
+      "away": {
+        "name": "Timberwolves",
+        "score": 104
+      },
+      "attendance": 17341,
+      "capturedAt": "2026-12-24T15:47:45.199Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

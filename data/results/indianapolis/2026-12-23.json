@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-espn-butler-mbb-401920576",
+      "metroId": "indianapolis",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hinkle-fieldhouse",
+      "homeTeamId": "butler-mbb",
+      "home": {
+        "name": "Butler",
+        "score": 77
+      },
+      "away": {
+        "name": "Marquette",
+        "score": 80
+      },
+      "attendance": 7223,
+      "capturedAt": "2026-12-24T15:47:50.502Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "18:01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-espn-heat-401910177",
+      "metroId": "miami",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "kaseya-center",
+      "homeTeamId": "heat",
+      "home": {
+        "name": "Heat",
+        "score": 110
+      },
+      "away": {
+        "name": "Bulls",
+        "score": 143
+      },
+      "attendance": 19994,
+      "capturedAt": "2026-12-24T15:47:46.950Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "19:43"
+    }
+  ]
+}

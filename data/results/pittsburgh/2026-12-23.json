@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-espn-robert-morris-mbb-401928827",
+      "metroId": "pittsburgh",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-events-center",
+      "homeTeamId": "robert-morris-mbb",
+      "home": {
+        "name": "Robert Morris",
+        "score": 74
+      },
+      "away": {
+        "name": "Ohio",
+        "score": 92
+      },
+      "attendance": 1114,
+      "capturedAt": "2026-12-24T15:47:46.386Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

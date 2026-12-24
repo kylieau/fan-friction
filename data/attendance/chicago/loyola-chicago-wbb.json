@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "chicago",
   "teamId": "loyola-chicago-wbb",
-  "collectedOn": "2026-12-17",
+  "collectedOn": "2026-12-24",
   "games": [
     {
       "teamId": "loyola-chicago-wbb",
@@ -606,6 +606,17 @@
       "opponent": "Northwestern",
       "venueId": "gentile-arena",
       "attendance": 3517,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-wbb",
+      "season": 2027,
+      "date": "2026-12-23",
+      "start": null,
+      "opponent": "Colorado St.",
+      "venueId": "gentile-arena",
+      "attendance": 531,
       "kind": "announced",
       "sourceId": "sidearm"
     }

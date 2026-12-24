@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-espn-sacramento-kings-401910185",
+      "metroId": "sacramento",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "golden-1-center",
+      "homeTeamId": "sacramento-kings",
+      "home": {
+        "name": "Sac Kings",
+        "score": 111
+      },
+      "away": {
+        "name": "Mavericks",
+        "score": 117
+      },
+      "attendance": 15960,
+      "capturedAt": "2026-12-24T15:47:49.020Z",
+      "duration": {
+        "minutes": 148,
+        "kind": "estimated"
+      },
+      "startedAt": "22:11"
+    }
+  ]
+}

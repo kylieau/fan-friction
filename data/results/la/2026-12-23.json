@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-23",
+  "results": [
+    {
+      "eventId": "2026-12-23-espn-clippers-401910186",
+      "metroId": "la",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "intuit-dome",
+      "homeTeamId": "clippers",
+      "home": {
+        "name": "Clippers",
+        "score": 114
+      },
+      "away": {
+        "name": "Warriors",
+        "score": 109
+      },
+      "attendance": 17927,
+      "capturedAt": "2026-12-24T15:47:40.922Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "22:40"
+    },
+    {
+      "eventId": "2026-12-23-espn-lakers-401910184",
+      "metroId": "la",
+      "date": "2026-12-23",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crypto-com-arena",
+      "homeTeamId": "lakers",
+      "home": {
+        "name": "Lakers",
+        "score": 110
+      },
+      "away": {
+        "name": "Nuggets",
+        "score": 132
+      },
+      "attendance": 19057,
+      "capturedAt": "2026-12-24T15:47:40.922Z",
+      "duration": {
+        "minutes": 140,
+        "kind": "estimated"
+      },
+      "startedAt": "22:12"
+    }
+  ]
+}
