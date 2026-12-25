@@ -76428,7 +76428,7 @@ export const SEASON_LEVELS: SeasonLevelRow[] = [
     "teamId": "eagles",
     "season": 2027,
     "level": 1,
-    "games": 6
+    "games": 7
   },
   {
     "metroId": "philadelphia",

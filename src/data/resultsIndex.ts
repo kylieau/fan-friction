@@ -45530,6 +45530,30 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "13:02"
   },
   {
+    "eventId": "2026-12-24-espn-eagles-401873140",
+    "metroId": "philadelphia",
+    "date": "2026-12-24",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "lincoln-financial-field",
+    "homeTeamId": "eagles",
+    "home": {
+      "name": "Eagles",
+      "score": 13
+    },
+    "away": {
+      "name": "Texans",
+      "score": 17
+    },
+    "attendance": 69879,
+    "capturedAt": "2026-12-25T15:48:55.932Z",
+    "duration": {
+      "minutes": 180,
+      "kind": "estimated"
+    },
+    "startedAt": "20:15"
+  },
+  {
     "eventId": "2026-10-09-espn-asu-hockey-401904433",
     "metroId": "phoenix",
     "date": "2026-10-09",

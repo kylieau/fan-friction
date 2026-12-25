@@ -51,6 +51,18 @@
       "code": 80,
       "precipProbability": 31,
       "precipMm": 15.6
+    },
+    {
+      "metroId": "san-diego",
+      "venueId": "city",
+      "date": "2027-01-04",
+      "basis": "forecast",
+      "capturedAt": "2026-12-25T15:28:28.235Z",
+      "feelsLikeHighF": 59.1,
+      "feelsLikeLowF": 54.8,
+      "code": 53,
+      "precipProbability": 26,
+      "precipMm": 4.4
     }
   ]
 }

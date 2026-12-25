@@ -195,6 +195,17 @@
       "code": 3,
       "precipProbability": 0,
       "precipMm": 0
+    },
+    {
+      "metroId": "phoenix",
+      "venueId": "city",
+      "date": "2026-12-24",
+      "basis": "observed",
+      "capturedAt": "2026-12-25T15:35:44.071Z",
+      "feelsLikeHighF": 49.4,
+      "feelsLikeLowF": 24.9,
+      "code": 0,
+      "precipMm": 0
     }
   ]
 }

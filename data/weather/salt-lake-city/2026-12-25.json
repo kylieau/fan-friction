@@ -183,6 +183,18 @@
       "code": 3,
       "precipProbability": 65,
       "precipMm": 0
+    },
+    {
+      "metroId": "salt-lake-city",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "forecast",
+      "capturedAt": "2026-12-25T15:39:15.485Z",
+      "feelsLikeHighF": 35.1,
+      "feelsLikeLowF": 14.5,
+      "code": 73,
+      "precipProbability": 18,
+      "precipMm": 0.8
     }
   ]
 }

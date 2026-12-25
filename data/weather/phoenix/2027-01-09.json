@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2027-01-09",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "phoenix",
+      "venueId": "city",
+      "date": "2027-01-09",
+      "basis": "forecast",
+      "capturedAt": "2026-12-25T15:35:44.071Z",
+      "feelsLikeHighF": 54.7,
+      "feelsLikeLowF": 44.6,
+      "code": 0,
+      "precipProbability": 13,
+      "precipMm": 0
+    }
+  ]
+}

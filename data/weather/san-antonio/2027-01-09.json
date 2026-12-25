@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "san-antonio",
+  "date": "2027-01-09",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "san-antonio",
+      "venueId": "city",
+      "date": "2027-01-09",
+      "basis": "forecast",
+      "capturedAt": "2026-12-25T15:40:22.732Z",
+      "feelsLikeHighF": 64.1,
+      "feelsLikeLowF": 40.9,
+      "code": 3,
+      "precipProbability": 9,
+      "precipMm": 0
+    }
+  ]
+}
