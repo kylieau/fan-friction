@@ -1,0 +1,2513 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "metroName": "Minneapolis–St. Paul",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2026-12-26",
+  "capturedAt": "2026-12-26T14:54:24.126Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-26",
+    "through": "2027-01-09"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 20
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 2
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 53
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 19
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-26-tm-LvZ18QI9S3M2fLNbcM1NK",
+      "metroId": "minneapolis",
+      "date": "2026-12-26",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1NK",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-26-espn-wild-401893001",
+      "metroId": "minneapolis",
+      "date": "2026-12-26",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Wild vs. Winnipeg Jets",
+      "broadcast": "MINNHL",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "wild",
+        "away": "jets",
+        "awayOpponent": "jets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19241,
+        "low": 18744,
+        "high": 19764,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-26-espn-vikings-401873147",
+      "metroId": "minneapolis",
+      "date": "2026-12-26",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Vikings vs. Commanders",
+      "broadcast": "NFL Net",
+      "place": {
+        "type": "venue",
+        "venueId": "us-bank-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "vikings",
+        "away": "washington",
+        "awayOpponent": "commanders"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 66899,
+        "low": 66827,
+        "high": 66963,
+        "fromCrowds": true,
+        "games": 15,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 15 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-27-tm-vv1AkZkfbGkelyD6X",
+      "metroId": "minneapolis",
+      "date": "2026-12-27",
+      "start": "15:00",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "target-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkfbGkelyD6X",
+      "expectedDraw": {
+        "count": 11685,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-27-tm-LvZ18QI9S3M2fLNbcM1N9",
+      "metroId": "minneapolis",
+      "date": "2026-12-27",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1N9",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-27-tm-vv17bZ_oGkn-ppo4",
+      "metroId": "minneapolis",
+      "date": "2026-12-27",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Trans-Siberian Orchestra",
+      "officialTitle": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "place": {
+        "type": "venue",
+        "venueId": "target-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Trans-Siberian Orchestra",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171L10"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17bZ_oGkn-ppo4",
+      "expectedDraw": {
+        "count": 11685,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-28-espn-st-thomas-wbb-401918735",
+      "metroId": "minneapolis",
+      "date": "2026-12-28",
+      "start": "13:00",
+      "kind": "game",
+      "title": "St Thomas vs. UW-Superior",
+      "place": {
+        "type": "venue",
+        "venueId": "anderson-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "st-thomas-wbb",
+        "away": "uw-superior",
+        "awayOpponent": "uw-superior"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 469,
+        "low": 443,
+        "high": 646,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2026."
+      }
+    },
+    {
+      "id": "2026-12-28-espn-wild-401893012",
+      "metroId": "minneapolis",
+      "date": "2026-12-28",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Wild vs. Golden Knights",
+      "broadcast": "MINNHL",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "wild",
+        "away": "golden-knights",
+        "awayOpponent": "golden-knights"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19028,
+        "low": 18668,
+        "high": 19699,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-28-tm-LvZ18QI9V1-DwAKj3Hzn5",
+      "metroId": "minneapolis",
+      "date": "2026-12-28",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9V1-DwAKj3Hzn5",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-29-tm-LvZ18QI9V1-DwAKj3Hzn2",
+      "metroId": "minneapolis",
+      "date": "2026-12-29",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9V1-DwAKj3Hzn2",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-29-tm-vv1akZk4_JkovZeuA",
+      "metroId": "minneapolis",
+      "date": "2026-12-29",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Winter Warm-Up",
+      "place": {
+        "type": "venue",
+        "venueId": "us-bank-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Health/Wellness"
+      },
+      "performer": "Winter Warm-Up",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1akZk4_JkovZeuA",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-29-espn-gophers-mbb-401916312",
+      "metroId": "minneapolis",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Minnesota vs. UTSA",
+      "place": {
+        "type": "venue",
+        "venueId": "williams-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gophers-mbb",
+        "away": "utsa-mbb",
+        "awayOpponent": "utsa"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 7547,
+        "low": 7081,
+        "high": 8335,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-tm-vv1AkZkfNGkecQtVZ",
+      "metroId": "minneapolis",
+      "date": "2026-12-29",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkfNGkecQtVZ",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-30-tm-LvZ18QI9V1-DwAKj3HznK",
+      "metroId": "minneapolis",
+      "date": "2026-12-30",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9V1-DwAKj3HznK",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-30-tm-vv1akZk4_Jk-vZeuu",
+      "metroId": "minneapolis",
+      "date": "2026-12-30",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Winter Warm-Up",
+      "place": {
+        "type": "venue",
+        "venueId": "us-bank-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Health/Wellness"
+      },
+      "performer": "Winter Warm-Up",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1akZk4_Jk-vZeuu",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-30-tm-vv1AkZkfNGkecjaVk",
+      "metroId": "minneapolis",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkfNGkecjaVk",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-30-tm-vv17bZ_4GkMY9mOa",
+      "metroId": "minneapolis",
+      "date": "2026-12-30",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Marshmello",
+      "place": {
+        "type": "venue",
+        "venueId": "minneapolis-armory"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Marshmello",
+      "act": true,
+      "performerIds": [
+        "K8vZ917fCNV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17bZ_4GkMY9mOa",
+      "expectedDraw": {
+        "count": 8400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-espn-timberwolves-401910230",
+      "metroId": "minneapolis",
+      "date": "2026-12-31",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Timberwolves vs. Nuggets",
+      "place": {
+        "type": "venue",
+        "venueId": "target-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "timberwolves",
+        "away": "nuggets",
+        "awayOpponent": "nuggets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17970,
+        "low": 17970,
+        "high": 18921,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-ht-minnesota-frost-403",
+      "metroId": "minneapolis",
+      "date": "2026-12-31",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Frost vs. Havoc",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "minnesota-frost",
+        "away": "havoc"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 8866,
+        "low": 8476,
+        "high": 9121,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 6 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vv1AkZkfNGkecq_VG",
+      "metroId": "minneapolis",
+      "date": "2026-12-31",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkfNGkecq_VG",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vv17bZ_3GkD0tTSd",
+      "metroId": "minneapolis",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "kind": "show",
+      "title": "GRYFFIN",
+      "place": {
+        "type": "venue",
+        "venueId": "minneapolis-armory"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "GRYFFIN",
+      "act": true,
+      "performerIds": [
+        "K8vZ917fZt0",
+        "K8vZ917_-Q7",
+        "K8vZ917bm20"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17bZ_3GkD0tTSd",
+      "expectedDraw": {
+        "count": 8400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-LvZ18QI9S3M2fLNbcM1NL",
+      "metroId": "minneapolis",
+      "date": "2027-01-01",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1NL",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2027-01-01-tm-Z7r9jZ1AAZyG6",
+      "metroId": "minneapolis",
+      "date": "2027-01-01",
+      "start": "19:00",
+      "kind": "game",
+      "title": "St. Cloud State Huskies Hockey vs. Alaska-Fairbanks Nanooks Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "herb-brooks-national-hockey-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "St Cloud State University Huskies Mens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZyG6",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vv1AkZkfNGkecKySd",
+      "metroId": "minneapolis",
+      "date": "2027-01-01",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkfNGkecKySd",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-02-sa-gophersports-com-23342",
+      "metroId": "minneapolis",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Minnesota vs. Maroon vs. Gold Intrasquad",
+      "place": {
+        "type": "venue",
+        "venueId": "maturi-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "gymnastics",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-02-tm-vv1kvOvPk_GACVVWT",
+      "metroId": "minneapolis",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "kind": "game",
+      "title": "UMD Men's Hockey v. Manitoba (Exh.)",
+      "place": {
+        "type": "venue",
+        "venueId": "amsoil-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "University of Minnesota Duluth Bulldogs Mens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kvOvPk_GACVVWT",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-espn-gophers-hockey-401950099",
+      "metroId": "minneapolis",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Minnesota vs. Bemidji State",
+      "place": {
+        "type": "venue",
+        "venueId": "mariucci-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "gophers-hockey",
+        "away": "bemidji-state",
+        "awayOpponent": "bemidji-state"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2027-01-02-espn-st-thomas-mbb-401920855",
+      "metroId": "minneapolis",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "St Thomas vs. St Olaf",
+      "place": {
+        "type": "venue",
+        "venueId": "anderson-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "st-thomas-mbb",
+        "away": "st-olaf",
+        "awayOpponent": "st-olaf"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1343,
+        "low": 1131,
+        "high": 1569,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 4 games, 2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vv1AkZkfNGkec4_SG",
+      "metroId": "minneapolis",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkfNGkec4_SG",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-02-espn-gophers-wbb-401922070",
+      "metroId": "minneapolis",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Minnesota vs. Indiana",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "williams-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gophers-wbb",
+        "away": "indiana",
+        "awayOpponent": "indiana"
+      },
+      "rank": {
+        "home": 12
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5298,
+        "low": 3880,
+        "high": 6357,
+        "fromCrowds": true,
+        "games": 30,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 30 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-LvZ18QI9S3M2fLNbcM1NN",
+      "metroId": "minneapolis",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1NN",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2027-01-02-espn-wild-401893053",
+      "metroId": "minneapolis",
+      "date": "2027-01-02",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Wild vs. Blues",
+      "broadcast": "MINNHL",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "wild",
+        "away": "blues",
+        "awayOpponent": "blues"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20562,
+        "low": 20526,
+        "high": 20621,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vv16kZkftPEZA5Fee5",
+      "metroId": "minneapolis",
+      "date": "2027-01-02",
+      "start": "18:00",
+      "kind": "game",
+      "title": "UMD Women's Hockey v. Quinnipiac",
+      "place": {
+        "type": "venue",
+        "venueId": "amsoil-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "University of Minnesota Duluth Bulldogs Womens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv16kZkftPEZA5Fee5",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1AAZyGF",
+      "metroId": "minneapolis",
+      "date": "2027-01-02",
+      "start": "18:00",
+      "kind": "game",
+      "title": "St. Cloud State Huskies Hockey vs. Alaska-Fairbanks Nanooks Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "herb-brooks-national-hockey-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "St Cloud State University Huskies Mens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZyGF",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vv1AkZkfNGkecptSr",
+      "metroId": "minneapolis",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkfNGkecptSr",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-03-ht-minnesota-frost-406",
+      "metroId": "minneapolis",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Frost vs. Sea Lions",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "minnesota-frost",
+        "away": "sea-lions"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 7895,
+        "low": 7817,
+        "high": 8410,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vv1AkZkfNGkec9ySl",
+      "metroId": "minneapolis",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkfNGkec9ySl",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vv1kbZ_3rAG7MdJP",
+      "metroId": "minneapolis",
+      "date": "2027-01-03",
+      "start": "14:05",
+      "kind": "game",
+      "title": "Minnesota State Maverick Men's Hockey v Manitoba-Exhibition Game",
+      "place": {
+        "type": "venue",
+        "venueId": "mayo-clinic-health-system-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Minnesota State University, Mankato Mavericks Mens Hockey",
+      "preseason": true,
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kbZ_3rAG7MdJP"
+    },
+    {
+      "id": "2027-01-03-tm-vv16kZkftPEZA8FedG",
+      "metroId": "minneapolis",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "kind": "game",
+      "title": "UMD Women's Hockey v. Quinnipiac",
+      "place": {
+        "type": "venue",
+        "venueId": "amsoil-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "University of Minnesota Duluth Bulldogs Womens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv16kZkftPEZA8FedG",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-03-tm-LvZ18QI9S3M2fLNbcM1NE",
+      "metroId": "minneapolis",
+      "date": "2027-01-03",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Glow Holiday Festival 2026",
+      "place": {
+        "type": "venue",
+        "venueId": "chs-field"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Holiday"
+      },
+      "performer": "Glow Holiday Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QI9S3M2fLNbcM1NE",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2027-01-03-espn-timberwolves-401910257",
+      "metroId": "minneapolis",
+      "date": "2027-01-03",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Timberwolves vs. Spurs",
+      "broadcast": "NBA TV",
+      "place": {
+        "type": "venue",
+        "venueId": "target-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "timberwolves",
+        "away": "spurs",
+        "awayOpponent": "spurs"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18541,
+        "low": 18075,
+        "high": 18541,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vv1AkZkfNGkec_aSg",
+      "metroId": "minneapolis",
+      "date": "2027-01-03",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Buena Vista Social Club (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-minneapolis"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Buena Vista Social Club (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkfNGkec_aSg",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-05-tm-vv17bZ_4GklMJCSK",
+      "metroId": "minneapolis",
+      "date": "2027-01-05",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Winter Warm-Up",
+      "place": {
+        "type": "venue",
+        "venueId": "us-bank-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Health/Wellness"
+      },
+      "performer": "Winter Warm-Up",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17bZ_4GklMJCSK",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-05-espn-gophers-wbb-401922077",
+      "metroId": "minneapolis",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Minnesota vs. Penn State",
+      "place": {
+        "type": "venue",
+        "venueId": "williams-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gophers-wbb",
+        "away": "penn-state",
+        "awayOpponent": "penn-state"
+      },
+      "rank": {
+        "home": 12
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5394,
+        "low": 4770,
+        "high": 5719,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-espn-gophers-mbb-401921905",
+      "metroId": "minneapolis",
+      "date": "2027-01-06",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Minnesota vs. Penn State",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "williams-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gophers-mbb",
+        "away": "penn-state",
+        "awayOpponent": "penn-state"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 10198,
+        "low": 9694,
+        "high": 10833,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-tm-vv17bZ_4GklMECSQ",
+      "metroId": "minneapolis",
+      "date": "2027-01-07",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Winter Warm-Up",
+      "place": {
+        "type": "venue",
+        "venueId": "us-bank-stadium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Health/Wellness"
+      },
+      "performer": "Winter Warm-Up",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17bZ_4GklMECSQ",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-07-espn-st-thomas-mbb-401905698",
+      "metroId": "minneapolis",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "St Thomas vs. N Dakota St",
+      "place": {
+        "type": "venue",
+        "venueId": "anderson-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "st-thomas-mbb",
+        "away": "n-dakota-st",
+        "awayOpponent": "n-dakota-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1552,
+        "low": 1356,
+        "high": 2749,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 5 games, 2026."
+      }
+    },
+    {
+      "id": "2027-01-08-sa-tommiesports-com-10028",
+      "metroId": "minneapolis",
+      "date": "2027-01-08",
+      "start": "14:00",
+      "kind": "game",
+      "title": "St. Thomas vs. Wisconsin",
+      "place": {
+        "type": "venue",
+        "venueId": "anderson-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "st-thomas-whockey",
+        "away": "Wisconsin",
+        "awayOpponent": "wisconsin"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-08-tm-vv11bZ_3Jp-67Y",
+      "metroId": "minneapolis",
+      "date": "2027-01-08",
+      "start": "15:00",
+      "kind": "game",
+      "title": "UMD Women's Hockey v. Ohio State",
+      "place": {
+        "type": "venue",
+        "venueId": "amsoil-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "University of Minnesota Duluth Bulldogs Womens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv11bZ_3Jp-67Y",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-08-sa-gophersports-com-22990",
+      "metroId": "minneapolis",
+      "date": "2027-01-08",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Minnesota vs. Bemidji State",
+      "place": {
+        "type": "venue",
+        "venueId": "ridder-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "gophers-whockey",
+        "away": "Bemidji State",
+        "awayOpponent": "bemidji-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 2015,
+        "low": 1936,
+        "high": 2505,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2027",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 3 games, 2027."
+      }
+    },
+    {
+      "id": "2027-01-08-sa-gophersports-com-23343",
+      "metroId": "minneapolis",
+      "date": "2027-01-08",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Minnesota vs. Winona State",
+      "place": {
+        "type": "venue",
+        "venueId": "maturi-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "gymnastics",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-08-espn-gophers-hockey-401923173",
+      "metroId": "minneapolis",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Minnesota vs. Michigan Wolverines",
+      "place": {
+        "type": "venue",
+        "venueId": "mariucci-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "gophers-hockey",
+        "away": "michigan-mhockey",
+        "awayOpponent": "michigan"
+      },
+      "rank": {
+        "away": 3
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2027-01-08-espn-st-thomas-hockey-401904687",
+      "metroId": "minneapolis",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "St Thomas vs. St. Cloud State",
+      "place": {
+        "type": "venue",
+        "venueId": "anderson-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "st-thomas-hockey",
+        "away": "st-cloud-state",
+        "awayOpponent": "st-cloud-state"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2027-01-08-tm-vv1kvOvPk_GACU7X7",
+      "metroId": "minneapolis",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "UMD Men's Hockey v. Colorado College",
+      "place": {
+        "type": "venue",
+        "venueId": "amsoil-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "University of Minnesota Duluth Bulldogs Mens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kvOvPk_GACU7X7",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-09-espn-gophers-wbb-401922087",
+      "metroId": "minneapolis",
+      "date": "2027-01-09",
+      "start": "11:00",
+      "kind": "game",
+      "title": "Minnesota vs. Iowa",
+      "broadcast": "Fox",
+      "place": {
+        "type": "venue",
+        "venueId": "williams-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gophers-wbb",
+        "away": "iowa",
+        "awayOpponent": "iowa"
+      },
+      "rank": {
+        "home": 12,
+        "away": 8
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5298,
+        "low": 3880,
+        "high": 6357,
+        "fromCrowds": true,
+        "games": 30,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 30 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-gophersports-com-22991",
+      "metroId": "minneapolis",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Minnesota vs. Bemidji State",
+      "place": {
+        "type": "venue",
+        "venueId": "ridder-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "gophers-whockey",
+        "away": "Bemidji State",
+        "awayOpponent": "bemidji-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 2453,
+        "low": 1976,
+        "high": 2917,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2027",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 4 games, 2027."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-tommiesports-com-10029",
+      "metroId": "minneapolis",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "St. Thomas vs. Wisconsin",
+      "place": {
+        "type": "venue",
+        "venueId": "anderson-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "st-thomas-whockey",
+        "away": "Wisconsin",
+        "awayOpponent": "wisconsin"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-tm-vv11bZ_3Jpx67S",
+      "metroId": "minneapolis",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UMD Women's Hockey v. Ohio State",
+      "place": {
+        "type": "venue",
+        "venueId": "amsoil-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "University of Minnesota Duluth Bulldogs Womens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv11bZ_3Jpx67S",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-espn-gophers-hockey-401923196",
+      "metroId": "minneapolis",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Minnesota vs. Michigan Wolverines",
+      "place": {
+        "type": "venue",
+        "venueId": "mariucci-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "gophers-hockey",
+        "away": "michigan-mhockey",
+        "awayOpponent": "michigan"
+      },
+      "rank": {
+        "away": 3
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2027-01-09-espn-st-thomas-hockey-401904688",
+      "metroId": "minneapolis",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "kind": "game",
+      "title": "St Thomas vs. St. Cloud State",
+      "place": {
+        "type": "venue",
+        "venueId": "anderson-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "st-thomas-hockey",
+        "away": "st-cloud-state",
+        "awayOpponent": "st-cloud-state"
+      },
+      "crowd": [],
+      "sourceId": "espn"
+    },
+    {
+      "id": "2027-01-09-tm-vv1kvOvPk_GACMfXa",
+      "metroId": "minneapolis",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "kind": "game",
+      "title": "UMD Men's Hockey v. Colorado College",
+      "place": {
+        "type": "venue",
+        "venueId": "amsoil-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "University of Minnesota Duluth Bulldogs Mens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kvOvPk_GACMfXa",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-09-espn-wild-401893109",
+      "metroId": "minneapolis",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Wild vs. Predators",
+      "broadcast": "MINNHL",
+      "place": {
+        "type": "venue",
+        "venueId": "grand-casino-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "wild",
+        "away": "predators",
+        "awayOpponent": "predators"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20542,
+        "low": 20507,
+        "high": 20601,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vv17bZ_KGkSmDCzH",
+      "metroId": "minneapolis",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Ninajirachi",
+      "officialTitle": "Ninajirachi's I Love My Computer and It Loves Me Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "minneapolis-armory"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Ninajirachi",
+      "act": true,
+      "performerIds": [
+        "K8vZ917hOe7",
+        "K8vZ917LbC0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17bZ_KGkSmDCzH",
+      "expectedDraw": {
+        "count": 8400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1AAvypf",
+      "metroId": "minneapolis",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "G. Love & Special Sauce",
+      "officialTitle": "G Love & Special Sauce (18 and Over with Valid Government ID)",
+      "place": {
+        "type": "venue",
+        "venueId": "first-avenue"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Alternative"
+      },
+      "performer": "G. Love & Special Sauce",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvypf",
+      "expectedDraw": {
+        "count": 1550,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-26-tm-LvZ18QI9S3M2fLNbcM1NK",
+      "date": "2026-12-26",
+      "start": "17:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Commanders at Vikings 8.7 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-26-espn-wild-401893001",
+      "date": "2026-12-26",
+      "start": "18:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Commanders at Vikings 8.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19241,
+        "low": 18744,
+        "high": 19764
+      }
+    },
+    {
+      "eventId": "2026-12-26-espn-vikings-401873147",
+      "date": "2026-12-26",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "friction": "Low",
+        "why": "Winnipeg Jets at Wild 8.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 66899,
+        "low": 66827,
+        "high": 66963
+      }
+    },
+    {
+      "eventId": "2026-12-27-tm-vv1AkZkfbGkelyD6X",
+      "date": "2026-12-27",
+      "start": "15:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "Glow Holiday Festival 2026 9.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11685
+      }
+    },
+    {
+      "eventId": "2026-12-27-tm-LvZ18QI9S3M2fLNbcM1N9",
+      "date": "2026-12-27",
+      "start": "17:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Moderate",
+        "why": "Trans-Siberian Orchestra and Trans-Siberian Orchestra 9.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-27-tm-vv17bZ_oGkn-ppo4",
+      "date": "2026-12-27",
+      "start": "19:30",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "Glow Holiday Festival 2026 9.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11685
+      }
+    },
+    {
+      "eventId": "2026-12-28-espn-st-thomas-wbb-401918735",
+      "date": "2026-12-28",
+      "start": "13:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 469,
+        "low": 443,
+        "high": 646
+      }
+    },
+    {
+      "eventId": "2026-12-28-espn-wild-401893012",
+      "date": "2026-12-28",
+      "start": "13:00",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Glow Holiday Festival 2026 0.9 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19028,
+        "low": 18668,
+        "high": 19699
+      }
+    },
+    {
+      "eventId": "2026-12-28-tm-LvZ18QI9V1-DwAKj3Hzn5",
+      "date": "2026-12-28",
+      "start": "17:00",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Golden Knights at Wild 0.9 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-LvZ18QI9V1-DwAKj3Hzn2",
+      "date": "2026-12-29",
+      "start": "17:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "Winter Warm-Up 8.7 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-vv1akZk4_JkovZeuA",
+      "date": "2026-12-29",
+      "start": "17:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-29-espn-gophers-mbb-401916312",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "Winter Warm-Up 1.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7547,
+        "low": 7081,
+        "high": 8335
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-vv1AkZkfNGkecQtVZ",
+      "date": "2026-12-29",
+      "start": "19:30",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-LvZ18QI9V1-DwAKj3HznK",
+      "date": "2026-12-30",
+      "start": "17:00",
+      "read": {
+        "rating": 3.5,
+        "friction": "Moderate",
+        "why": "Winter Warm-Up 8.7 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-vv1akZk4_Jk-vZeuu",
+      "date": "2026-12-30",
+      "start": "17:00",
+      "read": {
+        "rating": 3.5,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-vv1AkZkfNGkecjaVk",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "read": {
+        "rating": 3.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-vv17bZ_4GkMY9mOa",
+      "date": "2026-12-30",
+      "start": "21:00",
+      "read": {
+        "rating": 3.5,
+        "friction": "Moderate",
+        "why": "Winter Warm-Up next door, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8400
+      }
+    },
+    {
+      "eventId": "2026-12-31-espn-timberwolves-401910230",
+      "date": "2026-12-31",
+      "start": "15:00",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "Havoc at Frost 8.9 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17970,
+        "low": 17970,
+        "high": 18921
+      }
+    },
+    {
+      "eventId": "2026-12-31-ht-minnesota-frost-403",
+      "date": "2026-12-31",
+      "start": "19:00",
+      "read": {
+        "rating": 2.1,
+        "friction": "Moderate",
+        "why": "Nuggets at Timberwolves and Gryffin 8.9 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8866,
+        "low": 8476,
+        "high": 9121
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vv1AkZkfNGkecq_VG",
+      "date": "2026-12-31",
+      "start": "19:30",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vv17bZ_3GkD0tTSd",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "Havoc at Frost 8.2 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8400
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-LvZ18QI9S3M2fLNbcM1NL",
+      "date": "2027-01-01",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-Z7r9jZ1AAZyG6",
+      "date": "2027-01-01",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-01-tm-vv1AkZkfNGkecKySd",
+      "date": "2027-01-01",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-gophersports-com-23342",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "read": {
+        "rating": 2.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vv1kvOvPk_GACVVWT",
+      "date": "2027-01-02",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2027-01-02-espn-gophers-hockey-401950099",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 2.8,
+        "friction": "Moderate",
+        "why": "Blues at Wild 6.6 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-st-thomas-mbb-401920855",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 2.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1343,
+        "low": 1131,
+        "high": 1569
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vv1AkZkfNGkec4_SG",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 2.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-gophers-wbb-401922070",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "read": {
+        "rating": 2.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 5298,
+        "low": 3880,
+        "high": 6357
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-LvZ18QI9S3M2fLNbcM1NN",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "read": {
+        "rating": 2.8,
+        "friction": "Moderate",
+        "why": "Blues at Wild and Bemidji State at Minnesota (MHKY) 0.9 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-wild-401893053",
+      "date": "2027-01-02",
+      "start": "18:00",
+      "read": {
+        "rating": 2.8,
+        "friction": "Moderate",
+        "why": "Bemidji State at Minnesota (MHKY) 6.6 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20562,
+        "low": 20526,
+        "high": 20621
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vv16kZkftPEZA5Fee5",
+      "date": "2027-01-02",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1AAZyGF",
+      "date": "2027-01-02",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2027-01-02-tm-vv1AkZkfNGkecptSr",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "read": {
+        "rating": 2.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-ht-minnesota-frost-406",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 3.3,
+        "friction": "Low",
+        "why": "Spurs at Timberwolves and Glow Holiday Festival 2026 8.9 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7895,
+        "low": 7817,
+        "high": 8410
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vv1AkZkfNGkec9ySl",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 3.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vv1kbZ_3rAG7MdJP",
+      "date": "2027-01-03",
+      "start": "14:05"
+    },
+    {
+      "eventId": "2027-01-03-tm-vv16kZkftPEZA8FedG",
+      "date": "2027-01-03",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2027-01-03-tm-LvZ18QI9S3M2fLNbcM1NE",
+      "date": "2027-01-03",
+      "start": "17:00",
+      "read": {
+        "rating": 3.3,
+        "friction": "Moderate",
+        "why": "Spurs at Timberwolves 9.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-timberwolves-401910257",
+      "date": "2027-01-03",
+      "start": "18:00",
+      "read": {
+        "rating": 3.3,
+        "friction": "Low",
+        "why": "Glow Holiday Festival 2026 9.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18541,
+        "low": 18075,
+        "high": 18541
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vv1AkZkfNGkec_aSg",
+      "date": "2027-01-03",
+      "start": "18:30",
+      "read": {
+        "rating": 3.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-05-tm-vv17bZ_4GklMJCSK",
+      "date": "2027-01-05",
+      "start": "17:00",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-gophers-wbb-401922077",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 5394,
+        "low": 4770,
+        "high": 5719
+      }
+    },
+    {
+      "eventId": "2027-01-06-espn-gophers-mbb-401921905",
+      "date": "2027-01-06",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10198,
+        "low": 9694,
+        "high": 10833
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-vv17bZ_4GklMECSQ",
+      "date": "2027-01-07",
+      "start": "17:00",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-st-thomas-mbb-401905698",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1552,
+        "low": 1356,
+        "high": 2749
+      }
+    },
+    {
+      "eventId": "2027-01-08-sa-tommiesports-com-10028",
+      "date": "2027-01-08",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vv11bZ_3Jp-67Y",
+      "date": "2027-01-08",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2027-01-08-sa-gophersports-com-22990",
+      "date": "2027-01-08",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2015,
+        "low": 1936,
+        "high": 2505
+      }
+    },
+    {
+      "eventId": "2027-01-08-sa-gophersports-com-23343",
+      "date": "2027-01-08",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-espn-gophers-hockey-401923173",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-08-espn-st-thomas-hockey-401904687",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vv1kvOvPk_GACU7X7",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-09-espn-gophers-wbb-401922087",
+      "date": "2027-01-09",
+      "start": "11:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 5298,
+        "low": 3880,
+        "high": 6357
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-gophersports-com-22991",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2453,
+        "low": 1976,
+        "high": 2917
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-tommiesports-com-10029",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv11bZ_3Jpx67S",
+      "date": "2027-01-09",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2027-01-09-espn-gophers-hockey-401923196",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Predators at Wild 6.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-st-thomas-hockey-401904688",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1kvOvPk_GACMfXa",
+      "date": "2027-01-09",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2027-01-09-espn-wild-401893109",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Michigan Wolverines at Minnesota (MHKY) 6.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20542,
+        "low": 20507,
+        "high": 20601
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv17bZ_KGkSmDCzH",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Predators at Wild and Michigan Wolverines at Minnesota (MHKY) 8.2 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8400
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1AAvypf",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1550
+      }
+    }
+  ]
+}

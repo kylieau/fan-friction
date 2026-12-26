@@ -195,6 +195,17 @@
       "code": 3,
       "precipProbability": 1,
       "precipMm": 0
+    },
+    {
+      "metroId": "detroit",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "observed",
+      "capturedAt": "2026-12-26T14:43:30.852Z",
+      "feelsLikeHighF": 20.5,
+      "feelsLikeLowF": 11.5,
+      "code": 3,
+      "precipMm": 0
     }
   ]
 }

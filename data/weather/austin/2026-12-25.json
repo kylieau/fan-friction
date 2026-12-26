@@ -195,6 +195,17 @@
       "code": 0,
       "precipProbability": 0,
       "precipMm": 0
+    },
+    {
+      "metroId": "austin",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "observed",
+      "capturedAt": "2026-12-26T14:45:37.656Z",
+      "feelsLikeHighF": 51.6,
+      "feelsLikeLowF": 22.8,
+      "code": 0,
+      "precipMm": 0
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-25",
+  "results": [
+    {
+      "eventId": "2026-12-25-espn-bears-401873141",
+      "metroId": "chicago",
+      "date": "2026-12-25",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "soldier-field",
+      "homeTeamId": "bears",
+      "home": {
+        "name": "Bears",
+        "score": 21
+      },
+      "away": {
+        "name": "Packers",
+        "score": 19
+      },
+      "attendance": 60188,
+      "capturedAt": "2026-12-26T14:55:47.822Z",
+      "duration": {
+        "minutes": 187,
+        "kind": "estimated"
+      },
+      "startedAt": "13:03"
+    }
+  ]
+}

@@ -195,6 +195,17 @@
       "code": 3,
       "precipProbability": 0,
       "precipMm": 0
+    },
+    {
+      "metroId": "atlanta",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "observed",
+      "capturedAt": "2026-12-26T14:42:22.692Z",
+      "feelsLikeHighF": 36,
+      "feelsLikeLowF": 20.9,
+      "code": 0,
+      "precipMm": 0
     }
   ]
 }

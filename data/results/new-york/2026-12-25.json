@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-25",
+  "results": [
+    {
+      "eventId": "2026-12-25-espn-knicks-401909097",
+      "metroId": "new-york",
+      "date": "2026-12-25",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "knicks",
+      "home": {
+        "name": "Knicks",
+        "score": 91
+      },
+      "away": {
+        "name": "Spurs",
+        "score": 93
+      },
+      "attendance": 19812,
+      "capturedAt": "2026-12-26T14:55:41.626Z",
+      "duration": {
+        "minutes": 159,
+        "kind": "estimated"
+      },
+      "startedAt": "12:10"
+    }
+  ]
+}

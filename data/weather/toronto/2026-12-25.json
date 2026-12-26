@@ -195,6 +195,17 @@
       "code": 3,
       "precipProbability": 7,
       "precipMm": 0
+    },
+    {
+      "metroId": "toronto",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "observed",
+      "capturedAt": "2026-12-26T14:47:00.674Z",
+      "feelsLikeHighF": 19.4,
+      "feelsLikeLowF": 16.6,
+      "code": 3,
+      "precipMm": 0
     }
   ]
 }

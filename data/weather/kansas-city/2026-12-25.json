@@ -195,6 +195,17 @@
       "code": 3,
       "precipProbability": 0,
       "precipMm": 0
+    },
+    {
+      "metroId": "kansas-city",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "observed",
+      "capturedAt": "2026-12-26T14:46:25.995Z",
+      "feelsLikeHighF": 40.3,
+      "feelsLikeLowF": 15.1,
+      "code": 3,
+      "precipMm": 0
     }
   ]
 }

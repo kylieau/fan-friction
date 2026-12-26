@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-25",
+  "results": [
+    {
+      "eventId": "2026-12-25-espn-lakers-401909099",
+      "metroId": "la",
+      "date": "2026-12-25",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crypto-com-arena",
+      "homeTeamId": "lakers",
+      "home": {
+        "name": "Lakers",
+        "score": 104
+      },
+      "away": {
+        "name": "76ers",
+        "score": 126
+      },
+      "attendance": 19057,
+      "capturedAt": "2026-12-26T14:55:37.427Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "17:13"
+    }
+  ]
+}

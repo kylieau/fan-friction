@@ -195,6 +195,17 @@
       "code": 1,
       "precipProbability": 0,
       "precipMm": 0
+    },
+    {
+      "metroId": "new-orleans",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "observed",
+      "capturedAt": "2026-12-26T14:47:21.042Z",
+      "feelsLikeHighF": 46.3,
+      "feelsLikeLowF": 25.7,
+      "code": 1,
+      "precipMm": 0
     }
   ]
 }

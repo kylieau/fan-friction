@@ -195,6 +195,17 @@
       "code": 3,
       "precipProbability": 1,
       "precipMm": 0
+    },
+    {
+      "metroId": "indianapolis",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "observed",
+      "capturedAt": "2026-12-26T14:46:51.100Z",
+      "feelsLikeHighF": 27.3,
+      "feelsLikeLowF": 13,
+      "code": 3,
+      "precipMm": 0
     }
   ]
 }

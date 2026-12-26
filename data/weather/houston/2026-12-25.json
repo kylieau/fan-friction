@@ -195,6 +195,17 @@
       "code": 0,
       "precipProbability": 0,
       "precipMm": 0
+    },
+    {
+      "metroId": "houston",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "observed",
+      "capturedAt": "2026-12-26T14:46:34.523Z",
+      "feelsLikeHighF": 54,
+      "feelsLikeLowF": 29.2,
+      "code": 3,
+      "precipMm": 0
     }
   ]
 }

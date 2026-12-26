@@ -195,6 +195,17 @@
       "code": 3,
       "precipProbability": 4,
       "precipMm": 0
+    },
+    {
+      "metroId": "columbus",
+      "venueId": "city",
+      "date": "2026-12-25",
+      "basis": "observed",
+      "capturedAt": "2026-12-26T14:45:08.205Z",
+      "feelsLikeHighF": 24.1,
+      "feelsLikeLowF": 16.2,
+      "code": 3,
+      "precipMm": 0
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-12-25",
+  "results": [
+    {
+      "eventId": "2026-12-25-espn-celtics-401909098",
+      "metroId": "boston",
+      "date": "2026-12-25",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "celtics",
+      "home": {
+        "name": "Celtics",
+        "score": 131
+      },
+      "away": {
+        "name": "Heat",
+        "score": 85
+      },
+      "attendance": 19156,
+      "capturedAt": "2026-12-26T14:55:57.555Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "14:49"
+    }
+  ]
+}

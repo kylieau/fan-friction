@@ -63,6 +63,18 @@
       "code": 80,
       "precipProbability": 46,
       "precipMm": 15.9
+    },
+    {
+      "metroId": "sacramento",
+      "venueId": "city",
+      "date": "2027-01-04",
+      "basis": "forecast",
+      "capturedAt": "2026-12-26T14:46:05.468Z",
+      "feelsLikeHighF": 52.7,
+      "feelsLikeLowF": 43.2,
+      "code": 53,
+      "precipProbability": 62,
+      "precipMm": 4.2
     }
   ]
 }
