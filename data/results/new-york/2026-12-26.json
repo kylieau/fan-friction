@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-26",
+  "results": [
+    {
+      "eventId": "2026-12-26-espn-nets-401910190",
+      "metroId": "new-york",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "barclays-center",
+      "homeTeamId": "nets",
+      "home": {
+        "name": "Nets",
+        "score": 113
+      },
+      "away": {
+        "name": "Pelicans",
+        "score": 110
+      },
+      "attendance": 17751,
+      "capturedAt": "2026-12-27T15:24:58.233Z",
+      "duration": {
+        "minutes": 145,
+        "kind": "estimated"
+      },
+      "startedAt": "18:10"
+    }
+  ]
+}

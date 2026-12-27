@@ -195,6 +195,17 @@
       "code": 45,
       "precipProbability": 0,
       "precipMm": 0
+    },
+    {
+      "metroId": "san-diego",
+      "venueId": "city",
+      "date": "2026-12-26",
+      "basis": "observed",
+      "capturedAt": "2026-12-27T15:03:42.615Z",
+      "feelsLikeHighF": 69.3,
+      "feelsLikeLowF": 43.5,
+      "code": 45,
+      "precipMm": 0
     }
   ]
 }

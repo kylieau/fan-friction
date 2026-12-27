@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-26",
+  "results": [
+    {
+      "eventId": "2026-12-26-espn-sharks-401893004",
+      "metroId": "bay-area",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "sap-center",
+      "homeTeamId": "sharks",
+      "home": {
+        "name": "Sharks",
+        "score": 4
+      },
+      "away": {
+        "name": "Golden Knights",
+        "score": 3
+      },
+      "attendance": 17435,
+      "note": "SO",
+      "capturedAt": "2026-12-27T15:24:58.680Z",
+      "duration": {
+        "minutes": 154,
+        "kind": "estimated"
+      },
+      "startedAt": "22:09"
+    }
+  ]
+}

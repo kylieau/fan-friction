@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-26",
+  "results": [
+    {
+      "eventId": "2026-12-26-espn-bulls-401910192",
+      "metroId": "chicago",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "united-center",
+      "homeTeamId": "bulls",
+      "home": {
+        "name": "Bulls",
+        "score": 106
+      },
+      "away": {
+        "name": "Pistons",
+        "score": 115
+      },
+      "attendance": 21137,
+      "capturedAt": "2026-12-27T15:24:58.939Z",
+      "duration": {
+        "minutes": 145,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    },
+    {
+      "eventId": "2026-12-26-espn-northwestern-football-401874417",
+      "metroId": "chicago",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "yankee-stadium",
+      "homeTeamId": "northwestern-football",
+      "home": {
+        "name": "Northwestern",
+        "score": 20
+      },
+      "away": {
+        "name": "Virginia",
+        "score": 14
+      },
+      "attendance": 30011,
+      "capturedAt": "2026-12-27T15:24:58.939Z",
+      "duration": {
+        "minutes": 193,
+        "kind": "estimated"
+      },
+      "startedAt": "12:06"
+    }
+  ]
+}

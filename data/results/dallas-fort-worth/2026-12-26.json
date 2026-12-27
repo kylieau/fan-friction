@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-26",
+  "results": [
+    {
+      "eventId": "2026-12-26-espn-mavericks-401910193",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "american-airlines-center",
+      "homeTeamId": "mavericks",
+      "home": {
+        "name": "Mavericks",
+        "score": 117
+      },
+      "away": {
+        "name": "Suns",
+        "score": 109
+      },
+      "attendance": 20161,
+      "capturedAt": "2026-12-27T15:24:59.164Z",
+      "duration": {
+        "minutes": 145,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}
