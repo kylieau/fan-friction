@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "metroId": "montreal",
+  "date": "2026-12-26",
+  "results": [
+    {
+      "eventId": "2026-12-26-espn-canadiens-401892997",
+      "metroId": "montreal",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bell-centre",
+      "homeTeamId": "canadiens",
+      "home": {
+        "name": "Canadiens",
+        "score": 3
+      },
+      "away": {
+        "name": "Maple Leafs",
+        "score": 2
+      },
+      "attendance": 20962,
+      "note": "OT",
+      "capturedAt": "2026-12-28T18:55:00.434Z",
+      "duration": {
+        "minutes": 163,
+        "kind": "estimated"
+      },
+      "startedAt": "19:16"
+    },
+    {
+      "eventId": "2026-12-26-ht-victoire-393",
+      "metroId": "montreal",
+      "date": "2026-12-26",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "place-bell",
+      "homeTeamId": "victoire",
+      "home": {
+        "name": "Victoire",
+        "score": 2
+      },
+      "away": {
+        "name": "Charge",
+        "score": 3
+      },
+      "attendance": 10172,
+      "note": "OT",
+      "capturedAt": "2026-12-28T18:55:00.434Z"
+    }
+  ]
+}

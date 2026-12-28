@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-clippers-401910205",
+      "metroId": "la",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "intuit-dome",
+      "homeTeamId": "clippers",
+      "home": {
+        "name": "Clippers",
+        "score": 117
+      },
+      "away": {
+        "name": "76ers",
+        "score": 119
+      },
+      "attendance": 17927,
+      "capturedAt": "2026-12-28T18:54:55.570Z",
+      "duration": {
+        "minutes": 136,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    },
+    {
+      "eventId": "2026-12-27-espn-ducks-401893011",
+      "metroId": "la",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "honda-center",
+      "homeTeamId": "ducks",
+      "home": {
+        "name": "Ducks",
+        "score": 4
+      },
+      "away": {
+        "name": "Avalanche",
+        "score": 3
+      },
+      "attendance": 17174,
+      "capturedAt": "2026-12-28T18:54:55.570Z",
+      "duration": {
+        "minutes": 155,
+        "kind": "estimated"
+      },
+      "startedAt": "20:08"
+    },
+    {
+      "eventId": "2026-12-27-espn-lakers-401910206",
+      "metroId": "la",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crypto-com-arena",
+      "homeTeamId": "lakers",
+      "home": {
+        "name": "Lakers",
+        "score": 110
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "score": 98
+      },
+      "attendance": 19057,
+      "capturedAt": "2026-12-28T18:54:55.570Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    }
+  ]
+}

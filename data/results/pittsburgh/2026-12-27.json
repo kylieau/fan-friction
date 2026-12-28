@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-duquesne-mbb-401925784",
+      "metroId": "pittsburgh",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-cooper-fieldhouse",
+      "homeTeamId": "duquesne-mbb",
+      "home": {
+        "name": "Duquesne",
+        "score": 100
+      },
+      "away": {
+        "name": "Cleary",
+        "score": 77
+      },
+      "attendance": 1958,
+      "capturedAt": "2026-12-28T18:55:01.292Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "14:03"
+    },
+    {
+      "eventId": "2026-12-27-espn-steelers-401873144",
+      "metroId": "pittsburgh",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "acrisure-stadium",
+      "homeTeamId": "steelers",
+      "home": {
+        "name": "Steelers",
+        "score": 6
+      },
+      "away": {
+        "name": "Carolina Panthers",
+        "score": 16
+      },
+      "attendance": 66206,
+      "capturedAt": "2026-12-28T18:55:01.292Z",
+      "duration": {
+        "minutes": 188,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

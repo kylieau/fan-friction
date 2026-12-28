@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "columbus",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-blue-jackets-401893006",
+      "metroId": "columbus",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "nationwide-arena",
+      "homeTeamId": "blue-jackets",
+      "home": {
+        "name": "Blue Jackets",
+        "score": 3
+      },
+      "away": {
+        "name": "Oilers",
+        "score": 4
+      },
+      "attendance": 17770,
+      "note": "OT",
+      "capturedAt": "2026-12-28T18:55:02.068Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "18:08"
+    }
+  ]
+}

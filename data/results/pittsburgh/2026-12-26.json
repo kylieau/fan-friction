@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-26",
+  "results": [
+    {
+      "eventId": "2026-12-26-espn-pitt-football-401874418",
+      "metroId": "pittsburgh",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fenway-park",
+      "homeTeamId": "pitt-football",
+      "home": {
+        "name": "Pitt",
+        "score": 17
+      },
+      "away": {
+        "name": "James Madison",
+        "score": 31
+      },
+      "attendance": 12831,
+      "capturedAt": "2026-12-28T18:55:01.292Z",
+      "duration": {
+        "minutes": 225,
+        "kind": "estimated"
+      },
+      "startedAt": "14:01"
+    }
+  ]
+}

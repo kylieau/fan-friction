@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-26",
+  "results": [
+    {
+      "eventId": "2026-12-26-espn-hurricanes-401892999",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lenovo-center",
+      "homeTeamId": "hurricanes",
+      "home": {
+        "name": "Hurricanes",
+        "score": 8
+      },
+      "away": {
+        "name": "Penguins",
+        "score": 2
+      },
+      "attendance": 18829,
+      "capturedAt": "2026-12-28T18:55:08.958Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

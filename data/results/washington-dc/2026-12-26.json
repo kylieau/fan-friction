@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-26",
+  "results": [
+    {
+      "eventId": "2026-12-26-espn-capitals-401892998",
+      "metroId": "washington-dc",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "capital-one-arena",
+      "homeTeamId": "capitals",
+      "home": {
+        "name": "Capitals",
+        "score": 6
+      },
+      "away": {
+        "name": "Blue Jackets",
+        "score": 4
+      },
+      "attendance": 18347,
+      "capturedAt": "2026-12-28T18:55:08.314Z",
+      "duration": {
+        "minutes": 151,
+        "kind": "estimated"
+      },
+      "startedAt": "20:08"
+    },
+    {
+      "eventId": "2026-12-26-espn-wizards-401910187",
+      "metroId": "washington-dc",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "capital-one-arena",
+      "homeTeamId": "wizards",
+      "home": {
+        "name": "Wizards",
+        "score": 123
+      },
+      "away": {
+        "name": "Blazers",
+        "score": 113
+      },
+      "attendance": 20028,
+      "capturedAt": "2026-12-28T18:55:08.314Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "13:11"
+    }
+  ]
+}

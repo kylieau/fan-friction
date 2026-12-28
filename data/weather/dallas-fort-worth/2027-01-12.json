@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2027-01-12",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "dallas-fort-worth",
+      "venueId": "city",
+      "date": "2027-01-12",
+      "basis": "forecast",
+      "capturedAt": "2026-12-28T18:36:28.569Z",
+      "feelsLikeHighF": 43.5,
+      "feelsLikeLowF": 35.2,
+      "code": 51,
+      "precipProbability": 10,
+      "precipMm": 0.3
+    }
+  ]
+}

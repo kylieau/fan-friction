@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-warriors-401910204",
+      "metroId": "bay-area",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chase-center",
+      "homeTeamId": "warriors",
+      "home": {
+        "name": "Warriors",
+        "score": 105
+      },
+      "away": {
+        "name": "Timberwolves",
+        "score": 104
+      },
+      "attendance": 18064,
+      "capturedAt": "2026-12-28T18:54:58.464Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "20:42"
+    },
+    {
+      "eventId": "2026-12-27-ht-pwhl-san-jose-396",
+      "metroId": "bay-area",
+      "date": "2026-12-27",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "sap-center",
+      "homeTeamId": "pwhl-san-jose",
+      "home": {
+        "name": "Sea Lions",
+        "score": 3
+      },
+      "away": {
+        "name": "Sirens",
+        "score": 1
+      },
+      "attendance": 12052,
+      "capturedAt": "2026-12-28T18:54:58.466Z"
+    }
+  ]
+}

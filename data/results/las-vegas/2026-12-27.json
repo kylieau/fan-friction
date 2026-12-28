@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-raiders-401873152",
+      "metroId": "las-vegas",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "allegiant-stadium",
+      "homeTeamId": "raiders",
+      "home": {
+        "name": "Raiders",
+        "score": 16
+      },
+      "away": {
+        "name": "Titans",
+        "score": 10
+      },
+      "attendance": 62235,
+      "capturedAt": "2026-12-28T18:55:03.822Z",
+      "duration": {
+        "minutes": 174,
+        "kind": "estimated"
+      },
+      "startedAt": "16:05"
+    }
+  ]
+}

@@ -1,0 +1,4186 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "metroName": "Boston",
+  "timeZone": "America/New_York",
+  "capturedOn": "2026-12-28",
+  "capturedAt": "2026-12-28T18:50:56.174Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-28",
+    "through": "2027-01-11"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 11
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 1
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 97
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 29
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-28-tm-vvG17Z_u1Wdpbl",
+      "metroId": "boston",
+      "date": "2026-12-28",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic in the Stars",
+      "place": {
+        "type": "venue",
+        "venueId": "amica-mutual-pavilion"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic in the Stars",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_u1Wdpbl"
+    },
+    {
+      "id": "2026-12-28-tm-vvG17Z_uDqv1uh",
+      "metroId": "boston",
+      "date": "2026-12-28",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDqv1uh",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-28-tm-vvG17Z_5UYonXi",
+      "metroId": "boston",
+      "date": "2026-12-28",
+      "start": "13:30",
+      "kind": "special",
+      "title": "Shen Yun",
+      "place": {
+        "type": "venue",
+        "venueId": "wang-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Dance"
+      },
+      "performer": "Shen Yun",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_5UYonXi"
+    },
+    {
+      "id": "2026-12-28-tm-vv1AvZkf_GkeICcQL",
+      "metroId": "boston",
+      "date": "2026-12-28",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+      "place": {
+        "type": "venue",
+        "venueId": "snhu-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Family"
+      },
+      "performer": "Harlem Globetrotters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AvZkf_GkeICcQL"
+    },
+    {
+      "id": "2026-12-28-sa-goriverhawks-com-9758",
+      "metroId": "boston",
+      "date": "2026-12-28",
+      "start": "14:05",
+      "kind": "game",
+      "title": "UMass Lowell vs. Holy Cross (Exhibition)",
+      "preseason": true,
+      "place": {
+        "type": "venue",
+        "venueId": "tsongas-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "uml-mhockey",
+        "away": "Holy Cross (Exhibition)",
+        "awayOpponent": "holy-cross-exhibition-"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-28-tm-vvG17Z_u1W7p_G",
+      "metroId": "boston",
+      "date": "2026-12-28",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic in the Stars",
+      "place": {
+        "type": "venue",
+        "venueId": "amica-mutual-pavilion"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic in the Stars",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_u1W7p_G"
+    },
+    {
+      "id": "2026-12-28-tm-vvG17Z_uDjTBu3",
+      "metroId": "boston",
+      "date": "2026-12-28",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDjTBu3",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-28-tm-vv1AvZkf_GkeI8qQT",
+      "metroId": "boston",
+      "date": "2026-12-28",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+      "place": {
+        "type": "venue",
+        "venueId": "snhu-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Family"
+      },
+      "performer": "Harlem Globetrotters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AvZkf_GkeI8qQT"
+    },
+    {
+      "id": "2026-12-28-espn-celtics-401910208",
+      "metroId": "boston",
+      "date": "2026-12-28",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Celtics vs. Cavaliers",
+      "broadcast": "NBC",
+      "place": {
+        "type": "venue",
+        "venueId": "td-garden"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "celtics",
+        "away": "cavaliers",
+        "awayOpponent": "cavaliers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19156,
+        "low": 19156,
+        "high": 19156,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-tm-vvG17Z_uDq71C5",
+      "metroId": "boston",
+      "date": "2026-12-29",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDq71C5",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-29-sa-goriverhawks-com-9853",
+      "metroId": "boston",
+      "date": "2026-12-29",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UMass Lowell vs. Emerson",
+      "place": {
+        "type": "venue",
+        "venueId": "kennedy-family-athletic-complex"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "uml-mbb",
+        "away": "Emerson",
+        "awayOpponent": "emerson"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-29-tm-vvG17Z_uDqeBuS",
+      "metroId": "boston",
+      "date": "2026-12-29",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDqeBuS",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-29-tm-vvG17Z_2kiCN4y",
+      "metroId": "boston",
+      "date": "2026-12-29",
+      "start": "17:05",
+      "kind": "game",
+      "title": "Worcester Railers vs. Adirondack Thunder - Home for the Holidays",
+      "place": {
+        "type": "venue",
+        "venueId": "dcu-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Worcester Railers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_2kiCN4y",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-29-tm-vv1AvZkf-GkdLP52s",
+      "metroId": "boston",
+      "date": "2026-12-29",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Maine Mariners vs Reading Royals",
+      "place": {
+        "type": "venue",
+        "venueId": "cross-insurance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Maine Mariners",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AvZkf-GkdLP52s",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-29-tm-Z7r9jZ1AA7bOw",
+      "metroId": "boston",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Merrimack Warriors Men's Basketball vs. Iona College Gaels Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "lawler-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Merrimack Warriors Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7bOw",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-29-tm-Z7r9jZ1A7xofp",
+      "metroId": "boston",
+      "date": "2026-12-29",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Oh, Mary!",
+      "place": {
+        "type": "venue",
+        "venueId": "emerson-colonial-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Oh, Mary!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xofp",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-30-tm-vvG17Z_uDqkQCD",
+      "metroId": "boston",
+      "date": "2026-12-30",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDqkQCD",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-30-tm-vvG17Z_uDqAQCj",
+      "metroId": "boston",
+      "date": "2026-12-30",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDqAQCj",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-30-sa-goterriers-com-33359",
+      "metroId": "boston",
+      "date": "2026-12-30",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Boston University vs. Loyola Maryland",
+      "place": {
+        "type": "venue",
+        "venueId": "case-gym"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "bu-wbb",
+        "away": "Loyola Maryland",
+        "awayOpponent": "loyola-maryland"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 366,
+        "low": 265,
+        "high": 398,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 12 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-tm-Z7r9jZ1AAvsFF",
+      "metroId": "boston",
+      "date": "2026-12-30",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Providence College Friars Mens Basketball vs. St. Johns Red Storm Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "amica-mutual-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Providence College Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvsFF"
+    },
+    {
+      "id": "2026-12-30-tm-Z7r9jZ1AAZOOs",
+      "metroId": "boston",
+      "date": "2026-12-30",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Springfield Thunderbirds vs. Hartford Wolfpack",
+      "place": {
+        "type": "venue",
+        "venueId": "massmutual-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Springfield Thunderbirds",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZOOs",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2026-12-30-espn-bruins-401893032",
+      "metroId": "boston",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Bruins vs. Oilers",
+      "broadcast": "NESN",
+      "place": {
+        "type": "venue",
+        "venueId": "td-garden"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "bruins",
+        "away": "oilers",
+        "awayOpponent": "oilers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17850,
+        "low": 17850,
+        "high": 17850,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-tm-Z7r9jZ1A7xof9",
+      "metroId": "boston",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Oh, Mary!",
+      "place": {
+        "type": "venue",
+        "venueId": "emerson-colonial-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Oh, Mary!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xof9",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-30-tm-vv1AvZkf6GkeDwf1k",
+      "metroId": "boston",
+      "date": "2026-12-30",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Bob Marley Comedian",
+      "place": {
+        "type": "venue",
+        "venueId": "chevalier-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Bob Marley Comedian",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AvZkf6GkeDwf1k"
+    },
+    {
+      "id": "2026-12-31-tm-vvG17Z_uDqFB2q",
+      "metroId": "boston",
+      "date": "2026-12-31",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDqFB2q",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-31-espn-bc-wbb-401918044",
+      "metroId": "boston",
+      "date": "2026-12-31",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Boston College vs. Louisville",
+      "place": {
+        "type": "venue",
+        "venueId": "conte-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "bc-wbb",
+        "away": "louisville",
+        "awayOpponent": "louisville"
+      },
+      "rank": {
+        "away": 9
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 906,
+        "low": 654,
+        "high": 1268,
+        "fromCrowds": true,
+        "games": 33,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 33 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vv1AvZkf-Gkd-Olc_",
+      "metroId": "boston",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Maine Mariners vs Trenton Ironhawks",
+      "place": {
+        "type": "venue",
+        "venueId": "cross-insurance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Maine Mariners",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AvZkf-Gkd-Olc_",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-31-sa-goriverhawks-com-9884",
+      "metroId": "boston",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UMass Lowell vs. UAlbany",
+      "place": {
+        "type": "venue",
+        "venueId": "tsongas-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uml-wbb",
+        "away": "UAlbany",
+        "awayOpponent": "ualbany"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 275,
+        "low": 264,
+        "high": 758,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2023",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 3 games, 2023."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vvG17Z_uDq6n21",
+      "metroId": "boston",
+      "date": "2026-12-31",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDq6n21",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1A7xofb",
+      "metroId": "boston",
+      "date": "2026-12-31",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Oh, Mary!",
+      "place": {
+        "type": "venue",
+        "venueId": "emerson-colonial-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Oh, Mary!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xofb",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-31-sa-bceagles-com-26934",
+      "metroId": "boston",
+      "date": "2026-12-31",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Boston College vs. Bemidji State University",
+      "place": {
+        "type": "venue",
+        "venueId": "conte-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "bc-whockey",
+        "away": "Bemidji State University",
+        "awayOpponent": "bemidji-state-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 415,
+        "low": 304,
+        "high": 555,
+        "fromCrowds": true,
+        "games": 18,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 18 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vvG17Z_CTNmdDP",
+      "metroId": "boston",
+      "date": "2026-12-31",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Pigeons Playing Ping Pong",
+      "officialTitle": "Pigeons Playing Ping Pong - NYE 2026 (21+)",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-boston"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Pigeons Playing Ping Pong",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_CTNmdDP",
+      "expectedDraw": {
+        "count": 2200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vvG17Z_CxOocr9",
+      "metroId": "boston",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Gov't Mule",
+      "officialTitle": "Gov't Mule (18+)",
+      "place": {
+        "type": "venue",
+        "venueId": "mgm-music-hall-fenway"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Gov't Mule",
+      "act": true,
+      "performerIds": [
+        "K8vZ9175Sn0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_CxOocr9",
+      "expectedDraw": {
+        "count": 5009,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1A7xof_",
+      "metroId": "boston",
+      "date": "2026-12-31",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Oh, Mary!",
+      "place": {
+        "type": "venue",
+        "venueId": "emerson-colonial-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Oh, Mary!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xof_",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vv1A8vP_xGAusWIj",
+      "metroId": "boston",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Costa",
+      "officialTitle": "Costa's New Years Eve at Big Night Live ( 21+ )",
+      "place": {
+        "type": "venue",
+        "venueId": "big-night-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Costa",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A8vP_xGAusWIj",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vvG17Z_uDjgB13",
+      "metroId": "boston",
+      "date": "2027-01-01",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDjgB13",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2027-01-01-tm-Z7r9jZ1AAZxvb",
+      "metroId": "boston",
+      "date": "2027-01-01",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "peoplesbank-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZxvb",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-01-sa-nuhuskies-com-14168",
+      "metroId": "boston",
+      "date": "2027-01-01",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Northeastern vs. Hofstra",
+      "place": {
+        "type": "venue",
+        "venueId": "cabot-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "northeastern-wbb",
+        "away": "Hofstra",
+        "awayOpponent": "hofstra"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 167,
+        "low": 161,
+        "high": 215,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-01-sa-bceagles-com-26935",
+      "metroId": "boston",
+      "date": "2027-01-01",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Boston College vs. Bemidji State University",
+      "place": {
+        "type": "venue",
+        "venueId": "conte-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "bc-whockey",
+        "away": "Bemidji State University",
+        "awayOpponent": "bemidji-state-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 311,
+        "low": 285,
+        "high": 372,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in January: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vvG17Z_uDjVn1Z",
+      "metroId": "boston",
+      "date": "2027-01-01",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDjVn1Z",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2027-01-01-tm-Z7r9jZ1AAZxv_",
+      "metroId": "boston",
+      "date": "2027-01-01",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "peoplesbank-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZxv_",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vvG17Z_2kiKd93",
+      "metroId": "boston",
+      "date": "2027-01-01",
+      "start": "17:05",
+      "kind": "game",
+      "title": "Worcester Railers vs. Trois-Rivières Lions - Woo Years Day",
+      "place": {
+        "type": "venue",
+        "venueId": "dcu-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Worcester Railers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_2kiKd93",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vv1AvZk4sGkdWoNEo",
+      "metroId": "boston",
+      "date": "2027-01-01",
+      "start": "22:00",
+      "kind": "special",
+      "title": "BVD BOSTON presents ZOE ( 21+ )",
+      "place": {
+        "type": "venue",
+        "venueId": "big-night-live"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "BVD Boston",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AvZk4sGkdWoNEo"
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1AAZp-p",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "peoplesbank-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZp-p",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-sa-goriverhawks-com-9854",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "12:00",
+      "kind": "game",
+      "title": "UMass Lowell vs. New Hampshire",
+      "place": {
+        "type": "venue",
+        "venueId": "tsongas-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "uml-mbb",
+        "away": "New Hampshire",
+        "awayOpponent": "new-hampshire"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1539,
+        "low": 1161,
+        "high": 3667,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2023",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 5 games, 2023."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG17Z_uDjz11H",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDjz11H",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2027-01-02-sa-goterriers-com-33360",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Boston University vs. Lehigh",
+      "place": {
+        "type": "venue",
+        "venueId": "case-gym"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "bu-wbb",
+        "away": "Lehigh",
+        "awayOpponent": "lehigh"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 430,
+        "low": 380,
+        "high": 510,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1AAk4vy",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Harvard Crimson Womens Hockey vs. LIU Sharks Womens Ice Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "bright-landry-hockey-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Harvard Crimson Womens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAk4vy",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1AAZp-9",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "peoplesbank-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZp-9",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-espn-bc-mbb-401918107",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Boston College vs. North Carolina",
+      "place": {
+        "type": "venue",
+        "venueId": "conte-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "bc-mbb",
+        "away": "unc-mbb",
+        "awayOpponent": "north-carolina"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4729,
+        "low": 4670,
+        "high": 6411,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 7 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG17Z_uDjM11l",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDjM11l",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1A7xofJ",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Oh, Mary!",
+      "place": {
+        "type": "venue",
+        "venueId": "emerson-colonial-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Oh, Mary!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xofJ",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vv16vZkfx0bZAGa8eA",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Maine Mariners vs Worcester Railers",
+      "place": {
+        "type": "venue",
+        "venueId": "cross-insurance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Maine Mariners",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv16vZkfx0bZAGa8eA",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1A7JFat",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "18:05",
+      "kind": "game",
+      "title": "Springfield Thunderbirds vs. Providence Bruins",
+      "place": {
+        "type": "venue",
+        "venueId": "massmutual-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Springfield Thunderbirds",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7JFat",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1AAZp-4",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "peoplesbank-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZp-4",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1A7xe_o",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "20:30",
+      "kind": "special",
+      "title": "Oh, Mary!",
+      "place": {
+        "type": "venue",
+        "venueId": "emerson-colonial-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Oh, Mary!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xe_o",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vv1k7Z_b7dG7yfOc",
+      "metroId": "boston",
+      "date": "2027-01-02",
+      "start": "21:00",
+      "kind": "show",
+      "title": "All The Feels R&B",
+      "officialTitle": "All the Feels R&B Fest ( 21+ )",
+      "place": {
+        "type": "venue",
+        "venueId": "big-night-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "All The Feels R&B",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1k7Z_b7dG7yfOc",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vvG17Z_uDjBQ5E",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDjBQ5E",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1AAZxv-",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "peoplesbank-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZxv-",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-03-sa-nuhuskies-com-14169",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Northeastern vs. Drexel",
+      "place": {
+        "type": "venue",
+        "venueId": "cabot-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "northeastern-wbb",
+        "away": "Drexel",
+        "awayOpponent": "drexel"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 230,
+        "low": 186,
+        "high": 245,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1AA7bOS",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Merrimack Warriors Men's Basketball vs. Quinnipiac Bobcats Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "lawler-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Merrimack Warriors Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7bOS",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-03-espn-bc-wbb-401918045",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Boston College vs. Florida St",
+      "place": {
+        "type": "venue",
+        "venueId": "conte-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "bc-wbb",
+        "away": "florida-st",
+        "awayOpponent": "florida-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 906,
+        "low": 779,
+        "high": 1178,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1A7xofE",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Oh, Mary!",
+      "place": {
+        "type": "venue",
+        "venueId": "emerson-colonial-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Oh, Mary!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xofE",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vv16vZkfx0tZA81dvA",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Maine Mariners vs Worcester Railers",
+      "place": {
+        "type": "venue",
+        "venueId": "cross-insurance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Maine Mariners",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv16vZkfx0tZA81dvA",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1AAk4ev",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Harvard Crimson Womens Hockey vs. LIU Sharks Womens Ice Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "bright-landry-hockey-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Harvard Crimson Womens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAk4ev",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1A7JFa0",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "15:05",
+      "kind": "game",
+      "title": "Springfield Thunderbirds vs. Wilkes-Barre Scranton Penguins",
+      "place": {
+        "type": "venue",
+        "venueId": "massmutual-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Springfield Thunderbirds",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7JFa0",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-03-sa-goterriers-com-33377",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Boston University vs. McGill",
+      "preseason": true,
+      "place": {
+        "type": "venue",
+        "venueId": "walter-brown-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "bu-mhockey",
+        "away": "McGill",
+        "awayOpponent": "mcgill"
+      },
+      "ticketmasterId": "0100651CE7A59038",
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-03-tm-vvG17Z_uDjyQ5f",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_uDjyQ5f",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1AAZxvO",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "peoplesbank-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZxvO",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1A7xofI",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Oh, Mary!",
+      "place": {
+        "type": "venue",
+        "venueId": "emerson-colonial-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Oh, Mary!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7xofI",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-03-espn-patriots-401873157",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "20:20",
+      "kind": "game",
+      "title": "Patriots vs. Broncos",
+      "broadcast": "NBC",
+      "place": {
+        "type": "venue",
+        "venueId": "gillette-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "patriots",
+        "away": "broncos",
+        "awayOpponent": "broncos"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 64628,
+        "low": 64628,
+        "high": 64628,
+        "fromCrowds": true,
+        "games": 13,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 13 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vv1AvZkpdGkd56vu6",
+      "metroId": "boston",
+      "date": "2027-01-03",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Rdydy",
+      "officialTitle": "GOUYAD FEST - BOSTON ( 18+ )",
+      "place": {
+        "type": "venue",
+        "venueId": "big-night-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Rdydy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AvZkpdGkd56vu6",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-05-espn-bruins-401893075",
+      "metroId": "boston",
+      "date": "2027-01-05",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Bruins vs. Sabres",
+      "broadcast": "TNT",
+      "place": {
+        "type": "venue",
+        "venueId": "td-garden"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "bruins",
+        "away": "sabres",
+        "awayOpponent": "sabres"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17850,
+        "low": 17850,
+        "high": 17850,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-espn-bc-mbb-401918110",
+      "metroId": "boston",
+      "date": "2027-01-05",
+      "start": "21:00",
+      "kind": "game",
+      "title": "Boston College vs. Clemson",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "conte-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "bc-mbb",
+        "away": "clemson",
+        "awayOpponent": "clemson"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2793,
+        "low": 2159,
+        "high": 3615,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-sa-goterriers-com-33330",
+      "metroId": "boston",
+      "date": "2027-01-06",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Boston University vs. Bucknell",
+      "place": {
+        "type": "venue",
+        "venueId": "case-gym"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "bu-mbb",
+        "away": "Bucknell",
+        "awayOpponent": "bucknell"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 551,
+        "low": 375,
+        "high": 872,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 9 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-tm-vv1A8vPjyGAGHWB1",
+      "metroId": "boston",
+      "date": "2027-01-06",
+      "start": "18:00",
+      "kind": "special",
+      "title": "Kiss 108 Lisa's Book Club w/ Jennifer E Smith & Jenna Bush Hager (21+)",
+      "place": {
+        "type": "venue",
+        "venueId": "big-night-live"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Lecture/Seminar"
+      },
+      "performer": "Lisa's Book Club",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A8vPjyGAGHWB1"
+    },
+    {
+      "id": "2027-01-06-tm-Z7r9jZ1AAZKqy",
+      "metroId": "boston",
+      "date": "2027-01-06",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Hartford Wolfpack vs. Hershey Bears",
+      "place": {
+        "type": "venue",
+        "venueId": "peoplesbank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Hartford Wolf Pack",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZKqy",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-07-sa-goriverhawks-com-9886",
+      "metroId": "boston",
+      "date": "2027-01-07",
+      "start": "11:00",
+      "kind": "game",
+      "title": "UMass Lowell vs. Vermont",
+      "place": {
+        "type": "venue",
+        "venueId": "kennedy-family-athletic-complex"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uml-wbb",
+        "away": "Vermont",
+        "awayOpponent": "vermont"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-07-espn-bc-wbb-401918046",
+      "metroId": "boston",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Boston College vs. SMU",
+      "place": {
+        "type": "venue",
+        "venueId": "conte-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "bc-wbb",
+        "away": "smu-wbb",
+        "awayOpponent": "smu"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 975,
+        "low": 661,
+        "high": 2375,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-sa-nuhuskies-com-14152",
+      "metroId": "boston",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Northeastern vs. William & Mary",
+      "place": {
+        "type": "venue",
+        "venueId": "cabot-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "northeastern-mbb",
+        "away": "William & Mary",
+        "awayOpponent": "william-mary"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 491,
+        "low": 450,
+        "high": 559,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 5 games, 2026."
+      }
+    },
+    {
+      "id": "2027-01-07-tm-vvG17Z_26n8zhl",
+      "metroId": "boston",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "snhu-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_26n8zhl",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-07-sa-goriverhawks-com-9761",
+      "metroId": "boston",
+      "date": "2027-01-07",
+      "start": "19:05",
+      "kind": "game",
+      "title": "UMass Lowell vs. UConn",
+      "place": {
+        "type": "venue",
+        "venueId": "tsongas-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "uml-mhockey",
+        "away": "UConn",
+        "awayOpponent": "uconn"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 3968,
+        "low": 3341,
+        "high": 4365,
+        "fromCrowds": true,
+        "games": 45,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 45 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-tm-vv177Z_pGkBYBbtJ",
+      "metroId": "boston",
+      "date": "2027-01-07",
+      "start": "19:30",
+      "kind": "special",
+      "title": "LIB Boston Live and Unfiltered Hosted by Morrey & Michaella",
+      "place": {
+        "type": "venue",
+        "venueId": "the-wilbur"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Lecture/Seminar"
+      },
+      "performer": "LIB Boston Live and Unfiltered Hosted by Morrey & Michaella",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv177Z_pGkBYBbtJ"
+    },
+    {
+      "id": "2027-01-07-tm-Z7r9jZ1AAvMAe",
+      "metroId": "boston",
+      "date": "2027-01-07",
+      "start": null,
+      "kind": "game",
+      "title": "UConn Huskies Womens Basketball vs. Georgetown Hoyas Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "peoplesbank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "UConn Huskies Women's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvMAe",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1AAk4ee",
+      "metroId": "boston",
+      "date": "2027-01-08",
+      "start": "11:30",
+      "kind": "game",
+      "title": "Harvard Crimson Womens Hockey vs. Colgate University Raiders Womens Ice Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "bright-landry-hockey-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Harvard Crimson Womens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAk4ee",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-08-sa-bceagles-com-27144",
+      "metroId": "boston",
+      "date": "2027-01-08",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Boston College vs. Holy Cross",
+      "place": {
+        "type": "venue",
+        "venueId": "conte-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "bc-whockey",
+        "away": "Holy Cross",
+        "awayOpponent": "holy-cross"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 488,
+        "low": 261,
+        "high": 524,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-sa-goterriers-com-33161",
+      "metroId": "boston",
+      "date": "2027-01-08",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Boston University vs. New Hampshire",
+      "place": {
+        "type": "venue",
+        "venueId": "walter-brown-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "bu-whockey",
+        "away": "New Hampshire",
+        "awayOpponent": "new-hampshire"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 607,
+        "low": 439,
+        "high": 703,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-sa-goterriers-com-33124",
+      "metroId": "boston",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Boston University vs. UMass",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "bu-mhockey",
+        "away": "UMass",
+        "awayOpponent": "umass"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 4115,
+        "low": 3847,
+        "high": 5258,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-sa-nuhuskies-com-14278",
+      "metroId": "boston",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Northeastern vs. Providence",
+      "place": {
+        "type": "venue",
+        "venueId": "bentley-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-08-tm-vvG17Z_26n3zj8",
+      "metroId": "boston",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "snhu-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_26n3zj8",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1AA7bOV",
+      "metroId": "boston",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Merrimack Warriors Men's Basketball vs. Marist Red Foxes Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "lawler-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Merrimack Warriors Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7bOV",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1AAvxQv",
+      "metroId": "boston",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Harvard Crimson Hockey vs. Quinnipiac Bobcats Mens Ice Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "bright-landry-hockey-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Harvard University Crimson Mens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvxQv",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vvG17Z_CByy67U",
+      "metroId": "boston",
+      "date": "2027-01-08",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Providence Bruins vs. Hershey Bears",
+      "place": {
+        "type": "venue",
+        "venueId": "amica-mutual-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Providence Bruins",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_CByy67U",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vv177Z_oGkmRvSvF",
+      "metroId": "boston",
+      "date": "2027-01-08",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Grits & Eggs Podcast: Coming Thru America Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "the-wilbur"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Grits and Eggs Podcast",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv177Z_oGkmRvSvF"
+    },
+    {
+      "id": "2027-01-08-tm-vv1AvZk4xGkd4ncM-",
+      "metroId": "boston",
+      "date": "2027-01-08",
+      "start": "20:30",
+      "kind": "show",
+      "title": "Party Iconic",
+      "officialTitle": "HEATED DANCE PARTY: The Ultimate Rivalry Night ( 18+ )",
+      "place": {
+        "type": "venue",
+        "venueId": "big-night-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Party Iconic",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AvZk4xGkd4ncM-",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG17Z_26nfzjU",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "10:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "snhu-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_26nfzjU",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1AAk4ed",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "11:30",
+      "kind": "game",
+      "title": "Harvard Crimson Womens Hockey vs. Cornell Big Red Women's Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "bright-landry-hockey-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Harvard Crimson Womens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAk4ed",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-09-sa-goterriers-com-33331",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Boston University vs. Navy",
+      "place": {
+        "type": "venue",
+        "venueId": "case-gym"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "bu-mbb",
+        "away": "Navy",
+        "awayOpponent": "navy"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 647,
+        "low": 541,
+        "high": 740,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-bceagles-com-26886",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Boston College vs. Stonehill",
+      "place": {
+        "type": "venue",
+        "venueId": "conte-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-tm-vv1AvZk44GkeccGKV",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Providence College Men's Basketball VS Xavier",
+      "place": {
+        "type": "venue",
+        "venueId": "amica-mutual-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Providence College Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AvZk44GkeccGKV"
+    },
+    {
+      "id": "2027-01-09-ht-boston-fleet-414",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Fleet vs. Sceptres",
+      "place": {
+        "type": "venue",
+        "venueId": "agganis-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "boston-fleet",
+        "away": "sceptres"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 5896,
+        "low": 5414,
+        "high": 5932,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 6 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-goriverhawks-com-9762",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UConn vs. UMass Lowell",
+      "place": {
+        "type": "venue",
+        "venueId": "peoplesbank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-sa-goriverhawks-com-9856",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UMass Lowell vs. Bryant",
+      "place": {
+        "type": "venue",
+        "venueId": "kennedy-family-athletic-complex"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "uml-mbb",
+        "away": "Bryant",
+        "awayOpponent": "bryant"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-sa-nuhuskies-com-14153",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Northeastern vs. Hampton",
+      "place": {
+        "type": "venue",
+        "venueId": "cabot-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "northeastern-mbb",
+        "away": "Hampton",
+        "awayOpponent": "hampton"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 628,
+        "low": 589,
+        "high": 628,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 3 games, 2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1AAZy-Y",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Harvard Crimson Mens Basketball vs. Columbia Lions Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "lavietes-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Harvard University Crimson Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZy-Y"
+    },
+    {
+      "id": "2027-01-09-tm-vvG17Z_26n9Fro",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "14:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "snhu-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_26n9Fro",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG17Z_26n_FrR",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "snhu-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_26n_FrR",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vv1A8vPAbGAGMlOF",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Craig Conant",
+      "place": {
+        "type": "venue",
+        "venueId": "the-wilbur"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Craig Conant",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A8vPAbGAGMlOF"
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1AAvxQe",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Harvard Crimson Hockey vs. Princeton Tigers Mens Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "bright-landry-hockey-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Harvard University Crimson Mens Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvxQe",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1A7JFbZ",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "19:15",
+      "kind": "game",
+      "title": "Hartford Wolfpack vs. Providence Bruins",
+      "place": {
+        "type": "venue",
+        "venueId": "peoplesbank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Hartford Wolf Pack",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7JFbZ",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vv1A8vPjtGA2SWvl",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Ladies Love Dancehall vs Soca ( 21+ )",
+      "place": {
+        "type": "venue",
+        "venueId": "big-night-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "World"
+      },
+      "performer": "Ladies Love Dancehall vs Soca ( 21+ )",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A8vPjtGA2SWvl",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1A7PE_K",
+      "metroId": "boston",
+      "date": "2027-01-09",
+      "start": null,
+      "kind": "game",
+      "title": "UMass Minutemen Hockey vs. Boston University Terriers Mens Ice Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "mullins-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "UMass Amherst Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PE_K"
+    },
+    {
+      "id": "2027-01-10-tm-vvG17Z_26nhbLE",
+      "metroId": "boston",
+      "date": "2027-01-10",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "snhu-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_26nhbLE",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vvG17Z_26nqbLH",
+      "metroId": "boston",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Find Your Hero",
+      "place": {
+        "type": "venue",
+        "venueId": "snhu-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Find Your Hero",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_26nqbLH",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vvG17Z_CByB9Af",
+      "metroId": "boston",
+      "date": "2027-01-10",
+      "start": "15:05",
+      "kind": "game",
+      "title": "Providence Bruins vs. Hartford Wolf Pack",
+      "place": {
+        "type": "venue",
+        "venueId": "amica-mutual-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Providence Bruins",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG17Z_CByB9Af",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-10-espn-patriots-401873180",
+      "metroId": "boston",
+      "date": "2027-01-10",
+      "start": null,
+      "kind": "game",
+      "title": "Patriots vs. Dolphins",
+      "place": {
+        "type": "venue",
+        "venueId": "gillette-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "patriots",
+        "away": "dolphins",
+        "awayOpponent": "dolphins"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 64628,
+        "low": 64628,
+        "high": 64628,
+        "fromCrowds": true,
+        "games": 13,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 13 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-11-espn-celtics-401910315",
+      "metroId": "boston",
+      "date": "2027-01-11",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Celtics vs. Rockets",
+      "place": {
+        "type": "venue",
+        "venueId": "td-garden"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "celtics",
+        "away": "rockets",
+        "awayOpponent": "rockets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19156,
+        "low": 19156,
+        "high": 19156,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2025–2026."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-28-tm-vvG17Z_u1Wdpbl",
+      "date": "2026-12-28",
+      "start": "11:00"
+    },
+    {
+      "eventId": "2026-12-28-tm-vvG17Z_uDqv1uh",
+      "date": "2026-12-28",
+      "start": "12:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Low",
+        "why": "UMass Lowell · Exhibition (MHKY · Preseason) 23 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-28-tm-vvG17Z_5UYonXi",
+      "date": "2026-12-28",
+      "start": "13:30",
+      "read": {
+        "rating": 2.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-28-tm-vv1AvZkf_GkeICcQL",
+      "date": "2026-12-28",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-28-sa-goriverhawks-com-9758",
+      "date": "2026-12-28",
+      "start": "14:05",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "Cavaliers at Celtics 23 mi away, earlier in the day.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-28-tm-vvG17Z_u1W7p_G",
+      "date": "2026-12-28",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2026-12-28-tm-vvG17Z_uDjTBu3",
+      "date": "2026-12-28",
+      "start": "16:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Moderate",
+        "why": "Cavaliers at Celtics 3.0 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-28-tm-vv1AvZkf_GkeI8qQT",
+      "date": "2026-12-28",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-28-espn-celtics-401910208",
+      "date": "2026-12-28",
+      "start": "20:00",
+      "read": {
+        "rating": 2.4,
+        "friction": "Low",
+        "why": "Disney On Ice · Find Your Hero and UMass Lowell · Exhibition (MHKY · Preseason) 3.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19156,
+        "low": 19156,
+        "high": 19156
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-vvG17Z_uDq71C5",
+      "date": "2026-12-29",
+      "start": "12:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "Adirondack Thunder - Home for the Holidays at Worcester Railers 35 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-29-sa-goriverhawks-com-9853",
+      "date": "2026-12-29",
+      "start": "14:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-vvG17Z_uDqeBuS",
+      "date": "2026-12-29",
+      "start": "16:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "Adirondack Thunder - Home for the Holidays at Worcester Railers 35 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-vvG17Z_2kiCN4y",
+      "date": "2026-12-29",
+      "start": "17:05",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "Disney On Ice · Find Your Hero 35 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-vv1AvZkf-GkdLP52s",
+      "date": "2026-12-29",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2026-12-29-tm-Z7r9jZ1AA7bOw",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-Z7r9jZ1A7xofp",
+      "date": "2026-12-29",
+      "start": "19:30",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-vvG17Z_uDqkQCD",
+      "date": "2026-12-30",
+      "start": "12:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-vvG17Z_uDqAQCj",
+      "date": "2026-12-30",
+      "start": "16:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "Oilers at Bruins 3.0 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-30-sa-goterriers-com-33359",
+      "date": "2026-12-30",
+      "start": "18:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 366,
+        "low": 265,
+        "high": 398
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-Z7r9jZ1AAvsFF",
+      "date": "2026-12-30",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-30-tm-Z7r9jZ1AAZOOs",
+      "date": "2026-12-30",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2026-12-30-espn-bruins-401893032",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "Disney On Ice · Find Your Hero 3.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17850,
+        "low": 17850,
+        "high": 17850
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-Z7r9jZ1A7xof9",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-vv1AvZkf6GkeDwf1k",
+      "date": "2026-12-30",
+      "start": "20:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vvG17Z_uDqFB2q",
+      "date": "2026-12-31",
+      "start": "11:00",
+      "read": {
+        "rating": 1.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-31-espn-bc-wbb-401918044",
+      "date": "2026-12-31",
+      "start": "12:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 906,
+        "low": 654,
+        "high": 1268
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vv1AvZkf-Gkd-Olc_",
+      "date": "2026-12-31",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2026-12-31-sa-goriverhawks-com-9884",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 275,
+        "low": 264,
+        "high": 758
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vvG17Z_uDq6n21",
+      "date": "2026-12-31",
+      "start": "15:00",
+      "read": {
+        "rating": 1.2,
+        "friction": "Low",
+        "why": "Gov't Mule · 18+ 1.2 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1A7xofb",
+      "date": "2026-12-31",
+      "start": "16:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-31-sa-bceagles-com-26934",
+      "date": "2026-12-31",
+      "start": "18:30",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 415,
+        "low": 304,
+        "high": 555
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vvG17Z_CTNmdDP",
+      "date": "2026-12-31",
+      "start": "19:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2200
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vvG17Z_CxOocr9",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "read": {
+        "rating": 1.2,
+        "friction": "Low",
+        "why": "Disney On Ice · Find Your Hero 1.2 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5009
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1A7xof_",
+      "date": "2026-12-31",
+      "start": "20:30",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vv1A8vP_xGAusWIj",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-vvG17Z_uDjgB13",
+      "date": "2027-01-01",
+      "start": "12:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "Trois-Rivières Lions - Woo Years Day at Worcester Railers 35 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-Z7r9jZ1AAZxvb",
+      "date": "2027-01-01",
+      "start": "12:00"
+    },
+    {
+      "eventId": "2027-01-01-sa-nuhuskies-com-14168",
+      "date": "2027-01-01",
+      "start": "13:00",
+      "read": {
+        "rating": 2.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 167,
+        "low": 161,
+        "high": 215
+      }
+    },
+    {
+      "eventId": "2027-01-01-sa-bceagles-com-26935",
+      "date": "2027-01-01",
+      "start": "14:00",
+      "read": {
+        "rating": 2.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 311,
+        "low": 285,
+        "high": 372
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-vvG17Z_uDjVn1Z",
+      "date": "2027-01-01",
+      "start": "16:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "Trois-Rivières Lions - Woo Years Day at Worcester Railers 35 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-Z7r9jZ1AAZxv_",
+      "date": "2027-01-01",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2027-01-01-tm-vvG17Z_2kiKd93",
+      "date": "2027-01-01",
+      "start": "17:05",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "Disney On Ice · Find Your Hero 35 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-vv1AvZk4sGkdWoNEo",
+      "date": "2027-01-01",
+      "start": "22:00",
+      "read": {
+        "rating": 2.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1AAZp-p",
+      "date": "2027-01-02",
+      "start": "11:00"
+    },
+    {
+      "eventId": "2027-01-02-sa-goriverhawks-com-9854",
+      "date": "2027-01-02",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1539,
+        "low": 1161,
+        "high": 3667
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG17Z_uDjz11H",
+      "date": "2027-01-02",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-goterriers-com-33360",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 430,
+        "low": 380,
+        "high": 510
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1AAk4vy",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1AAZp-9",
+      "date": "2027-01-02",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2027-01-02-espn-bc-mbb-401918107",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4729,
+        "low": 4670,
+        "high": 6411
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG17Z_uDjM11l",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1A7xofJ",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vv16vZkfx0bZAGa8eA",
+      "date": "2027-01-02",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1A7JFat",
+      "date": "2027-01-02",
+      "start": "18:05"
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1AAZp-4",
+      "date": "2027-01-02",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1A7xe_o",
+      "date": "2027-01-02",
+      "start": "20:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vv1k7Z_b7dG7yfOc",
+      "date": "2027-01-02",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vvG17Z_uDjBQ5E",
+      "date": "2027-01-03",
+      "start": "12:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1AAZxv-",
+      "date": "2027-01-03",
+      "start": "12:00"
+    },
+    {
+      "eventId": "2027-01-03-sa-nuhuskies-com-14169",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 230,
+        "low": 186,
+        "high": 245
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1AA7bOS",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-bc-wbb-401918045",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 906,
+        "low": 779,
+        "high": 1178
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1A7xofE",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vv16vZkfx0tZA81dvA",
+      "date": "2027-01-03",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1AAk4ev",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1A7JFa0",
+      "date": "2027-01-03",
+      "start": "15:05"
+    },
+    {
+      "eventId": "2027-01-03-sa-goterriers-com-33377",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vvG17Z_uDjyQ5f",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "Broncos at Patriots 20 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1AAZxvO",
+      "date": "2027-01-03",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1A7xofI",
+      "date": "2027-01-03",
+      "start": "18:30",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-patriots-401873157",
+      "date": "2027-01-03",
+      "start": "20:20",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "19° feels-like at a 8:20 pm start, no roof.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 64628,
+        "low": 64628,
+        "high": 64628
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vv1AvZkpdGkd56vu6",
+      "date": "2027-01-03",
+      "start": "21:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-bruins-401893075",
+      "date": "2027-01-05",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17850,
+        "low": 17850,
+        "high": 17850
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-bc-mbb-401918110",
+      "date": "2027-01-05",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2793,
+        "low": 2159,
+        "high": 3615
+      }
+    },
+    {
+      "eventId": "2027-01-06-sa-goterriers-com-33330",
+      "date": "2027-01-06",
+      "start": "18:00",
+      "draw": {
+        "count": 551,
+        "low": 375,
+        "high": 872
+      }
+    },
+    {
+      "eventId": "2027-01-06-tm-vv1A8vPjyGAGHWB1",
+      "date": "2027-01-06",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2027-01-06-tm-Z7r9jZ1AAZKqy",
+      "date": "2027-01-06",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2027-01-07-sa-goriverhawks-com-9886",
+      "date": "2027-01-07",
+      "start": "11:00"
+    },
+    {
+      "eventId": "2027-01-07-espn-bc-wbb-401918046",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "draw": {
+        "count": 975,
+        "low": 661,
+        "high": 2375
+      }
+    },
+    {
+      "eventId": "2027-01-07-sa-nuhuskies-com-14152",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "draw": {
+        "count": 491,
+        "low": 450,
+        "high": 559
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-vvG17Z_26n8zhl",
+      "date": "2027-01-07",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-07-sa-goriverhawks-com-9761",
+      "date": "2027-01-07",
+      "start": "19:05",
+      "draw": {
+        "count": 3968,
+        "low": 3341,
+        "high": 4365
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-vv177Z_pGkBYBbtJ",
+      "date": "2027-01-07",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-07-tm-Z7r9jZ1AAvMAe",
+      "date": "2027-01-07",
+      "start": null
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1AAk4ee",
+      "date": "2027-01-08",
+      "start": "11:30"
+    },
+    {
+      "eventId": "2027-01-08-sa-bceagles-com-27144",
+      "date": "2027-01-08",
+      "start": "18:00",
+      "draw": {
+        "count": 488,
+        "low": 261,
+        "high": 524
+      }
+    },
+    {
+      "eventId": "2027-01-08-sa-goterriers-com-33161",
+      "date": "2027-01-08",
+      "start": "18:00",
+      "draw": {
+        "count": 607,
+        "low": 439,
+        "high": 703
+      }
+    },
+    {
+      "eventId": "2027-01-08-sa-goterriers-com-33124",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "draw": {
+        "count": 4115,
+        "low": 3847,
+        "high": 5258
+      }
+    },
+    {
+      "eventId": "2027-01-08-sa-nuhuskies-com-14278",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-vvG17Z_26n3zj8",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1AA7bOV",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1AAvxQv",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-vvG17Z_CByy67U",
+      "date": "2027-01-08",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2027-01-08-tm-vv177Z_oGkmRvSvF",
+      "date": "2027-01-08",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-08-tm-vv1AvZk4xGkd4ncM-",
+      "date": "2027-01-08",
+      "start": "20:30",
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG17Z_26nfzjU",
+      "date": "2027-01-09",
+      "start": "10:30"
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1AAk4ed",
+      "date": "2027-01-09",
+      "start": "11:30",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-goterriers-com-33331",
+      "date": "2027-01-09",
+      "start": "12:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 647,
+        "low": 541,
+        "high": 740
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-bceagles-com-26886",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Moderate",
+        "why": "Sceptres at Fleet 2.8 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1AvZk44GkeccGKV",
+      "date": "2027-01-09",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2027-01-09-ht-boston-fleet-414",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Moderate",
+        "why": "Stonehill at Boston College (HKY) 2.8 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5896,
+        "low": 5414,
+        "high": 5932
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-goriverhawks-com-9762",
+      "date": "2027-01-09",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2027-01-09-sa-goriverhawks-com-9856",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-nuhuskies-com-14153",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 628,
+        "low": 589,
+        "high": 628
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1AAZy-Y",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG17Z_26n9Fro",
+      "date": "2027-01-09",
+      "start": "14:30"
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG17Z_26n_FrR",
+      "date": "2027-01-09",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1A8vPAbGAGMlOF",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1AAvxQe",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1A7JFbZ",
+      "date": "2027-01-09",
+      "start": "19:15"
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1A8vPjtGA2SWvl",
+      "date": "2027-01-09",
+      "start": "22:00",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1A7PE_K",
+      "date": "2027-01-09",
+      "start": null
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG17Z_26nhbLE",
+      "date": "2027-01-10",
+      "start": "11:00"
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG17Z_26nqbLH",
+      "date": "2027-01-10",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG17Z_CByB9Af",
+      "date": "2027-01-10",
+      "start": "15:05"
+    },
+    {
+      "eventId": "2027-01-10-espn-patriots-401873180",
+      "date": "2027-01-10",
+      "start": null,
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 64628,
+        "low": 64628,
+        "high": 64628
+      }
+    },
+    {
+      "eventId": "2027-01-11-espn-celtics-401910315",
+      "date": "2027-01-11",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19156,
+        "low": 19156,
+        "high": 19156
+      }
+    }
+  ]
+}

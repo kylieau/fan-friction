@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-dolphins-401873150",
+      "metroId": "miami",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hard-rock-stadium",
+      "homeTeamId": "dolphins",
+      "home": {
+        "name": "Dolphins",
+        "score": 20
+      },
+      "away": {
+        "name": "Chargers",
+        "score": 22
+      },
+      "attendance": 56225,
+      "capturedAt": "2026-12-28T18:55:01.748Z",
+      "duration": {
+        "minutes": 185,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-27-espn-heat-401910197",
+      "metroId": "miami",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "kaseya-center",
+      "homeTeamId": "heat",
+      "home": {
+        "name": "Heat",
+        "score": 123
+      },
+      "away": {
+        "name": "Hornets",
+        "score": 129
+      },
+      "attendance": 20147,
+      "capturedAt": "2026-12-28T18:55:01.748Z",
+      "duration": {
+        "minutes": 149,
+        "kind": "estimated"
+      },
+      "startedAt": "18:11"
+    }
+  ]
+}

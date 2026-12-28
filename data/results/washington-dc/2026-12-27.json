@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-gmu-mbb-401920083",
+      "metroId": "washington-dc",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "eaglebank-arena",
+      "homeTeamId": "gmu-mbb",
+      "home": {
+        "name": "George Mason",
+        "score": 93
+      },
+      "away": {
+        "name": "McDaniel",
+        "score": 33
+      },
+      "attendance": 4046,
+      "capturedAt": "2026-12-28T18:55:08.314Z",
+      "duration": {
+        "minutes": 102,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

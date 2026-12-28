@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-saints-401873148",
+      "metroId": "new-orleans",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "caesars-superdome",
+      "homeTeamId": "saints",
+      "home": {
+        "name": "Saints",
+        "score": 41
+      },
+      "away": {
+        "name": "Cardinals",
+        "score": 16
+      },
+      "attendance": 70076,
+      "capturedAt": "2026-12-28T18:55:05.489Z",
+      "duration": {
+        "minutes": 185,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-falcons-401873146",
+      "metroId": "atlanta",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mercedes-benz-stadium",
+      "homeTeamId": "falcons",
+      "home": {
+        "name": "Falcons",
+        "score": 9
+      },
+      "away": {
+        "name": "Buccaneers",
+        "score": 26
+      },
+      "attendance": 68209,
+      "capturedAt": "2026-12-28T18:54:58.010Z",
+      "duration": {
+        "minutes": 183,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

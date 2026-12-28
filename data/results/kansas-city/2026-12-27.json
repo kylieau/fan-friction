@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "kansas-city",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-chiefs-401873153",
+      "metroId": "kansas-city",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "arrowhead-stadium",
+      "homeTeamId": "chiefs",
+      "home": {
+        "name": "Chiefs",
+        "score": 20
+      },
+      "away": {
+        "name": "49ers",
+        "score": 9
+      },
+      "attendance": 73698,
+      "capturedAt": "2026-12-28T18:55:03.978Z",
+      "duration": {
+        "minutes": 173,
+        "kind": "estimated"
+      },
+      "startedAt": "16:25"
+    }
+  ]
+}

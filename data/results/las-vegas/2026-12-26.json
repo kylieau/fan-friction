@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "date": "2026-12-26",
+  "results": [
+    {
+      "eventId": "2026-12-26-ht-pwhl-las-vegas-395",
+      "metroId": "las-vegas",
+      "date": "2026-12-26",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "t-mobile-arena",
+      "homeTeamId": "pwhl-las-vegas",
+      "home": {
+        "name": "Vanguards",
+        "score": 2
+      },
+      "away": {
+        "name": "Fleet",
+        "score": 1
+      },
+      "attendance": 6371,
+      "note": "SO",
+      "capturedAt": "2026-12-28T18:55:03.823Z"
+    }
+  ]
+}

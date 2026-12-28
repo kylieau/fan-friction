@@ -1,0 +1,871 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "metroName": "Austin",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2026-12-28",
+  "capturedAt": "2026-12-28T18:52:19.183Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-28",
+    "through": "2027-01-11"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 9
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 2
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 10
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 9
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-28-espn-texas-wbb-401913926",
+      "metroId": "austin",
+      "date": "2026-12-28",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Texas Longhorns vs. Harvard",
+      "place": {
+        "type": "venue",
+        "venueId": "moody-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "texas-wbb",
+        "away": "harvard",
+        "awayOpponent": "harvard"
+      },
+      "rank": {
+        "home": 3
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 9556,
+        "low": 8246,
+        "high": 11018,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-espn-texas-mbb-401906875",
+      "metroId": "austin",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Texas Longhorns vs. East Texas A&M",
+      "place": {
+        "type": "venue",
+        "venueId": "moody-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "texas-mbb",
+        "away": "east-texas-a-m",
+        "awayOpponent": "east-texas-a-m"
+      },
+      "rank": {
+        "home": 2
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 10869,
+        "low": 10825,
+        "high": 11042,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-espn-texas-state-wbb-401911668",
+      "metroId": "austin",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Texas St vs. Brown",
+      "place": {
+        "type": "venue",
+        "venueId": "strahan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "texas-state-wbb",
+        "away": "brown",
+        "awayOpponent": "brown"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 867,
+        "low": 695,
+        "high": 1227,
+        "fromCrowds": true,
+        "games": 13,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 13 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-G5dIZ_8UnCtKR",
+      "metroId": "austin",
+      "date": "2026-12-31",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Kill Tony",
+      "place": {
+        "type": "venue",
+        "venueId": "moody-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Kill Tony",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_8UnCtKR"
+    },
+    {
+      "id": "2027-01-02-espn-texas-state-wbb-401928571",
+      "metroId": "austin",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Texas St vs. Howard Payne",
+      "place": {
+        "type": "venue",
+        "venueId": "strahan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "texas-state-wbb",
+        "away": "howard-payne",
+        "awayOpponent": "howard-payne"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 799,
+        "low": 790,
+        "high": 1006,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-texas-mbb-401902310",
+      "metroId": "austin",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Texas Longhorns vs. Florida",
+      "place": {
+        "type": "venue",
+        "venueId": "moody-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "texas-mbb",
+        "away": "florida",
+        "awayOpponent": "florida"
+      },
+      "rank": {
+        "home": 2,
+        "away": 8
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 11059,
+        "low": 10899,
+        "high": 11503,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-ht-texas-stars-1029605",
+      "metroId": "austin",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Stars vs. IceHogs",
+      "place": {
+        "type": "venue",
+        "venueId": "heb-center-cedar-park"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "texas-stars",
+        "away": "icehogs"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 6690,
+        "low": 6690,
+        "high": 6690,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-03-espn-texas-wbb-401912839",
+      "metroId": "austin",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Texas Longhorns vs. South Carolina",
+      "broadcast": "ABC",
+      "place": {
+        "type": "venue",
+        "venueId": "moody-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "texas-wbb",
+        "away": "south-carolina",
+        "awayOpponent": "south-carolina"
+      },
+      "rank": {
+        "home": 3,
+        "away": 1
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 12945,
+        "low": 11665,
+        "high": 13084,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-ht-texas-stars-1029614",
+      "metroId": "austin",
+      "date": "2027-01-03",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Stars vs. IceHogs",
+      "place": {
+        "type": "venue",
+        "venueId": "heb-center-cedar-park"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "texas-stars",
+        "away": "icehogs"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 6690,
+        "low": 6467,
+        "high": 6690,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-06-tm-G5dIZ_pC_6A8K",
+      "metroId": "austin",
+      "date": "2027-01-06",
+      "start": "18:30",
+      "kind": "game",
+      "title": "AEW Presents Dynamite",
+      "place": {
+        "type": "venue",
+        "venueId": "heb-center-cedar-park"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "wrestling"
+      },
+      "performer": "All Elite Wrestling",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_pC_6A8K"
+    },
+    {
+      "id": "2027-01-06-espn-texas-state-wbb-401928247",
+      "metroId": "austin",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Texas St vs. Boise St",
+      "place": {
+        "type": "venue",
+        "venueId": "strahan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "texas-state-wbb",
+        "away": "boise-st",
+        "awayOpponent": "boise-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 894,
+        "low": 637,
+        "high": 2456,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-espn-texas-wbb-401912847",
+      "metroId": "austin",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Texas Longhorns vs. Tennessee",
+      "broadcast": "ESPN2",
+      "place": {
+        "type": "venue",
+        "venueId": "moody-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "texas-wbb",
+        "away": "tennessee",
+        "awayOpponent": "tennessee"
+      },
+      "rank": {
+        "home": 3
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 9192,
+        "low": 8695,
+        "high": 10086,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-G5dIZ_ow8NFk9",
+      "metroId": "austin",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Austin Spurs vs Coachella Valley Lakers",
+      "place": {
+        "type": "venue",
+        "venueId": "heb-center-cedar-park"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Austin Spurs",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_ow8NFk9",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-09-tm-G5dIZ_32ikF5D",
+      "metroId": "austin",
+      "date": "2027-01-09",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Hot Wheels Monster Trucks Live Color Bash",
+      "place": {
+        "type": "venue",
+        "venueId": "moody-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "motorsports"
+      },
+      "performer": "Hot Wheels Monster Trucks Live Color Bash",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_32ikF5D",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-09-tm-G5dIZ_32i6FGL",
+      "metroId": "austin",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Hot Wheels Monster Trucks Live Color Bash",
+      "place": {
+        "type": "venue",
+        "venueId": "moody-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "motorsports"
+      },
+      "performer": "Hot Wheels Monster Trucks Live Color Bash",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_32i6FGL",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-09-tm-G5dIZ_ow8mb6U",
+      "metroId": "austin",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Austin Spurs vs Coachella Valley Lakers",
+      "place": {
+        "type": "venue",
+        "venueId": "heb-center-cedar-park"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Austin Spurs",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_ow8mb6U",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-10-espn-texas-state-mbb-401927762",
+      "metroId": "austin",
+      "date": "2027-01-10",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Texas St vs. Utah State",
+      "place": {
+        "type": "venue",
+        "venueId": "strahan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "texas-state-mbb",
+        "away": "utah-state",
+        "awayOpponent": "utah-state"
+      },
+      "rank": {
+        "away": 17
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1379,
+        "low": 1180,
+        "high": 1747,
+        "fromCrowds": true,
+        "games": 39,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 39 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-G5dIZ_32iFFGi",
+      "metroId": "austin",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Hot Wheels Monster Trucks Live Color Bash",
+      "place": {
+        "type": "venue",
+        "venueId": "moody-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "motorsports"
+      },
+      "performer": "Hot Wheels Monster Trucks Live Color Bash",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_32iFFGi",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-10-tm-G5dIZ_436d7E0",
+      "metroId": "austin",
+      "date": "2027-01-10",
+      "start": "17:00",
+      "kind": "game",
+      "title": "LOVB Austin vs LOVB Minnesota",
+      "place": {
+        "type": "venue",
+        "venueId": "heb-center-cedar-park"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "performer": "LOVB Austin Volleyball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5dIZ_436d7E0"
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-28-espn-texas-wbb-401913926",
+      "date": "2026-12-28",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 9556,
+        "low": 8246,
+        "high": 11018
+      }
+    },
+    {
+      "eventId": "2026-12-29-espn-texas-mbb-401906875",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10869,
+        "low": 10825,
+        "high": 11042
+      }
+    },
+    {
+      "eventId": "2026-12-30-espn-texas-state-wbb-401911668",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "draw": {
+        "count": 867,
+        "low": 695,
+        "high": 1227
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-G5dIZ_8UnCtKR",
+      "date": "2026-12-31",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-texas-state-wbb-401928571",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 799,
+        "low": 790,
+        "high": 1006
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-texas-mbb-401902310",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "IceHogs at Stars 19 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11059,
+        "low": 10899,
+        "high": 11503
+      }
+    },
+    {
+      "eventId": "2027-01-02-ht-texas-stars-1029605",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "Florida at Texas Longhorns (MBB) 19 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6690,
+        "low": 6690,
+        "high": 6690
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-texas-wbb-401912839",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "IceHogs at Stars 19 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 12945,
+        "low": 11665,
+        "high": 13084
+      }
+    },
+    {
+      "eventId": "2027-01-03-ht-texas-stars-1029614",
+      "date": "2027-01-03",
+      "start": "17:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "South Carolina at Texas Longhorns (WBB) 19 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6690,
+        "low": 6467,
+        "high": 6690
+      }
+    },
+    {
+      "eventId": "2027-01-06-tm-G5dIZ_pC_6A8K",
+      "date": "2027-01-06",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-06-espn-texas-state-wbb-401928247",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 894,
+        "low": 637,
+        "high": 2456
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-texas-wbb-401912847",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 9192,
+        "low": 8695,
+        "high": 10086
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-G5dIZ_ow8NFk9",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-G5dIZ_32ikF5D",
+      "date": "2027-01-09",
+      "start": "12:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-G5dIZ_32i6FGL",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "Coachella Valley Lakers at Austin Spurs 19 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-G5dIZ_ow8mb6U",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "Hot Wheels Monster Trucks Live… 19 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-10-espn-texas-state-mbb-401927762",
+      "date": "2027-01-10",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1379,
+        "low": 1180,
+        "high": 1747
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-G5dIZ_32iFFGi",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-G5dIZ_436d7E0",
+      "date": "2027-01-10",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    }
+  ]
+}

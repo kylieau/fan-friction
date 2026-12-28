@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-26",
+  "results": [
+    {
+      "eventId": "2026-12-26-espn-vikings-401873147",
+      "metroId": "minneapolis",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "us-bank-stadium",
+      "homeTeamId": "vikings",
+      "home": {
+        "name": "Vikings",
+        "score": 10
+      },
+      "away": {
+        "name": "Commanders",
+        "score": 17
+      },
+      "attendance": 66896,
+      "capturedAt": "2026-12-28T18:55:05.115Z",
+      "duration": {
+        "minutes": 174,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    },
+    {
+      "eventId": "2026-12-26-espn-wild-401893001",
+      "metroId": "minneapolis",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "grand-casino-arena",
+      "homeTeamId": "wild",
+      "home": {
+        "name": "Wild",
+        "score": 2
+      },
+      "away": {
+        "name": "Winnipeg Jets",
+        "score": 3
+      },
+      "attendance": 18891,
+      "capturedAt": "2026-12-28T18:55:05.115Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "19:15"
+    }
+  ]
+}

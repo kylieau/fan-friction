@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-sacramento-kings-401910200",
+      "metroId": "sacramento",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "golden-1-center",
+      "homeTeamId": "sacramento-kings",
+      "home": {
+        "name": "Sac Kings",
+        "score": 117
+      },
+      "away": {
+        "name": "Jazz",
+        "score": 122
+      },
+      "attendance": 15552,
+      "capturedAt": "2026-12-28T18:55:03.356Z",
+      "duration": {
+        "minutes": 139,
+        "kind": "estimated"
+      },
+      "startedAt": "18:10"
+    }
+  ]
+}

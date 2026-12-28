@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-26",
+  "results": [
+    {
+      "eventId": "2026-12-26-espn-panthers-401892994",
+      "metroId": "miami",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "amerant-bank-arena",
+      "homeTeamId": "panthers",
+      "home": {
+        "name": "Panthers",
+        "score": 4
+      },
+      "away": {
+        "name": "Lightning",
+        "score": 1
+      },
+      "attendance": 19400,
+      "capturedAt": "2026-12-28T18:55:01.748Z",
+      "duration": {
+        "minutes": 155,
+        "kind": "estimated"
+      },
+      "startedAt": "18:08"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-nuggets-401910203",
+      "metroId": "denver",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ball-arena",
+      "homeTeamId": "nuggets",
+      "home": {
+        "name": "Nuggets",
+        "score": 125
+      },
+      "away": {
+        "name": "Pacers",
+        "score": 102
+      },
+      "attendance": 19820,
+      "capturedAt": "2026-12-28T18:55:09.681Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

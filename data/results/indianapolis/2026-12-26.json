@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-12-26",
+  "results": [
+    {
+      "eventId": "2026-12-26-espn-colts-401873145",
+      "metroId": "indianapolis",
+      "date": "2026-12-26",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lucas-oil-stadium",
+      "homeTeamId": "colts",
+      "home": {
+        "name": "Colts",
+        "score": 23
+      },
+      "away": {
+        "name": "Bengals",
+        "score": 41
+      },
+      "attendance": 66380,
+      "capturedAt": "2026-12-28T18:55:04.432Z",
+      "duration": {
+        "minutes": 183,
+        "kind": "estimated"
+      },
+      "startedAt": "16:32"
+    }
+  ]
+}

@@ -1,0 +1,1656 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "metroName": "Sacramento",
+  "timeZone": "America/Los_Angeles",
+  "capturedOn": "2026-12-28",
+  "capturedAt": "2026-12-28T18:52:40.821Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-28",
+    "through": "2027-01-11"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 15
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 38
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 10
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-28-espn-uc-davis-mbb-401911530",
+      "metroId": "sacramento",
+      "date": "2026-12-28",
+      "start": "18:00",
+      "kind": "game",
+      "title": "UC Davis vs. Pacific Union",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uc-davis-mbb",
+        "away": "pacific-union",
+        "awayOpponent": "pacific-union"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 980,
+        "low": 850,
+        "high": 1133,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-espn-sacramento-kings-401910218",
+      "metroId": "sacramento",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sac Kings vs. 76ers",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-1-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sacramento-kings",
+        "away": "sixers",
+        "awayOpponent": "76ers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14844,
+        "low": 14059,
+        "high": 15227,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-tm-G5vYZ_8UsOTFT",
+      "metroId": "sacramento",
+      "date": "2026-12-29",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsOTFT",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-30-tm-G5vYZ_8Us-La8",
+      "metroId": "sacramento",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8Us-La8",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-31-espn-sac-state-mbb-401917391",
+      "metroId": "sacramento",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Sacramento St vs. CSU Northridge",
+      "place": {
+        "type": "venue",
+        "venueId": "hornet-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sac-state-mbb",
+        "away": "csu-northridge",
+        "awayOpponent": "csu-northridge"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2498,
+        "low": 2383,
+        "high": 2570,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 4 games, 2026."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-G5vYZ_8Us-Ta9",
+      "metroId": "sacramento",
+      "date": "2026-12-31",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8Us-Ta9",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2026-12-31-espn-sacramento-kings-401910231",
+      "metroId": "sacramento",
+      "date": "2026-12-31",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Sac Kings vs. Nets",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-1-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sacramento-kings",
+        "away": "nets",
+        "awayOpponent": "nets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16006,
+        "low": 15168,
+        "high": 16006,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-G5vYZ_9MJAWqP",
+      "metroId": "sacramento",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Cozy Worldwide",
+      "officialTitle": "Cozy Worldwide NYE  21+",
+      "place": {
+        "type": "venue",
+        "venueId": "ace-of-spades"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Cozy Worldwide",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_9MJAWqP",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-G5vYZ_oCNJv0Q",
+      "metroId": "sacramento",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Turn The Beat: The Gloria Estefan Experience",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-sacramento"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Turn The Beat: The Gloria Estefan Experience",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_oCNJv0Q",
+      "expectedDraw": {
+        "count": 2500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-G5vYZ_8UsxLaN",
+      "metroId": "sacramento",
+      "date": "2027-01-01",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsxLaN",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2027-01-02-tm-G5vYZ_8UsN21v",
+      "metroId": "sacramento",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsN21v",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2027-01-02-espn-uc-davis-wbb-401920474",
+      "metroId": "sacramento",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UC Davis vs. Hawai'i",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uc-davis-wbb",
+        "away": "hawai-i",
+        "awayOpponent": "hawai-i"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 649,
+        "low": 642,
+        "high": 667,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-uc-davis-mbb-401911403",
+      "metroId": "sacramento",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "game",
+      "title": "UC Davis vs. Grand Canyon",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uc-davis-mbb",
+        "away": "gcu-mbb",
+        "awayOpponent": "grand-canyon"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1311,
+        "low": 1128,
+        "high": 1961,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-G5vYZ_o3osWFM",
+      "metroId": "sacramento",
+      "date": "2027-01-02",
+      "start": "18:11",
+      "kind": "game",
+      "title": "Stockton Thunder vs. Oceanside HC",
+      "place": {
+        "type": "venue",
+        "venueId": "adventist-health-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Stockton Thunder",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_o3osWFM"
+    },
+    {
+      "id": "2027-01-02-espn-sac-state-mbb-401917392",
+      "metroId": "sacramento",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sacramento St vs. Bakersfield",
+      "place": {
+        "type": "venue",
+        "venueId": "hornet-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sac-state-mbb",
+        "away": "bakersfield",
+        "awayOpponent": "bakersfield"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2498,
+        "low": 2383,
+        "high": 2570,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 4 games, 2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-G5vYZ_8UsNR1j",
+      "metroId": "sacramento",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsNR1j",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2027-01-03-tm-G5vYZ_8Us021c",
+      "metroId": "sacramento",
+      "date": "2027-01-03",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8Us021c",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2027-01-03-tm-G5vYZ_97AMqTz",
+      "metroId": "sacramento",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "kind": "game",
+      "title": "STOCKTON KINGS v AUSTIN SPURS",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-1-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Stockton Kings",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_97AMqTz"
+    },
+    {
+      "id": "2027-01-03-tm-G5vYZ_8Us0R1g",
+      "metroId": "sacramento",
+      "date": "2027-01-03",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8Us0R1g",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2027-01-05-espn-uc-davis-mbb-401911423",
+      "metroId": "sacramento",
+      "date": "2027-01-05",
+      "start": "18:00",
+      "kind": "game",
+      "title": "UC Davis vs. Hawai'i",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uc-davis-mbb",
+        "away": "hawai-i",
+        "awayOpponent": "hawai-i"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1274,
+        "low": 1172,
+        "high": 1370,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-espn-sacramento-kings-401910273",
+      "metroId": "sacramento",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sac Kings vs. Pistons",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-1-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sacramento-kings",
+        "away": "pistons",
+        "awayOpponent": "pistons"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 15013,
+        "low": 13457,
+        "high": 15741,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-tm-G5vYZ_oph6fHA",
+      "metroId": "sacramento",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Stockton Kings vs. Austin Spurs",
+      "place": {
+        "type": "venue",
+        "venueId": "adventist-health-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Stockton Kings",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_oph6fHA"
+    },
+    {
+      "id": "2027-01-05-tm-G5vYZ_8UsP21D",
+      "metroId": "sacramento",
+      "date": "2027-01-05",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsP21D",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2027-01-06-tm-G5vYZ_8UsPR51",
+      "metroId": "sacramento",
+      "date": "2027-01-06",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsPR51",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2027-01-07-tm-G5vYZ_8UsJ25J",
+      "metroId": "sacramento",
+      "date": "2027-01-07",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsJ25J",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2027-01-07-espn-sac-state-wbb-401921603",
+      "metroId": "sacramento",
+      "date": "2027-01-07",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Sacramento St vs. UC Irvine",
+      "place": {
+        "type": "venue",
+        "venueId": "hornet-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sac-state-wbb",
+        "away": "uc-irvine",
+        "awayOpponent": "uc-irvine"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 509,
+        "low": 433,
+        "high": 831,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 5 games, 2026."
+      }
+    },
+    {
+      "id": "2027-01-07-espn-sacramento-kings-401910290",
+      "metroId": "sacramento",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sac Kings vs. Bulls",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-1-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sacramento-kings",
+        "away": "bulls",
+        "awayOpponent": "bulls"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14968,
+        "low": 13417,
+        "high": 15694,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-tm-G5vYZ_8UsJT5H",
+      "metroId": "sacramento",
+      "date": "2027-01-07",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsJT5H",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2027-01-08-espn-sacramento-kings-401910298",
+      "metroId": "sacramento",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Sac Kings vs. Knicks",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-1-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sacramento-kings",
+        "away": "knicks",
+        "awayOpponent": "knicks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14132,
+        "low": 13950,
+        "high": 15293,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 11 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-1A9ZkffGkdZ7Lql",
+      "metroId": "sacramento",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Tahoe Knight Monsters vs. Tulsa Oilers",
+      "place": {
+        "type": "venue",
+        "venueId": "tahoe-blue-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Tahoe Knight Monsters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkdZ7Lql",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-08-tm-G5vYZ_33jQQo4",
+      "metroId": "sacramento",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Styx",
+      "officialTitle": "Styx with Blue Oyster Cult and Asia Featuring John Payne",
+      "place": {
+        "type": "venue",
+        "venueId": "thunder-valley-venue"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Styx",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_33jQQo4",
+      "expectedDraw": {
+        "count": 4500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-G5vYZ_8UsE2GA",
+      "metroId": "sacramento",
+      "date": "2027-01-08",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsE2GA",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2027-01-08-tm-G5vYZ_CMhgoJk",
+      "metroId": "sacramento",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "kind": "show",
+      "title": "The Taylor Party: Taylor Night",
+      "officialTitle": "The Taylor Party 18+",
+      "place": {
+        "type": "venue",
+        "venueId": "ace-of-spades"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "The Taylor Party: Taylor Night",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_CMhgoJk",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-espn-sac-state-wbb-401921604",
+      "metroId": "sacramento",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Sacramento St vs. UC San Diego",
+      "place": {
+        "type": "venue",
+        "venueId": "hornet-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sac-state-wbb",
+        "away": "uc-san-diego",
+        "awayOpponent": "uc-san-diego"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 356,
+        "low": 335,
+        "high": 383,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-G5vYZ_8UsERG2",
+      "metroId": "sacramento",
+      "date": "2027-01-09",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsERG2",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2027-01-09-espn-uc-davis-wbb-401920476",
+      "metroId": "sacramento",
+      "date": "2027-01-09",
+      "start": "16:00",
+      "kind": "game",
+      "title": "UC Davis vs. Grand Canyon",
+      "place": {
+        "type": "venue",
+        "venueId": "university-credit-union-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uc-davis-wbb",
+        "away": "gcu-wbb",
+        "awayOpponent": "grand-canyon"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 606,
+        "low": 600,
+        "high": 624,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-1A9ZkffGkdZA2qS",
+      "metroId": "sacramento",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Tahoe Knight Monsters vs. Tulsa Oilers",
+      "place": {
+        "type": "venue",
+        "venueId": "tahoe-blue-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Tahoe Knight Monsters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkdZA2qS",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-09-tm-G5vYZ_8UsI2Gj",
+      "metroId": "sacramento",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsI2Gj",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2027-01-09-tm-G5vYZ_fN8TST_",
+      "metroId": "sacramento",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Jim Gaffigan: Still Fighting It",
+      "place": {
+        "type": "venue",
+        "venueId": "thunder-valley-venue"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Jim Gaffigan",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_fN8TST_"
+    },
+    {
+      "id": "2027-01-10-tm-G5vYZ_8UsIRG-",
+      "metroId": "sacramento",
+      "date": "2027-01-10",
+      "start": "13:30",
+      "kind": "special",
+      "title": "The Outsiders (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "safe-credit-union-performing-arts-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Outsiders (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "G5vYZ_8UsIRG-",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2027-01-10-sa-hornetsports-com-16919",
+      "metroId": "sacramento",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Sacramento State vs. Alaska Anchorage",
+      "place": {
+        "type": "venue",
+        "venueId": "sac-state-nest"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "gymnastics",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-10-tm-1A9ZkffGkdZARrd",
+      "metroId": "sacramento",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Tahoe Knight Monsters vs. Tulsa Oilers",
+      "place": {
+        "type": "venue",
+        "venueId": "tahoe-blue-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Tahoe Knight Monsters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkdZARrd",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-10-espn-sacramento-kings-401910312",
+      "metroId": "sacramento",
+      "date": "2027-01-10",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Sac Kings vs. Hornets",
+      "place": {
+        "type": "venue",
+        "venueId": "golden-1-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "sacramento-kings",
+        "away": "hornets",
+        "awayOpponent": "hornets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14029,
+        "low": 13740,
+        "high": 14528,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 4 games, 2025–2026."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-28-espn-uc-davis-mbb-401911530",
+      "date": "2026-12-28",
+      "start": "18:00",
+      "draw": {
+        "count": 980,
+        "low": 850,
+        "high": 1133
+      }
+    },
+    {
+      "eventId": "2026-12-29-espn-sacramento-kings-401910218",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14844,
+        "low": 14059,
+        "high": 15227
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-G5vYZ_8UsOTFT",
+      "date": "2026-12-29",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-G5vYZ_8Us-La8",
+      "date": "2026-12-30",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2026-12-31-espn-sac-state-mbb-401917391",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2498,
+        "low": 2383,
+        "high": 2570
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-G5vYZ_8Us-Ta9",
+      "date": "2026-12-31",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-31-espn-sacramento-kings-401910231",
+      "date": "2026-12-31",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16006,
+        "low": 15168,
+        "high": 16006
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-G5vYZ_9MJAWqP",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-G5vYZ_oCNJv0Q",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2500
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-G5vYZ_8UsxLaN",
+      "date": "2027-01-01",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-02-tm-G5vYZ_8UsN21v",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-uc-davis-wbb-401920474",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 649,
+        "low": 642,
+        "high": 667
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-uc-davis-mbb-401911403",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1311,
+        "low": 1128,
+        "high": 1961
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-G5vYZ_o3osWFM",
+      "date": "2027-01-02",
+      "start": "18:11",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-sac-state-mbb-401917392",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2498,
+        "low": 2383,
+        "high": 2570
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-G5vYZ_8UsNR1j",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-G5vYZ_8Us021c",
+      "date": "2027-01-03",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-G5vYZ_97AMqTz",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-G5vYZ_8Us0R1g",
+      "date": "2027-01-03",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-uc-davis-mbb-401911423",
+      "date": "2027-01-05",
+      "start": "18:00",
+      "read": {
+        "rating": 2.3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1274,
+        "low": 1172,
+        "high": 1370
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-sacramento-kings-401910273",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Moderate",
+        "why": "Austin Spurs at Stockton Kings 45 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15013,
+        "low": 13457,
+        "high": 15741
+      }
+    },
+    {
+      "eventId": "2027-01-05-tm-G5vYZ_oph6fHA",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Moderate",
+        "why": "Pistons at Sac Kings 45 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-05-tm-G5vYZ_8UsP21D",
+      "date": "2027-01-05",
+      "start": "19:30",
+      "read": {
+        "rating": 2.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-06-tm-G5vYZ_8UsPR51",
+      "date": "2027-01-06",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-07-tm-G5vYZ_8UsJ25J",
+      "date": "2027-01-07",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-sac-state-wbb-401921603",
+      "date": "2027-01-07",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 509,
+        "low": 433,
+        "high": 831
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-sacramento-kings-401910290",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14968,
+        "low": 13417,
+        "high": 15694
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-G5vYZ_8UsJT5H",
+      "date": "2027-01-07",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-espn-sacramento-kings-401910298",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14132,
+        "low": 13950,
+        "high": 15293
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-1A9ZkffGkdZ7Lql",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-G5vYZ_33jQQo4",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4500
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-G5vYZ_8UsE2GA",
+      "date": "2027-01-08",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-G5vYZ_CMhgoJk",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-sac-state-wbb-401921604",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "draw": {
+        "count": 356,
+        "low": 335,
+        "high": 383
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-G5vYZ_8UsERG2",
+      "date": "2027-01-09",
+      "start": "13:30"
+    },
+    {
+      "eventId": "2027-01-09-espn-uc-davis-wbb-401920476",
+      "date": "2027-01-09",
+      "start": "16:00",
+      "draw": {
+        "count": 606,
+        "low": 600,
+        "high": 624
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-1A9ZkffGkdZA2qS",
+      "date": "2027-01-09",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-09-tm-G5vYZ_8UsI2Gj",
+      "date": "2027-01-09",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-09-tm-G5vYZ_fN8TST_",
+      "date": "2027-01-09",
+      "start": "20:00"
+    },
+    {
+      "eventId": "2027-01-10-tm-G5vYZ_8UsIRG-",
+      "date": "2027-01-10",
+      "start": "13:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-10-sa-hornetsports-com-16919",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-1A9ZkffGkdZARrd",
+      "date": "2027-01-10",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2027-01-10-espn-sacramento-kings-401910312",
+      "date": "2027-01-10",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14029,
+        "low": 13740,
+        "high": 14528
+      }
+    }
+  ]
+}

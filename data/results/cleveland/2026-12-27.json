@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-cavaliers-401910196",
+      "metroId": "cleveland",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rocket-arena",
+      "homeTeamId": "cavaliers",
+      "home": {
+        "name": "Cavaliers",
+        "score": 123
+      },
+      "away": {
+        "name": "Wizards",
+        "score": 104
+      },
+      "attendance": 19432,
+      "capturedAt": "2026-12-28T18:55:02.204Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "18:10"
+    }
+  ]
+}

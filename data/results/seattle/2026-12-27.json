@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-ht-everett-silvertips-1023455",
+      "metroId": "seattle",
+      "date": "2026-12-27",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "angel-of-the-winds-arena",
+      "homeTeamId": "everett-silvertips",
+      "home": {
+        "name": "Silvertips",
+        "score": 2
+      },
+      "away": {
+        "name": "Oil Kings",
+        "score": 6
+      },
+      "attendance": 8016,
+      "capturedAt": "2026-12-28T18:54:57.205Z"
+    },
+    {
+      "eventId": "2026-12-27-ht-seattle-thunderbirds-1023460",
+      "metroId": "seattle",
+      "date": "2026-12-27",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "accesso-showare-center",
+      "homeTeamId": "seattle-thunderbirds",
+      "home": {
+        "name": "Thunderbirds",
+        "score": 4
+      },
+      "away": {
+        "name": "Chiefs",
+        "score": 1
+      },
+      "attendance": 4188,
+      "capturedAt": "2026-12-28T18:54:57.205Z"
+    },
+    {
+      "eventId": "2026-12-27-ht-seattle-torrent-397",
+      "metroId": "seattle",
+      "date": "2026-12-27",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "climate-pledge-arena",
+      "homeTeamId": "seattle-torrent",
+      "home": {
+        "name": "Torrent",
+        "score": 2
+      },
+      "away": {
+        "name": "Frost",
+        "score": 4
+      },
+      "attendance": 12458,
+      "capturedAt": "2026-12-28T18:54:57.205Z"
+    }
+  ]
+}

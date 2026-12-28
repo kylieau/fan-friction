@@ -87,6 +87,18 @@
       "code": 2,
       "precipProbability": 6,
       "precipMm": 0
+    },
+    {
+      "metroId": "edmonton",
+      "venueId": "city",
+      "date": "2027-01-05",
+      "basis": "forecast",
+      "capturedAt": "2026-12-28T18:45:17.703Z",
+      "feelsLikeHighF": 7.7,
+      "feelsLikeLowF": 3.9,
+      "code": 45,
+      "precipProbability": 4,
+      "precipMm": 0
     }
   ]
 }

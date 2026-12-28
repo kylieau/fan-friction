@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-devils-401893009",
+      "metroId": "new-york",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "prudential-center",
+      "homeTeamId": "devils",
+      "home": {
+        "name": "Devils",
+        "score": 1
+      },
+      "away": {
+        "name": "Bruins",
+        "score": 4
+      },
+      "attendance": 16707,
+      "capturedAt": "2026-12-28T18:54:57.581Z",
+      "duration": {
+        "minutes": 150,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-27-espn-islanders-401893010",
+      "metroId": "new-york",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ubs-arena",
+      "homeTeamId": "islanders",
+      "home": {
+        "name": "Islanders",
+        "score": 2
+      },
+      "away": {
+        "name": "Senators",
+        "score": 1
+      },
+      "attendance": 17345,
+      "capturedAt": "2026-12-28T18:54:57.581Z",
+      "duration": {
+        "minutes": 159,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-27-espn-knicks-401910198",
+      "metroId": "new-york",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "madison-square-garden",
+      "homeTeamId": "knicks",
+      "home": {
+        "name": "Knicks",
+        "score": 115
+      },
+      "away": {
+        "name": "Nets",
+        "score": 106
+      },
+      "attendance": 19812,
+      "capturedAt": "2026-12-28T18:54:57.581Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "18:11"
+    },
+    {
+      "eventId": "2026-12-27-espn-ny-jets-401873151",
+      "metroId": "new-york",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "metlife-stadium",
+      "homeTeamId": "ny-jets",
+      "home": {
+        "name": "Jets",
+        "score": 34
+      },
+      "away": {
+        "name": "Patriots",
+        "score": 0
+      },
+      "attendance": 73882,
+      "capturedAt": "2026-12-28T18:54:57.581Z",
+      "duration": {
+        "minutes": 174,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-cowboys-401873154",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "att-stadium",
+      "homeTeamId": "cowboys",
+      "home": {
+        "name": "Cowboys",
+        "score": 24
+      },
+      "away": {
+        "name": "Jaguars",
+        "score": 30
+      },
+      "attendance": 90192,
+      "capturedAt": "2026-12-28T18:54:59.541Z",
+      "duration": {
+        "minutes": 193,
+        "kind": "estimated"
+      },
+      "startedAt": "20:22"
+    }
+  ]
+}

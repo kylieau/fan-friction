@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "kansas-city",
+  "date": "2027-01-12",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "kansas-city",
+      "venueId": "city",
+      "date": "2027-01-12",
+      "basis": "forecast",
+      "capturedAt": "2026-12-28T18:42:03.134Z",
+      "feelsLikeHighF": 35.2,
+      "feelsLikeLowF": 28.5,
+      "code": 85,
+      "precipProbability": 16,
+      "precipMm": 1.8
+    }
+  ]
+}

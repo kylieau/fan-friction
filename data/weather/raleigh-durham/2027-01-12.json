@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2027-01-12",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "raleigh-durham",
+      "venueId": "city",
+      "date": "2027-01-12",
+      "basis": "forecast",
+      "capturedAt": "2026-12-28T18:46:11.836Z",
+      "feelsLikeHighF": 58.8,
+      "feelsLikeLowF": 48.9,
+      "code": 61,
+      "precipProbability": 19,
+      "precipMm": 2.5
+    }
+  ]
+}

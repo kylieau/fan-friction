@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-pistons-401910201",
+      "metroId": "detroit",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "pistons",
+      "home": {
+        "name": "Pistons",
+        "score": 104
+      },
+      "away": {
+        "name": "Blazers",
+        "score": 97
+      },
+      "attendance": 20178,
+      "capturedAt": "2026-12-28T18:55:00.005Z",
+      "duration": {
+        "minutes": 139,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    }
+  ]
+}

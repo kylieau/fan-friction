@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-27",
+  "results": [
+    {
+      "eventId": "2026-12-27-espn-raptors-905-401914726",
+      "metroId": "toronto",
+      "date": "2026-12-27",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mississauga-sports-centre",
+      "homeTeamId": "raptors-905",
+      "home": {
+        "name": "Raptors 905",
+        "score": 129
+      },
+      "away": {
+        "name": "Charge",
+        "score": 105
+      },
+      "attendance": 3917,
+      "capturedAt": "2026-12-28T18:55:04.648Z",
+      "duration": {
+        "minutes": 134,
+        "kind": "estimated"
+      },
+      "startedAt": "19:32"
+    },
+    {
+      "eventId": "2026-12-27-ht-marlies-1029562",
+      "metroId": "toronto",
+      "date": "2026-12-27",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "scotiabank-arena",
+      "homeTeamId": "marlies",
+      "home": {
+        "name": "Marlies",
+        "score": 4
+      },
+      "away": {
+        "name": "Senators",
+        "score": 5
+      },
+      "attendance": 14636,
+      "note": "OT",
+      "capturedAt": "2026-12-28T18:55:04.649Z"
+    }
+  ]
+}
