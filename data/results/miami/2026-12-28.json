@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-espn-panthers-401893014",
+      "metroId": "miami",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "amerant-bank-arena",
+      "homeTeamId": "panthers",
+      "home": {
+        "name": "Panthers",
+        "score": 3
+      },
+      "away": {
+        "name": "Predators",
+        "score": 2
+      },
+      "attendance": 19753,
+      "note": "OT",
+      "capturedAt": "2026-12-29T16:35:38.115Z",
+      "duration": {
+        "minutes": 164,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

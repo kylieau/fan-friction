@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-espn-uw-mbb-401924726",
+      "metroId": "seattle",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "alaska-airlines-arena",
+      "homeTeamId": "uw-mbb",
+      "home": {
+        "name": "Washington",
+        "score": 85
+      },
+      "away": {
+        "name": "Cornell",
+        "score": 64
+      },
+      "attendance": 5976,
+      "capturedAt": "2026-12-29T16:35:34.364Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "22:02"
+    }
+  ]
+}

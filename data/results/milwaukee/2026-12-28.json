@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-ht-milwaukee-admirals-1029567",
+      "metroId": "milwaukee",
+      "date": "2026-12-28",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "uwm-panther-arena",
+      "homeTeamId": "milwaukee-admirals",
+      "home": {
+        "name": "Admirals",
+        "score": 7
+      },
+      "away": {
+        "name": "IceHogs",
+        "score": 1
+      },
+      "attendance": 7512,
+      "capturedAt": "2026-12-29T16:35:36.735Z"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-espn-stanford-wbb-401915990",
+      "metroId": "bay-area",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "maples-pavilion",
+      "homeTeamId": "stanford-wbb",
+      "home": {
+        "name": "Stanford",
+        "score": 52
+      },
+      "away": {
+        "name": "Cal Poly",
+        "score": 39
+      },
+      "attendance": 2428,
+      "capturedAt": "2026-12-29T16:35:35.571Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "17:02"
+    }
+  ]
+}

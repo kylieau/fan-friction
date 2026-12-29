@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "philadelphia",
   "teamId": "drexel-mbb",
-  "collectedOn": "2026-12-23",
+  "collectedOn": "2026-12-29",
   "games": [
     {
       "teamId": "drexel-mbb",
@@ -540,6 +540,17 @@
       "opponent": "Norfolk St.",
       "venueId": "daskalakis-athletic-center",
       "attendance": 907,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "drexel-mbb",
+      "season": 2027,
+      "date": "2026-12-28",
+      "start": null,
+      "opponent": "Cairn",
+      "venueId": "daskalakis-athletic-center",
+      "attendance": 817,
       "kind": "announced",
       "sourceId": "sidearm"
     }

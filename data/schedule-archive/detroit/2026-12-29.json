@@ -1,0 +1,2599 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "metroName": "Detroit",
+  "timeZone": "America/Detroit",
+  "capturedOn": "2026-12-29",
+  "capturedAt": "2026-12-29T16:31:25.876Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-29",
+    "through": "2027-01-12"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 19
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 57
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 6
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-29-espn-michigan-wbb-401921857",
+      "metroId": "detroit",
+      "date": "2026-12-29",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Michigan Wolverines vs. Michigan St",
+      "broadcast": "FS1",
+      "place": {
+        "type": "venue",
+        "venueId": "crisler-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "michigan-wbb",
+        "away": "michigan-st",
+        "awayOpponent": "michigan-st"
+      },
+      "rank": {
+        "home": 2
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4835,
+        "low": 4563,
+        "high": 5365,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 11 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-tm-Z7r9jZ1AAAV7z",
+      "metroId": "detroit",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Toledo Rockets Womens Basketball vs. Saginaw Valley State Cardinals Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "savage-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Toledo Rockets Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAV7z",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-29-tm-Z7r9jZ1A70N-k",
+      "metroId": "detroit",
+      "date": "2026-12-29",
+      "start": "19:15",
+      "kind": "game",
+      "title": "Toledo Walleye vs. Bloomington Bison",
+      "place": {
+        "type": "venue",
+        "venueId": "huntington-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Toledo Walleye",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70N-k",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-30-espn-michigan-mbb-401925736",
+      "metroId": "detroit",
+      "date": "2026-12-30",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Michigan Wolverines vs. Toledo",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "crisler-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "michigan-mbb",
+        "away": "toledo",
+        "awayOpponent": "toledo"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 11195,
+        "low": 10618,
+        "high": 11195,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-espn-detroit-mercy-mbb-401919215",
+      "metroId": "detroit",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Detroit Mercy vs. Milwaukee",
+      "place": {
+        "type": "venue",
+        "venueId": "calihan-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "detroit-mercy-mbb",
+        "away": "uwm-mbb",
+        "awayOpponent": "milwaukee"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1024,
+        "low": 989,
+        "high": 1147,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-espn-pistons-401910220",
+      "metroId": "detroit",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pistons vs. Pelicans",
+      "place": {
+        "type": "venue",
+        "venueId": "little-caesars-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pistons",
+        "away": "pelicans",
+        "awayOpponent": "pelicans"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18452,
+        "low": 18389,
+        "high": 18722,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-tm-Z7r9jZ1AAApbM",
+      "metroId": "detroit",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Canadian Brass",
+      "place": {
+        "type": "venue",
+        "venueId": "fisher-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Canadian Brass",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAApbM",
+      "expectedDraw": {
+        "count": 2089,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-30-tm-vvG1OZ_Gl4s_DX",
+      "metroId": "detroit",
+      "date": "2026-12-30",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Saginaw Spirit vs. Windsor Spitfires",
+      "place": {
+        "type": "venue",
+        "venueId": "dow-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Saginaw Spirit",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1OZ_Gl4s_DX",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-31-sa-detroittitans-com-6804",
+      "metroId": "detroit",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Detroit Mercy vs. Robert Morris",
+      "place": {
+        "type": "venue",
+        "venueId": "calihan-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "detroit-mercy-wbb",
+        "away": "Robert Morris",
+        "awayOpponent": "robert-morris"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 595,
+        "low": 435,
+        "high": 979,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 9 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-espn-red-wings-401893036",
+      "metroId": "detroit",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Red Wings vs. Hurricanes",
+      "broadcast": "CARNHL",
+      "place": {
+        "type": "venue",
+        "venueId": "little-caesars-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "red-wings",
+        "away": "hurricanes",
+        "awayOpponent": "hurricanes"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18064,
+        "low": 18064,
+        "high": 18064,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1AAv9qV",
+      "metroId": "detroit",
+      "date": "2026-12-31",
+      "start": "14:05",
+      "kind": "game",
+      "title": "Windsor Spitfires vs. Saginaw Spirit",
+      "place": {
+        "type": "venue",
+        "venueId": "wfcu-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "other"
+      },
+      "performer": "Windsor Spitfires",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAv9qV"
+    },
+    {
+      "id": "2026-12-31-tm-vv1AFZkfIGkdj-9Fy",
+      "metroId": "detroit",
+      "date": "2026-12-31",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+      "place": {
+        "type": "venue",
+        "venueId": "huntington-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Family"
+      },
+      "performer": "Harlem Globetrotters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AFZkfIGkdj-9Fy"
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1A70Jav",
+      "metroId": "detroit",
+      "date": "2026-12-31",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Kalamazoo Wings vs. Toledo Walleye",
+      "place": {
+        "type": "venue",
+        "venueId": "wings-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kalamazoo Wings",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70Jav",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1A7J6qZ",
+      "metroId": "detroit",
+      "date": "2026-12-31",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Grand Rapids Griffins vs. Milwaukee Admirals",
+      "place": {
+        "type": "venue",
+        "venueId": "van-andel-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Grand Rapids Griffins",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6qZ"
+    },
+    {
+      "id": "2026-12-31-tm-vv1FOZ_p3eFoZdC1v",
+      "metroId": "detroit",
+      "date": "2026-12-31",
+      "start": "19:00",
+      "kind": "special",
+      "title": "New Year's Eve Comedy Jam",
+      "place": {
+        "type": "venue",
+        "venueId": "fox-theatre-detroit"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Cedric The Entertainer",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1FOZ_p3eFoZdC1v"
+    },
+    {
+      "id": "2026-12-31-tm-rZ7HnEZ1A473aS",
+      "metroId": "detroit",
+      "date": "2026-12-31",
+      "start": "22:00",
+      "kind": "special",
+      "title": "NYE DESPEDIDA DE AÑO",
+      "place": {
+        "type": "venue",
+        "venueId": "the-crofoot"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "NYE DESPEDIDA DE AÑO",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1A473aS"
+    },
+    {
+      "id": "2027-01-01-tm-Z7r9jZ1AAv3ot",
+      "metroId": "detroit",
+      "date": "2027-01-01",
+      "start": "18:30",
+      "kind": "show",
+      "title": "Greensky Bluegrass",
+      "place": {
+        "type": "venue",
+        "venueId": "wings-event-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Greensky Bluegrass",
+      "act": true,
+      "performerIds": [
+        "K8vZ917GiAV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAv3ot",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 6323,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vv17OZ_oGkl6WBdO",
+      "metroId": "detroit",
+      "date": "2027-01-01",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Grand Rapids Gold vs. Windy City Bulls",
+      "place": {
+        "type": "venue",
+        "venueId": "van-andel-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Grand Rapids Gold",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17OZ_oGkl6WBdO",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-01-tm-Z7r9jZ1A70N-6",
+      "metroId": "detroit",
+      "date": "2027-01-01",
+      "start": "19:15",
+      "kind": "game",
+      "title": "Toledo Walleye vs. Kalamazoo Wings",
+      "place": {
+        "type": "venue",
+        "venueId": "huntington-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Toledo Walleye",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70N-6",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-01-espn-pistons-401910236",
+      "metroId": "detroit",
+      "date": "2027-01-01",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Pistons vs. Magic",
+      "place": {
+        "type": "venue",
+        "venueId": "little-caesars-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pistons",
+        "away": "magic",
+        "awayOpponent": "magic"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20787,
+        "low": 20565,
+        "high": 20787,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in January: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-michigan-mbb-401921895",
+      "metroId": "detroit",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Michigan Wolverines vs. Washington",
+      "broadcast": "Fox",
+      "place": {
+        "type": "venue",
+        "venueId": "crisler-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "michigan-mbb",
+        "away": "uw-mbb",
+        "awayOpponent": "washington"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 10750,
+        "low": 10552,
+        "high": 10973,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1AAZYfI",
+      "metroId": "detroit",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Central Michigan Chippewas Mens Basketball vs. Toledo Rockets Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "mcguirk-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Central Michigan Chippewas Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZYfI",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-espn-red-wings-401893047",
+      "metroId": "detroit",
+      "date": "2027-01-02",
+      "start": "15:30",
+      "kind": "game",
+      "title": "Red Wings vs. Oilers",
+      "broadcast": "DSN",
+      "place": {
+        "type": "venue",
+        "venueId": "little-caesars-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "red-wings",
+        "away": "oilers",
+        "awayOpponent": "oilers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18247,
+        "low": 18247,
+        "high": 18247,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1AAv3oY",
+      "metroId": "detroit",
+      "date": "2027-01-02",
+      "start": "18:30",
+      "kind": "show",
+      "title": "Greensky Bluegrass",
+      "place": {
+        "type": "venue",
+        "venueId": "wings-event-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Greensky Bluegrass",
+      "act": true,
+      "performerIds": [
+        "K8vZ917GiAV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAv3oY",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 6323,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vv17OZ_oGkl6T1dt",
+      "metroId": "detroit",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Grand Rapids Gold vs. Windy City Bulls",
+      "place": {
+        "type": "venue",
+        "venueId": "van-andel-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Grand Rapids Gold",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17OZ_oGkl6T1dt",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1A7Pzub",
+      "metroId": "detroit",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Flint Firebirds vs. Windsor Spitfires",
+      "place": {
+        "type": "venue",
+        "venueId": "dort-financial-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Flint Firebirds",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Pzub",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1OZ_Gl4C_zM",
+      "metroId": "detroit",
+      "date": "2027-01-02",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Saginaw Spirit vs. Sarnia Sting",
+      "place": {
+        "type": "venue",
+        "venueId": "dow-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Saginaw Spirit",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1OZ_Gl4C_zM",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-02-tm-LvZ18Qntn9Wjldp3Nu8UO",
+      "metroId": "detroit",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "kind": "show",
+      "title": "R&B ONLY",
+      "officialTitle": "R&B ONLY LIVE",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-detroit"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "R&B ONLY",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Qntn9Wjldp3Nu8UO",
+      "expectedDraw": {
+        "count": 2888,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-03-espn-detroit-mercy-mbb-401919220",
+      "metroId": "detroit",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Detroit Mercy vs. Green Bay",
+      "place": {
+        "type": "venue",
+        "venueId": "calihan-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "detroit-mercy-mbb",
+        "away": "green-bay",
+        "awayOpponent": "green-bay"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1344,
+        "low": 1251,
+        "high": 1580,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vv16FZkfN0JZA5761C",
+      "metroId": "detroit",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+      "place": {
+        "type": "venue",
+        "venueId": "van-andel-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Family"
+      },
+      "performer": "Harlem Globetrotters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv16FZkfN0JZA5761C"
+    },
+    {
+      "id": "2027-01-03-sa-detroittitans-com-6805",
+      "metroId": "detroit",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Detroit Mercy vs. IU Indy (DH)",
+      "place": {
+        "type": "venue",
+        "venueId": "calihan-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "detroit-mercy-wbb",
+        "away": "IU Indy (DH)",
+        "awayOpponent": "iu-indy-dh-"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 335,
+        "low": 314,
+        "high": 524,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1A7Pzu_",
+      "metroId": "detroit",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Flint Firebirds vs. Kitchener Rangers",
+      "place": {
+        "type": "venue",
+        "venueId": "dort-financial-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Flint Firebirds",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Pzu_",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1AAAV7y",
+      "metroId": "detroit",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Toledo Rockets Womens Basketball vs. Kent State Golden Flashes Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "savage-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Toledo Rockets Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAV7y",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-05-tm-vv17OZ_oGklFZQdm",
+      "metroId": "detroit",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Grand Rapids Gold vs. Long Island Nets",
+      "place": {
+        "type": "venue",
+        "venueId": "van-andel-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Grand Rapids Gold",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17OZ_oGklFZQdm",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-05-tm-Z7r9jZ1AA7pp7",
+      "metroId": "detroit",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Toledo Rockets Mens Basketball vs. Miami of Ohio Redhawks Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "savage-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Toledo Rockets Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7pp7",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-05-tm-Z7r9jZ1AAAA33",
+      "metroId": "detroit",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Central Michigan Chippewas Mens Basketball vs. Bowling Green Falcons Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "mcguirk-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Central Michigan Chippewas Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAA33",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-06-espn-motor-city-cruise-401914784",
+      "metroId": "detroit",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Cruise vs. Charge",
+      "place": {
+        "type": "venue",
+        "venueId": "wayne-state-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "motor-city-cruise",
+        "away": "charge",
+        "awayOpponent": "charge"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 681,
+        "low": 616,
+        "high": 822,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-tm-vv17OZ_oGklFvQdV",
+      "metroId": "detroit",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Grand Rapids Gold vs. College Park Skyhawks",
+      "place": {
+        "type": "venue",
+        "venueId": "van-andel-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Grand Rapids Gold",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17OZ_oGklFvQdV",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-06-tm-Z7r9jZ1A70tjf",
+      "metroId": "detroit",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Kalamazoo Wings vs. Fort Wayne Komets",
+      "place": {
+        "type": "venue",
+        "venueId": "wings-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kalamazoo Wings",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70tjf",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-06-tm-vvG1OZ_52PatM5",
+      "metroId": "detroit",
+      "date": "2027-01-06",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Chanté Moore",
+      "place": {
+        "type": "venue",
+        "venueId": "sound-board-motorcity"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Chanté Moore",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1OZ_52PatM5",
+      "expectedDraw": {
+        "count": 2405,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-07-espn-michigan-wbb-401922082",
+      "metroId": "detroit",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Michigan Wolverines vs. Ohio State Buckeyes",
+      "broadcast": "NBCSN",
+      "place": {
+        "type": "venue",
+        "venueId": "crisler-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "michigan-wbb",
+        "away": "osu-wbb",
+        "awayOpponent": "ohio-state"
+      },
+      "rank": {
+        "home": 2,
+        "away": 17
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4043,
+        "low": 3884,
+        "high": 4742,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-espn-red-wings-401893086",
+      "metroId": "detroit",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Red Wings vs. Mammoth",
+      "broadcast": "Utah 16",
+      "place": {
+        "type": "venue",
+        "venueId": "little-caesars-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "red-wings",
+        "away": "utah-mammoth",
+        "awayOpponent": "mammoth"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18247,
+        "low": 17508,
+        "high": 18247,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-sa-detroittitans-com-6807",
+      "metroId": "detroit",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Detroit Mercy vs. Milwaukee",
+      "place": {
+        "type": "venue",
+        "venueId": "calihan-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "detroit-mercy-wbb",
+        "away": "Milwaukee",
+        "awayOpponent": "milwaukee"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 395,
+        "low": 384,
+        "high": 451,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-tm-vvG1OZ_Gl42_zT",
+      "metroId": "detroit",
+      "date": "2027-01-07",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Saginaw Spirit vs. Kingston Frontenacs",
+      "place": {
+        "type": "venue",
+        "venueId": "dow-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Saginaw Spirit",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1OZ_Gl42_zT",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-08-espn-motor-city-cruise-401914791",
+      "metroId": "detroit",
+      "date": "2027-01-08",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Cruise vs. Go-Go",
+      "place": {
+        "type": "venue",
+        "venueId": "wayne-state-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "motor-city-cruise",
+        "away": "capital-city-go-go",
+        "awayOpponent": "go-go"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1128,
+        "low": 1121,
+        "high": 1220,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vv17OZ_oGklFendz",
+      "metroId": "detroit",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Grand Rapids Gold vs. College Park Skyhawks",
+      "place": {
+        "type": "venue",
+        "venueId": "van-andel-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Grand Rapids Gold",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17OZ_oGklFendz",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1A7PzuO",
+      "metroId": "detroit",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Flint Firebirds vs. Kingston Frontenacs",
+      "place": {
+        "type": "venue",
+        "venueId": "dort-financial-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Flint Firebirds",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PzuO",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1AA7ppe",
+      "metroId": "detroit",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Toledo Rockets Mens Basketball vs. Buffalo Bulls Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "savage-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Toledo Rockets Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7ppe",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-08-espn-michigan-mbb-401921907",
+      "metroId": "detroit",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Michigan Wolverines vs. Purdue",
+      "broadcast": "Fox",
+      "place": {
+        "type": "venue",
+        "venueId": "crisler-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "michigan-mbb",
+        "away": "purdue",
+        "awayOpponent": "purdue"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 11027,
+        "low": 10400,
+        "high": 11027,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 7 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-1A8ZkffGkdAa0Wl",
+      "metroId": "detroit",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Marianas Trench",
+      "place": {
+        "type": "venue",
+        "venueId": "colosseum-caesars-windsor"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Marianas Trench",
+      "act": true,
+      "performerIds": [
+        "K8vZ917GxvV",
+        "K8vZ917_r07"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A8ZkffGkdAa0Wl",
+      "expectedDraw": {
+        "count": 5000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vvG1OZ_1EFShc4",
+      "metroId": "detroit",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "kind": "show",
+      "title": "KATSEYE",
+      "officialTitle": "KATSEYE: THE WILDWORLD TOUR",
+      "place": {
+        "type": "venue",
+        "venueId": "little-caesars-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "KATSEYE",
+      "act": true,
+      "performerIds": [
+        "K8vZ917q517"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1OZ_1EFShc4",
+      "expectedDraw": {
+        "count": 11124,
+        "note": "57% of the building's listed size (no concert figure on file), the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-mgoblue-com-31007",
+      "metroId": "detroit",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Michigan vs. Wisconsin",
+      "place": {
+        "type": "venue",
+        "venueId": "crisler-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "wrestling",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1AAAVAZ",
+      "metroId": "detroit",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Toledo Rockets Womens Basketball vs. Akron Zips Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "savage-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Toledo Rockets Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAVAZ",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-09-espn-red-wings-401893107",
+      "metroId": "detroit",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Red Wings vs. Bruins",
+      "broadcast": "DSN",
+      "place": {
+        "type": "venue",
+        "venueId": "little-caesars-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "red-wings",
+        "away": "bruins",
+        "awayOpponent": "bruins"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17882,
+        "low": 17882,
+        "high": 17882,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vv1AFZkfKGkeSu99T",
+      "metroId": "detroit",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Stella Lefty",
+      "officialTitle": "Stella Lefty: Long Way Home Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-detroit"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Stella Lefty",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AFZkfKGkeSu99T",
+      "expectedDraw": {
+        "count": 2888,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1A70tj4",
+      "metroId": "detroit",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Kalamazoo Wings vs. Cincinnati Cyclones",
+      "place": {
+        "type": "venue",
+        "venueId": "wings-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kalamazoo Wings",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70tj4",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1A7J6p9",
+      "metroId": "detroit",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Grand Rapids Griffins vs. Iowa Wild",
+      "place": {
+        "type": "venue",
+        "venueId": "van-andel-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Grand Rapids Griffins",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6p9",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1A7Pzu-",
+      "metroId": "detroit",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Flint Firebirds vs. Peterborough Petes",
+      "place": {
+        "type": "venue",
+        "venueId": "dort-financial-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Flint Firebirds",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Pzu-",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG1OZ_Gl48_yA",
+      "metroId": "detroit",
+      "date": "2027-01-09",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Saginaw Spirit vs. Kitchener Rangers",
+      "place": {
+        "type": "venue",
+        "venueId": "dow-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Saginaw Spirit",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1OZ_Gl48_yA",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1A70N-F",
+      "metroId": "detroit",
+      "date": "2027-01-09",
+      "start": "19:15",
+      "kind": "game",
+      "title": "Toledo Walleye vs. Wheeling Nailers",
+      "place": {
+        "type": "venue",
+        "venueId": "huntington-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Toledo Walleye",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70N-F"
+    },
+    {
+      "id": "2027-01-09-tm-rZ7HnEZ1AfCZqV",
+      "metroId": "detroit",
+      "date": "2027-01-09",
+      "start": "19:45",
+      "kind": "show",
+      "title": "PhaseOne",
+      "officialTitle": "The Dark Harvest II: PhaseOne b2b Calcium wsg Dion Timmer",
+      "place": {
+        "type": "venue",
+        "venueId": "the-crofoot"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "PhaseOne",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1AfCZqV",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-10-espn-michigan-wbb-401922089",
+      "metroId": "detroit",
+      "date": "2027-01-10",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Michigan Wolverines vs. Oregon",
+      "broadcast": "NBCSN",
+      "place": {
+        "type": "venue",
+        "venueId": "crisler-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "michigan-wbb",
+        "away": "oregon",
+        "awayOpponent": "oregon"
+      },
+      "rank": {
+        "home": 2
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5658,
+        "low": 4588,
+        "high": 6205,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 11 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-10-espn-motor-city-cruise-401914810",
+      "metroId": "detroit",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Cruise vs. Go-Go",
+      "broadcast": "NBA TV",
+      "place": {
+        "type": "venue",
+        "venueId": "wayne-state-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "motor-city-cruise",
+        "away": "capital-city-go-go",
+        "awayOpponent": "go-go"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 789,
+        "low": 693,
+        "high": 1008,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-Z7r9jZ1A70JFV",
+      "metroId": "detroit",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Kalamazoo Wings vs. Indy Fuel",
+      "place": {
+        "type": "venue",
+        "venueId": "wings-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kalamazoo Wings",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70JFV",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-10-tm-Z7r9jZ1A7J6be",
+      "metroId": "detroit",
+      "date": "2027-01-10",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Grand Rapids Griffins vs. Rockford IceHogs",
+      "place": {
+        "type": "venue",
+        "venueId": "van-andel-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Grand Rapids Griffins",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6be",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vvG1OZ_Gl4otya",
+      "metroId": "detroit",
+      "date": "2027-01-10",
+      "start": "17:30",
+      "kind": "game",
+      "title": "Saginaw Spirit vs. Peterborough Petes",
+      "place": {
+        "type": "venue",
+        "venueId": "dow-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Saginaw Spirit",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1OZ_Gl4otya",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-10-espn-pistons-401910306",
+      "metroId": "detroit",
+      "date": "2027-01-10",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Pistons vs. Jazz",
+      "broadcast": "KJZZ-TV",
+      "place": {
+        "type": "venue",
+        "venueId": "little-caesars-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pistons",
+        "away": "utah-jazz",
+        "awayOpponent": "jazz"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19921,
+        "low": 19322,
+        "high": 20642,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-12-espn-michigan-mbb-401921914",
+      "metroId": "detroit",
+      "date": "2027-01-12",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Michigan Wolverines vs. Minnesota",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "crisler-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "michigan-mbb",
+        "away": "gophers-mbb",
+        "awayOpponent": "minnesota"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 11117,
+        "low": 9552,
+        "high": 11117,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-12-tm-Z7r9jZ1AAZYfw",
+      "metroId": "detroit",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Central Michigan Chippewas Mens Basketball vs. Buffalo Bulls Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "mcguirk-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Central Michigan Chippewas Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZYfw",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-12-tm-Z7r9jZ1AAApjU",
+      "metroId": "detroit",
+      "date": "2027-01-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Operation Mincemeat (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "fisher-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Operation Mincemeat (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAApjU",
+      "occasionFacts": {
+        "run": 7
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-29-espn-michigan-wbb-401921857",
+      "date": "2026-12-29",
+      "start": "18:00",
+      "draw": {
+        "count": 4835,
+        "low": 4563,
+        "high": 5365
+      }
+    },
+    {
+      "eventId": "2026-12-29-tm-Z7r9jZ1AAAV7z",
+      "date": "2026-12-29",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-29-tm-Z7r9jZ1A70N-k",
+      "date": "2026-12-29",
+      "start": "19:15"
+    },
+    {
+      "eventId": "2026-12-30-espn-michigan-mbb-401925736",
+      "date": "2026-12-30",
+      "start": "12:00",
+      "read": {
+        "rating": 1.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11195,
+        "low": 10618,
+        "high": 11195
+      }
+    },
+    {
+      "eventId": "2026-12-30-espn-detroit-mercy-mbb-401919215",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1024,
+        "low": 989,
+        "high": 1147
+      }
+    },
+    {
+      "eventId": "2026-12-30-espn-pistons-401910220",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "read": {
+        "rating": 1.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18452,
+        "low": 18389,
+        "high": 18722
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-Z7r9jZ1AAApbM",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "read": {
+        "rating": 1.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2089
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-vvG1OZ_Gl4s_DX",
+      "date": "2026-12-30",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2026-12-31-sa-detroittitans-com-6804",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 595,
+        "low": 435,
+        "high": 979
+      }
+    },
+    {
+      "eventId": "2026-12-31-espn-red-wings-401893036",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Saginaw Spirit at Windsor Spitfires 6.7 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18064,
+        "low": 18064,
+        "high": 18064
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1AAv9qV",
+      "date": "2026-12-31",
+      "start": "14:05",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Hurricanes at Red Wings 6.7 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vv1AFZkfIGkdj-9Fy",
+      "date": "2026-12-31",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1A70Jav",
+      "date": "2026-12-31",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1A7J6qZ",
+      "date": "2026-12-31",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-31-tm-vv1FOZ_p3eFoZdC1v",
+      "date": "2026-12-31",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-rZ7HnEZ1A473aS",
+      "date": "2026-12-31",
+      "start": "22:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-Z7r9jZ1AAv3ot",
+      "date": "2027-01-01",
+      "start": "18:30",
+      "draw": {
+        "count": 6323
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-vv17OZ_oGkl6WBdO",
+      "date": "2027-01-01",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-01-tm-Z7r9jZ1A70N-6",
+      "date": "2027-01-01",
+      "start": "19:15"
+    },
+    {
+      "eventId": "2027-01-01-espn-pistons-401910236",
+      "date": "2027-01-01",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20787,
+        "low": 20565,
+        "high": 20787
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-michigan-mbb-401921895",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Oilers at Red Wings 36 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10750,
+        "low": 10552,
+        "high": 10973
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1AAZYfI",
+      "date": "2027-01-02",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2027-01-02-espn-red-wings-401893047",
+      "date": "2027-01-02",
+      "start": "15:30",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Washington at Michigan Wolverines (MBB) 36 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18247,
+        "low": 18247,
+        "high": 18247
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1AAv3oY",
+      "date": "2027-01-02",
+      "start": "18:30",
+      "draw": {
+        "count": 6323
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vv17OZ_oGkl6T1dt",
+      "date": "2027-01-02",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1A7Pzub",
+      "date": "2027-01-02",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1OZ_Gl4C_zM",
+      "date": "2027-01-02",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2027-01-02-tm-LvZ18Qntn9Wjldp3Nu8UO",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2888
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-detroit-mercy-mbb-401919220",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "draw": {
+        "count": 1344,
+        "low": 1251,
+        "high": 1580
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vv16FZkfN0JZA5761C",
+      "date": "2027-01-03",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2027-01-03-sa-detroittitans-com-6805",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "draw": {
+        "count": 335,
+        "low": 314,
+        "high": 524
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1A7Pzu_",
+      "date": "2027-01-03",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1AAAV7y",
+      "date": "2027-01-03",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2027-01-05-tm-vv17OZ_oGklFZQdm",
+      "date": "2027-01-05",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-05-tm-Z7r9jZ1AA7pp7",
+      "date": "2027-01-05",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-05-tm-Z7r9jZ1AAAA33",
+      "date": "2027-01-05",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-06-espn-motor-city-cruise-401914784",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "draw": {
+        "count": 681,
+        "low": 616,
+        "high": 822
+      }
+    },
+    {
+      "eventId": "2027-01-06-tm-vv17OZ_oGklFvQdV",
+      "date": "2027-01-06",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-06-tm-Z7r9jZ1A70tjf",
+      "date": "2027-01-06",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-06-tm-vvG1OZ_52PatM5",
+      "date": "2027-01-06",
+      "start": "20:00",
+      "draw": {
+        "count": 2405
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-michigan-wbb-401922082",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4043,
+        "low": 3884,
+        "high": 4742
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-red-wings-401893086",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18247,
+        "low": 17508,
+        "high": 18247
+      }
+    },
+    {
+      "eventId": "2027-01-07-sa-detroittitans-com-6807",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 395,
+        "low": 384,
+        "high": 451
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-vvG1OZ_Gl42_zT",
+      "date": "2027-01-07",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2027-01-08-espn-motor-city-cruise-401914791",
+      "date": "2027-01-08",
+      "start": "18:30",
+      "read": {
+        "rating": 2.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1128,
+        "low": 1121,
+        "high": 1220
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vv17OZ_oGklFendz",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1A7PzuO",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1AA7ppe",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-espn-michigan-mbb-401921907",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "KATSEYE · The Wildworld Tour 36 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11027,
+        "low": 10400,
+        "high": 11027
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-1A8ZkffGkdAa0Wl",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "read": {
+        "rating": 2.1,
+        "friction": "Moderate",
+        "why": "KATSEYE · The Wildworld Tour and Purdue at Michigan Wolverines (MBB) 1.7 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5000
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vvG1OZ_1EFShc4",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "read": {
+        "rating": 2.1,
+        "friction": "Low",
+        "why": "Purdue at Michigan Wolverines (MBB) 36 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11124
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-mgoblue-com-31007",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1AAAVAZ",
+      "date": "2027-01-09",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2027-01-09-espn-red-wings-401893107",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17882,
+        "low": 17882,
+        "high": 17882
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1AFZkfKGkeSu99T",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2888
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1A70tj4",
+      "date": "2027-01-09",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1A7J6p9",
+      "date": "2027-01-09",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1A7Pzu-",
+      "date": "2027-01-09",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG1OZ_Gl48_yA",
+      "date": "2027-01-09",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1A70N-F",
+      "date": "2027-01-09",
+      "start": "19:15"
+    },
+    {
+      "eventId": "2027-01-09-tm-rZ7HnEZ1AfCZqV",
+      "date": "2027-01-09",
+      "start": "19:45",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-10-espn-michigan-wbb-401922089",
+      "date": "2027-01-10",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 5658,
+        "low": 4588,
+        "high": 6205
+      }
+    },
+    {
+      "eventId": "2027-01-10-espn-motor-city-cruise-401914810",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 789,
+        "low": 693,
+        "high": 1008
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-Z7r9jZ1A70JFV",
+      "date": "2027-01-10",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2027-01-10-tm-Z7r9jZ1A7J6be",
+      "date": "2027-01-10",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG1OZ_Gl4otya",
+      "date": "2027-01-10",
+      "start": "17:30"
+    },
+    {
+      "eventId": "2027-01-10-espn-pistons-401910306",
+      "date": "2027-01-10",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19921,
+        "low": 19322,
+        "high": 20642
+      }
+    },
+    {
+      "eventId": "2027-01-12-espn-michigan-mbb-401921914",
+      "date": "2027-01-12",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11117,
+        "low": 9552,
+        "high": 11117
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-Z7r9jZ1AAZYfw",
+      "date": "2027-01-12",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-12-tm-Z7r9jZ1AAApjU",
+      "date": "2027-01-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    }
+  ]
+}

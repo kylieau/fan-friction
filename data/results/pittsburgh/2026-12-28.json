@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-espn-pitt-wbb-401918269",
+      "metroId": "pittsburgh",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "petersen-events-center",
+      "homeTeamId": "pitt-wbb",
+      "home": {
+        "name": "Pitt",
+        "score": 78
+      },
+      "away": {
+        "name": "Notre Dame",
+        "score": 95
+      },
+      "attendance": 3266,
+      "capturedAt": "2026-12-29T16:35:37.644Z",
+      "duration": {
+        "minutes": 110,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

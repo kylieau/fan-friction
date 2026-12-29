@@ -2,6 +2,18 @@
   "schema": 1,
   "metroId": "indianapolis",
   "teamId": "iu-indy-wbb",
-  "collectedOn": "2026-10-13",
-  "games": []
+  "collectedOn": "2026-12-29",
+  "games": [
+    {
+      "teamId": "iu-indy-wbb",
+      "season": 2027,
+      "date": "2026-12-28",
+      "start": null,
+      "opponent": "Grace (IN)",
+      "venueId": "james-t-morris-arena",
+      "attendance": 318,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    }
+  ]
 }

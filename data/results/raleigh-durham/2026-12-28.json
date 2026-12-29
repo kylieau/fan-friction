@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-espn-duke-wbb-401918268",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "cameron-indoor-stadium",
+      "homeTeamId": "duke-wbb",
+      "home": {
+        "name": "Duke",
+        "score": 74
+      },
+      "away": {
+        "name": "Syracuse",
+        "score": 55
+      },
+      "attendance": 4632,
+      "capturedAt": "2026-12-29T16:35:42.820Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    },
+    {
+      "eventId": "2026-12-28-espn-hurricanes-401893016",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "lenovo-center",
+      "homeTeamId": "hurricanes",
+      "home": {
+        "name": "Hurricanes",
+        "score": 6
+      },
+      "away": {
+        "name": "Lightning",
+        "score": 2
+      },
+      "attendance": 18800,
+      "capturedAt": "2026-12-29T16:35:42.820Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-28-espn-nccu-mbb-401927356",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mcdougald-mclendon-arena",
+      "homeTeamId": "nccu-mbb",
+      "home": {
+        "name": "NC Central",
+        "score": 98
+      },
+      "away": {
+        "name": "Truett McCnnll",
+        "score": 65
+      },
+      "attendance": 492,
+      "capturedAt": "2026-12-29T16:35:42.820Z",
+      "duration": {
+        "minutes": 98,
+        "kind": "estimated"
+      },
+      "startedAt": "14:01"
+    },
+    {
+      "eventId": "2026-12-28-espn-unc-wbb-401906101",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "carmichael-arena",
+      "homeTeamId": "unc-wbb",
+      "home": {
+        "name": "North Carolina",
+        "score": 96
+      },
+      "away": {
+        "name": "UNC Wilmington",
+        "score": 53
+      },
+      "attendance": 2453,
+      "capturedAt": "2026-12-29T16:35:42.820Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    }
+  ]
+}

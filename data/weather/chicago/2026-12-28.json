@@ -195,6 +195,17 @@
       "code": 3,
       "precipProbability": 1,
       "precipMm": 0
+    },
+    {
+      "metroId": "chicago",
+      "venueId": "city",
+      "date": "2026-12-28",
+      "basis": "observed",
+      "capturedAt": "2026-12-29T16:16:05.898Z",
+      "feelsLikeHighF": 35.3,
+      "feelsLikeLowF": 24.6,
+      "code": 3,
+      "precipMm": 0
     }
   ]
 }

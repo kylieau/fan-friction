@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-espn-celtics-401910208",
+      "metroId": "boston",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "celtics",
+      "home": {
+        "name": "Celtics",
+        "score": 134
+      },
+      "away": {
+        "name": "Cavaliers",
+        "score": 120
+      },
+      "attendance": 19156,
+      "capturedAt": "2026-12-29T16:35:37.167Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "20:12"
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "schema": 1,
+  "metroId": "montreal",
+  "metroName": "Montreal",
+  "timeZone": "America/Toronto",
+  "capturedOn": "2026-12-29",
+  "capturedAt": "2026-12-29T16:31:32.541Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-29",
+    "through": "2027-01-12"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 4
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 5
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 13
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 0
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-29-espn-canadiens-401893019",
+      "metroId": "montreal",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Canadiens vs. Blue Jackets",
+      "broadcast": "CBJNHL",
+      "place": {
+        "type": "venue",
+        "venueId": "bell-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "canadiens",
+        "away": "blue-jackets",
+        "awayOpponent": "blue-jackets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20950,
+        "low": 20878,
+        "high": 21021,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-29-ht-victoire-399",
+      "metroId": "montreal",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Victoire vs. Havoc",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "victoire",
+        "away": "havoc"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 8408,
+        "low": 6833,
+        "high": 9113,
+        "fromCrowds": true,
+        "games": 14,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 14 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-30-ht-laval-rocket-1029578",
+      "metroId": "montreal",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Rocket vs. Senators",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "laval-rocket",
+        "away": "senators"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 8930,
+        "low": 8907,
+        "high": 8981,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-02-ht-laval-rocket-1029598",
+      "metroId": "montreal",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Rocket vs. Wolf Pack",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "laval-rocket",
+        "away": "wolf-pack"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 10151,
+        "low": 10151,
+        "high": 10151,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-03-ht-laval-rocket-1029610",
+      "metroId": "montreal",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Rocket vs. Wolf Pack",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "laval-rocket",
+        "away": "wolf-pack"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 10151,
+        "low": 9696,
+        "high": 10151,
+        "fromCrowds": true,
+        "games": 71,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 71 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-04-espn-canadiens-401893067",
+      "metroId": "montreal",
+      "date": "2027-01-04",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Canadiens vs. Blackhawks",
+      "broadcast": "CHSN",
+      "place": {
+        "type": "venue",
+        "venueId": "bell-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "canadiens",
+        "away": "blackhawks",
+        "awayOpponent": "blackhawks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20878,
+        "low": 20878,
+        "high": 21021,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 11 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-ht-victoire-411",
+      "metroId": "montreal",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Victoire vs. Vanguards",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "victoire",
+        "away": "vanguards"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 7325,
+        "low": 6969,
+        "high": 7561,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-06-espn-canadiens-401893082",
+      "metroId": "montreal",
+      "date": "2027-01-06",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Canadiens vs. Bruins",
+      "broadcast": "TNT",
+      "place": {
+        "type": "venue",
+        "venueId": "bell-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "canadiens",
+        "away": "bruins",
+        "awayOpponent": "bruins"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20899,
+        "low": 20899,
+        "high": 21042,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 11 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-1Ad7Z_oGkSveUdq",
+      "metroId": "montreal",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Long Island Nets vs. Raptors 905",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Long Island Nets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1Ad7Z_oGkSveUdq",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-08-tm-1kG8vP4bGAup7qC",
+      "metroId": "montreal",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Les Nets de Montréal v Raptors 905",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Les Nets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kG8vP4bGAup7qC",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-09-espn-canadiens-401893106",
+      "metroId": "montreal",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Canadiens vs. Penguins",
+      "broadcast": "NHL Net",
+      "place": {
+        "type": "venue",
+        "venueId": "bell-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "canadiens",
+        "away": "penguins",
+        "awayOpponent": "penguins"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20979,
+        "low": 20943,
+        "high": 20979,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-1Ad7Z_oGkSvdkdN",
+      "metroId": "montreal",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Long Island Nets vs. Raptors 905",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Long Island Nets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1Ad7Z_oGkSvdkdN",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-09-tm-1kG8vP4bGAupVq3",
+      "metroId": "montreal",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Les Nets de Montréal v Raptors 905",
+      "place": {
+        "type": "venue",
+        "venueId": "place-bell"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Les Nets",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kG8vP4bGAupVq3",
+      "occasionFacts": {
+        "run": 2
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-29-espn-canadiens-401893019",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "Havoc at Victoire 8.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20950,
+        "low": 20878,
+        "high": 21021
+      }
+    },
+    {
+      "eventId": "2026-12-29-ht-victoire-399",
+      "date": "2026-12-29",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Moderate",
+        "why": "Blue Jackets at Canadiens 8.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8408,
+        "low": 6833,
+        "high": 9113
+      }
+    },
+    {
+      "eventId": "2026-12-30-ht-laval-rocket-1029578",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 8930,
+        "low": 8907,
+        "high": 8981
+      }
+    },
+    {
+      "eventId": "2027-01-02-ht-laval-rocket-1029598",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10151,
+        "low": 10151,
+        "high": 10151
+      }
+    },
+    {
+      "eventId": "2027-01-03-ht-laval-rocket-1029610",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10151,
+        "low": 9696,
+        "high": 10151
+      }
+    },
+    {
+      "eventId": "2027-01-04-espn-canadiens-401893067",
+      "date": "2027-01-04",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20878,
+        "low": 20878,
+        "high": 21021
+      }
+    },
+    {
+      "eventId": "2027-01-06-ht-victoire-411",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Moderate",
+        "why": "Bruins at Canadiens 8.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7325,
+        "low": 6969,
+        "high": 7561
+      }
+    },
+    {
+      "eventId": "2027-01-06-espn-canadiens-401893082",
+      "date": "2027-01-06",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "Vanguards at Victoire 8.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20899,
+        "low": 20899,
+        "high": 21042
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-1Ad7Z_oGkSveUdq",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 7.7,
+        "friction": "Moderate",
+        "why": "Les Nets de Montréal v Raptors… next door, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-1kG8vP4bGAup7qC",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 7.7,
+        "friction": "Moderate",
+        "why": "Raptors 905 at Long Island Nets next door, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-canadiens-401893106",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 4.8,
+        "friction": "Moderate",
+        "why": "Raptors 905 at Long Island Nets and Les Nets de Montréal v Raptors… 8.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20979,
+        "low": 20943,
+        "high": 20979
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-1Ad7Z_oGkSvdkdN",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 4.8,
+        "friction": "Heavy",
+        "why": "Penguins at Canadiens 8.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-1kG8vP4bGAupVq3",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 4.8,
+        "friction": "Heavy",
+        "why": "Penguins at Canadiens 8.5 mi away, same hours.",
+        "method": "formula"
+      }
+    }
+  ]
+}

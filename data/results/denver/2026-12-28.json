@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-espn-nuggets-401910210",
+      "metroId": "denver",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ball-arena",
+      "homeTeamId": "nuggets",
+      "home": {
+        "name": "Nuggets",
+        "score": 101
+      },
+      "away": {
+        "name": "Timberwolves",
+        "score": 113
+      },
+      "attendance": 19854,
+      "capturedAt": "2026-12-29T16:35:43.257Z",
+      "duration": {
+        "minutes": 140,
+        "kind": "estimated"
+      },
+      "startedAt": "22:45"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-espn-vancouver-canucks-401893018",
+      "metroId": "vancouver",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rogers-arena",
+      "homeTeamId": "vancouver-canucks",
+      "home": {
+        "name": "Canucks",
+        "score": 2
+      },
+      "away": {
+        "name": "Kings",
+        "score": 3
+      },
+      "attendance": 17329,
+      "capturedAt": "2026-12-29T16:35:39.322Z",
+      "duration": {
+        "minutes": 149,
+        "kind": "estimated"
+      },
+      "startedAt": "21:44"
+    }
+  ]
+}

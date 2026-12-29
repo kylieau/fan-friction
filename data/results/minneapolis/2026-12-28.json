@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "minneapolis",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-espn-st-thomas-wbb-401918735",
+      "metroId": "minneapolis",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "anderson-arena",
+      "homeTeamId": "st-thomas-wbb",
+      "home": {
+        "name": "St Thomas",
+        "score": 98
+      },
+      "away": {
+        "name": "UW-Superior",
+        "score": 33
+      },
+      "attendance": 398,
+      "capturedAt": "2026-12-29T16:35:41.057Z",
+      "duration": {
+        "minutes": 95,
+        "kind": "estimated"
+      },
+      "startedAt": "14:06"
+    },
+    {
+      "eventId": "2026-12-28-espn-wild-401893012",
+      "metroId": "minneapolis",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "grand-casino-arena",
+      "homeTeamId": "wild",
+      "home": {
+        "name": "Wild",
+        "score": 4
+      },
+      "away": {
+        "name": "Golden Knights",
+        "score": 3
+      },
+      "attendance": 19094,
+      "note": "OT",
+      "capturedAt": "2026-12-29T16:35:41.057Z",
+      "duration": {
+        "minutes": 149,
+        "kind": "estimated"
+      },
+      "startedAt": "14:08"
+    }
+  ]
+}

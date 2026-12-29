@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-lutheran-mbb",
-  "collectedOn": "2026-12-19",
+  "collectedOn": "2026-12-29",
   "games": [
     {
       "teamId": "cal-lutheran-mbb",
@@ -540,6 +540,17 @@
       "opponent": "Wis.-Whitewater",
       "venueId": "gilbert-arena",
       "attendance": 59,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-mbb",
+      "season": 2027,
+      "date": "2026-12-28",
+      "start": null,
+      "opponent": "Wis.-La Crosse",
+      "venueId": "gilbert-arena",
+      "attendance": 105,
       "kind": "announced",
       "sourceId": "sidearm"
     }

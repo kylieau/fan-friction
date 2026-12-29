@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-espn-lions-401873155",
+      "metroId": "detroit",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ford-field",
+      "homeTeamId": "lions",
+      "home": {
+        "name": "Lions",
+        "score": 17
+      },
+      "away": {
+        "name": "Giants",
+        "score": 10
+      },
+      "attendance": 64191,
+      "capturedAt": "2026-12-29T16:35:36.378Z",
+      "duration": {
+        "minutes": 186,
+        "kind": "estimated"
+      },
+      "startedAt": "20:15"
+    }
+  ]
+}

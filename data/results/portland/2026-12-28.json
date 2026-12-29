@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-espn-up-pilots-mbb-401917590",
+      "metroId": "portland",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chiles-center",
+      "homeTeamId": "up-pilots-mbb",
+      "home": {
+        "name": "Portland",
+        "score": 119
+      },
+      "away": {
+        "name": "Evergreen",
+        "score": 78
+      },
+      "attendance": 945,
+      "capturedAt": "2026-12-29T16:35:42.599Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "17:02"
+    }
+  ]
+}

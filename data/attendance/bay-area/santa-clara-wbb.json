@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "santa-clara-wbb",
-  "collectedOn": "2026-12-22",
+  "collectedOn": "2026-12-29",
   "games": [
     {
       "teamId": "santa-clara-wbb",
@@ -529,6 +529,17 @@
       "opponent": "Montana St.",
       "venueId": "leavey-center",
       "attendance": 562,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-wbb",
+      "season": 2027,
+      "date": "2026-12-28",
+      "start": null,
+      "opponent": "Dominican (CA)",
+      "venueId": "leavey-center",
+      "attendance": 367,
       "kind": "announced",
       "sourceId": "sidearm"
     }

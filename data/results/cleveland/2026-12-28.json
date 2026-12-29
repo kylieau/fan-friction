@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "date": "2026-12-28",
+  "results": [
+    {
+      "eventId": "2026-12-28-espn-cleveland-state-wbb-401929022",
+      "metroId": "cleveland",
+      "date": "2026-12-28",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wolstein-center",
+      "homeTeamId": "cleveland-state-wbb",
+      "home": {
+        "name": "Cleveland St",
+        "score": 108
+      },
+      "away": {
+        "name": "Defiance",
+        "score": 56
+      },
+      "attendance": 439,
+      "capturedAt": "2026-12-29T16:35:38.535Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "19:03"
+    },
+    {
+      "eventId": "2026-12-28-ht-cleveland-monsters-1029566",
+      "metroId": "cleveland",
+      "date": "2026-12-28",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "rocket-arena",
+      "homeTeamId": "cleveland-monsters",
+      "home": {
+        "name": "Monsters",
+        "score": 4
+      },
+      "away": {
+        "name": "Checkers",
+        "score": 5
+      },
+      "attendance": 12177,
+      "note": "OT",
+      "capturedAt": "2026-12-29T16:35:38.535Z"
+    }
+  ]
+}
