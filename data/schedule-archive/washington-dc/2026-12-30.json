@@ -1,0 +1,3130 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "metroName": "Washington, DC",
+  "timeZone": "America/New_York",
+  "capturedOn": "2026-12-30",
+  "capturedAt": "2026-12-30T16:22:17.406Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-30",
+    "through": "2027-01-13"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 24
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 71
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 24
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-30-sa-gomason-com-14446",
+      "metroId": "washington-dc",
+      "date": "2026-12-30",
+      "start": "12:00",
+      "kind": "game",
+      "title": "George Mason vs. Dayton",
+      "place": {
+        "type": "venue",
+        "venueId": "eaglebank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "gmu-wbb",
+        "away": "Dayton",
+        "awayOpponent": "dayton"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 850,
+        "low": 733,
+        "high": 902,
+        "fromCrowds": true,
+        "games": 14,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 14 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-espn-maryland-wbb-401922064",
+      "metroId": "washington-dc",
+      "date": "2026-12-30",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Maryland vs. Minnesota",
+      "place": {
+        "type": "venue",
+        "venueId": "umd-xfinity-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "maryland-wbb",
+        "away": "gophers-wbb",
+        "awayOpponent": "minnesota"
+      },
+      "rank": {
+        "home": 20,
+        "away": 12
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4651,
+        "low": 4244,
+        "high": 6602,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-tm-Z7r9jZ1AAvPvP",
+      "metroId": "washington-dc",
+      "date": "2026-12-30",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Navy Midshipmen Mens Basketball vs. Lafayette College Leopards Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "alumni-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Navy Midshipman Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvPvP",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-30-espn-gmu-mbb-401927338",
+      "metroId": "washington-dc",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "game",
+      "title": "George Mason vs. Richmond",
+      "place": {
+        "type": "venue",
+        "venueId": "eaglebank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gmu-mbb",
+        "away": "richmond",
+        "awayOpponent": "richmond"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2522,
+        "low": 2477,
+        "high": 3148,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-tm-Z1r9uZrrZCuZ1AvPMZg",
+      "metroId": "washington-dc",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMZg",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2026-12-30-espn-georgetown-mbb-401920579",
+      "metroId": "washington-dc",
+      "date": "2026-12-30",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Georgetown vs. Xavier",
+      "broadcast": "FS1",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "georgetown-mbb",
+        "away": "xavier",
+        "awayOpponent": "xavier"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3380,
+        "low": 3223,
+        "high": 3972,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-30-tm-1kA8vPuzGA2VV3q",
+      "metroId": "washington-dc",
+      "date": "2026-12-30",
+      "start": "21:00",
+      "kind": "show",
+      "title": "it's murph",
+      "officialTitle": "it's murph (NYW)",
+      "place": {
+        "type": "venue",
+        "venueId": "echostage"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "it's murph",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kA8vPuzGA2VV3q",
+      "expectedDraw": {
+        "count": 3000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-sa-hubison-com-12752",
+      "metroId": "washington-dc",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Howard vs. Bowie State",
+      "place": {
+        "type": "venue",
+        "venueId": "burr-gymnasium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2026-12-31-tm-Z1r9uZrrZCuZ1AvPMZ0",
+      "metroId": "washington-dc",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMZ0",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2026-12-31-tm-1A4Zk4FGkeNbJU4",
+      "metroId": "washington-dc",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "kind": "show",
+      "title": "White Ford Bronco",
+      "place": {
+        "type": "venue",
+        "venueId": "9-30-club"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "White Ford Bronco",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A4Zk4FGkeNbJU4",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-1kA8vPffGA2nf4B",
+      "metroId": "washington-dc",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Cloonee",
+      "officialTitle": "Cloonee (NYE)",
+      "place": {
+        "type": "venue",
+        "venueId": "echostage"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Cloonee",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kA8vPffGA2nf4B",
+      "expectedDraw": {
+        "count": 3000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-1A4Zkf0Gkd8VTNr",
+      "metroId": "washington-dc",
+      "date": "2026-12-31",
+      "start": "22:00",
+      "kind": "special",
+      "title": "New Year's Eve with DJ Trixie Mattel",
+      "place": {
+        "type": "venue",
+        "venueId": "the-anthem-dc"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Trixie Mattel",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A4Zkf0Gkd8VTNr"
+    },
+    {
+      "id": "2026-12-31-tm-LvZ18QmtvLf2pUHd5NYJO",
+      "metroId": "washington-dc",
+      "date": "2026-12-31",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Reggae Fest",
+      "officialTitle": "Reggae Fest D.C. New Year's Eve All Black Affair at The Howard Theatre",
+      "place": {
+        "type": "venue",
+        "venueId": "howard-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Reggae"
+      },
+      "performer": "Reggae Fest",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QmtvLf2pUHd5NYJO",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-espn-wizards-401910235",
+      "metroId": "washington-dc",
+      "date": "2027-01-01",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Wizards vs. Spurs",
+      "broadcast": "NBA TV",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "wizards",
+        "away": "spurs",
+        "awayOpponent": "spurs"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19303,
+        "low": 18982,
+        "high": 20104,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 12 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-Z1r9uZrrZCuZ1AvPMZU",
+      "metroId": "washington-dc",
+      "date": "2027-01-01",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMZU",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2027-01-01-tm-1A4Zk4JGketfAp-",
+      "metroId": "washington-dc",
+      "date": "2027-01-01",
+      "start": "20:00",
+      "kind": "special",
+      "title": "New Year's Comedy Jam",
+      "place": {
+        "type": "venue",
+        "venueId": "dar-constitution-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "DeRay Davis",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A4Zk4JGketfAp-"
+    },
+    {
+      "id": "2027-01-01-tm-1A4ZkfgGkd6D_uK",
+      "metroId": "washington-dc",
+      "date": "2027-01-01",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Crankdat",
+      "place": {
+        "type": "venue",
+        "venueId": "echostage"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Crankdat",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A4ZkfgGkd6D_uK",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 3000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z1r9uZrrZCuZ1AvPMZP",
+      "metroId": "washington-dc",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMZP",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2027-01-02-sa-guhoyas-com-22256",
+      "metroId": "washington-dc",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Georgetown vs. Creighton",
+      "place": {
+        "type": "venue",
+        "venueId": "mcdonough-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "georgetown-wbb",
+        "away": "Creighton",
+        "awayOpponent": "creighton"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 569,
+        "low": 447,
+        "high": 666,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-hubison-com-12674",
+      "metroId": "washington-dc",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Howard vs. South Carolina State",
+      "place": {
+        "type": "venue",
+        "venueId": "burr-gymnasium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "howard-wbb",
+        "away": "South Carolina State",
+        "awayOpponent": "south-carolina-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 779,
+        "low": 554,
+        "high": 990,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1AAvPeF",
+      "metroId": "washington-dc",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Navy Midshipmen Mens Basketball vs. Bucknell Bison Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "alumni-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Navy Midshipman Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvPeF",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-sa-gomason-com-14447",
+      "metroId": "washington-dc",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "kind": "game",
+      "title": "George Mason vs. Rhode Island",
+      "place": {
+        "type": "venue",
+        "venueId": "eaglebank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "gmu-wbb",
+        "away": "Rhode Island",
+        "awayOpponent": "rhode-island"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1624,
+        "low": 1245,
+        "high": 2346,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-gw-mbb-401927221",
+      "metroId": "washington-dc",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "kind": "game",
+      "title": "G Washington vs. Saint Joseph's",
+      "place": {
+        "type": "venue",
+        "venueId": "charles-e-smith-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gw-mbb",
+        "away": "saint-joseph-s",
+        "awayOpponent": "saint-joseph-s"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2591,
+        "low": 2194,
+        "high": 2641,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 9 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-hubison-com-12753",
+      "metroId": "washington-dc",
+      "date": "2027-01-02",
+      "start": "16:30",
+      "kind": "game",
+      "title": "Howard vs. South Carolina State",
+      "place": {
+        "type": "venue",
+        "venueId": "burr-gymnasium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-02-espn-maryland-mbb-401921894",
+      "metroId": "washington-dc",
+      "date": "2027-01-02",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Maryland vs. UCLA",
+      "broadcast": "FS1",
+      "place": {
+        "type": "venue",
+        "venueId": "umd-xfinity-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "maryland-mbb",
+        "away": "ucla-mbb",
+        "awayOpponent": "ucla"
+      },
+      "rank": {
+        "away": 10
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 13252,
+        "low": 10631,
+        "high": 14820,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 7 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-capitals-401893050",
+      "metroId": "washington-dc",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Capitals vs. Senators",
+      "broadcast": "MNMT",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "capitals",
+        "away": "ottawa-senators",
+        "awayOpponent": "senators"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18255,
+        "low": 18255,
+        "high": 18480,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z1r9uZrrZCuZ1AvPMZI",
+      "metroId": "washington-dc",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMZI",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2027-01-02-tm-1kA8vPjtGAusI6_",
+      "metroId": "washington-dc",
+      "date": "2027-01-02",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Gimme Gimme Disco",
+      "officialTitle": "Gimme Gimme Disco: A Dance Party Inspired by ABBA",
+      "place": {
+        "type": "venue",
+        "venueId": "9-30-club"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Gimme Gimme Disco",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1kA8vPjtGAusI6_",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-1A4ZkfgGkd1ra_t",
+      "metroId": "washington-dc",
+      "date": "2027-01-02",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Crankdat",
+      "place": {
+        "type": "venue",
+        "venueId": "echostage"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Crankdat",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A4ZkfgGkd1ra_t",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 3000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-03-espn-georgetown-mbb-401920588",
+      "metroId": "washington-dc",
+      "date": "2027-01-03",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Georgetown vs. Villanova",
+      "broadcast": "NBCSN",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "georgetown-mbb",
+        "away": "villanova-mbb",
+        "awayOpponent": "villanova"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6550,
+        "low": 5344,
+        "high": 9802,
+        "fromCrowds": true,
+        "games": 52,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 52 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z1r9uZrrZCuZ1AvPMZJ",
+      "metroId": "washington-dc",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMZJ",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2027-01-03-espn-wizards-401910255",
+      "metroId": "washington-dc",
+      "date": "2027-01-03",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Wizards vs. Clippers",
+      "broadcast": "MNMT",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "wizards",
+        "away": "clippers",
+        "awayOpponent": "clippers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17189,
+        "low": 17047,
+        "high": 17746,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z1r9uZrrZCuZ1AvPMZt",
+      "metroId": "washington-dc",
+      "date": "2027-01-03",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMZt",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2027-01-04-espn-capital-city-go-go-401914772",
+      "metroId": "washington-dc",
+      "date": "2027-01-04",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Go-Go vs. Herd",
+      "broadcast": "TV32",
+      "place": {
+        "type": "venue",
+        "venueId": "carefirst-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "capital-city-go-go",
+        "away": "herd",
+        "awayOpponent": "herd"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 144,
+        "low": 124,
+        "high": 155,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-04-espn-capitals-401893068",
+      "metroId": "washington-dc",
+      "date": "2027-01-04",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Capitals vs. Maple Leafs",
+      "broadcast": "MNMT",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "capitals",
+        "away": "maple-leafs",
+        "awayOpponent": "maple-leafs"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18310,
+        "low": 18107,
+        "high": 18423,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-espn-wizards-401910268",
+      "metroId": "washington-dc",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Wizards vs. Lakers",
+      "broadcast": "Spectrum Sports Net",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "wizards",
+        "away": "lakers",
+        "awayOpponent": "lakers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16982,
+        "low": 16200,
+        "high": 18642,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 9 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-tm-Z1r9uZrrZCuZ1AvPMZE",
+      "metroId": "washington-dc",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMZE",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2027-01-05-espn-maryland-mbb-401921901",
+      "metroId": "washington-dc",
+      "date": "2027-01-05",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Maryland vs. USC",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "umd-xfinity-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "maryland-mbb",
+        "away": "usc-mbb",
+        "awayOpponent": "usc"
+      },
+      "rank": {
+        "away": 15
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 10427,
+        "low": 10278,
+        "high": 12099,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-sa-gwsports-com-15817",
+      "metroId": "washington-dc",
+      "date": "2027-01-06",
+      "start": "18:00",
+      "kind": "game",
+      "title": "George Washington vs. St. Bonaventure",
+      "place": {
+        "type": "venue",
+        "venueId": "charles-e-smith-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "gw-wbb",
+        "away": "St. Bonaventure",
+        "awayOpponent": "st-bonaventure"
+      },
+      "ticketmasterId": "15006545BAF08235",
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 738,
+        "low": 693,
+        "high": 1143,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-espn-capital-city-go-go-401914782",
+      "metroId": "washington-dc",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Go-Go vs. Herd",
+      "broadcast": "TV32",
+      "place": {
+        "type": "venue",
+        "venueId": "carefirst-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "capital-city-go-go",
+        "away": "herd",
+        "awayOpponent": "herd"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 144,
+        "low": 124,
+        "high": 155,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-espn-gmu-mbb-401927224",
+      "metroId": "washington-dc",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "George Mason vs. Fordham",
+      "place": {
+        "type": "venue",
+        "venueId": "eaglebank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gmu-mbb",
+        "away": "fordham",
+        "awayOpponent": "fordham"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4048,
+        "low": 3646,
+        "high": 4266,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-tm-Z1r9uZrrZCuZ1AvPMve",
+      "metroId": "washington-dc",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMve",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-07-espn-wizards-401910282",
+      "metroId": "washington-dc",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Wizards vs. Thunder",
+      "broadcast": "KSBI",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "wizards",
+        "away": "thunder",
+        "awayOpponent": "thunder"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16604,
+        "low": 15840,
+        "high": 18227,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 9 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-tm-Z1r9uZrrZCuZ1AvPMvd",
+      "metroId": "washington-dc",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMvd",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-08-espn-wizards-401910292",
+      "metroId": "washington-dc",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Wizards vs. Timberwolves",
+      "broadcast": "MNMT",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "wizards",
+        "away": "timberwolves",
+        "awayOpponent": "timberwolves"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18411,
+        "low": 18369,
+        "high": 20337,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in January: 3 games, 2026."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z1r9uZrrZCuZ1AvPMv7",
+      "metroId": "washington-dc",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMv7",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-08-espn-maryland-wbb-401922086",
+      "metroId": "washington-dc",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Maryland vs. USC",
+      "broadcast": "NBCSN",
+      "place": {
+        "type": "venue",
+        "venueId": "umd-xfinity-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "maryland-wbb",
+        "away": "usc-wbb",
+        "awayOpponent": "usc"
+      },
+      "rank": {
+        "home": 20,
+        "away": 4
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6114,
+        "low": 4751,
+        "high": 7869,
+        "fromCrowds": true,
+        "games": 32,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 32 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-1A4Zk4vGkd90TGW",
+      "metroId": "washington-dc",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Get the Led Out",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Get the Led Out",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A4Zk4vGkd90TGW",
+      "expectedDraw": {
+        "count": 1600,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-rZ7HnEZ1Af8guV",
+      "metroId": "washington-dc",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Majah Hype",
+      "place": {
+        "type": "venue",
+        "venueId": "howard-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Majah Hype",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Af8guV"
+    },
+    {
+      "id": "2027-01-08-tm-1A4Zk4wGkemhQ8B",
+      "metroId": "washington-dc",
+      "date": "2027-01-08",
+      "start": "21:00",
+      "kind": "show",
+      "title": "The TRL Party",
+      "place": {
+        "type": "venue",
+        "venueId": "9-30-club"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "The TRL Party",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A4Zk4wGkemhQ8B",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-1A4Zk4xGkde9k0J",
+      "metroId": "washington-dc",
+      "date": "2027-01-08",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Nora En Pure",
+      "officialTitle": "Nora En Pure (360º Set)",
+      "place": {
+        "type": "venue",
+        "venueId": "echostage"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Nora En Pure",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A4Zk4xGkde9k0J",
+      "expectedDraw": {
+        "count": 3000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-espn-georgetown-mbb-401920596",
+      "metroId": "washington-dc",
+      "date": "2027-01-09",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Georgetown vs. Creighton",
+      "broadcast": "TNT",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "georgetown-mbb",
+        "away": "creighton",
+        "awayOpponent": "creighton"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 15419,
+        "low": 9188,
+        "high": 21055,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z1r9uZrrZCuZ1AvPMvY",
+      "metroId": "washington-dc",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMvY",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-09-espn-gw-mbb-401927236",
+      "metroId": "washington-dc",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "G Washington vs. VCU",
+      "broadcast": "ESPNU",
+      "place": {
+        "type": "venue",
+        "venueId": "charles-e-smith-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gw-mbb",
+        "away": "vcu",
+        "awayOpponent": "vcu"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2591,
+        "low": 2194,
+        "high": 2641,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 9 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-hubison-com-12677",
+      "metroId": "washington-dc",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Howard vs. Maryland Eastern Shore",
+      "place": {
+        "type": "venue",
+        "venueId": "burr-gymnasium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "howard-wbb",
+        "away": "Maryland Eastern Shore",
+        "awayOpponent": "maryland-eastern-shore"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 779,
+        "low": 554,
+        "high": 990,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-gomason-com-14449",
+      "metroId": "washington-dc",
+      "date": "2027-01-09",
+      "start": "15:00",
+      "kind": "game",
+      "title": "George Mason vs. St. Bonaventure",
+      "place": {
+        "type": "venue",
+        "venueId": "eaglebank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "gmu-wbb",
+        "away": "St. Bonaventure",
+        "awayOpponent": "st-bonaventure"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1624,
+        "low": 1245,
+        "high": 2346,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-hubison-com-12755",
+      "metroId": "washington-dc",
+      "date": "2027-01-09",
+      "start": "16:30",
+      "kind": "game",
+      "title": "Howard vs. Maryland Eastern Shore",
+      "place": {
+        "type": "venue",
+        "venueId": "burr-gymnasium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-tm-Z1r9uZrrZCuZ1AvPMvA",
+      "metroId": "washington-dc",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMvA",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-09-tm-17A8v0G6CxVHM7b",
+      "metroId": "washington-dc",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "The Taylor Party: Taylor Night",
+      "officialTitle": "The Taylor Party: Taylor Swift Night",
+      "place": {
+        "type": "venue",
+        "venueId": "9-30-club"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "The Taylor Party: Taylor Night",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17A8v0G6CxVHM7b",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-1avfZ_f7afEZd56G",
+      "metroId": "washington-dc",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Double Duran",
+      "officialTitle": "80's Night \"The Police vs Duran Duran\"",
+      "place": {
+        "type": "venue",
+        "venueId": "fillmore-silver-spring"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Double Duran",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1avfZ_f7afEZd56G",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-rZ7HnEZ1Af8Skf",
+      "metroId": "washington-dc",
+      "date": "2027-01-09",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Kpop Club Night with DJ NARI",
+      "place": {
+        "type": "venue",
+        "venueId": "howard-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Kpop Club Night with DJ NARI",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Af8Skf",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-10-sa-gwsports-com-15818",
+      "metroId": "washington-dc",
+      "date": "2027-01-10",
+      "start": "12:00",
+      "kind": "game",
+      "title": "George Washington vs. Davidson",
+      "place": {
+        "type": "venue",
+        "venueId": "charles-e-smith-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "gw-wbb",
+        "away": "Davidson",
+        "awayOpponent": "davidson"
+      },
+      "ticketmasterId": "15006545BAF68249",
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 960,
+        "low": 853,
+        "high": 1090,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-10-sa-umterps-com-22622",
+      "metroId": "washington-dc",
+      "date": "2027-01-10",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Maryland vs. Temple University",
+      "place": {
+        "type": "venue",
+        "venueId": "umd-xfinity-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "gymnastics",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-10-tm-Z1r9uZrrZCuZ1AvPMvs",
+      "metroId": "washington-dc",
+      "date": "2027-01-10",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMvs",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-10-tm-Z1r9uZrrZCuZ1AvPMvk",
+      "metroId": "washington-dc",
+      "date": "2027-01-10",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMvk",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-10-tm-rZ7HnEZ1Af13x7",
+      "metroId": "washington-dc",
+      "date": "2027-01-10",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Maui The Writer - For The Lovers",
+      "place": {
+        "type": "venue",
+        "venueId": "howard-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maui The Writer",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Af13x7"
+    },
+    {
+      "id": "2027-01-10-espn-washington-401873175",
+      "metroId": "washington-dc",
+      "date": "2027-01-10",
+      "start": null,
+      "kind": "game",
+      "title": "Commanders vs. Cowboys",
+      "place": {
+        "type": "venue",
+        "venueId": "northwest-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "washington",
+        "away": "cowboys",
+        "awayOpponent": "cowboys"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 63809,
+        "low": 62999,
+        "high": 64158,
+        "fromCrowds": true,
+        "games": 13,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 13 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-11-espn-wizards-401910314",
+      "metroId": "washington-dc",
+      "date": "2027-01-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Wizards vs. Hawks",
+      "broadcast": "MNMT",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "wizards",
+        "away": "hawks",
+        "awayOpponent": "hawks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 15771,
+        "low": 15045,
+        "high": 17312,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 9 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-11-tm-164Zk4S-YZAC7CuF",
+      "metroId": "washington-dc",
+      "date": "2027-01-11",
+      "start": "21:30",
+      "kind": "special",
+      "title": "ACOTAR 7 Midnight Release: Fae Ball",
+      "place": {
+        "type": "venue",
+        "venueId": "9-30-club"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Multimedia"
+      },
+      "performer": "ACOTAR 7 Midnight Release: Fae Ball",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "164Zk4S-YZAC7CuF"
+    },
+    {
+      "id": "2027-01-12-espn-capitals-401893123",
+      "metroId": "washington-dc",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Capitals vs. Golden Knights",
+      "broadcast": "MNMT",
+      "place": {
+        "type": "venue",
+        "venueId": "capital-one-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "capitals",
+        "away": "golden-knights",
+        "awayOpponent": "golden-knights"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18182,
+        "low": 17981,
+        "high": 18294,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-12-tm-1AvfZ_KGkzd7EIv",
+      "metroId": "washington-dc",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Jess Williamson",
+      "place": {
+        "type": "venue",
+        "venueId": "9-30-club"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Folk"
+      },
+      "performer": "Jess Williamson",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AvfZ_KGkzd7EIv",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-12-tm-Z1r9uZrrZCuZ1AvPMv6",
+      "metroId": "washington-dc",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMv6",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-13-sa-gwsports-com-15819",
+      "metroId": "washington-dc",
+      "date": "2027-01-13",
+      "start": "18:00",
+      "kind": "game",
+      "title": "George Washington vs. Fordham",
+      "place": {
+        "type": "venue",
+        "venueId": "charles-e-smith-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "gw-wbb",
+        "away": "Fordham",
+        "awayOpponent": "fordham"
+      },
+      "ticketmasterId": "15006545BAFB8254",
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 732,
+        "low": 688,
+        "high": 1134,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-espn-gmu-mbb-401927242",
+      "metroId": "washington-dc",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "game",
+      "title": "George Mason vs. St Bonaventure",
+      "place": {
+        "type": "venue",
+        "venueId": "eaglebank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gmu-mbb",
+        "away": "st-bonaventure",
+        "awayOpponent": "st-bonaventure"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3761,
+        "low": 3387,
+        "high": 3963,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-sa-guhoyas-com-22258",
+      "metroId": "washington-dc",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Georgetown vs. Seton Hall",
+      "place": {
+        "type": "venue",
+        "venueId": "mcdonough-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "georgetown-wbb",
+        "away": "Seton Hall",
+        "awayOpponent": "seton-hall"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 185,
+        "low": 140,
+        "high": 189,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-tm-Z1r9uZrrZCuZ1AvPMvF",
+      "metroId": "washington-dc",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Hamilton",
+      "place": {
+        "type": "venue",
+        "venueId": "the-national-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Hamilton (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z1r9uZrrZCuZ1AvPMvF",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-13-tm-Z7r9jZ1AAvPea",
+      "metroId": "washington-dc",
+      "date": "2027-01-13",
+      "start": null,
+      "kind": "game",
+      "title": "Navy Midshipmen Mens Basketball vs. Colgate University Raiders Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "alumni-hall"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Navy Midshipman Mens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvPea",
+      "occasionFacts": {
+        "run": 2
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-30-sa-gomason-com-14446",
+      "date": "2026-12-30",
+      "start": "12:00",
+      "draw": {
+        "count": 850,
+        "low": 733,
+        "high": 902
+      }
+    },
+    {
+      "eventId": "2026-12-30-espn-maryland-wbb-401922064",
+      "date": "2026-12-30",
+      "start": "16:00",
+      "draw": {
+        "count": 4651,
+        "low": 4244,
+        "high": 6602
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-Z7r9jZ1AAvPvP",
+      "date": "2026-12-30",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2026-12-30-espn-gmu-mbb-401927338",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "draw": {
+        "count": 2522,
+        "low": 2477,
+        "high": 3148
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-Z1r9uZrrZCuZ1AvPMZg",
+      "date": "2026-12-30",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2026-12-30-espn-georgetown-mbb-401920579",
+      "date": "2026-12-30",
+      "start": "20:00",
+      "draw": {
+        "count": 3380,
+        "low": 3223,
+        "high": 3972
+      }
+    },
+    {
+      "eventId": "2026-12-30-tm-1kA8vPuzGA2VV3q",
+      "date": "2026-12-30",
+      "start": "21:00",
+      "draw": {
+        "count": 3000
+      }
+    },
+    {
+      "eventId": "2026-12-31-sa-hubison-com-12752",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z1r9uZrrZCuZ1AvPMZ0",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-1A4Zk4FGkeNbJU4",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-1kA8vPffGA2nf4B",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3000
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-1A4Zkf0Gkd8VTNr",
+      "date": "2026-12-31",
+      "start": "22:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-LvZ18QmtvLf2pUHd5NYJO",
+      "date": "2026-12-31",
+      "start": "22:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2027-01-01-espn-wizards-401910235",
+      "date": "2027-01-01",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19303,
+        "low": 18982,
+        "high": 20104
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-Z1r9uZrrZCuZ1AvPMZU",
+      "date": "2027-01-01",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-1A4Zk4JGketfAp-",
+      "date": "2027-01-01",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-1A4ZkfgGkd6D_uK",
+      "date": "2027-01-01",
+      "start": "22:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3000
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z1r9uZrrZCuZ1AvPMZP",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-guhoyas-com-22256",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 569,
+        "low": 447,
+        "high": 666
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-hubison-com-12674",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 779,
+        "low": 554,
+        "high": 990
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1AAvPeF",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-gomason-com-14447",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1624,
+        "low": 1245,
+        "high": 2346
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-gw-mbb-401927221",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2591,
+        "low": 2194,
+        "high": 2641
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-hubison-com-12753",
+      "date": "2027-01-02",
+      "start": "16:30",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-maryland-mbb-401921894",
+      "date": "2027-01-02",
+      "start": "18:00",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Senators at Capitals 8.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 13252,
+        "low": 10631,
+        "high": 14820
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-capitals-401893050",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "UCLA at Maryland (MBB) 8.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18255,
+        "low": 18255,
+        "high": 18480
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z1r9uZrrZCuZ1AvPMZI",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-1kA8vPjtGAusI6_",
+      "date": "2027-01-02",
+      "start": "21:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-1A4ZkfgGkd1ra_t",
+      "date": "2027-01-02",
+      "start": "22:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3000
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-georgetown-mbb-401920588",
+      "date": "2027-01-03",
+      "start": "12:00",
+      "read": {
+        "rating": 1.1,
+        "friction": "Low",
+        "why": "Clippers at Wizards next door, earlier in the day.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6550,
+        "low": 5344,
+        "high": 9802
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z1r9uZrrZCuZ1AvPMZJ",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-wizards-401910255",
+      "date": "2027-01-03",
+      "start": "19:00",
+      "read": {
+        "rating": 1.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17189,
+        "low": 17047,
+        "high": 17746
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z1r9uZrrZCuZ1AvPMZt",
+      "date": "2027-01-03",
+      "start": "19:00",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-04-espn-capital-city-go-go-401914772",
+      "date": "2027-01-04",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 144,
+        "low": 124,
+        "high": 155
+      }
+    },
+    {
+      "eventId": "2027-01-04-espn-capitals-401893068",
+      "date": "2027-01-04",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18310,
+        "low": 18107,
+        "high": 18423
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-wizards-401910268",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Low",
+        "why": "USC at Maryland (MBB) 8.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16982,
+        "low": 16200,
+        "high": 18642
+      }
+    },
+    {
+      "eventId": "2027-01-05-tm-Z1r9uZrrZCuZ1AvPMZE",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "read": {
+        "rating": 2.3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-maryland-mbb-401921901",
+      "date": "2027-01-05",
+      "start": "20:00",
+      "read": {
+        "rating": 2.3,
+        "friction": "Moderate",
+        "why": "Lakers at Wizards 8.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10427,
+        "low": 10278,
+        "high": 12099
+      }
+    },
+    {
+      "eventId": "2027-01-06-sa-gwsports-com-15817",
+      "date": "2027-01-06",
+      "start": "18:00",
+      "draw": {
+        "count": 738,
+        "low": 693,
+        "high": 1143
+      }
+    },
+    {
+      "eventId": "2027-01-06-espn-capital-city-go-go-401914782",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "draw": {
+        "count": 144,
+        "low": 124,
+        "high": 155
+      }
+    },
+    {
+      "eventId": "2027-01-06-espn-gmu-mbb-401927224",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "draw": {
+        "count": 4048,
+        "low": 3646,
+        "high": 4266
+      }
+    },
+    {
+      "eventId": "2027-01-06-tm-Z1r9uZrrZCuZ1AvPMve",
+      "date": "2027-01-06",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-07-espn-wizards-401910282",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16604,
+        "low": 15840,
+        "high": 18227
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-Z1r9uZrrZCuZ1AvPMvd",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-espn-wizards-401910292",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18411,
+        "low": 18369,
+        "high": 20337
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-Z1r9uZrrZCuZ1AvPMv7",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-espn-maryland-wbb-401922086",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 6114,
+        "low": 4751,
+        "high": 7869
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-1A4Zk4vGkd90TGW",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1600
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-rZ7HnEZ1Af8guV",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-1A4Zk4wGkemhQ8B",
+      "date": "2027-01-08",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-1A4Zk4xGkde9k0J",
+      "date": "2027-01-08",
+      "start": "22:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3000
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-georgetown-mbb-401920596",
+      "date": "2027-01-09",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15419,
+        "low": 9188,
+        "high": 21055
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z1r9uZrrZCuZ1AvPMvY",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-gw-mbb-401927236",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2591,
+        "low": 2194,
+        "high": 2641
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-hubison-com-12677",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 779,
+        "low": 554,
+        "high": 990
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-gomason-com-14449",
+      "date": "2027-01-09",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1624,
+        "low": 1245,
+        "high": 2346
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-hubison-com-12755",
+      "date": "2027-01-09",
+      "start": "16:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z1r9uZrrZCuZ1AvPMvA",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-17A8v0G6CxVHM7b",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-1avfZ_f7afEZd56G",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-rZ7HnEZ1Af8Skf",
+      "date": "2027-01-09",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2027-01-10-sa-gwsports-com-15818",
+      "date": "2027-01-10",
+      "start": "12:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 960,
+        "low": 853,
+        "high": 1090
+      }
+    },
+    {
+      "eventId": "2027-01-10-sa-umterps-com-22622",
+      "date": "2027-01-10",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-Z1r9uZrrZCuZ1AvPMvs",
+      "date": "2027-01-10",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-Z1r9uZrrZCuZ1AvPMvk",
+      "date": "2027-01-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-rZ7HnEZ1Af13x7",
+      "date": "2027-01-10",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-10-espn-washington-401873175",
+      "date": "2027-01-10",
+      "start": null,
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 63809,
+        "low": 62999,
+        "high": 64158
+      }
+    },
+    {
+      "eventId": "2027-01-11-espn-wizards-401910314",
+      "date": "2027-01-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15771,
+        "low": 15045,
+        "high": 17312
+      }
+    },
+    {
+      "eventId": "2027-01-11-tm-164Zk4S-YZAC7CuF",
+      "date": "2027-01-11",
+      "start": "21:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-12-espn-capitals-401893123",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18182,
+        "low": 17981,
+        "high": 18294
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-1AvfZ_KGkzd7EIv",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-Z1r9uZrrZCuZ1AvPMv6",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-sa-gwsports-com-15819",
+      "date": "2027-01-13",
+      "start": "18:00",
+      "draw": {
+        "count": 732,
+        "low": 688,
+        "high": 1134
+      }
+    },
+    {
+      "eventId": "2027-01-13-espn-gmu-mbb-401927242",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "draw": {
+        "count": 3761,
+        "low": 3387,
+        "high": 3963
+      }
+    },
+    {
+      "eventId": "2027-01-13-sa-guhoyas-com-22258",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "draw": {
+        "count": 185,
+        "low": 140,
+        "high": 189
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-Z1r9uZrrZCuZ1AvPMvF",
+      "date": "2027-01-13",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-13-tm-Z7r9jZ1AAvPea",
+      "date": "2027-01-13",
+      "start": null
+    }
+  ]
+}

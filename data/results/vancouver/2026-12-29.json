@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-ht-vancouver-giants-1023472",
+      "metroId": "vancouver",
+      "date": "2026-12-29",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "langley-events-centre",
+      "homeTeamId": "vancouver-giants",
+      "home": {
+        "name": "Giants",
+        "score": 5
+      },
+      "away": {
+        "name": "Rockets",
+        "score": 2
+      },
+      "attendance": 4529,
+      "capturedAt": "2026-12-30T16:23:19.472Z"
+    }
+  ]
+}

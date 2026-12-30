@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-ht-marlies-1029573",
+      "metroId": "toronto",
+      "date": "2026-12-29",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "coca-cola-coliseum",
+      "homeTeamId": "marlies",
+      "home": {
+        "name": "Marlies",
+        "score": 3
+      },
+      "away": {
+        "name": "Crunch",
+        "score": 0
+      },
+      "attendance": 5673,
+      "capturedAt": "2026-12-30T16:23:21.292Z"
+    }
+  ]
+}

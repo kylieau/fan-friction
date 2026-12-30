@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-kraken-401893028",
+      "metroId": "seattle",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "climate-pledge-arena",
+      "homeTeamId": "kraken",
+      "home": {
+        "name": "Kraken",
+        "score": 3
+      },
+      "away": {
+        "name": "Flyers",
+        "score": 1
+      },
+      "attendance": 17151,
+      "capturedAt": "2026-12-30T16:23:13.048Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "21:48"
+    },
+    {
+      "eventId": "2026-12-29-ht-seattle-thunderbirds-1023469",
+      "metroId": "seattle",
+      "date": "2026-12-29",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "accesso-showare-center",
+      "homeTeamId": "seattle-thunderbirds",
+      "home": {
+        "name": "Thunderbirds",
+        "score": 2
+      },
+      "away": {
+        "name": "Oil Kings",
+        "score": 5
+      },
+      "attendance": 6065,
+      "capturedAt": "2026-12-30T16:23:13.049Z"
+    }
+  ]
+}

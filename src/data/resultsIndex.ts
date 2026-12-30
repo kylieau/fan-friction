@@ -2145,6 +2145,30 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "13:02"
   },
   {
+    "eventId": "2026-12-29-espn-hawks-401910211",
+    "metroId": "atlanta",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "state-farm-arena",
+    "homeTeamId": "hawks",
+    "home": {
+      "name": "Hawks",
+      "score": 112
+    },
+    "away": {
+      "name": "Bulls",
+      "score": 111
+    },
+    "attendance": 16479,
+    "capturedAt": "2026-12-30T16:23:14.062Z",
+    "duration": {
+      "minutes": 141,
+      "kind": "estimated"
+    },
+    "startedAt": "19:10"
+  },
+  {
     "eventId": "2026-10-10-espn-austin-fc-761856",
     "metroId": "austin",
     "date": "2026-10-10",
@@ -3660,6 +3684,30 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "20:02"
+  },
+  {
+    "eventId": "2026-12-29-espn-texas-mbb-401906875",
+    "metroId": "austin",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "moody-center",
+    "homeTeamId": "texas-mbb",
+    "home": {
+      "name": "Texas Longhorns",
+      "score": 97
+    },
+    "away": {
+      "name": "East Texas A&M",
+      "score": 66
+    },
+    "attendance": 10953,
+    "capturedAt": "2026-12-30T16:23:18.932Z",
+    "duration": {
+      "minutes": 129,
+      "kind": "estimated"
+    },
+    "startedAt": "20:01"
   },
   {
     "eventId": "2026-10-04-espn-sf-49ers-401872975",
@@ -6473,6 +6521,30 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "17:02"
+  },
+  {
+    "eventId": "2026-12-29-espn-sjsu-mbb-401911479",
+    "metroId": "bay-area",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "provident-event-center",
+    "homeTeamId": "sjsu-mbb",
+    "home": {
+      "name": "San José St",
+      "score": 108
+    },
+    "away": {
+      "name": "Lincoln (CA)",
+      "score": 48
+    },
+    "attendance": 1704,
+    "capturedAt": "2026-12-30T16:23:14.369Z",
+    "duration": {
+      "minutes": 90,
+      "kind": "estimated"
+    },
+    "startedAt": "19:34"
   },
   {
     "eventId": "2026-10-10-espn-bruins-401892469",
@@ -11281,6 +11353,54 @@ export const GAME_RESULTS: GameResult[] = [
     "capturedAt": "2026-12-28T18:54:59.028Z"
   },
   {
+    "eventId": "2026-12-29-espn-blackhawks-401893024",
+    "metroId": "chicago",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "united-center",
+    "homeTeamId": "blackhawks",
+    "home": {
+      "name": "Blackhawks",
+      "score": 2
+    },
+    "away": {
+      "name": "Golden Knights",
+      "score": 5
+    },
+    "attendance": 20066,
+    "capturedAt": "2026-12-30T16:23:14.687Z",
+    "duration": {
+      "minutes": 143,
+      "kind": "estimated"
+    },
+    "startedAt": "20:09"
+  },
+  {
+    "eventId": "2026-12-29-espn-northwestern-mbb-401919743",
+    "metroId": "chicago",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "welsh-ryan-arena",
+    "homeTeamId": "northwestern-mbb",
+    "home": {
+      "name": "Northwestern",
+      "score": 83
+    },
+    "away": {
+      "name": "Chicago St",
+      "score": 62
+    },
+    "attendance": 4376,
+    "capturedAt": "2026-12-30T16:23:14.687Z",
+    "duration": {
+      "minutes": 113,
+      "kind": "estimated"
+    },
+    "startedAt": "20:02"
+  },
+  {
     "eventId": "2026-10-10-mlb-849831",
     "metroId": "cleveland",
     "date": "2026-10-10",
@@ -12455,6 +12575,25 @@ export const GAME_RESULTS: GameResult[] = [
     "attendance": 12177,
     "note": "OT",
     "capturedAt": "2026-12-29T16:35:38.535Z"
+  },
+  {
+    "eventId": "2026-12-29-ht-cleveland-monsters-1029568",
+    "metroId": "cleveland",
+    "date": "2026-12-29",
+    "sourceId": "hockeytech",
+    "status": "final",
+    "venueId": "rocket-arena",
+    "homeTeamId": "cleveland-monsters",
+    "home": {
+      "name": "Monsters",
+      "score": 2
+    },
+    "away": {
+      "name": "Checkers",
+      "score": 6
+    },
+    "attendance": 10863,
+    "capturedAt": "2026-12-30T16:23:18.213Z"
   },
   {
     "eventId": "2026-10-09-espn-blue-jackets-401892467",
@@ -13754,6 +13893,30 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "18:08"
+  },
+  {
+    "eventId": "2026-12-29-espn-osu-wbb-401921858",
+    "metroId": "columbus",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "value-city-arena",
+    "homeTeamId": "osu-wbb",
+    "home": {
+      "name": "Ohio State Buckeyes",
+      "score": 81
+    },
+    "away": {
+      "name": "Oregon",
+      "score": 43
+    },
+    "attendance": 6901,
+    "capturedAt": "2026-12-30T16:23:17.877Z",
+    "duration": {
+      "minutes": 99,
+      "kind": "estimated"
+    },
+    "startedAt": "18:31"
   },
   {
     "eventId": "2026-10-05-espn-dallas-stars-401892448",
@@ -16591,6 +16754,54 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "20:22"
   },
   {
+    "eventId": "2026-12-29-espn-mavericks-401910214",
+    "metroId": "dallas-fort-worth",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "american-airlines-center",
+    "homeTeamId": "mavericks",
+    "home": {
+      "name": "Mavericks",
+      "score": 115
+    },
+    "away": {
+      "name": "Heat",
+      "score": 99
+    },
+    "attendance": 20132,
+    "capturedAt": "2026-12-30T16:23:15.111Z",
+    "duration": {
+      "minutes": 154,
+      "kind": "estimated"
+    },
+    "startedAt": "20:12"
+  },
+  {
+    "eventId": "2026-12-29-espn-tcu-mbb-401919055",
+    "metroId": "dallas-fort-worth",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "schollmaier-arena",
+    "homeTeamId": "tcu-mbb",
+    "home": {
+      "name": "TCU",
+      "score": 78
+    },
+    "away": {
+      "name": "Oral Roberts",
+      "score": 67
+    },
+    "attendance": 6278,
+    "capturedAt": "2026-12-30T16:23:15.111Z",
+    "duration": {
+      "minutes": 118,
+      "kind": "estimated"
+    },
+    "startedAt": "20:01"
+  },
+  {
     "eventId": "2026-10-10-espn-avalanche-401892478",
     "metroId": "denver",
     "date": "2026-10-10",
@@ -18054,6 +18265,30 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "22:45"
+  },
+  {
+    "eventId": "2026-12-29-espn-avalanche-401893026",
+    "metroId": "denver",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "ball-arena",
+    "homeTeamId": "avalanche",
+    "home": {
+      "name": "Avalanche",
+      "score": 5
+    },
+    "away": {
+      "name": "Blues",
+      "score": 3
+    },
+    "attendance": 18117,
+    "capturedAt": "2026-12-30T16:23:24.220Z",
+    "duration": {
+      "minutes": 154,
+      "kind": "estimated"
+    },
+    "startedAt": "21:08"
   },
   {
     "eventId": "2026-10-10-espn-detroit-city-fc-401842285",
@@ -19937,6 +20172,30 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "20:15"
+  },
+  {
+    "eventId": "2026-12-29-espn-michigan-wbb-401921857",
+    "metroId": "detroit",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "crisler-center",
+    "homeTeamId": "michigan-wbb",
+    "home": {
+      "name": "Michigan Wolverines",
+      "score": 89
+    },
+    "away": {
+      "name": "Michigan St",
+      "score": 78
+    },
+    "attendance": 12707,
+    "capturedAt": "2026-12-30T16:23:15.499Z",
+    "duration": {
+      "minutes": 114,
+      "kind": "estimated"
+    },
+    "startedAt": "18:01"
   },
   {
     "eventId": "2026-10-15-espn-oilers-401892515",
@@ -22458,6 +22717,30 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "15:40"
   },
   {
+    "eventId": "2026-12-29-espn-uh-mbb-401925102",
+    "metroId": "houston",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "fertitta-center",
+    "homeTeamId": "uh-mbb",
+    "home": {
+      "name": "Houston",
+      "score": 95
+    },
+    "away": {
+      "name": "Texas A&M-CC",
+      "score": 58
+    },
+    "attendance": 7035,
+    "capturedAt": "2026-12-30T16:23:20.792Z",
+    "duration": {
+      "minutes": 116,
+      "kind": "estimated"
+    },
+    "startedAt": "14:02"
+  },
+  {
     "eventId": "2026-10-10-espn-butler-football-401868212",
     "metroId": "indianapolis",
     "date": "2026-10-10",
@@ -23560,6 +23843,30 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "16:32"
+  },
+  {
+    "eventId": "2026-12-29-espn-pacers-401910213",
+    "metroId": "indianapolis",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "gainbridge-fieldhouse",
+    "homeTeamId": "pacers",
+    "home": {
+      "name": "Pacers",
+      "score": 120
+    },
+    "away": {
+      "name": "Clippers",
+      "score": 118
+    },
+    "attendance": 17274,
+    "capturedAt": "2026-12-30T16:23:21.071Z",
+    "duration": {
+      "minutes": 144,
+      "kind": "estimated"
+    },
+    "startedAt": "19:10"
   },
   {
     "eventId": "2026-10-10-espn-sporting-kc-761855",
@@ -27184,6 +27491,78 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "21:10"
   },
   {
+    "eventId": "2026-12-29-espn-ducks-401893029",
+    "metroId": "la",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "honda-center",
+    "homeTeamId": "ducks",
+    "home": {
+      "name": "Ducks",
+      "score": 2
+    },
+    "away": {
+      "name": "Maple Leafs",
+      "score": 5
+    },
+    "attendance": 17174,
+    "capturedAt": "2026-12-30T16:23:12.078Z",
+    "duration": {
+      "minutes": 148,
+      "kind": "estimated"
+    },
+    "startedAt": "22:08"
+  },
+  {
+    "eventId": "2026-12-29-espn-lakers-401910219",
+    "metroId": "la",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "crypto-com-arena",
+    "homeTeamId": "lakers",
+    "home": {
+      "name": "Lakers",
+      "score": 131
+    },
+    "away": {
+      "name": "Rockets",
+      "score": 113
+    },
+    "attendance": 19057,
+    "capturedAt": "2026-12-30T16:23:12.078Z",
+    "duration": {
+      "minutes": 146,
+      "kind": "estimated"
+    },
+    "startedAt": "22:44"
+  },
+  {
+    "eventId": "2026-12-29-espn-ucla-mbb-401926140",
+    "metroId": "la",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "pauley-pavilion",
+    "homeTeamId": "ucla-mbb",
+    "home": {
+      "name": "UCLA",
+      "score": 85
+    },
+    "away": {
+      "name": "San Diego St",
+      "score": 84
+    },
+    "attendance": 8315,
+    "capturedAt": "2026-12-30T16:23:12.078Z",
+    "duration": {
+      "minutes": 154,
+      "kind": "estimated"
+    },
+    "startedAt": "22:15"
+  },
+  {
     "eventId": "2026-10-09-espn-aces-401918300",
     "metroId": "las-vegas",
     "date": "2026-10-09",
@@ -28535,6 +28914,49 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "16:05"
   },
   {
+    "eventId": "2026-12-29-espn-unlv-mbb-401924916",
+    "metroId": "las-vegas",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "thomas-mack-center",
+    "homeTeamId": "unlv-mbb",
+    "home": {
+      "name": "UNLV",
+      "score": 88
+    },
+    "away": {
+      "name": "Westminster UT",
+      "score": 62
+    },
+    "attendance": 3852,
+    "capturedAt": "2026-12-30T16:23:20.275Z",
+    "duration": {
+      "minutes": 110,
+      "kind": "estimated"
+    },
+    "startedAt": "19:02"
+  },
+  {
+    "eventId": "2026-12-29-ht-pwhl-las-vegas-400",
+    "metroId": "las-vegas",
+    "date": "2026-12-29",
+    "sourceId": "hockeytech",
+    "status": "final",
+    "venueId": "t-mobile-arena",
+    "homeTeamId": "pwhl-las-vegas",
+    "home": {
+      "name": "Vanguards",
+      "score": 4
+    },
+    "away": {
+      "name": "Sirens",
+      "score": 2
+    },
+    "attendance": 4167,
+    "capturedAt": "2026-12-30T16:23:20.276Z"
+  },
+  {
     "eventId": "2026-10-10-espn-club-america-401876950",
     "metroId": "mexico-city",
     "date": "2026-10-10",
@@ -29174,6 +29596,30 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "17:04"
+  },
+  {
+    "eventId": "2026-12-29-espn-capitanes-401914739",
+    "metroId": "mexico-city",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "arena-cdmx",
+    "homeTeamId": "capitanes",
+    "home": {
+      "name": "Mexico City Capitanes",
+      "score": 114
+    },
+    "away": {
+      "name": "Valley Suns",
+      "score": 99
+    },
+    "attendance": 6204,
+    "capturedAt": "2026-12-30T16:23:20.071Z",
+    "duration": {
+      "minutes": 133,
+      "kind": "estimated"
+    },
+    "startedAt": "18:04"
   },
   {
     "eventId": "2026-10-10-espn-heat-401898397",
@@ -31033,6 +31479,30 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "19:08"
+  },
+  {
+    "eventId": "2026-12-29-espn-miami-hurricanes-mbb-401918094",
+    "metroId": "miami",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "watsco-center",
+    "homeTeamId": "miami-hurricanes-mbb",
+    "home": {
+      "name": "Miami",
+      "score": 85
+    },
+    "away": {
+      "name": "NC State",
+      "score": 75
+    },
+    "attendance": 6166,
+    "capturedAt": "2026-12-30T16:23:17.465Z",
+    "duration": {
+      "minutes": 129,
+      "kind": "estimated"
+    },
+    "startedAt": "20:06"
   },
   {
     "eventId": "2026-10-10-ht-milwaukee-admirals-1029116",
@@ -34737,6 +35207,30 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "14:08"
   },
   {
+    "eventId": "2026-12-29-espn-gophers-mbb-401916312",
+    "metroId": "minneapolis",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "williams-arena",
+    "homeTeamId": "gophers-mbb",
+    "home": {
+      "name": "Minnesota",
+      "score": 91
+    },
+    "away": {
+      "name": "UTSA",
+      "score": 56
+    },
+    "attendance": 8797,
+    "capturedAt": "2026-12-30T16:23:21.524Z",
+    "duration": {
+      "minutes": 103,
+      "kind": "estimated"
+    },
+    "startedAt": "20:01"
+  },
+  {
     "eventId": "2026-10-06-espn-canadiens-401891815",
     "metroId": "montreal",
     "date": "2026-10-06",
@@ -35573,6 +36067,49 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "19:08"
+  },
+  {
+    "eventId": "2026-12-29-espn-canadiens-401893019",
+    "metroId": "montreal",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "bell-centre",
+    "homeTeamId": "canadiens",
+    "home": {
+      "name": "Canadiens",
+      "score": 3
+    },
+    "away": {
+      "name": "Blue Jackets",
+      "score": 4
+    },
+    "attendance": 20962,
+    "capturedAt": "2026-12-30T16:23:15.858Z",
+    "duration": {
+      "minutes": 152,
+      "kind": "estimated"
+    },
+    "startedAt": "19:08"
+  },
+  {
+    "eventId": "2026-12-29-ht-victoire-399",
+    "metroId": "montreal",
+    "date": "2026-12-29",
+    "sourceId": "hockeytech",
+    "status": "final",
+    "venueId": "place-bell",
+    "homeTeamId": "victoire",
+    "home": {
+      "name": "Victoire",
+      "score": 1
+    },
+    "away": {
+      "name": "Havoc",
+      "score": 3
+    },
+    "attendance": 10172,
+    "capturedAt": "2026-12-30T16:23:15.858Z"
   },
   {
     "eventId": "2026-10-10-espn-tsu-football-401868198",
@@ -38086,6 +38623,54 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "19:32"
+  },
+  {
+    "eventId": "2026-12-29-espn-belmont-mbb-401922524",
+    "metroId": "nashville",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "curb-event-center",
+    "homeTeamId": "belmont-mbb",
+    "home": {
+      "name": "Belmont",
+      "score": 58
+    },
+    "away": {
+      "name": "Northern Iowa",
+      "score": 69
+    },
+    "attendance": 1586,
+    "capturedAt": "2026-12-30T16:23:18.523Z",
+    "duration": {
+      "minutes": 119,
+      "kind": "estimated"
+    },
+    "startedAt": "19:07"
+  },
+  {
+    "eventId": "2026-12-29-espn-vanderbilt-mbb-401921830",
+    "metroId": "nashville",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "vanderbilt-memorial-gymnasium",
+    "homeTeamId": "vanderbilt-mbb",
+    "home": {
+      "name": "Vanderbilt",
+      "score": 106
+    },
+    "away": {
+      "name": "Alcorn St",
+      "score": 71
+    },
+    "attendance": 8362,
+    "capturedAt": "2026-12-30T16:23:18.523Z",
+    "duration": {
+      "minutes": 129,
+      "kind": "estimated"
+    },
+    "startedAt": "20:05"
   },
   {
     "eventId": "2026-10-11-espn-saints-401872987",
@@ -43786,6 +44371,54 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "13:02"
   },
   {
+    "eventId": "2026-12-29-espn-ny-rangers-401893022",
+    "metroId": "new-york",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "madison-square-garden",
+    "homeTeamId": "ny-rangers",
+    "home": {
+      "name": "Rangers",
+      "score": 5
+    },
+    "away": {
+      "name": "Red Wings",
+      "score": 4
+    },
+    "attendance": 18006,
+    "capturedAt": "2026-12-30T16:23:13.580Z",
+    "duration": {
+      "minutes": 162,
+      "kind": "estimated"
+    },
+    "startedAt": "19:08"
+  },
+  {
+    "eventId": "2026-12-29-espn-rutgers-mbb-401926137",
+    "metroId": "new-york",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "jersey-mikes-arena",
+    "homeTeamId": "rutgers-mbb",
+    "home": {
+      "name": "Rutgers",
+      "score": 104
+    },
+    "away": {
+      "name": "Delaware St",
+      "score": 51
+    },
+    "attendance": 7490,
+    "capturedAt": "2026-12-30T16:23:13.580Z",
+    "duration": {
+      "minutes": 103,
+      "kind": "estimated"
+    },
+    "startedAt": "18:02"
+  },
+  {
     "eventId": "2026-10-10-espn-ottawa-senators-401892474",
     "metroId": "ottawa-gatineau",
     "date": "2026-10-10",
@@ -44283,6 +44916,30 @@ export const GAME_RESULTS: GameResult[] = [
     "attendance": 9725,
     "note": "OT",
     "capturedAt": "2026-12-24T15:47:51.757Z"
+  },
+  {
+    "eventId": "2026-12-29-espn-ottawa-senators-401893020",
+    "metroId": "ottawa-gatineau",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "canadian-tire-centre",
+    "homeTeamId": "ottawa-senators",
+    "home": {
+      "name": "Senators",
+      "score": 5
+    },
+    "away": {
+      "name": "Stars",
+      "score": 2
+    },
+    "attendance": 18151,
+    "capturedAt": "2026-12-30T16:23:22.231Z",
+    "duration": {
+      "minutes": 147,
+      "kind": "estimated"
+    },
+    "startedAt": "19:08"
   },
   {
     "eventId": "2026-10-10-espn-penn-football-401867960",
@@ -46997,6 +47654,54 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "20:15"
   },
   {
+    "eventId": "2026-12-29-espn-delaware-mbb-401920911",
+    "metroId": "philadelphia",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "bob-carpenter-center",
+    "homeTeamId": "delaware-mbb",
+    "home": {
+      "name": "Delaware",
+      "score": 77
+    },
+    "away": {
+      "name": "Georgian Court",
+      "score": 56
+    },
+    "attendance": 1715,
+    "capturedAt": "2026-12-30T16:23:16.517Z",
+    "duration": {
+      "minutes": 112,
+      "kind": "estimated"
+    },
+    "startedAt": "14:02"
+  },
+  {
+    "eventId": "2026-12-29-espn-villanova-mbb-401928839",
+    "metroId": "philadelphia",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "finneran-pavilion",
+    "homeTeamId": "villanova-mbb",
+    "home": {
+      "name": "Villanova",
+      "score": 78
+    },
+    "away": {
+      "name": "FDU",
+      "score": 59
+    },
+    "attendance": 6238,
+    "capturedAt": "2026-12-30T16:23:16.517Z",
+    "duration": {
+      "minutes": 125,
+      "kind": "estimated"
+    },
+    "startedAt": "19:03"
+  },
+  {
     "eventId": "2026-10-09-espn-asu-hockey-401904433",
     "metroId": "phoenix",
     "date": "2026-10-09",
@@ -48919,6 +49624,54 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "21:10"
+  },
+  {
+    "eventId": "2026-12-29-espn-asu-mbb-401920958",
+    "metroId": "phoenix",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "desert-financial-arena",
+    "homeTeamId": "asu-mbb",
+    "home": {
+      "name": "Arizona St",
+      "score": 92
+    },
+    "away": {
+      "name": "S Illinois",
+      "score": 71
+    },
+    "attendance": 6379,
+    "capturedAt": "2026-12-30T16:23:19.226Z",
+    "duration": {
+      "minutes": 116,
+      "kind": "estimated"
+    },
+    "startedAt": "21:02"
+  },
+  {
+    "eventId": "2026-12-29-espn-gcu-mbb-401911355",
+    "metroId": "phoenix",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "global-credit-union-arena",
+    "homeTeamId": "gcu-mbb",
+    "home": {
+      "name": "Grand Canyon",
+      "score": 114
+    },
+    "away": {
+      "name": "Justice",
+      "score": 84
+    },
+    "attendance": 7006,
+    "capturedAt": "2026-12-30T16:23:19.226Z",
+    "duration": {
+      "minutes": 133,
+      "kind": "estimated"
+    },
+    "startedAt": "20:05"
   },
   {
     "eventId": "2026-10-10-espn-duquesne-football-401867911",
@@ -51031,6 +51784,30 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "19:02"
   },
   {
+    "eventId": "2026-12-29-espn-penguins-401893023",
+    "metroId": "pittsburgh",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "ppg-paints-arena",
+    "homeTeamId": "penguins",
+    "home": {
+      "name": "Penguins",
+      "score": 4
+    },
+    "away": {
+      "name": "Hurricanes",
+      "score": 7
+    },
+    "attendance": 18121,
+    "capturedAt": "2026-12-30T16:23:16.792Z",
+    "duration": {
+      "minutes": 151,
+      "kind": "estimated"
+    },
+    "startedAt": "19:08"
+  },
+  {
     "eventId": "2026-10-10-espn-psu-football-401868156",
     "metroId": "portland",
     "date": "2026-10-10",
@@ -52358,6 +53135,53 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "17:02"
+  },
+  {
+    "eventId": "2026-12-29-espn-blazers-401910217",
+    "metroId": "portland",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "moda-center",
+    "homeTeamId": "blazers",
+    "home": {
+      "name": "Blazers",
+      "score": 132
+    },
+    "away": {
+      "name": "Nets",
+      "score": 118
+    },
+    "attendance": 20976,
+    "capturedAt": "2026-12-30T16:23:23.298Z",
+    "duration": {
+      "minutes": 131,
+      "kind": "estimated"
+    },
+    "startedAt": "22:12"
+  },
+  {
+    "eventId": "2026-12-29-espn-rip-city-remix-401914736",
+    "metroId": "portland",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "chiles-center",
+    "homeTeamId": "rip-city-remix",
+    "home": {
+      "name": "Remix",
+      "score": 150
+    },
+    "away": {
+      "name": "Skyforce",
+      "score": 117
+    },
+    "capturedAt": "2026-12-30T16:23:23.298Z",
+    "duration": {
+      "minutes": 121,
+      "kind": "estimated"
+    },
+    "startedAt": "18:02"
   },
   {
     "eventId": "2026-10-10-espn-nc-state-football-401858260",
@@ -55924,6 +56748,30 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "21:05"
   },
   {
+    "eventId": "2026-12-29-espn-sacramento-kings-401910218",
+    "metroId": "sacramento",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "golden-1-center",
+    "homeTeamId": "sacramento-kings",
+    "home": {
+      "name": "Sac Kings",
+      "score": 85
+    },
+    "away": {
+      "name": "76ers",
+      "score": 128
+    },
+    "attendance": 15519,
+    "capturedAt": "2026-12-30T16:23:19.745Z",
+    "duration": {
+      "minutes": 135,
+      "kind": "estimated"
+    },
+    "startedAt": "22:10"
+  },
+  {
     "eventId": "2026-10-10-espn-utah-utes-football-401856827",
     "metroId": "salt-lake-city",
     "date": "2026-10-10",
@@ -57578,6 +58426,55 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "17:11"
+  },
+  {
+    "eventId": "2026-12-29-espn-utah-mammoth-401893027",
+    "metroId": "salt-lake-city",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "delta-center",
+    "homeTeamId": "utah-mammoth",
+    "home": {
+      "name": "Mammoth",
+      "score": 5
+    },
+    "away": {
+      "name": "Devils",
+      "score": 2
+    },
+    "attendance": 14111,
+    "capturedAt": "2026-12-30T16:23:22.018Z",
+    "duration": {
+      "minutes": 153,
+      "kind": "estimated"
+    },
+    "startedAt": "21:08"
+  },
+  {
+    "eventId": "2026-12-29-espn-utah-mbb-401911344",
+    "metroId": "salt-lake-city",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "jon-m-huntsman-center",
+    "homeTeamId": "utah-mbb",
+    "home": {
+      "name": "Utah Utes",
+      "score": 95
+    },
+    "away": {
+      "name": "Air Force",
+      "score": 98
+    },
+    "attendance": 5290,
+    "note": "OT",
+    "capturedAt": "2026-12-30T16:23:22.018Z",
+    "duration": {
+      "minutes": 156,
+      "kind": "estimated"
+    },
+    "startedAt": "22:05"
   },
   {
     "eventId": "2026-10-14-espn-spurs-401898722",
@@ -59360,6 +60257,30 @@ export const GAME_RESULTS: GameResult[] = [
     "attendance": 6991,
     "note": "OT",
     "capturedAt": "2026-12-28T18:54:56.904Z"
+  },
+  {
+    "eventId": "2026-12-29-espn-sdsu-wbb-401928543",
+    "metroId": "san-diego",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "viejas-arena",
+    "homeTeamId": "sdsu-wbb",
+    "home": {
+      "name": "San Diego St",
+      "score": 71
+    },
+    "away": {
+      "name": "Point Loma",
+      "score": 37
+    },
+    "attendance": 1559,
+    "capturedAt": "2026-12-30T16:23:12.659Z",
+    "duration": {
+      "minutes": 101,
+      "kind": "estimated"
+    },
+    "startedAt": "21:02"
   },
   {
     "eventId": "2026-10-04-espn-kraken-401891824",
@@ -61223,6 +62144,49 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "22:02"
+  },
+  {
+    "eventId": "2026-12-29-espn-kraken-401893028",
+    "metroId": "seattle",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "climate-pledge-arena",
+    "homeTeamId": "kraken",
+    "home": {
+      "name": "Kraken",
+      "score": 3
+    },
+    "away": {
+      "name": "Flyers",
+      "score": 1
+    },
+    "attendance": 17151,
+    "capturedAt": "2026-12-30T16:23:13.048Z",
+    "duration": {
+      "minutes": 147,
+      "kind": "estimated"
+    },
+    "startedAt": "21:48"
+  },
+  {
+    "eventId": "2026-12-29-ht-seattle-thunderbirds-1023469",
+    "metroId": "seattle",
+    "date": "2026-12-29",
+    "sourceId": "hockeytech",
+    "status": "final",
+    "venueId": "accesso-showare-center",
+    "homeTeamId": "seattle-thunderbirds",
+    "home": {
+      "name": "Thunderbirds",
+      "score": 2
+    },
+    "away": {
+      "name": "Oil Kings",
+      "score": 5
+    },
+    "attendance": 6065,
+    "capturedAt": "2026-12-30T16:23:13.049Z"
   },
   {
     "eventId": "2026-10-10-espn-blues-401892477",
@@ -63488,6 +64452,31 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "19:09"
   },
   {
+    "eventId": "2026-12-29-espn-lightning-401893021",
+    "metroId": "tampa",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "benchmark-international-arena",
+    "homeTeamId": "lightning",
+    "home": {
+      "name": "Lightning",
+      "score": 4
+    },
+    "away": {
+      "name": "Predators",
+      "score": 5
+    },
+    "attendance": 19092,
+    "note": "SO",
+    "capturedAt": "2026-12-30T16:23:17.118Z",
+    "duration": {
+      "minutes": 168,
+      "kind": "estimated"
+    },
+    "startedAt": "19:09"
+  },
+  {
     "eventId": "2026-10-10-espn-raptors-401902645",
     "metroId": "toronto",
     "date": "2026-10-10",
@@ -64950,6 +65939,25 @@ export const GAME_RESULTS: GameResult[] = [
     "startedAt": "19:42"
   },
   {
+    "eventId": "2026-12-29-ht-marlies-1029573",
+    "metroId": "toronto",
+    "date": "2026-12-29",
+    "sourceId": "hockeytech",
+    "status": "final",
+    "venueId": "coca-cola-coliseum",
+    "homeTeamId": "marlies",
+    "home": {
+      "name": "Marlies",
+      "score": 3
+    },
+    "away": {
+      "name": "Crunch",
+      "score": 0
+    },
+    "attendance": 5673,
+    "capturedAt": "2026-12-30T16:23:21.292Z"
+  },
+  {
     "eventId": "2026-10-10-ht-vancouver-giants-1023159",
     "metroId": "vancouver",
     "date": "2026-10-10",
@@ -65770,6 +66778,25 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "21:44"
+  },
+  {
+    "eventId": "2026-12-29-ht-vancouver-giants-1023472",
+    "metroId": "vancouver",
+    "date": "2026-12-29",
+    "sourceId": "hockeytech",
+    "status": "final",
+    "venueId": "langley-events-centre",
+    "homeTeamId": "vancouver-giants",
+    "home": {
+      "name": "Giants",
+      "score": 5
+    },
+    "away": {
+      "name": "Rockets",
+      "score": 2
+    },
+    "attendance": 4529,
+    "capturedAt": "2026-12-30T16:23:19.472Z"
   },
   {
     "eventId": "2026-10-10-espn-wizards-401906510",
@@ -68320,5 +69347,29 @@ export const GAME_RESULTS: GameResult[] = [
       "kind": "estimated"
     },
     "startedAt": "19:08"
+  },
+  {
+    "eventId": "2026-12-29-espn-maryland-mbb-401916302",
+    "metroId": "washington-dc",
+    "date": "2026-12-29",
+    "sourceId": "espn",
+    "status": "final",
+    "venueId": "umd-xfinity-center",
+    "homeTeamId": "maryland-mbb",
+    "home": {
+      "name": "Maryland",
+      "score": 70
+    },
+    "away": {
+      "name": "Radford",
+      "score": 53
+    },
+    "attendance": 10971,
+    "capturedAt": "2026-12-30T16:23:22.561Z",
+    "duration": {
+      "minutes": 122,
+      "kind": "estimated"
+    },
+    "startedAt": "18:31"
   }
 ];

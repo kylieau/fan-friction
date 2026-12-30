@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-miami-hurricanes-mbb-401918094",
+      "metroId": "miami",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "watsco-center",
+      "homeTeamId": "miami-hurricanes-mbb",
+      "home": {
+        "name": "Miami",
+        "score": 85
+      },
+      "away": {
+        "name": "NC State",
+        "score": 75
+      },
+      "attendance": 6166,
+      "capturedAt": "2026-12-30T16:23:17.465Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "20:06"
+    }
+  ]
+}

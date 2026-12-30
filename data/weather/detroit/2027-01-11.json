@@ -39,6 +39,18 @@
       "code": 3,
       "precipProbability": 32,
       "precipMm": 0
+    },
+    {
+      "metroId": "detroit",
+      "venueId": "city",
+      "date": "2027-01-11",
+      "basis": "forecast",
+      "capturedAt": "2026-12-30T16:04:24.178Z",
+      "feelsLikeHighF": 49,
+      "feelsLikeLowF": 42.8,
+      "code": 53,
+      "precipProbability": 33,
+      "precipMm": 1.5
     }
   ]
 }

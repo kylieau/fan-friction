@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "columbia-wbb",
-  "collectedOn": "2026-12-14",
+  "collectedOn": "2026-12-30",
   "games": [
     {
       "teamId": "columbia-wbb",
@@ -485,6 +485,17 @@
       "opponent": "Seton Hall",
       "venueId": "levien-gymnasium",
       "attendance": 842,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "columbia-wbb",
+      "season": 2027,
+      "date": "2026-12-29",
+      "start": null,
+      "opponent": "Oregon St.",
+      "venueId": "levien-gymnasium",
+      "attendance": 1205,
       "kind": "announced",
       "sourceId": "sidearm"
     }

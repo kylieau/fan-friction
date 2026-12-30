@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "usf-dons-mbb",
-  "collectedOn": "2026-12-09",
+  "collectedOn": "2026-12-30",
   "games": [
     {
       "teamId": "usf-dons-mbb",
@@ -606,6 +606,17 @@
       "opponent": "Grace (CA)",
       "venueId": "war-memorial-sobrato-center",
       "attendance": 744,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "usf-dons-mbb",
+      "season": 2027,
+      "date": "2026-12-29",
+      "start": null,
+      "opponent": "Yale",
+      "venueId": "war-memorial-sobrato-center",
+      "attendance": 1461,
       "kind": "announced",
       "sourceId": "sidearm"
     }

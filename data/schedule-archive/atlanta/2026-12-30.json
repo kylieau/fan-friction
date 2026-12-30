@@ -1,0 +1,2217 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "metroName": "Atlanta",
+  "timeZone": "America/New_York",
+  "capturedOn": "2026-12-30",
+  "capturedAt": "2026-12-30T16:17:56.238Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-30",
+    "through": "2027-01-13"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 19
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 1
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 51
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 7
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-30-tm-vvG1zZ_fTPPF1e",
+      "metroId": "atlanta",
+      "date": "2026-12-30",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Public Ice Skating 12:00PM - 1:00PM Session",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Public Ice Skating Macon Coliseum",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_fTPPF1e",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-30-tm-vvG1zZ_fTPPz1n",
+      "metroId": "atlanta",
+      "date": "2026-12-30",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Public Ice Skating 4:00PM - 5:00PM Session",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Public Ice Skating Macon Coliseum",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_fTPPz1n",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2026-12-30-tm-vvG1zZ_oRbjzSs",
+      "metroId": "atlanta",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "kind": "game",
+      "title": "College Park Skyhawks vs. Capital City Go-Go",
+      "place": {
+        "type": "venue",
+        "venueId": "gateway-center-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "College Park Skyhawks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_oRbjzSs"
+    },
+    {
+      "id": "2026-12-30-espn-gt-mbb-401918098",
+      "metroId": "atlanta",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Georgia Tech vs. Duke",
+      "broadcast": "ESPN",
+      "place": {
+        "type": "venue",
+        "venueId": "mccamish-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gt-mbb",
+        "away": "duke-mbb",
+        "awayOpponent": "duke"
+      },
+      "rank": {
+        "away": 6
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 7230,
+        "low": 6215,
+        "high": 7837,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in December: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-espn-gsu-mbb-401911960",
+      "metroId": "atlanta",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Georgia St vs. Southern Miss",
+      "place": {
+        "type": "venue",
+        "venueId": "gsu-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gsu-mbb",
+        "away": "southern-miss",
+        "awayOpponent": "southern-miss"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1387,
+        "low": 1333,
+        "high": 1412,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in December: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-espn-gt-wbb-401918272",
+      "metroId": "atlanta",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Georgia Tech vs. Florida St",
+      "place": {
+        "type": "venue",
+        "venueId": "mccamish-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gt-wbb",
+        "away": "florida-st",
+        "awayOpponent": "florida-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3210,
+        "low": 2517,
+        "high": 4381,
+        "fromCrowds": true,
+        "games": 32,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 32 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1AA77bP",
+      "metroId": "atlanta",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Georgia Bulldogs Womens Basketball vs. Texas Longhorns Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "stegeman-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Georgia Bulldogs Women's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA77bP"
+    },
+    {
+      "id": "2026-12-31-espn-hawks-401910227",
+      "metroId": "atlanta",
+      "date": "2026-12-31",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Hawks vs. Bucks",
+      "broadcast": "MyMi",
+      "place": {
+        "type": "venue",
+        "venueId": "state-farm-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "hawks",
+        "away": "bucks",
+        "awayOpponent": "bucks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16231,
+        "low": 15678,
+        "high": 16663,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-espn-ksu-mbb-401905605",
+      "metroId": "atlanta",
+      "date": "2026-12-31",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Kennesaw St vs. Western KY",
+      "broadcast": "ESPN2",
+      "place": {
+        "type": "venue",
+        "venueId": "ksu-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "ksu-mbb",
+        "away": "western-ky",
+        "awayOpponent": "western-ky"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1515,
+        "low": 1294,
+        "high": 1686,
+        "fromCrowds": true,
+        "games": 14,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 14 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vvG1zZ_2wwGyoJ",
+      "metroId": "atlanta",
+      "date": "2026-12-31",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Macon Mayhem vs. Huntsville Havoc",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Macon Mayhem",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_2wwGyoJ",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1AA7NrA",
+      "metroId": "atlanta",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Toy Factory Project",
+      "place": {
+        "type": "venue",
+        "venueId": "fox-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Toy Factory Project",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7NrA",
+      "expectedDraw": {
+        "count": 4665,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1AAvZq-",
+      "metroId": "atlanta",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Atlanta Symphony Orchestra",
+      "place": {
+        "type": "venue",
+        "venueId": "byers-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Atlanta Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvZq-",
+      "expectedDraw": {
+        "count": 1096,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vvG1zZ_b3tOzFk",
+      "metroId": "atlanta",
+      "date": "2027-01-01",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Public Ice Skating 12:00PM - 1:00PM Session",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Public Ice Skating Macon Coliseum",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_b3tOzFk",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vvG1zZ_b3t-zFu",
+      "metroId": "atlanta",
+      "date": "2027-01-01",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Public Ice Skating 4:00PM - 5:00PM Session",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Public Ice Skating Macon Coliseum",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_b3t-zFu",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-01-peach-bowl",
+      "metroId": "atlanta",
+      "date": "2027-01-01",
+      "start": null,
+      "kind": "game",
+      "title": "Peach Bowl (CFP quarterfinal)",
+      "neutralSite": true,
+      "place": {
+        "type": "venue",
+        "venueId": "mercedes-benz-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "crowd": [],
+      "expectedDraw": {
+        "count": 75000,
+        "note": "Expanded setup, official (75,000); kickoff not yet announced. An estimate."
+      },
+      "sourceId": "listing"
+    },
+    {
+      "id": "2027-01-02-espn-gsu-mbb-401911967",
+      "metroId": "atlanta",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Georgia St vs. Louisiana",
+      "place": {
+        "type": "venue",
+        "venueId": "gsu-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gsu-mbb",
+        "away": "louisiana",
+        "awayOpponent": "louisiana"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1529,
+        "low": 1311,
+        "high": 1687,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-ksu-mbb-401905610",
+      "metroId": "atlanta",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Kennesaw St vs. MTSU",
+      "place": {
+        "type": "venue",
+        "venueId": "ksu-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "ksu-mbb",
+        "away": "mtsu-mbb",
+        "awayOpponent": "mtsu"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1402,
+        "low": 1227,
+        "high": 1541,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1zZ_2wwu_oV",
+      "metroId": "atlanta",
+      "date": "2027-01-02",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Macon Mayhem vs. Huntsville Havoc",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Macon Mayhem",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_2wwu_oV",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1zZ_G2Qbeps",
+      "metroId": "atlanta",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Atlanta Gladiators vs. Florida Everblades",
+      "place": {
+        "type": "venue",
+        "venueId": "gas-south-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Atlanta Gladiators",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_G2Qbeps",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1zZ_fLoAxPH",
+      "metroId": "atlanta",
+      "date": "2027-01-02",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Columbus River Dragons vs. Mid-South Monarchs",
+      "place": {
+        "type": "venue",
+        "venueId": "columbus-civic-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Columbus River Dragons",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_fLoAxPH"
+    },
+    {
+      "id": "2027-01-02-espn-hawks-401910245",
+      "metroId": "atlanta",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Hawks vs. Mavericks",
+      "broadcast": "NBA TV",
+      "place": {
+        "type": "venue",
+        "venueId": "state-farm-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "hawks",
+        "away": "mavericks",
+        "awayOpponent": "mavericks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16805,
+        "low": 16227,
+        "high": 16988,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1zZ_KlPlvny",
+      "metroId": "atlanta",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "kind": "show",
+      "title": "King George",
+      "officialTitle": "New Years Weekend Southern Soul Takeover 2027",
+      "place": {
+        "type": "venue",
+        "venueId": "cobb-energy-performing-arts-centre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Blues"
+      },
+      "performer": "King George",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_KlPlvny",
+      "expectedDraw": {
+        "count": 2750,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-LvZ18QEqNNf8awIK4bYUL",
+      "metroId": "atlanta",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "kind": "show",
+      "title": "R&B ONLY",
+      "officialTitle": "R&B ONLY LIVE",
+      "place": {
+        "type": "venue",
+        "venueId": "tabernacle"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "R&B ONLY",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QEqNNf8awIK4bYUL",
+      "expectedDraw": {
+        "count": 2200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vvG1zZ_b3txzFQ",
+      "metroId": "atlanta",
+      "date": "2027-01-03",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Public Ice Skating 12:00PM - 1:00PM Session",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Public Ice Skating Macon Coliseum",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_b3txzFQ",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-03-espn-falcons-401873164",
+      "metroId": "atlanta",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Falcons vs. Saints",
+      "broadcast": "Fox",
+      "place": {
+        "type": "venue",
+        "venueId": "mercedes-benz-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "falcons",
+        "away": "saints",
+        "awayOpponent": "saints"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 71816,
+        "low": 70963,
+        "high": 72941,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 12 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vvG1zZ_G2Qbw9F",
+      "metroId": "atlanta",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Atlanta Gladiators vs. Florida Everblades",
+      "place": {
+        "type": "venue",
+        "venueId": "gas-south-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Atlanta Gladiators",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_G2Qbw9F",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vvG1zZ_b3tNIFE",
+      "metroId": "atlanta",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Public Ice Skating 4:00PM - 5:00PM Session",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Public Ice Skating Macon Coliseum",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_b3tNIFE",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-04-tm-vvG1zZ_b3t0IFc",
+      "metroId": "atlanta",
+      "date": "2027-01-04",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Public Ice Skating 12:00PM - 1:00PM Session",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Public Ice Skating Macon Coliseum",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_b3t0IFc",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-04-tm-vvG1zZ_b3tJFFB",
+      "metroId": "atlanta",
+      "date": "2027-01-04",
+      "start": "16:00",
+      "kind": "special",
+      "title": "Public Ice Skating 4:00PM - 5:00PM Session",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Community/Cultural"
+      },
+      "performer": "Public Ice Skating Macon Coliseum",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_b3tJFFB",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-05-espn-gt-mbb-401918109",
+      "metroId": "atlanta",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Georgia Tech vs. Miami",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "mccamish-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gt-mbb",
+        "away": "miami-hurricanes-mbb",
+        "awayOpponent": "miami"
+      },
+      "rank": {
+        "away": 18
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4844,
+        "low": 4428,
+        "high": 6874,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-tm-Z7r9jZ1AA7vb6",
+      "metroId": "atlanta",
+      "date": "2027-01-05",
+      "start": "21:00",
+      "kind": "game",
+      "title": "Georgia Bulldogs Mens Basketball vs. Texas Longhorns Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "stegeman-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Georgia Bulldogs Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7vb6",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-07-espn-gsu-wbb-401912100",
+      "metroId": "atlanta",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Georgia St vs. Arkansas St",
+      "place": {
+        "type": "venue",
+        "venueId": "gsu-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gsu-wbb",
+        "away": "arkansas-st",
+        "awayOpponent": "arkansas-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2801,
+        "low": 847,
+        "high": 5103,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-espn-gt-wbb-401918286",
+      "metroId": "atlanta",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Georgia Tech vs. Clemson",
+      "place": {
+        "type": "venue",
+        "venueId": "mccamish-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gt-wbb",
+        "away": "clemson",
+        "awayOpponent": "clemson"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2887,
+        "low": 2543,
+        "high": 3286,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-espn-hawks-401910279",
+      "metroId": "atlanta",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Hawks vs. Pacers",
+      "place": {
+        "type": "venue",
+        "venueId": "state-farm-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "hawks",
+        "away": "pacers",
+        "awayOpponent": "pacers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 14065,
+        "low": 12953,
+        "high": 14566,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-tm-vvG1zZ_1MqNBf4",
+      "metroId": "atlanta",
+      "date": "2027-01-07",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Four Seasons + Coucheron",
+      "place": {
+        "type": "venue",
+        "venueId": "atlanta-symphony-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Classical"
+      },
+      "performer": "Atlanta Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_1MqNBf4",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-07-tm-Z7r9jZ1AAvsFM",
+      "metroId": "atlanta",
+      "date": "2027-01-07",
+      "start": "20:00",
+      "kind": "show",
+      "title": "DJ Meredith Marks",
+      "place": {
+        "type": "venue",
+        "venueId": "variety-playhouse"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "DJ Meredith Marks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvsFM",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vvG1zZ_2wwuyoH",
+      "metroId": "atlanta",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Macon Mayhem vs. Quad City Storm",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Macon Mayhem",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_2wwuyoH",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vvG1zZ_G2Q_395",
+      "metroId": "atlanta",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Atlanta Gladiators vs. South Carolina Stingrays",
+      "place": {
+        "type": "venue",
+        "venueId": "gas-south-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Atlanta Gladiators",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_G2Q_395",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vvG1zZ_4LlEVcE",
+      "metroId": "atlanta",
+      "date": "2027-01-08",
+      "start": "19:30",
+      "kind": "game",
+      "title": "LOVB Atlanta v LOVB Minnesota",
+      "place": {
+        "type": "venue",
+        "venueId": "gateway-center-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "performer": "LOVB Atlanta Volleyball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_4LlEVcE"
+    },
+    {
+      "id": "2027-01-09-espn-gt-mbb-401918123",
+      "metroId": "atlanta",
+      "date": "2027-01-09",
+      "start": "12:30",
+      "kind": "game",
+      "title": "Georgia Tech vs. Notre Dame",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "mccamish-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gt-mbb",
+        "away": "notre-dame",
+        "awayOpponent": "notre-dame"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 7197,
+        "low": 6154,
+        "high": 7781,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-espn-gsu-wbb-401912106",
+      "metroId": "atlanta",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Georgia St vs. UL Monroe",
+      "place": {
+        "type": "venue",
+        "venueId": "gsu-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gsu-wbb",
+        "away": "ul-monroe",
+        "awayOpponent": "ul-monroe"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 683,
+        "low": 534,
+        "high": 850,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-espn-ksu-mbb-401905617",
+      "metroId": "atlanta",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Kennesaw St vs. Jax State",
+      "place": {
+        "type": "venue",
+        "venueId": "ksu-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "ksu-mbb",
+        "away": "jax-state",
+        "awayOpponent": "jax-state"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1510,
+        "low": 1321,
+        "high": 1659,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG1zZ_2wwC_3e",
+      "metroId": "atlanta",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Macon Mayhem vs. Quad City Storm",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Macon Mayhem",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_2wwC_3e",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG1zZ_fNnm9Ic",
+      "metroId": "atlanta",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Georgia Swarm vs. Buffalo Bandits",
+      "place": {
+        "type": "venue",
+        "venueId": "gas-south-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "lacrosse"
+      },
+      "performer": "Georgia Swarm",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_fNnm9Ic"
+    },
+    {
+      "id": "2027-01-09-tm-vvG1zZ_pEpOVjp",
+      "metroId": "atlanta",
+      "date": "2027-01-09",
+      "start": "21:00",
+      "kind": "show",
+      "title": "UH2BT: You Had To Be There",
+      "officialTitle": "HUNGER GAMES RAVE: The Capitol After Dark | 18+",
+      "place": {
+        "type": "venue",
+        "venueId": "heaven-at-the-masquerade"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "UH2BT: You Had To Be There",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_pEpOVjp",
+      "expectedDraw": {
+        "count": 1500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-Z7r9jZ1AA77bJ",
+      "metroId": "atlanta",
+      "date": "2027-01-10",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Georgia Bulldogs Womens Basketball vs. Auburn Tigers Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "stegeman-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Georgia Bulldogs Women's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA77bJ"
+    },
+    {
+      "id": "2027-01-10-espn-hawks-401910305",
+      "metroId": "atlanta",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Hawks vs. Spurs",
+      "place": {
+        "type": "venue",
+        "venueId": "state-farm-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "hawks",
+        "away": "spurs",
+        "awayOpponent": "spurs"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 15670,
+        "low": 15528,
+        "high": 16452,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vvG1zZ_1Mq01fL",
+      "metroId": "atlanta",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "kind": "special",
+      "title": "The Four Seasons + Coucheron",
+      "place": {
+        "type": "venue",
+        "venueId": "atlanta-symphony-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Classical"
+      },
+      "performer": "Atlanta Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_1Mq01fL",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vvG1zZ_2wwCy32",
+      "metroId": "atlanta",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Macon Mayhem vs. Quad City Storm",
+      "place": {
+        "type": "venue",
+        "venueId": "macon-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Macon Mayhem",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_2wwCy32",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-10-espn-gt-wbb-401918320",
+      "metroId": "atlanta",
+      "date": "2027-01-10",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Georgia Tech vs. Wake Forest",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "mccamish-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "gt-wbb",
+        "away": "wake-forest",
+        "awayOpponent": "wake-forest"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 10161,
+        "low": 8648,
+        "high": 10379,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-11-tm-vvG1zZ_oRbZzcm",
+      "metroId": "atlanta",
+      "date": "2027-01-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "College Park Skyhawks vs. Westchester Knicks",
+      "place": {
+        "type": "venue",
+        "venueId": "gateway-center-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "College Park Skyhawks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_oRbZzcm",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-12-tm-vvG1zZ__k9sf3F",
+      "metroId": "atlanta",
+      "date": "2027-01-12",
+      "start": "11:00",
+      "kind": "show",
+      "title": "2027 Governors Inauguration Ceremony and Celebration",
+      "place": {
+        "type": "venue",
+        "venueId": "state-farm-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "2027 Governors Inauguration Ceremony and Celebration",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ__k9sf3F",
+      "expectedDraw": {
+        "count": 11970,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-12-tm-Z7r9jZ1AA7vbF",
+      "metroId": "atlanta",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Georgia Bulldogs Mens Basketball vs. Oklahoma Sooners Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "stegeman-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Georgia Bulldogs Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7vbF",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-12-tm-Z7r9jZ1A7-vFk",
+      "metroId": "atlanta",
+      "date": "2027-01-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "BOOP! The Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "fox-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Boop! The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-vFk",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-13-espn-hawks-401910327",
+      "metroId": "atlanta",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Hawks vs. Cavaliers",
+      "place": {
+        "type": "venue",
+        "venueId": "state-farm-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "hawks",
+        "away": "cavaliers",
+        "awayOpponent": "cavaliers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 15094,
+        "low": 13901,
+        "high": 15632,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-tm-vvG1zZ_oRbeFm6",
+      "metroId": "atlanta",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "game",
+      "title": "College Park Skyhawks vs. Westchester Knicks",
+      "place": {
+        "type": "venue",
+        "venueId": "gateway-center-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "College Park Skyhawks",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_oRbeFm6",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-13-tm-vvG1zZ_bm9vkWc",
+      "metroId": "atlanta",
+      "date": "2027-01-13",
+      "start": "19:30",
+      "kind": "show",
+      "title": "ALL (H)OURS",
+      "officialTitle": "2027 ALL(H)OURS 1st World Tour \"RISE UP\" in North America",
+      "place": {
+        "type": "venue",
+        "venueId": "center-stage-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "ALL (H)OURS",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1zZ_bm9vkWc",
+      "expectedDraw": {
+        "count": 1050,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-13-tm-Z7r9jZ1A7OPfF",
+      "metroId": "atlanta",
+      "date": "2027-01-13",
+      "start": "19:30",
+      "kind": "special",
+      "title": "BOOP! The Musical (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "fox-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Boop! The Musical (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7OPfF",
+      "occasionFacts": {
+        "run": 6
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-30-tm-vvG1zZ_fTPPF1e",
+      "date": "2026-12-30",
+      "start": "12:00"
+    },
+    {
+      "eventId": "2026-12-30-tm-vvG1zZ_fTPPz1n",
+      "date": "2026-12-30",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2026-12-30-tm-vvG1zZ_oRbjzSs",
+      "date": "2026-12-30",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2026-12-30-espn-gt-mbb-401918098",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7230,
+        "low": 6215,
+        "high": 7837
+      }
+    },
+    {
+      "eventId": "2026-12-31-espn-gsu-mbb-401911960",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1387,
+        "low": 1333,
+        "high": 1412
+      }
+    },
+    {
+      "eventId": "2026-12-31-espn-gt-wbb-401918272",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3210,
+        "low": 2517,
+        "high": 4381
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1AA77bP",
+      "date": "2026-12-31",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2026-12-31-espn-hawks-401910227",
+      "date": "2026-12-31",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16231,
+        "low": 15678,
+        "high": 16663
+      }
+    },
+    {
+      "eventId": "2026-12-31-espn-ksu-mbb-401905605",
+      "date": "2026-12-31",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1515,
+        "low": 1294,
+        "high": 1686
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vvG1zZ_2wwGyoJ",
+      "date": "2026-12-31",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1AA7NrA",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4665
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1AAvZq-",
+      "date": "2026-12-31",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1096
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-vvG1zZ_b3tOzFk",
+      "date": "2027-01-01",
+      "start": "12:00"
+    },
+    {
+      "eventId": "2027-01-01-tm-vvG1zZ_b3t-zFu",
+      "date": "2027-01-01",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2027-01-01-peach-bowl",
+      "date": "2027-01-01",
+      "start": null,
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 75000
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-gsu-mbb-401911967",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1529,
+        "low": 1311,
+        "high": 1687
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-ksu-mbb-401905610",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1402,
+        "low": 1227,
+        "high": 1541
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1zZ_2wwu_oV",
+      "date": "2027-01-02",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1zZ_G2Qbeps",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Mavericks at Hawks 24 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1zZ_fLoAxPH",
+      "date": "2027-01-02",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2027-01-02-espn-hawks-401910245",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Florida Everblades at Atlanta Gladiators 24 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16805,
+        "low": 16227,
+        "high": 16988
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1zZ_KlPlvny",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2750
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-LvZ18QEqNNf8awIK4bYUL",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2200
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vvG1zZ_b3txzFQ",
+      "date": "2027-01-03",
+      "start": "12:00"
+    },
+    {
+      "eventId": "2027-01-03-espn-falcons-401873164",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 2.9,
+        "friction": "Low",
+        "why": "Florida Everblades at Atlanta Gladiators 24 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 71816,
+        "low": 70963,
+        "high": 72941
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vvG1zZ_G2Qbw9F",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "read": {
+        "rating": 2.9,
+        "friction": "Moderate",
+        "why": "Saints at Falcons 24 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vvG1zZ_b3tNIFE",
+      "date": "2027-01-03",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2027-01-04-tm-vvG1zZ_b3t0IFc",
+      "date": "2027-01-04",
+      "start": "12:00"
+    },
+    {
+      "eventId": "2027-01-04-tm-vvG1zZ_b3tJFFB",
+      "date": "2027-01-04",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2027-01-05-espn-gt-mbb-401918109",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "draw": {
+        "count": 4844,
+        "low": 4428,
+        "high": 6874
+      }
+    },
+    {
+      "eventId": "2027-01-05-tm-Z7r9jZ1AA7vb6",
+      "date": "2027-01-05",
+      "start": "21:00"
+    },
+    {
+      "eventId": "2027-01-07-espn-gsu-wbb-401912100",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2801,
+        "low": 847,
+        "high": 5103
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-gt-wbb-401918286",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2887,
+        "low": 2543,
+        "high": 3286
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-hawks-401910279",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 14065,
+        "low": 12953,
+        "high": 14566
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-vvG1zZ_1MqNBf4",
+      "date": "2027-01-07",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-Z7r9jZ1AAvsFM",
+      "date": "2027-01-07",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vvG1zZ_2wwuyoH",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-vvG1zZ_G2Q_395",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vvG1zZ_4LlEVcE",
+      "date": "2027-01-08",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-gt-mbb-401918123",
+      "date": "2027-01-09",
+      "start": "12:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7197,
+        "low": 6154,
+        "high": 7781
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-gsu-wbb-401912106",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 683,
+        "low": 534,
+        "high": 850
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-ksu-mbb-401905617",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1510,
+        "low": 1321,
+        "high": 1659
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG1zZ_2wwC_3e",
+      "date": "2027-01-09",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG1zZ_fNnm9Ic",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG1zZ_pEpOVjp",
+      "date": "2027-01-09",
+      "start": "21:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1500
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-Z7r9jZ1AA77bJ",
+      "date": "2027-01-10",
+      "start": "12:00"
+    },
+    {
+      "eventId": "2027-01-10-espn-hawks-401910305",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "Wake Forest at Georgia Tech (WBB) 1.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15670,
+        "low": 15528,
+        "high": 16452
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG1zZ_1Mq01fL",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG1zZ_2wwCy32",
+      "date": "2027-01-10",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2027-01-10-espn-gt-wbb-401918320",
+      "date": "2027-01-10",
+      "start": "16:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Moderate",
+        "why": "Spurs at Hawks 1.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10161,
+        "low": 8648,
+        "high": 10379
+      }
+    },
+    {
+      "eventId": "2027-01-11-tm-vvG1zZ_oRbZzcm",
+      "date": "2027-01-11",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-12-tm-vvG1zZ__k9sf3F",
+      "date": "2027-01-12",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 11970
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-Z7r9jZ1AA7vbF",
+      "date": "2027-01-12",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-12-tm-Z7r9jZ1A7-vFk",
+      "date": "2027-01-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-espn-hawks-401910327",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15094,
+        "low": 13901,
+        "high": 15632
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-vvG1zZ_oRbeFm6",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-vvG1zZ_bm9vkWc",
+      "date": "2027-01-13",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1050
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-Z7r9jZ1A7OPfF",
+      "date": "2027-01-13",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    }
+  ]
+}

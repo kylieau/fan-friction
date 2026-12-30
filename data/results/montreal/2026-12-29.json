@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "montreal",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-canadiens-401893019",
+      "metroId": "montreal",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bell-centre",
+      "homeTeamId": "canadiens",
+      "home": {
+        "name": "Canadiens",
+        "score": 3
+      },
+      "away": {
+        "name": "Blue Jackets",
+        "score": 4
+      },
+      "attendance": 20962,
+      "capturedAt": "2026-12-30T16:23:15.858Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    },
+    {
+      "eventId": "2026-12-29-ht-victoire-399",
+      "metroId": "montreal",
+      "date": "2026-12-29",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "place-bell",
+      "homeTeamId": "victoire",
+      "home": {
+        "name": "Victoire",
+        "score": 1
+      },
+      "away": {
+        "name": "Havoc",
+        "score": 3
+      },
+      "attendance": 10172,
+      "capturedAt": "2026-12-30T16:23:15.858Z"
+    }
+  ]
+}

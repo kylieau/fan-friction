@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "uc-irvine-mbb",
-  "collectedOn": "2026-12-19",
+  "collectedOn": "2026-12-30",
   "games": [
     {
       "teamId": "uc-irvine-mbb",
@@ -573,6 +573,17 @@
       "opponent": "New Mexico",
       "venueId": "bren-events-center",
       "attendance": 2668,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uc-irvine-mbb",
+      "season": 2027,
+      "date": "2026-12-29",
+      "start": null,
+      "opponent": "Fresno St.",
+      "venueId": "bren-events-center",
+      "attendance": 2575,
       "kind": "announced",
       "sourceId": "sidearm"
     }

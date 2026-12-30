@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-sjsu-mbb-401911479",
+      "metroId": "bay-area",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "provident-event-center",
+      "homeTeamId": "sjsu-mbb",
+      "home": {
+        "name": "San José St",
+        "score": 108
+      },
+      "away": {
+        "name": "Lincoln (CA)",
+        "score": 48
+      },
+      "attendance": 1704,
+      "capturedAt": "2026-12-30T16:23:14.369Z",
+      "duration": {
+        "minutes": 90,
+        "kind": "estimated"
+      },
+      "startedAt": "19:34"
+    }
+  ]
+}

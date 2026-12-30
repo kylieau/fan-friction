@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "metroId": "ottawa-gatineau",
+  "metroName": "Ottawa–Gatineau",
+  "timeZone": "America/Toronto",
+  "capturedOn": "2026-12-30",
+  "capturedAt": "2026-12-30T16:22:10.718Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-30",
+    "through": "2027-01-13"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 1
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 4
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 0
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-31-espn-ottawa-senators-401893035",
+      "metroId": "ottawa-gatineau",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Senators vs. Penguins",
+      "place": {
+        "type": "venue",
+        "venueId": "canadian-tire-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ottawa-senators",
+        "away": "penguins",
+        "awayOpponent": "penguins"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16857,
+        "low": 15965,
+        "high": 17739,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in December: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-177Zv0G625X1H4X",
+      "metroId": "ottawa-gatineau",
+      "date": "2026-12-31",
+      "start": "15:05",
+      "kind": "game",
+      "title": "Kingston Frontenacs vs. Ottawa 67s",
+      "place": {
+        "type": "venue",
+        "venueId": "slush-puppie-place"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kingston Frontenacs",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "177Zv0G625X1H4X",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-tm-177Zv0G625WJHCG",
+      "metroId": "ottawa-gatineau",
+      "date": "2027-01-02",
+      "start": "16:05",
+      "kind": "game",
+      "title": "Kingston Frontenacs vs. London Knights",
+      "place": {
+        "type": "venue",
+        "venueId": "slush-puppie-place"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kingston Frontenacs",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "177Zv0G625WJHCG",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-13-tm-177Zv0G625WIGCE",
+      "metroId": "ottawa-gatineau",
+      "date": "2027-01-13",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Kingston Frontenacs vs. Saginaw Spirit",
+      "place": {
+        "type": "venue",
+        "venueId": "slush-puppie-place"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kingston Frontenacs",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "177Zv0G625WIGCE",
+      "occasionFacts": {
+        "run": 2
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-31-espn-ottawa-senators-401893035",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16857,
+        "low": 15965,
+        "high": 17739
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-177Zv0G625X1H4X",
+      "date": "2026-12-31",
+      "start": "15:05"
+    },
+    {
+      "eventId": "2027-01-02-tm-177Zv0G625WJHCG",
+      "date": "2027-01-02",
+      "start": "16:05"
+    },
+    {
+      "eventId": "2027-01-13-tm-177Zv0G625WIGCE",
+      "date": "2027-01-13",
+      "start": "19:05"
+    }
+  ]
+}

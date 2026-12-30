@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-blazers-401910217",
+      "metroId": "portland",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moda-center",
+      "homeTeamId": "blazers",
+      "home": {
+        "name": "Blazers",
+        "score": 132
+      },
+      "away": {
+        "name": "Nets",
+        "score": 118
+      },
+      "attendance": 20976,
+      "capturedAt": "2026-12-30T16:23:23.298Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "22:12"
+    },
+    {
+      "eventId": "2026-12-29-espn-rip-city-remix-401914736",
+      "metroId": "portland",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chiles-center",
+      "homeTeamId": "rip-city-remix",
+      "home": {
+        "name": "Remix",
+        "score": 150
+      },
+      "away": {
+        "name": "Skyforce",
+        "score": 117
+      },
+      "capturedAt": "2026-12-30T16:23:23.298Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    }
+  ]
+}

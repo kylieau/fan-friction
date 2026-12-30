@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-mavericks-401910214",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "american-airlines-center",
+      "homeTeamId": "mavericks",
+      "home": {
+        "name": "Mavericks",
+        "score": 115
+      },
+      "away": {
+        "name": "Heat",
+        "score": 99
+      },
+      "attendance": 20132,
+      "capturedAt": "2026-12-30T16:23:15.111Z",
+      "duration": {
+        "minutes": 154,
+        "kind": "estimated"
+      },
+      "startedAt": "20:12"
+    },
+    {
+      "eventId": "2026-12-29-espn-tcu-mbb-401919055",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "schollmaier-arena",
+      "homeTeamId": "tcu-mbb",
+      "home": {
+        "name": "TCU",
+        "score": 78
+      },
+      "away": {
+        "name": "Oral Roberts",
+        "score": 67
+      },
+      "attendance": 6278,
+      "capturedAt": "2026-12-30T16:23:15.111Z",
+      "duration": {
+        "minutes": 118,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    }
+  ]
+}

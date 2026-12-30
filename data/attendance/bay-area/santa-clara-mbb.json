@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "bay-area",
   "teamId": "santa-clara-mbb",
-  "collectedOn": "2026-12-03",
+  "collectedOn": "2026-12-30",
   "games": [
     {
       "teamId": "santa-clara-mbb",
@@ -595,6 +595,17 @@
       "opponent": "Fresno St.",
       "venueId": "leavey-center",
       "attendance": 1166,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "santa-clara-mbb",
+      "season": 2027,
+      "date": "2026-12-29",
+      "start": null,
+      "opponent": "Dominican (CA)",
+      "venueId": "leavey-center",
+      "attendance": 1303,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-belmont-mbb-401922524",
+      "metroId": "nashville",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "curb-event-center",
+      "homeTeamId": "belmont-mbb",
+      "home": {
+        "name": "Belmont",
+        "score": 58
+      },
+      "away": {
+        "name": "Northern Iowa",
+        "score": 69
+      },
+      "attendance": 1586,
+      "capturedAt": "2026-12-30T16:23:18.523Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "19:07"
+    },
+    {
+      "eventId": "2026-12-29-espn-vanderbilt-mbb-401921830",
+      "metroId": "nashville",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "vanderbilt-memorial-gymnasium",
+      "homeTeamId": "vanderbilt-mbb",
+      "home": {
+        "name": "Vanderbilt",
+        "score": 106
+      },
+      "away": {
+        "name": "Alcorn St",
+        "score": 71
+      },
+      "attendance": 8362,
+      "capturedAt": "2026-12-30T16:23:18.523Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "20:05"
+    }
+  ]
+}

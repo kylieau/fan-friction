@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-utah-mammoth-401893027",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-mammoth",
+      "home": {
+        "name": "Mammoth",
+        "score": 5
+      },
+      "away": {
+        "name": "Devils",
+        "score": 2
+      },
+      "attendance": 14111,
+      "capturedAt": "2026-12-30T16:23:22.018Z",
+      "duration": {
+        "minutes": 153,
+        "kind": "estimated"
+      },
+      "startedAt": "21:08"
+    },
+    {
+      "eventId": "2026-12-29-espn-utah-mbb-401911344",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jon-m-huntsman-center",
+      "homeTeamId": "utah-mbb",
+      "home": {
+        "name": "Utah Utes",
+        "score": 95
+      },
+      "away": {
+        "name": "Air Force",
+        "score": 98
+      },
+      "attendance": 5290,
+      "note": "OT",
+      "capturedAt": "2026-12-30T16:23:22.018Z",
+      "duration": {
+        "minutes": 156,
+        "kind": "estimated"
+      },
+      "startedAt": "22:05"
+    }
+  ]
+}

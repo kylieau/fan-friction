@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "mexico-city",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-capitanes-401914739",
+      "metroId": "mexico-city",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "arena-cdmx",
+      "homeTeamId": "capitanes",
+      "home": {
+        "name": "Mexico City Capitanes",
+        "score": 114
+      },
+      "away": {
+        "name": "Valley Suns",
+        "score": 99
+      },
+      "attendance": 6204,
+      "capturedAt": "2026-12-30T16:23:20.071Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "18:04"
+    }
+  ]
+}

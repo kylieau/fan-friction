@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-avalanche-401893026",
+      "metroId": "denver",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ball-arena",
+      "homeTeamId": "avalanche",
+      "home": {
+        "name": "Avalanche",
+        "score": 5
+      },
+      "away": {
+        "name": "Blues",
+        "score": 3
+      },
+      "attendance": 18117,
+      "capturedAt": "2026-12-30T16:23:24.220Z",
+      "duration": {
+        "minutes": 154,
+        "kind": "estimated"
+      },
+      "startedAt": "21:08"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-delaware-mbb-401920911",
+      "metroId": "philadelphia",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bob-carpenter-center",
+      "homeTeamId": "delaware-mbb",
+      "home": {
+        "name": "Delaware",
+        "score": 77
+      },
+      "away": {
+        "name": "Georgian Court",
+        "score": 56
+      },
+      "attendance": 1715,
+      "capturedAt": "2026-12-30T16:23:16.517Z",
+      "duration": {
+        "minutes": 112,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-12-29-espn-villanova-mbb-401928839",
+      "metroId": "philadelphia",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "finneran-pavilion",
+      "homeTeamId": "villanova-mbb",
+      "home": {
+        "name": "Villanova",
+        "score": 78
+      },
+      "away": {
+        "name": "FDU",
+        "score": 59
+      },
+      "attendance": 6238,
+      "capturedAt": "2026-12-30T16:23:16.517Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "19:03"
+    }
+  ]
+}

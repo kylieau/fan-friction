@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-uh-mbb-401925102",
+      "metroId": "houston",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fertitta-center",
+      "homeTeamId": "uh-mbb",
+      "home": {
+        "name": "Houston",
+        "score": 95
+      },
+      "away": {
+        "name": "Texas A&M-CC",
+        "score": 58
+      },
+      "attendance": 7035,
+      "capturedAt": "2026-12-30T16:23:20.792Z",
+      "duration": {
+        "minutes": 116,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

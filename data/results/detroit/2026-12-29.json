@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-michigan-wbb-401921857",
+      "metroId": "detroit",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crisler-center",
+      "homeTeamId": "michigan-wbb",
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 89
+      },
+      "away": {
+        "name": "Michigan St",
+        "score": 78
+      },
+      "attendance": 12707,
+      "capturedAt": "2026-12-30T16:23:15.499Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "18:01"
+    }
+  ]
+}

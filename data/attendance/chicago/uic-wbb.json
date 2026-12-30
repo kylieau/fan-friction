@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "chicago",
   "teamId": "uic-wbb",
-  "collectedOn": "2026-12-23",
+  "collectedOn": "2026-12-30",
   "games": [
     {
       "teamId": "uic-wbb",
@@ -540,6 +540,17 @@
       "opponent": "Valparaiso",
       "venueId": "credit-union-1-arena",
       "attendance": 551,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uic-wbb",
+      "season": 2027,
+      "date": "2026-12-29",
+      "start": null,
+      "opponent": "Evansville",
+      "venueId": "credit-union-1-arena",
+      "attendance": 434,
       "kind": "announced",
       "sourceId": "sidearm"
     }

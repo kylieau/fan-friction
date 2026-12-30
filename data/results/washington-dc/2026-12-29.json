@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-maryland-mbb-401916302",
+      "metroId": "washington-dc",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "umd-xfinity-center",
+      "homeTeamId": "maryland-mbb",
+      "home": {
+        "name": "Maryland",
+        "score": 70
+      },
+      "away": {
+        "name": "Radford",
+        "score": 53
+      },
+      "attendance": 10971,
+      "capturedAt": "2026-12-30T16:23:22.561Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "18:31"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-penguins-401893023",
+      "metroId": "pittsburgh",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "penguins",
+      "home": {
+        "name": "Penguins",
+        "score": 4
+      },
+      "away": {
+        "name": "Hurricanes",
+        "score": 7
+      },
+      "attendance": 18121,
+      "capturedAt": "2026-12-30T16:23:16.792Z",
+      "duration": {
+        "minutes": 151,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

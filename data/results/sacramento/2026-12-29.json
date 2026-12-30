@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-sacramento-kings-401910218",
+      "metroId": "sacramento",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "golden-1-center",
+      "homeTeamId": "sacramento-kings",
+      "home": {
+        "name": "Sac Kings",
+        "score": 85
+      },
+      "away": {
+        "name": "76ers",
+        "score": 128
+      },
+      "attendance": 15519,
+      "capturedAt": "2026-12-30T16:23:19.745Z",
+      "duration": {
+        "minutes": 135,
+        "kind": "estimated"
+      },
+      "startedAt": "22:10"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-hawks-401910211",
+      "metroId": "atlanta",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "state-farm-arena",
+      "homeTeamId": "hawks",
+      "home": {
+        "name": "Hawks",
+        "score": 112
+      },
+      "away": {
+        "name": "Bulls",
+        "score": 111
+      },
+      "attendance": 16479,
+      "capturedAt": "2026-12-30T16:23:14.062Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    }
+  ]
+}

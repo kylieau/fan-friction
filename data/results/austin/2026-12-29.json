@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-texas-mbb-401906875",
+      "metroId": "austin",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "moody-center",
+      "homeTeamId": "texas-mbb",
+      "home": {
+        "name": "Texas Longhorns",
+        "score": 97
+      },
+      "away": {
+        "name": "East Texas A&M",
+        "score": 66
+      },
+      "attendance": 10953,
+      "capturedAt": "2026-12-30T16:23:18.932Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    }
+  ]
+}

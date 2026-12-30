@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-blackhawks-401893024",
+      "metroId": "chicago",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "united-center",
+      "homeTeamId": "blackhawks",
+      "home": {
+        "name": "Blackhawks",
+        "score": 2
+      },
+      "away": {
+        "name": "Golden Knights",
+        "score": 5
+      },
+      "attendance": 20066,
+      "capturedAt": "2026-12-30T16:23:14.687Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "20:09"
+    },
+    {
+      "eventId": "2026-12-29-espn-northwestern-mbb-401919743",
+      "metroId": "chicago",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "welsh-ryan-arena",
+      "homeTeamId": "northwestern-mbb",
+      "home": {
+        "name": "Northwestern",
+        "score": 83
+      },
+      "away": {
+        "name": "Chicago St",
+        "score": 62
+      },
+      "attendance": 4376,
+      "capturedAt": "2026-12-30T16:23:14.687Z",
+      "duration": {
+        "minutes": 113,
+        "kind": "estimated"
+      },
+      "startedAt": "20:02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "san-diego",
+  "date": "2026-12-29",
+  "results": [
+    {
+      "eventId": "2026-12-29-espn-sdsu-wbb-401928543",
+      "metroId": "san-diego",
+      "date": "2026-12-29",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "viejas-arena",
+      "homeTeamId": "sdsu-wbb",
+      "home": {
+        "name": "San Diego St",
+        "score": 71
+      },
+      "away": {
+        "name": "Point Loma",
+        "score": 37
+      },
+      "attendance": 1559,
+      "capturedAt": "2026-12-30T16:23:12.659Z",
+      "duration": {
+        "minutes": 101,
+        "kind": "estimated"
+      },
+      "startedAt": "21:02"
+    }
+  ]
+}
