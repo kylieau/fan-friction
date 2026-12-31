@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-butler-wbb-401923028",
+      "metroId": "indianapolis",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hinkle-fieldhouse",
+      "homeTeamId": "butler-wbb",
+      "home": {
+        "name": "Butler",
+        "score": 96
+      },
+      "away": {
+        "name": "St John's",
+        "score": 93
+      },
+      "attendance": 3080,
+      "note": "OT",
+      "capturedAt": "2026-12-31T16:23:11.116Z",
+      "duration": {
+        "minutes": 144,
+        "kind": "estimated"
+      },
+      "startedAt": "18:02"
+    }
+  ]
+}

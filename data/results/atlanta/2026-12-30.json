@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-gt-mbb-401918098",
+      "metroId": "atlanta",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mccamish-pavilion",
+      "homeTeamId": "gt-mbb",
+      "home": {
+        "name": "Georgia Tech",
+        "score": 60
+      },
+      "away": {
+        "name": "Duke",
+        "score": 80
+      },
+      "attendance": 8600,
+      "capturedAt": "2026-12-31T16:22:58.678Z",
+      "duration": {
+        "minutes": 132,
+        "kind": "estimated"
+      },
+      "startedAt": "19:31"
+    }
+  ]
+}

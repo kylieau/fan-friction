@@ -51,6 +51,18 @@
       "code": 0,
       "precipProbability": 6,
       "precipMm": 0
+    },
+    {
+      "metroId": "phoenix",
+      "venueId": "city",
+      "date": "2027-01-11",
+      "basis": "forecast",
+      "capturedAt": "2026-12-31T16:08:06.137Z",
+      "feelsLikeHighF": 58.1,
+      "feelsLikeLowF": 48.5,
+      "code": 3,
+      "precipProbability": 1,
+      "precipMm": 0
     }
   ]
 }

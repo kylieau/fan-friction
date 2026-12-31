@@ -1,0 +1,885 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "metroName": "Seattle",
+  "timeZone": "America/Los_Angeles",
+  "capturedOn": "2026-12-31",
+  "capturedAt": "2026-12-31T16:16:36.218Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-31",
+    "through": "2027-01-14"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 8
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 7
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 17
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 2
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-31-ht-seattle-torrent-402",
+      "metroId": "seattle",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Torrent vs. Sirens",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "seattle-torrent",
+        "away": "sirens"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 12351,
+        "low": 10247,
+        "high": 14159,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 12 games, 2025."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-vvG1HZ_4p0F1Er",
+      "metroId": "seattle",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "kind": "show",
+      "title": "SLANDER",
+      "officialTitle": "Insomniac Presents SLANDER SEATTLE NYE (18+)",
+      "place": {
+        "type": "venue",
+        "venueId": "wamu-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "SLANDER",
+      "act": true,
+      "performerIds": [
+        "K8vZ917KAA7",
+        "K8vZ9173Ssf",
+        "K8vZfZ7II6k",
+        "K8vZpZAeId7k"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1HZ_4p0F1Er",
+      "expectedDraw": {
+        "count": 7000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-ht-everett-silvertips-1023482",
+      "metroId": "seattle",
+      "date": "2027-01-01",
+      "start": "17:05",
+      "kind": "game",
+      "title": "Silvertips vs. Thunderbirds",
+      "place": {
+        "type": "venue",
+        "venueId": "angel-of-the-winds-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "everett-silvertips",
+        "away": "thunderbirds"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 9159,
+        "low": 8728,
+        "high": 9699,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in January: 6 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vvG1HZ_4pLp_H7",
+      "metroId": "seattle",
+      "date": "2027-01-01",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Fisher",
+      "officialTitle": "Insomniac Presents: Fisher (18+)",
+      "place": {
+        "type": "venue",
+        "venueId": "wamu-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Fisher",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171mPf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1HZ_4pLp_H7",
+      "expectedDraw": {
+        "count": 7000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-uw-wbb-401922074",
+      "metroId": "seattle",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Washington vs. Wisconsin",
+      "place": {
+        "type": "venue",
+        "venueId": "alaska-airlines-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uw-wbb",
+        "away": "wisconsin",
+        "awayOpponent": "wisconsin"
+      },
+      "rank": {
+        "home": 16
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2599,
+        "low": 1753,
+        "high": 4214,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-kraken-401893060",
+      "metroId": "seattle",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Kraken vs. Islanders",
+      "broadcast": "MSGSN",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "kraken",
+        "away": "islanders",
+        "awayOpponent": "islanders"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17151,
+        "low": 17151,
+        "high": 17151,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-espn-kraken-401893065",
+      "metroId": "seattle",
+      "date": "2027-01-03",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Kraken vs. Canucks",
+      "broadcast": "KONG",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "kraken",
+        "away": "vancouver-canucks",
+        "awayOpponent": "canucks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17151,
+        "low": 17151,
+        "high": 17151,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-espn-kraken-401893080",
+      "metroId": "seattle",
+      "date": "2027-01-05",
+      "start": "18:40",
+      "kind": "game",
+      "title": "Kraken vs. Lightning",
+      "broadcast": "The Spot - MTN",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "kraken",
+        "away": "lightning",
+        "awayOpponent": "lightning"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17151,
+        "low": 17151,
+        "high": 17151,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-ht-seattle-torrent-413",
+      "metroId": "seattle",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Torrent vs. Charge",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "seattle-torrent",
+        "away": "charge"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 13018,
+        "low": 10800,
+        "high": 14924,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 12 games, 2025."
+      }
+    },
+    {
+      "id": "2027-01-08-ht-seattle-thunderbirds-1023510",
+      "metroId": "seattle",
+      "date": "2027-01-08",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Thunderbirds vs. Wild",
+      "place": {
+        "type": "venue",
+        "venueId": "accesso-showare-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "seattle-thunderbirds",
+        "away": "wild"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 4128,
+        "low": 3813,
+        "high": 4341,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in January: 4 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-09-espn-uw-mbb-401921784",
+      "metroId": "seattle",
+      "date": "2027-01-09",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Washington vs. Indiana",
+      "place": {
+        "type": "venue",
+        "venueId": "alaska-airlines-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uw-mbb",
+        "away": "indiana",
+        "awayOpponent": "indiana"
+      },
+      "rank": {
+        "away": 13
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6759,
+        "low": 6740,
+        "high": 6970,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-ht-seattle-thunderbirds-1023521",
+      "metroId": "seattle",
+      "date": "2027-01-09",
+      "start": "18:05",
+      "kind": "game",
+      "title": "Thunderbirds vs. Wild",
+      "place": {
+        "type": "venue",
+        "venueId": "accesso-showare-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "seattle-thunderbirds",
+        "away": "wild"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 5673,
+        "low": 5335,
+        "high": 5839,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-10-ht-seattle-torrent-418",
+      "metroId": "seattle",
+      "date": "2027-01-10",
+      "start": "17:30",
+      "kind": "game",
+      "title": "Torrent vs. Victoire",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "seattle-torrent",
+        "away": "victoire"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 13885,
+        "low": 12934,
+        "high": 15957,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 3 games, 2025."
+      }
+    },
+    {
+      "id": "2027-01-12-espn-kraken-401893128",
+      "metroId": "seattle",
+      "date": "2027-01-12",
+      "start": "18:40",
+      "kind": "game",
+      "title": "Kraken vs. Panthers",
+      "broadcast": "KONG",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "kraken",
+        "away": "panthers",
+        "awayOpponent": "panthers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17151,
+        "low": 17151,
+        "high": 17151,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-espn-uw-mbb-401921919",
+      "metroId": "seattle",
+      "date": "2027-01-13",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Washington vs. Nebraska",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "alaska-airlines-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uw-mbb",
+        "away": "nebraska",
+        "awayOpponent": "nebraska"
+      },
+      "rank": {
+        "away": 20
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 7096,
+        "low": 5139,
+        "high": 7764,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-espn-uw-wbb-401922099",
+      "metroId": "seattle",
+      "date": "2027-01-14",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Washington vs. Maryland",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "alaska-airlines-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uw-wbb",
+        "away": "maryland-wbb",
+        "awayOpponent": "maryland"
+      },
+      "rank": {
+        "home": 16,
+        "away": 20
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1771,
+        "low": 1456,
+        "high": 1875,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-ht-seattle-torrent-422",
+      "metroId": "seattle",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Torrent vs. Havoc",
+      "place": {
+        "type": "venue",
+        "venueId": "climate-pledge-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "seattle-torrent",
+        "away": "havoc"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 10218,
+        "low": 9582,
+        "high": 11556,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 6 games, 2025."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-31-ht-seattle-torrent-402",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "read": {
+        "rating": 1.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 12351,
+        "low": 10247,
+        "high": 14159
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-vvG1HZ_4p0F1Er",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "read": {
+        "rating": 1.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7000
+      }
+    },
+    {
+      "eventId": "2027-01-01-ht-everett-silvertips-1023482",
+      "date": "2027-01-01",
+      "start": "17:05",
+      "read": {
+        "rating": 1.3,
+        "friction": "Low",
+        "why": "Insomniac Presents: Fisher · 18+ 27 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 9159,
+        "low": 8728,
+        "high": 9699
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-vvG1HZ_4pLp_H7",
+      "date": "2027-01-01",
+      "start": "21:00",
+      "read": {
+        "rating": 1.3,
+        "friction": "Low",
+        "why": "Thunderbirds at Silvertips 27 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7000
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-uw-wbb-401922074",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2599,
+        "low": 1753,
+        "high": 4214
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-kraken-401893060",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17151,
+        "low": 17151,
+        "high": 17151
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-kraken-401893065",
+      "date": "2027-01-03",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17151,
+        "low": 17151,
+        "high": 17151
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-kraken-401893080",
+      "date": "2027-01-05",
+      "start": "18:40",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17151,
+        "low": 17151,
+        "high": 17151
+      }
+    },
+    {
+      "eventId": "2027-01-08-ht-seattle-torrent-413",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 13018,
+        "low": 10800,
+        "high": 14924
+      }
+    },
+    {
+      "eventId": "2027-01-08-ht-seattle-thunderbirds-1023510",
+      "date": "2027-01-08",
+      "start": "19:05",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4128,
+        "low": 3813,
+        "high": 4341
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-uw-mbb-401921784",
+      "date": "2027-01-09",
+      "start": "12:00",
+      "read": {
+        "rating": 1.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6759,
+        "low": 6740,
+        "high": 6970
+      }
+    },
+    {
+      "eventId": "2027-01-09-ht-seattle-thunderbirds-1023521",
+      "date": "2027-01-09",
+      "start": "18:05",
+      "read": {
+        "rating": 1.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5673,
+        "low": 5335,
+        "high": 5839
+      }
+    },
+    {
+      "eventId": "2027-01-10-ht-seattle-torrent-418",
+      "date": "2027-01-10",
+      "start": "17:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 13885,
+        "low": 12934,
+        "high": 15957
+      }
+    },
+    {
+      "eventId": "2027-01-12-espn-kraken-401893128",
+      "date": "2027-01-12",
+      "start": "18:40",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17151,
+        "low": 17151,
+        "high": 17151
+      }
+    },
+    {
+      "eventId": "2027-01-13-espn-uw-mbb-401921919",
+      "date": "2027-01-13",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7096,
+        "low": 5139,
+        "high": 7764
+      }
+    },
+    {
+      "eventId": "2027-01-14-espn-uw-wbb-401922099",
+      "date": "2027-01-14",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1771,
+        "low": 1456,
+        "high": 1875
+      }
+    },
+    {
+      "eventId": "2027-01-14-ht-seattle-torrent-422",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10218,
+        "low": 9582,
+        "high": 11556
+      }
+    }
+  ]
+}

@@ -1,0 +1,1563 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "metroName": "Portland",
+  "timeZone": "America/Los_Angeles",
+  "capturedOn": "2026-12-31",
+  "capturedAt": "2026-12-31T16:22:21.241Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-31",
+    "through": "2027-01-14"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 15
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 3
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 27
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 9
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-31-espn-rip-city-remix-401914750",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "start": "12:00",
+      "kind": "game",
+      "title": "Remix vs. Skyforce",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "rip-city-remix",
+        "away": "skyforce",
+        "awayOpponent": "skyforce"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 839,
+        "low": 758,
+        "high": 1008,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 9 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-espn-psu-wbb-401914362",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Portland St vs. Montana St",
+      "place": {
+        "type": "venue",
+        "venueId": "viking-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "psu-wbb",
+        "away": "montana-st",
+        "awayOpponent": "montana-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 537,
+        "low": 421,
+        "high": 626,
+        "fromCrowds": true,
+        "games": 12,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday: 12 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2026-12-31-ht-portland-winterhawks-1023477",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Winterhawks vs. Oil Kings",
+      "place": {
+        "type": "venue",
+        "venueId": "veterans-memorial-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "portland-winterhawks",
+        "away": "oil-kings"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 5496,
+        "low": 4611,
+        "high": 6885,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in December: 6 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1A7JAj-",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Oregon Symphony",
+      "officialTitle": "Oregon Symphony presents New Year???s Eve with Beethoven???s Ninth",
+      "place": {
+        "type": "venue",
+        "venueId": "arlene-schnitzer-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Oregon Symphony",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7JAj-",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 2776,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1AA7fJa",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "start": "21:00",
+      "kind": "special",
+      "title": "The Bridge City Sinners w/ Riley Downing",
+      "place": {
+        "type": "venue",
+        "venueId": "roseland-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "The Bridge City Sinners",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7fJa"
+    },
+    {
+      "id": "2027-01-02-espn-psu-wbb-401914367",
+      "metroId": "portland",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Portland St vs. Montana",
+      "place": {
+        "type": "venue",
+        "venueId": "viking-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "psu-wbb",
+        "away": "montana",
+        "awayOpponent": "montana"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 453,
+        "low": 345,
+        "high": 550,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-up-pilots-mbb-401917598",
+      "metroId": "portland",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Portland vs. Pepperdine",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "up-pilots-mbb",
+        "away": "pepperdine",
+        "awayOpponent": "pepperdine"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1614,
+        "low": 1613,
+        "high": 1820,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-blazers-401910250",
+      "metroId": "portland",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blazers vs. Celtics",
+      "broadcast": "NBA TV",
+      "place": {
+        "type": "venue",
+        "venueId": "moda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "blazers",
+        "away": "celtics",
+        "awayOpponent": "celtics"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20008,
+        "low": 19764,
+        "high": 21054,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-ht-portland-winterhawks-1023498",
+      "metroId": "portland",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Winterhawks vs. Silvertips",
+      "place": {
+        "type": "venue",
+        "venueId": "veterans-memorial-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "portland-winterhawks",
+        "away": "silvertips"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 5176,
+        "low": 4041,
+        "high": 6944,
+        "fromCrowds": true,
+        "games": 14,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 14 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-04-espn-blazers-401910264",
+      "metroId": "portland",
+      "date": "2027-01-04",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blazers vs. Knicks",
+      "broadcast": "KUNP 16",
+      "place": {
+        "type": "venue",
+        "venueId": "moda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "blazers",
+        "away": "knicks",
+        "awayOpponent": "knicks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18626,
+        "low": 18497,
+        "high": 19197,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-tm-vvG1HZ_fkrAEcK",
+      "metroId": "portland",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Oregon Women's Basketball vs. University of Wisconsin Badgers Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "matthew-knight-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Oregon Women's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1HZ_fkrAEcK"
+    },
+    {
+      "id": "2027-01-05-tm-Z7r9jZ1A7-z-t",
+      "metroId": "portland",
+      "date": "2027-01-05",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-z-t",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-06-espn-up-pilots-mbb-401917603",
+      "metroId": "portland",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Portland vs. Pacific",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "up-pilots-mbb",
+        "away": "pacific",
+        "awayOpponent": "pacific"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1035,
+        "low": 996,
+        "high": 1083,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-tm-Z7r9jZ1AAefCb",
+      "metroId": "portland",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Oregon State Beavers Mens Basketball vs. San Diego State Aztecs Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "gill-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Oregon State Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAefCb"
+    },
+    {
+      "id": "2027-01-06-tm-vvG1HZ_KyTWNTH",
+      "metroId": "portland",
+      "date": "2027-01-06",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Oregon Ducks Men's Basketball vs. Indiana Hoosiers Men's Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "matthew-knight-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Oregon Ducks Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1HZ_KyTWNTH",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-06-tm-Z7r9jZ1A7-z-Y",
+      "metroId": "portland",
+      "date": "2027-01-06",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-z-Y",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-07-sa-portlandpilots-com-13469",
+      "metroId": "portland",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Portland vs. San Diego",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "up-pilots-wbb",
+        "away": "San Diego",
+        "awayOpponent": "san-diego"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1768,
+        "low": 1410,
+        "high": 1834,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-espn-psu-wbb-401914373",
+      "metroId": "portland",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Portland St vs. Utah Tech",
+      "broadcast": "Rose City Sports Net",
+      "place": {
+        "type": "venue",
+        "venueId": "viking-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "psu-wbb",
+        "away": "utah-tech",
+        "awayOpponent": "utah-tech"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 478,
+        "low": 478,
+        "high": 485,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-tm-Z7r9jZ1A7-z-s",
+      "metroId": "portland",
+      "date": "2027-01-07",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-z-s",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-07-tm-Z7r9jZ1A7J7OZ",
+      "metroId": "portland",
+      "date": "2027-01-07",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Oregon Symphony",
+      "officialTitle": "Oregon Symphony presents Shostakovich & Rachmaninoff",
+      "place": {
+        "type": "venue",
+        "venueId": "arlene-schnitzer-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Oregon Symphony",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J7OZ",
+      "occasionFacts": {
+        "run": 4
+      },
+      "expectedDraw": {
+        "count": 2776,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1A7PFGM",
+      "metroId": "portland",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Brad Williams",
+      "place": {
+        "type": "venue",
+        "venueId": "arlene-schnitzer-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Brad Williams",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7PFGM",
+      "expectedDraw": {
+        "count": 2776,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1A7-z-w",
+      "metroId": "portland",
+      "date": "2027-01-08",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-z-w",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-09-espn-psu-wbb-401914378",
+      "metroId": "portland",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Portland St vs. Southern Utah",
+      "place": {
+        "type": "venue",
+        "venueId": "viking-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "psu-wbb",
+        "away": "southern-utah",
+        "awayOpponent": "southern-utah"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 442,
+        "low": 336,
+        "high": 537,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1A7-z-V",
+      "metroId": "portland",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-z-V",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1AAAffF",
+      "metroId": "portland",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Oregon State Beavers Womens Gymnastics vs. Alabama Crimson Tide Womens Gymnastics",
+      "place": {
+        "type": "venue",
+        "venueId": "gill-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "other"
+      },
+      "performer": "Oregon State Beavers Womens Gymnastics",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAffF"
+    },
+    {
+      "id": "2027-01-09-sa-portlandpilots-com-13470",
+      "metroId": "portland",
+      "date": "2027-01-09",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Portland vs. Denver",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "up-pilots-wbb",
+        "away": "Denver",
+        "awayOpponent": "denver"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1290,
+        "low": 1216,
+        "high": 1442,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-espn-blazers-401910303",
+      "metroId": "portland",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blazers vs. Hornets",
+      "broadcast": "KUNP 16",
+      "place": {
+        "type": "venue",
+        "venueId": "moda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "blazers",
+        "away": "hornets",
+        "awayOpponent": "hornets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 20228,
+        "low": 19981,
+        "high": 21286,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1A7-z-S",
+      "metroId": "portland",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-z-S",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1A7J7Ov",
+      "metroId": "portland",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Oregon Symphony",
+      "officialTitle": "Oregon Symphony presents Shostakovich & Rachmaninoff",
+      "place": {
+        "type": "venue",
+        "venueId": "arlene-schnitzer-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Oregon Symphony",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J7Ov",
+      "occasionFacts": {
+        "run": 4
+      },
+      "expectedDraw": {
+        "count": 2776,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-Z7r9jZ1A7-z-g",
+      "metroId": "portland",
+      "date": "2027-01-10",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-z-g",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-10-tm-Z7r9jZ1A7J7Oe",
+      "metroId": "portland",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "kind": "show",
+      "title": "Oregon Symphony",
+      "officialTitle": "Oregon Symphony presents Shostakovich & Rachmaninoff",
+      "place": {
+        "type": "venue",
+        "venueId": "arlene-schnitzer-concert-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Oregon Symphony",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J7Oe",
+      "occasionFacts": {
+        "run": 5
+      },
+      "expectedDraw": {
+        "count": 2776,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vvG1HZ_KyTXVZk",
+      "metroId": "portland",
+      "date": "2027-01-10",
+      "start": "15:30",
+      "kind": "game",
+      "title": "Oregon Ducks Men's Basketball vs. Nebraska Cornhuskers Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "matthew-knight-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Oregon Ducks Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1HZ_KyTXVZk",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-10-tm-Z7r9jZ1A7-z-U",
+      "metroId": "portland",
+      "date": "2027-01-10",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Beauty And The Beast (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "keller-auditorium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney's Beauty and the Beast (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-z-U",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-11-espn-rip-city-remix-401914817",
+      "metroId": "portland",
+      "date": "2027-01-11",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Remix vs. Legends",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "rip-city-remix",
+        "away": "texas-legends",
+        "awayOpponent": "legends"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 322,
+        "low": 293,
+        "high": 372,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-12-espn-blazers-401910325",
+      "metroId": "portland",
+      "date": "2027-01-12",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Blazers vs. Magic",
+      "broadcast": "NBC",
+      "place": {
+        "type": "venue",
+        "venueId": "moda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "blazers",
+        "away": "magic",
+        "awayOpponent": "magic"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18664,
+        "low": 18534,
+        "high": 19235,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-espn-rip-city-remix-401914830",
+      "metroId": "portland",
+      "date": "2027-01-13",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Remix vs. Legends",
+      "place": {
+        "type": "venue",
+        "venueId": "chiles-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "rip-city-remix",
+        "away": "texas-legends",
+        "awayOpponent": "legends"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 322,
+        "low": 293,
+        "high": 372,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-espn-blazers-401910333",
+      "metroId": "portland",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blazers vs. Lakers",
+      "broadcast": "KUNP 16",
+      "place": {
+        "type": "venue",
+        "venueId": "moda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "blazers",
+        "away": "lakers",
+        "awayOpponent": "lakers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19316,
+        "low": 19182,
+        "high": 19907,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-ht-portland-winterhawks-1023533",
+      "metroId": "portland",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Winterhawks vs. Hurricanes",
+      "place": {
+        "type": "venue",
+        "venueId": "veterans-memorial-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "portland-winterhawks",
+        "away": "hurricanes"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 2851,
+        "low": 2472,
+        "high": 3177,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 10 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-14-espn-psu-mbb-401913449",
+      "metroId": "portland",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Portland St vs. Weber St",
+      "place": {
+        "type": "venue",
+        "venueId": "viking-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "psu-mbb",
+        "away": "weber-st",
+        "awayOpponent": "weber-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 704,
+        "low": 567,
+        "high": 754,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2024–2026."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-31-espn-rip-city-remix-401914750",
+      "date": "2026-12-31",
+      "start": "12:00",
+      "draw": {
+        "count": 839,
+        "low": 758,
+        "high": 1008
+      }
+    },
+    {
+      "eventId": "2026-12-31-espn-psu-wbb-401914362",
+      "date": "2026-12-31",
+      "start": "14:00",
+      "draw": {
+        "count": 537,
+        "low": 421,
+        "high": 626
+      }
+    },
+    {
+      "eventId": "2026-12-31-ht-portland-winterhawks-1023477",
+      "date": "2026-12-31",
+      "start": "17:00",
+      "draw": {
+        "count": 5496,
+        "low": 4611,
+        "high": 6885
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1A7JAj-",
+      "date": "2026-12-31",
+      "start": "19:30",
+      "draw": {
+        "count": 2776
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1AA7fJa",
+      "date": "2026-12-31",
+      "start": "21:00"
+    },
+    {
+      "eventId": "2027-01-02-espn-psu-wbb-401914367",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 453,
+        "low": 345,
+        "high": 550
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-up-pilots-mbb-401917598",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1614,
+        "low": 1613,
+        "high": 1820
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-blazers-401910250",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20008,
+        "low": 19764,
+        "high": 21054
+      }
+    },
+    {
+      "eventId": "2027-01-03-ht-portland-winterhawks-1023498",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "draw": {
+        "count": 5176,
+        "low": 4041,
+        "high": 6944
+      }
+    },
+    {
+      "eventId": "2027-01-04-espn-blazers-401910264",
+      "date": "2027-01-04",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18626,
+        "low": 18497,
+        "high": 19197
+      }
+    },
+    {
+      "eventId": "2027-01-05-tm-vvG1HZ_fkrAEcK",
+      "date": "2027-01-05",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-05-tm-Z7r9jZ1A7-z-t",
+      "date": "2027-01-05",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-06-espn-up-pilots-mbb-401917603",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "draw": {
+        "count": 1035,
+        "low": 996,
+        "high": 1083
+      }
+    },
+    {
+      "eventId": "2027-01-06-tm-Z7r9jZ1AAefCb",
+      "date": "2027-01-06",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-06-tm-vvG1HZ_KyTWNTH",
+      "date": "2027-01-06",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-06-tm-Z7r9jZ1A7-z-Y",
+      "date": "2027-01-06",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-07-sa-portlandpilots-com-13469",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "draw": {
+        "count": 1768,
+        "low": 1410,
+        "high": 1834
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-psu-wbb-401914373",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "draw": {
+        "count": 478,
+        "low": 478,
+        "high": 485
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-Z7r9jZ1A7-z-s",
+      "date": "2027-01-07",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-07-tm-Z7r9jZ1A7J7OZ",
+      "date": "2027-01-07",
+      "start": "19:30",
+      "draw": {
+        "count": 2776
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1A7PFGM",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "draw": {
+        "count": 2776
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1A7-z-w",
+      "date": "2027-01-08",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-09-espn-psu-wbb-401914378",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 442,
+        "low": 336,
+        "high": 537
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1A7-z-V",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1AAAffF",
+      "date": "2027-01-09",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2027-01-09-sa-portlandpilots-com-13470",
+      "date": "2027-01-09",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1290,
+        "low": 1216,
+        "high": 1442
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-blazers-401910303",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 20228,
+        "low": 19981,
+        "high": 21286
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1A7-z-S",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1A7J7Ov",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2776
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-Z7r9jZ1A7-z-g",
+      "date": "2027-01-10",
+      "start": "13:00"
+    },
+    {
+      "eventId": "2027-01-10-tm-Z7r9jZ1A7J7Oe",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "draw": {
+        "count": 2776
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG1HZ_KyTXVZk",
+      "date": "2027-01-10",
+      "start": "15:30"
+    },
+    {
+      "eventId": "2027-01-10-tm-Z7r9jZ1A7-z-U",
+      "date": "2027-01-10",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2027-01-11-espn-rip-city-remix-401914817",
+      "date": "2027-01-11",
+      "start": "18:00",
+      "draw": {
+        "count": 322,
+        "low": 293,
+        "high": 372
+      }
+    },
+    {
+      "eventId": "2027-01-12-espn-blazers-401910325",
+      "date": "2027-01-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18664,
+        "low": 18534,
+        "high": 19235
+      }
+    },
+    {
+      "eventId": "2027-01-13-espn-rip-city-remix-401914830",
+      "date": "2027-01-13",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 322,
+        "low": 293,
+        "high": 372
+      }
+    },
+    {
+      "eventId": "2027-01-13-espn-blazers-401910333",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19316,
+        "low": 19182,
+        "high": 19907
+      }
+    },
+    {
+      "eventId": "2027-01-13-ht-portland-winterhawks-1023533",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2851,
+        "low": 2472,
+        "high": 3177
+      }
+    },
+    {
+      "eventId": "2027-01-14-espn-psu-mbb-401913449",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "draw": {
+        "count": 704,
+        "low": 567,
+        "high": 754
+      }
+    }
+  ]
+}

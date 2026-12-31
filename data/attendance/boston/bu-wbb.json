@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "bu-wbb",
-  "collectedOn": "2026-12-20",
+  "collectedOn": "2026-12-31",
   "games": [
     {
       "teamId": "bu-wbb",
@@ -584,6 +584,17 @@
       "opponent": "Vermont",
       "venueId": "case-gym",
       "attendance": 572,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bu-wbb",
+      "season": 2027,
+      "date": "2026-12-30",
+      "start": null,
+      "opponent": "Loyola Maryland",
+      "venueId": "case-gym",
+      "attendance": 351,
       "kind": "announced",
       "sourceId": "sidearm"
     }

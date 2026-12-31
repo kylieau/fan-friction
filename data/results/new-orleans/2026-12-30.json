@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-tulane-wbb-401927632",
+      "metroId": "new-orleans",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "devlin-fieldhouse",
+      "homeTeamId": "tulane-wbb",
+      "home": {
+        "name": "Tulane",
+        "score": 65
+      },
+      "away": {
+        "name": "Wichita St",
+        "score": 48
+      },
+      "attendance": 632,
+      "capturedAt": "2026-12-31T16:23:13.314Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "19:32"
+    }
+  ]
+}

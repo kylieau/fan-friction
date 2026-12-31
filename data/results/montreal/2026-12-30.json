@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "montreal",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-ht-laval-rocket-1029578",
+      "metroId": "montreal",
+      "date": "2026-12-30",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "place-bell",
+      "homeTeamId": "laval-rocket",
+      "home": {
+        "name": "Rocket",
+        "score": 4
+      },
+      "away": {
+        "name": "Senators",
+        "score": 7
+      },
+      "attendance": 10243,
+      "capturedAt": "2026-12-31T16:23:01.343Z"
+    }
+  ]
+}

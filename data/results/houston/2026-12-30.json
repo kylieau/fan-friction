@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "houston",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-rice-mbb-401927750",
+      "metroId": "houston",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "tudor-fieldhouse",
+      "homeTeamId": "rice-mbb",
+      "home": {
+        "name": "Rice Owls",
+        "score": 60
+      },
+      "away": {
+        "name": "Temple",
+        "score": 59
+      },
+      "attendance": 861,
+      "capturedAt": "2026-12-31T16:23:10.420Z",
+      "duration": {
+        "minutes": 117,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

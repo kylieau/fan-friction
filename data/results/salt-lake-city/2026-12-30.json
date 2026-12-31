@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-utah-jazz-401910224",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-jazz",
+      "home": {
+        "name": "Jazz",
+        "score": 111
+      },
+      "away": {
+        "name": "Knicks",
+        "score": 115
+      },
+      "attendance": 17867,
+      "capturedAt": "2026-12-31T16:23:13.750Z",
+      "duration": {
+        "minutes": 162,
+        "kind": "estimated"
+      },
+      "startedAt": "21:12"
+    },
+    {
+      "eventId": "2026-12-30-espn-utah-utes-football-401874299",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "state-farm-stadium",
+      "homeTeamId": "utah-utes-football",
+      "home": {
+        "name": "Utah Utes",
+        "score": 35
+      },
+      "away": {
+        "name": "Miami",
+        "score": 18
+      },
+      "attendance": 68102,
+      "capturedAt": "2026-12-31T16:23:13.750Z",
+      "duration": {
+        "minutes": 208,
+        "kind": "estimated"
+      },
+      "startedAt": "19:40"
+    },
+    {
+      "eventId": "2026-12-30-espn-utah-wbb-401922867",
+      "metroId": "salt-lake-city",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "jon-m-huntsman-center",
+      "homeTeamId": "utah-wbb",
+      "home": {
+        "name": "Utah Utes",
+        "score": 89
+      },
+      "away": {
+        "name": "Houston",
+        "score": 82
+      },
+      "attendance": 523,
+      "note": "OT",
+      "capturedAt": "2026-12-31T16:23:13.750Z",
+      "duration": {
+        "minutes": 153,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

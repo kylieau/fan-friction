@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-bruins-401893032",
+      "metroId": "boston",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "td-garden",
+      "homeTeamId": "bruins",
+      "home": {
+        "name": "Bruins",
+        "score": 1
+      },
+      "away": {
+        "name": "Oilers",
+        "score": 4
+      },
+      "attendance": 17850,
+      "capturedAt": "2026-12-31T16:23:02.927Z",
+      "duration": {
+        "minutes": 161,
+        "kind": "estimated"
+      },
+      "startedAt": "19:45"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "kansas-city",
   "teamId": "kc-roos-wbb",
-  "collectedOn": "2026-12-23",
+  "collectedOn": "2026-12-31",
   "games": [
     {
       "teamId": "kc-roos-wbb",
@@ -551,6 +551,17 @@
       "opponent": "Lindenwood",
       "venueId": "swinney-recreation-center",
       "attendance": 308,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "kc-roos-wbb",
+      "season": 2027,
+      "date": "2026-12-30",
+      "start": null,
+      "opponent": "St. Mary (KS)",
+      "venueId": "swinney-recreation-center",
+      "attendance": 515,
       "kind": "announced",
       "sourceId": "sidearm"
     }

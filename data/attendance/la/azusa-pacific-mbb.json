@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "azusa-pacific-mbb",
-  "collectedOn": "2026-12-15",
+  "collectedOn": "2026-12-31",
   "games": [
     {
       "teamId": "azusa-pacific-mbb",
@@ -496,6 +496,17 @@
       "opponent": "Cal Lutheran",
       "venueId": "felix-event-center",
       "attendance": 63,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-mbb",
+      "season": 2027,
+      "date": "2026-12-30",
+      "start": null,
+      "opponent": "Hawaii Hilo",
+      "venueId": "felix-event-center",
+      "attendance": 146,
       "kind": "announced",
       "sourceId": "sidearm"
     }

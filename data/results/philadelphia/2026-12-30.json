@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "philadelphia",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-delaware-wbb-401927986",
+      "metroId": "philadelphia",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bob-carpenter-center",
+      "homeTeamId": "delaware-wbb",
+      "home": {
+        "name": "Delaware",
+        "score": 106
+      },
+      "away": {
+        "name": "Saint Francis",
+        "score": 13
+      },
+      "attendance": 797,
+      "capturedAt": "2026-12-31T16:23:03.180Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-12-30-espn-temple-wbb-401927628",
+      "metroId": "philadelphia",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "liacouras-center",
+      "homeTeamId": "temple-wbb",
+      "home": {
+        "name": "Temple",
+        "score": 65
+      },
+      "away": {
+        "name": "Charlotte",
+        "score": 67
+      },
+      "attendance": 1201,
+      "capturedAt": "2026-12-31T16:23:03.180Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-30-espn-villanova-wbb-401923027",
+      "metroId": "philadelphia",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "finneran-pavilion",
+      "homeTeamId": "villanova-wbb",
+      "home": {
+        "name": "Villanova",
+        "score": 75
+      },
+      "away": {
+        "name": "Georgetown",
+        "score": 70
+      },
+      "attendance": 2179,
+      "capturedAt": "2026-12-31T16:23:03.180Z",
+      "duration": {
+        "minutes": 111,
+        "kind": "estimated"
+      },
+      "startedAt": "19:02"
+    }
+  ]
+}

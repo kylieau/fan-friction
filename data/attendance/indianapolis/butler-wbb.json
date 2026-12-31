@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "indianapolis",
   "teamId": "butler-wbb",
-  "collectedOn": "2026-12-20",
+  "collectedOn": "2026-12-31",
   "games": [
     {
       "teamId": "butler-wbb",
@@ -661,6 +661,17 @@
       "opponent": "Wright St.",
       "venueId": "hinkle-fieldhouse",
       "attendance": 1314,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "butler-wbb",
+      "season": 2027,
+      "date": "2026-12-30",
+      "start": null,
+      "opponent": "St. John's (NY)",
+      "venueId": "hinkle-fieldhouse",
+      "attendance": 3080,
       "kind": "announced",
       "sourceId": "sidearm"
     }

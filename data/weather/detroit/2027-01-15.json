@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2027-01-15",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "detroit",
+      "venueId": "city",
+      "date": "2027-01-15",
+      "basis": "forecast",
+      "capturedAt": "2026-12-31T16:02:47.004Z",
+      "feelsLikeHighF": 23.8,
+      "feelsLikeLowF": 20.7,
+      "code": 3,
+      "precipProbability": 17,
+      "precipMm": 0
+    }
+  ]
+}

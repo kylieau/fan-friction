@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-lutheran-wbb",
-  "collectedOn": "2026-12-19",
+  "collectedOn": "2026-12-31",
   "games": [
     {
       "teamId": "cal-lutheran-wbb",
@@ -529,6 +529,17 @@
       "opponent": "LIFE Pacific",
       "venueId": "gilbert-arena",
       "attendance": 76,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-lutheran-wbb",
+      "season": 2027,
+      "date": "2026-12-30",
+      "start": null,
+      "opponent": "Westcliff",
+      "venueId": "gilbert-arena",
+      "attendance": 98,
       "kind": "announced",
       "sourceId": "sidearm"
     }

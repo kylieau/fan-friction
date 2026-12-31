@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-york",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-islanders-401893030",
+      "metroId": "new-york",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ubs-arena",
+      "homeTeamId": "islanders",
+      "home": {
+        "name": "Islanders",
+        "score": 2
+      },
+      "away": {
+        "name": "Capitals",
+        "score": 4
+      },
+      "attendance": 17345,
+      "capturedAt": "2026-12-31T16:22:57.831Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "16:08"
+    }
+  ]
+}

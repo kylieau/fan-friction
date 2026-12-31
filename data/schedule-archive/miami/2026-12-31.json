@@ -1,0 +1,1274 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "metroName": "Miami",
+  "timeZone": "America/New_York",
+  "capturedOn": "2026-12-31",
+  "capturedAt": "2026-12-31T16:19:52.044Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2026-12-31",
+    "through": "2027-01-14"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 8
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 28
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 4
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1AAZbk3",
+      "metroId": "miami",
+      "date": "2026-12-31",
+      "start": "20:30",
+      "kind": "show",
+      "title": "Lettuce",
+      "place": {
+        "type": "venue",
+        "venueId": "miami-beach-bandshell"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Lettuce",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZbk3",
+      "expectedDraw": {
+        "count": 800,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-Z7r9jZ1AAAJuJ",
+      "metroId": "miami",
+      "date": "2026-12-31",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Popcaan",
+      "officialTitle": "POPCAAN NEW YEARS EVE CONCERT",
+      "place": {
+        "type": "venue",
+        "venueId": "amerant-bank-arena"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Popcaan",
+      "act": true,
+      "performerIds": [
+        "Z7r9jZaGuP"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAJuJ",
+      "expectedDraw": {
+        "count": 13110,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2026-12-31-tm-rZ7HnEZ1Afuae7",
+      "metroId": "miami",
+      "date": "2026-12-31",
+      "start": "23:30",
+      "kind": "show",
+      "title": "Adriatique",
+      "place": {
+        "type": "venue",
+        "venueId": "liv"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Adriatique",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Afuae7",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-rZ7HnEZ1A4vOeK",
+      "metroId": "miami",
+      "date": "2027-01-01",
+      "start": "23:30",
+      "kind": "show",
+      "title": "Steve Aoki",
+      "place": {
+        "type": "venue",
+        "venueId": "liv"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Steve Aoki",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1A4vOeK",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-fiusports-com-15035",
+      "metroId": "miami",
+      "date": "2027-01-02",
+      "start": "12:00",
+      "kind": "game",
+      "title": "FIU vs. New Mexico State",
+      "place": {
+        "type": "venue",
+        "venueId": "ocean-bank-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "fiu-wbb",
+        "away": "New Mexico State",
+        "awayOpponent": "new-mexico-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 67,
+        "low": 53,
+        "high": 137,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-panthers-401893048",
+      "metroId": "miami",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Panthers vs. Canadiens",
+      "place": {
+        "type": "venue",
+        "venueId": "amerant-bank-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "panthers",
+        "away": "canadiens",
+        "awayOpponent": "canadiens"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19698,
+        "low": 19499,
+        "high": 19897,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1VZ_fM6LtL8",
+      "metroId": "miami",
+      "date": "2027-01-02",
+      "start": "18:30",
+      "kind": "show",
+      "title": "CRAWLING A Tribute To Early Linkin Park",
+      "officialTitle": "Crawling: Tribute to Linkin Park w/ With Arms Wide Open",
+      "place": {
+        "type": "venue",
+        "venueId": "revolution-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "CRAWLING A Tribute To Early Linkin Park",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_fM6LtL8",
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1VZ_pKIH1yH",
+      "metroId": "miami",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Marcello Hernández",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-hollywood"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Marcello Hernández",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_pKIH1yH"
+    },
+    {
+      "id": "2027-01-02-tm-vvG1VZ_pMjRmHn",
+      "metroId": "miami",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "kind": "special",
+      "title": "#AnniFLO'etry A27",
+      "place": {
+        "type": "venue",
+        "venueId": "abdo-new-river-room"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "AnniFLOetry",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_pMjRmHn"
+    },
+    {
+      "id": "2027-01-02-tm-rZ7HnEZ1Af8KP0",
+      "metroId": "miami",
+      "date": "2027-01-02",
+      "start": "23:00",
+      "kind": "show",
+      "title": "Loud Luxury",
+      "place": {
+        "type": "venue",
+        "venueId": "liv"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Loud Luxury",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Af8KP0",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-03-espn-dolphins-401873161",
+      "metroId": "miami",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Dolphins vs. Bills",
+      "broadcast": "CBS",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "dolphins",
+        "away": "bills",
+        "awayOpponent": "bills"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 59316,
+        "low": 59163,
+        "high": 59613,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 11 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vvG1VZ_KqcK3IY",
+      "metroId": "miami",
+      "date": "2027-01-03",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Miami Hurricanes Women's Basketball vs. Notre Dame Fighting Irish",
+      "place": {
+        "type": "venue",
+        "venueId": "watsco-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Miami Hurricanes Women's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_KqcK3IY"
+    },
+    {
+      "id": "2027-01-04-sa-fiusports-com-15036",
+      "metroId": "miami",
+      "date": "2027-01-04",
+      "start": "19:00",
+      "kind": "game",
+      "title": "FIU vs. Sam Houston",
+      "place": {
+        "type": "venue",
+        "venueId": "ocean-bank-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "fiu-wbb",
+        "away": "Sam Houston",
+        "awayOpponent": "sam-houston"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 114,
+        "low": 39,
+        "high": 192,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-espn-heat-401910269",
+      "metroId": "miami",
+      "date": "2027-01-05",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Heat vs. Memphis Grizzlies",
+      "place": {
+        "type": "venue",
+        "venueId": "kaseya-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "heat",
+        "away": "grizzlies",
+        "awayOpponent": "grizzlies"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19779,
+        "low": 19678,
+        "high": 19779,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-tm-vvG1VZ_p2CG6DQ",
+      "metroId": "miami",
+      "date": "2027-01-06",
+      "start": "20:00",
+      "kind": "game",
+      "title": "LOVB Miami vs. LOVB Austin (Home Opener)",
+      "place": {
+        "type": "venue",
+        "venueId": "watsco-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "performer": "LOVB Miami Volleyball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_p2CG6DQ",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-07-espn-fiu-mbb-401905613",
+      "metroId": "miami",
+      "date": "2027-01-07",
+      "start": "21:00",
+      "kind": "game",
+      "title": "FIU vs. Liberty Flames",
+      "broadcast": "ESPN2",
+      "place": {
+        "type": "venue",
+        "venueId": "ocean-bank-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "fiu-mbb",
+        "away": "liberty",
+        "awayOpponent": "liberty"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 862,
+        "low": 701,
+        "high": 966,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1AAva0t",
+      "metroId": "miami",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Josh Johnson",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "Josh Johnson",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAva0t"
+    },
+    {
+      "id": "2027-01-08-tm-vvG1VZ_3X-L68L",
+      "metroId": "miami",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Tim Allen",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-hollywood"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Tim Allen",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_3X-L68L"
+    },
+    {
+      "id": "2027-01-09-espn-fiu-mbb-401905616",
+      "metroId": "miami",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "FIU vs. Delaware",
+      "place": {
+        "type": "venue",
+        "venueId": "ocean-bank-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "fiu-mbb",
+        "away": "delaware-mbb",
+        "awayOpponent": "delaware"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 425,
+        "low": 380,
+        "high": 669,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-espn-miami-hurricanes-mbb-401918121",
+      "metroId": "miami",
+      "date": "2027-01-09",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Miami vs. Syracuse",
+      "broadcast": "ACC Network",
+      "place": {
+        "type": "venue",
+        "venueId": "watsco-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "miami-hurricanes-mbb",
+        "away": "syracuse",
+        "awayOpponent": "syracuse"
+      },
+      "rank": {
+        "home": 18
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5181,
+        "low": 4300,
+        "high": 5256,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG1VZ_fMc5cFc",
+      "metroId": "miami",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Nirvanna - Tribute To Nirvana",
+      "officialTitle": "\"Till Death do us Part\" Tour A Grunge Love Story",
+      "place": {
+        "type": "venue",
+        "venueId": "revolution-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Nirvanna - Tribute To Nirvana",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_fMc5cFc",
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG1VZ_aQGZ9pz",
+      "metroId": "miami",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Judy Collins",
+      "officialTitle": "Judy Collins - Sweet Judy Blue Eyes: Farewell Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Judy Collins",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_aQGZ9pz",
+      "expectedDraw": {
+        "count": 584,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-rZ7HnEZ1A4vO7d",
+      "metroId": "miami",
+      "date": "2027-01-09",
+      "start": "23:30",
+      "kind": "show",
+      "title": "Levi",
+      "place": {
+        "type": "venue",
+        "venueId": "liv"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Levi",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1A4vO7d",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-10-espn-heat-401910307",
+      "metroId": "miami",
+      "date": "2027-01-10",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Heat vs. Pelicans",
+      "place": {
+        "type": "venue",
+        "venueId": "kaseya-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "heat",
+        "away": "pelicans",
+        "awayOpponent": "pelicans"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19766,
+        "low": 19759,
+        "high": 19861,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vvG1VZbS5Pm0-S",
+      "metroId": "miami",
+      "date": "2027-01-10",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Leo Kottke",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Leo Kottke",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZbS5Pm0-S",
+      "expectedDraw": {
+        "count": 584,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-12-tm-vvG1VZ_p2CGMD-",
+      "metroId": "miami",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "LOVB Miami vs. LOVB Nebraska (College Night)",
+      "place": {
+        "type": "venue",
+        "venueId": "watsco-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "performer": "LOVB Miami Volleyball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_p2CGMD-",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-12-espn-heat-401910319",
+      "metroId": "miami",
+      "date": "2027-01-12",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Heat vs. Nets",
+      "place": {
+        "type": "venue",
+        "venueId": "kaseya-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "heat",
+        "away": "nets",
+        "awayOpponent": "nets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19799,
+        "low": 19698,
+        "high": 19799,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-12-tm-Z7r9jZ1A7-Nua",
+      "metroId": "miami",
+      "date": "2027-01-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-Nua",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-13-tm-Z7r9jZ1A7-Nu8",
+      "metroId": "miami",
+      "date": "2027-01-13",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-Nu8",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-13-tm-vvG1VZ_8M2Enqk",
+      "metroId": "miami",
+      "date": "2027-01-13",
+      "start": "19:45",
+      "kind": "show",
+      "title": "Gold Coast Jazz",
+      "officialTitle": "Gold Coast Jazz: John Pizzarelli Trio",
+      "place": {
+        "type": "venue",
+        "venueId": "amaturo-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Jazz"
+      },
+      "performer": "Gold Coast Jazz",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_8M2Enqk",
+      "expectedDraw": {
+        "count": 584,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-14-tm-vvG1VZ_KqcKxIV",
+      "metroId": "miami",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Miami Hurricanes Women's Basketball vs. Virginia Cavaliers",
+      "place": {
+        "type": "venue",
+        "venueId": "watsco-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Miami Hurricanes Women's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1VZ_KqcKxIV",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-14-tm-Z7r9jZ1A7-Nuo",
+      "metroId": "miami",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "arsht-ziff-opera-house"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-Nuo",
+      "occasionFacts": {
+        "run": 6
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1AAZbk3",
+      "date": "2026-12-31",
+      "start": "20:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 800
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-Z7r9jZ1AAAJuJ",
+      "date": "2026-12-31",
+      "start": "22:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 13110
+      }
+    },
+    {
+      "eventId": "2026-12-31-tm-rZ7HnEZ1Afuae7",
+      "date": "2026-12-31",
+      "start": "23:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-rZ7HnEZ1A4vOeK",
+      "date": "2027-01-01",
+      "start": "23:30",
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-fiusports-com-15035",
+      "date": "2027-01-02",
+      "start": "12:00",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 67,
+        "low": 53,
+        "high": 137
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-panthers-401893048",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "read": {
+        "rating": 1.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19698,
+        "low": 19499,
+        "high": 19897
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1VZ_fM6LtL8",
+      "date": "2027-01-02",
+      "start": "18:30",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1VZ_pKIH1yH",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "read": {
+        "rating": 1.1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1VZ_pMjRmHn",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-rZ7HnEZ1Af8KP0",
+      "date": "2027-01-02",
+      "start": "23:00",
+      "read": {
+        "rating": 1.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-dolphins-401873161",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 59316,
+        "low": 59163,
+        "high": 59613
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vvG1VZ_KqcK3IY",
+      "date": "2027-01-03",
+      "start": "18:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "Bills at Dolphins 17 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-04-sa-fiusports-com-15036",
+      "date": "2027-01-04",
+      "start": "19:00",
+      "draw": {
+        "count": 114,
+        "low": 39,
+        "high": 192
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-heat-401910269",
+      "date": "2027-01-05",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19779,
+        "low": 19678,
+        "high": 19779
+      }
+    },
+    {
+      "eventId": "2027-01-06-tm-vvG1VZ_p2CG6DQ",
+      "date": "2027-01-06",
+      "start": "20:00"
+    },
+    {
+      "eventId": "2027-01-07-espn-fiu-mbb-401905613",
+      "date": "2027-01-07",
+      "start": "21:00",
+      "draw": {
+        "count": 862,
+        "low": 701,
+        "high": 966
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1AAva0t",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vvG1VZ_3X-L68L",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-fiu-mbb-401905616",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "draw": {
+        "count": 425,
+        "low": 380,
+        "high": 669
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-miami-hurricanes-mbb-401918121",
+      "date": "2027-01-09",
+      "start": "15:00",
+      "draw": {
+        "count": 5181,
+        "low": 4300,
+        "high": 5256
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG1VZ_fMc5cFc",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG1VZ_aQGZ9pz",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "draw": {
+        "count": 584
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-rZ7HnEZ1A4vO7d",
+      "date": "2027-01-09",
+      "start": "23:30",
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-10-espn-heat-401910307",
+      "date": "2027-01-10",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19766,
+        "low": 19759,
+        "high": 19861
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG1VZbS5Pm0-S",
+      "date": "2027-01-10",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 584
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-vvG1VZ_p2CGMD-",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-12-espn-heat-401910319",
+      "date": "2027-01-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19799,
+        "low": 19698,
+        "high": 19799
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-Z7r9jZ1A7-Nua",
+      "date": "2027-01-12",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-Z7r9jZ1A7-Nu8",
+      "date": "2027-01-13",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-13-tm-vvG1VZ_8M2Enqk",
+      "date": "2027-01-13",
+      "start": "19:45",
+      "draw": {
+        "count": 584
+      }
+    },
+    {
+      "eventId": "2027-01-14-tm-vvG1VZ_KqcKxIV",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-14-tm-Z7r9jZ1A7-Nuo",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    }
+  ]
+}

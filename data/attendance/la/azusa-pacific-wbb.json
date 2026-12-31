@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "azusa-pacific-wbb",
-  "collectedOn": "2026-12-01",
+  "collectedOn": "2026-12-31",
   "games": [
     {
       "teamId": "azusa-pacific-wbb",
@@ -474,6 +474,17 @@
       "opponent": "Vanguard",
       "venueId": "felix-event-center",
       "attendance": 115,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "azusa-pacific-wbb",
+      "season": 2027,
+      "date": "2026-12-30",
+      "start": null,
+      "opponent": "LIFE Pacific",
+      "venueId": "felix-event-center",
+      "attendance": 112,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-cleveland-state-mbb-401919218",
+      "metroId": "cleveland",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wolstein-center",
+      "homeTeamId": "cleveland-state-mbb",
+      "home": {
+        "name": "Cleveland St",
+        "score": 66
+      },
+      "away": {
+        "name": "Wright St",
+        "score": 100
+      },
+      "attendance": 2165,
+      "capturedAt": "2026-12-31T16:23:06.360Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "19:03"
+    }
+  ]
+}

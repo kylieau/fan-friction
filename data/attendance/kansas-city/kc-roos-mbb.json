@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "kansas-city",
   "teamId": "kc-roos-mbb",
-  "collectedOn": "2026-12-22",
+  "collectedOn": "2026-12-31",
   "games": [
     {
       "teamId": "kc-roos-mbb",
@@ -551,6 +551,17 @@
       "opponent": "SIUE",
       "venueId": "swinney-recreation-center",
       "attendance": 1843,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "kc-roos-mbb",
+      "season": 2027,
+      "date": "2026-12-30",
+      "start": null,
+      "opponent": "Lincoln (MO)",
+      "venueId": "municipal-auditorium-arena",
+      "attendance": 2102,
       "kind": "announced",
       "sourceId": "sidearm"
     }

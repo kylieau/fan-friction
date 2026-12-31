@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-duquesne-mbb-401927334",
+      "metroId": "pittsburgh",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "upmc-cooper-fieldhouse",
+      "homeTeamId": "duquesne-mbb",
+      "home": {
+        "name": "Duquesne",
+        "score": 57
+      },
+      "away": {
+        "name": "Davidson",
+        "score": 85
+      },
+      "attendance": 2166,
+      "capturedAt": "2026-12-31T16:23:04.011Z",
+      "duration": {
+        "minutes": 109,
+        "kind": "estimated"
+      },
+      "startedAt": "19:04"
+    }
+  ]
+}

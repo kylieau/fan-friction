@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-bulls-401910222",
+      "metroId": "chicago",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "united-center",
+      "homeTeamId": "bulls",
+      "home": {
+        "name": "Bulls",
+        "score": 100
+      },
+      "away": {
+        "name": "Celtics",
+        "score": 115
+      },
+      "attendance": 21879,
+      "capturedAt": "2026-12-31T16:23:00.111Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    },
+    {
+      "eventId": "2026-12-30-espn-depaul-mbb-401920580",
+      "metroId": "chicago",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "wintrust-arena",
+      "homeTeamId": "depaul-mbb",
+      "home": {
+        "name": "DePaul",
+        "score": 73
+      },
+      "away": {
+        "name": "Seton Hall",
+        "score": 64
+      },
+      "attendance": 4122,
+      "capturedAt": "2026-12-31T16:23:00.111Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

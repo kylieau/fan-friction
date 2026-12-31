@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-kings-401893034",
+      "metroId": "la",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "crypto-com-arena",
+      "homeTeamId": "kings",
+      "home": {
+        "name": "Kings",
+        "score": 3
+      },
+      "away": {
+        "name": "Maple Leafs",
+        "score": 2
+      },
+      "attendance": 18145,
+      "capturedAt": "2026-12-31T16:22:56.254Z",
+      "duration": {
+        "minutes": 149,
+        "kind": "estimated"
+      },
+      "startedAt": "22:09"
+    },
+    {
+      "eventId": "2026-12-30-espn-ucla-wbb-401922065",
+      "metroId": "la",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "pauley-pavilion",
+      "homeTeamId": "ucla-wbb",
+      "home": {
+        "name": "UCLA",
+        "score": 73
+      },
+      "away": {
+        "name": "Northwestern",
+        "score": 48
+      },
+      "attendance": 3129,
+      "capturedAt": "2026-12-31T16:22:56.254Z",
+      "duration": {
+        "minutes": 102,
+        "kind": "estimated"
+      },
+      "startedAt": "21:01"
+    }
+  ]
+}

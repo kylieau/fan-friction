@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "vancouver",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-vancouver-canucks-401893033",
+      "metroId": "vancouver",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rogers-arena",
+      "homeTeamId": "vancouver-canucks",
+      "home": {
+        "name": "Canucks",
+        "score": 3
+      },
+      "away": {
+        "name": "Kraken",
+        "score": 1
+      },
+      "attendance": 17054,
+      "capturedAt": "2026-12-31T16:23:08.001Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "21:38"
+    }
+  ]
+}

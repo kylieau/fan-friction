@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-raptors-401910221",
+      "metroId": "toronto",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "scotiabank-arena",
+      "homeTeamId": "raptors",
+      "home": {
+        "name": "Raptors",
+        "score": 113
+      },
+      "away": {
+        "name": "Wizards",
+        "score": 100
+      },
+      "attendance": 19800,
+      "capturedAt": "2026-12-31T16:23:12.212Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "19:42"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "metroId": "washington-dc",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-georgetown-mbb-401920579",
+      "metroId": "washington-dc",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "capital-one-arena",
+      "homeTeamId": "georgetown-mbb",
+      "home": {
+        "name": "Georgetown",
+        "score": 85
+      },
+      "away": {
+        "name": "Xavier",
+        "score": 83
+      },
+      "attendance": 4517,
+      "capturedAt": "2026-12-31T16:23:14.477Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "20:11"
+    },
+    {
+      "eventId": "2026-12-30-espn-gmu-mbb-401927338",
+      "metroId": "washington-dc",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "eaglebank-arena",
+      "homeTeamId": "gmu-mbb",
+      "home": {
+        "name": "George Mason",
+        "score": 87
+      },
+      "away": {
+        "name": "Richmond",
+        "score": 74
+      },
+      "attendance": 4765,
+      "capturedAt": "2026-12-31T16:23:14.477Z",
+      "duration": {
+        "minutes": 129,
+        "kind": "estimated"
+      },
+      "startedAt": "19:03"
+    },
+    {
+      "eventId": "2026-12-30-espn-maryland-wbb-401922064",
+      "metroId": "washington-dc",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "umd-xfinity-center",
+      "homeTeamId": "maryland-wbb",
+      "home": {
+        "name": "Maryland",
+        "score": 84
+      },
+      "away": {
+        "name": "Minnesota",
+        "score": 81
+      },
+      "attendance": 6626,
+      "capturedAt": "2026-12-31T16:23:14.477Z",
+      "duration": {
+        "minutes": 128,
+        "kind": "estimated"
+      },
+      "startedAt": "16:01"
+    }
+  ]
+}

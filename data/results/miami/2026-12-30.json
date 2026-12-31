@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "metroId": "miami",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-panthers-401893031",
+      "metroId": "miami",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "amerant-bank-arena",
+      "homeTeamId": "panthers",
+      "home": {
+        "name": "Panthers",
+        "score": 4
+      },
+      "away": {
+        "name": "Sabres",
+        "score": 3
+      },
+      "attendance": 18918,
+      "note": "SO",
+      "capturedAt": "2026-12-31T16:23:05.088Z",
+      "duration": {
+        "minutes": 173,
+        "kind": "estimated"
+      },
+      "startedAt": "19:08"
+    }
+  ]
+}

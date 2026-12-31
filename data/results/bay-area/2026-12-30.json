@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-sjsu-wbb-401928028",
+      "metroId": "bay-area",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "provident-event-center",
+      "homeTeamId": "sjsu-wbb",
+      "home": {
+        "name": "San José St",
+        "score": 67
+      },
+      "away": {
+        "name": "Grand Canyon",
+        "score": 87
+      },
+      "attendance": 368,
+      "capturedAt": "2026-12-31T16:22:59.448Z",
+      "duration": {
+        "minutes": 108,
+        "kind": "estimated"
+      },
+      "startedAt": "22:05"
+    },
+    {
+      "eventId": "2026-12-30-espn-warriors-401910225",
+      "metroId": "bay-area",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chase-center",
+      "homeTeamId": "warriors",
+      "home": {
+        "name": "Warriors",
+        "score": 106
+      },
+      "away": {
+        "name": "Rockets",
+        "score": 105
+      },
+      "attendance": 18064,
+      "capturedAt": "2026-12-31T16:22:59.448Z",
+      "duration": {
+        "minutes": 139,
+        "kind": "estimated"
+      },
+      "startedAt": "22:10"
+    },
+    {
+      "eventId": "2026-12-30-ht-pwhl-san-jose-401",
+      "metroId": "bay-area",
+      "date": "2026-12-30",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "sap-center",
+      "homeTeamId": "pwhl-san-jose",
+      "home": {
+        "name": "Sea Lions",
+        "score": 3
+      },
+      "away": {
+        "name": "Fleet",
+        "score": 2
+      },
+      "attendance": 9032,
+      "note": "SO",
+      "capturedAt": "2026-12-31T16:22:59.450Z"
+    }
+  ]
+}

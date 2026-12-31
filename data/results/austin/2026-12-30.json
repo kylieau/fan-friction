@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "austin",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-texas-state-wbb-401911668",
+      "metroId": "austin",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "strahan-arena",
+      "homeTeamId": "texas-state-wbb",
+      "home": {
+        "name": "Texas St",
+        "score": 68
+      },
+      "away": {
+        "name": "Brown",
+        "score": 56
+      },
+      "attendance": 875,
+      "capturedAt": "2026-12-31T16:23:07.445Z",
+      "duration": {
+        "minutes": 100,
+        "kind": "estimated"
+      },
+      "startedAt": "20:01"
+    }
+  ]
+}

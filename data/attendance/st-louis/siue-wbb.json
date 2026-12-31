@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "st-louis",
   "teamId": "siue-wbb",
-  "collectedOn": "2026-12-23",
+  "collectedOn": "2026-12-31",
   "games": [
     {
       "teamId": "siue-wbb",
@@ -562,6 +562,17 @@
       "opponent": "St. Francis (IL)",
       "venueId": "siue-vadalabene-arena",
       "attendance": 979,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "siue-wbb",
+      "season": 2027,
+      "date": "2026-12-30",
+      "start": null,
+      "opponent": "Lindenwood",
+      "venueId": "siue-vadalabene-arena",
+      "attendance": 1441,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "chicago",
   "teamId": "loyola-chicago-mbb",
-  "collectedOn": "2026-12-13",
+  "collectedOn": "2026-12-31",
   "games": [
     {
       "teamId": "loyola-chicago-mbb",
@@ -617,6 +617,17 @@
       "opponent": "IU Indy",
       "venueId": "gentile-arena",
       "attendance": 1701,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "loyola-chicago-mbb",
+      "season": 2027,
+      "date": "2026-12-30",
+      "start": null,
+      "opponent": "George Washington",
+      "venueId": "gentile-arena",
+      "attendance": 2046,
       "kind": "announced",
       "sourceId": "sidearm"
     }

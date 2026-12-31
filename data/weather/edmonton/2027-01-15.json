@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "edmonton",
+  "date": "2027-01-15",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "edmonton",
+      "venueId": "city",
+      "date": "2027-01-15",
+      "basis": "forecast",
+      "capturedAt": "2026-12-31T16:12:49.729Z",
+      "feelsLikeHighF": 24.8,
+      "feelsLikeLowF": 13.3,
+      "code": 73,
+      "precipProbability": 3,
+      "precipMm": 4.6
+    }
+  ]
+}

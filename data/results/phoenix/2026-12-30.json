@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-asu-hockey-401917153",
+      "metroId": "phoenix",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fiserv-forum",
+      "homeTeamId": "asu-hockey",
+      "home": {
+        "name": "Arizona State",
+        "score": 2
+      },
+      "away": {
+        "name": "Northern Michigan",
+        "score": 0
+      },
+      "capturedAt": "2026-12-31T16:23:07.745Z"
+    },
+    {
+      "eventId": "2026-12-30-espn-suns-401910223",
+      "metroId": "phoenix",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mortgage-matchup-center",
+      "homeTeamId": "suns",
+      "home": {
+        "name": "Suns",
+        "score": 123
+      },
+      "away": {
+        "name": "76ers",
+        "score": 117
+      },
+      "attendance": 17071,
+      "capturedAt": "2026-12-31T16:23:07.745Z",
+      "duration": {
+        "minutes": 144,
+        "kind": "estimated"
+      },
+      "startedAt": "21:10"
+    }
+  ]
+}

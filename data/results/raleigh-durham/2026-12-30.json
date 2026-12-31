@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-30",
+  "results": [
+    {
+      "eventId": "2026-12-30-espn-unc-mbb-401918096",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-30",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "dean-smith-center",
+      "homeTeamId": "unc-mbb",
+      "home": {
+        "name": "North Carolina",
+        "score": 79
+      },
+      "away": {
+        "name": "California",
+        "score": 62
+      },
+      "attendance": 18674,
+      "capturedAt": "2026-12-31T16:23:16.728Z",
+      "duration": {
+        "minutes": 121,
+        "kind": "estimated"
+      },
+      "startedAt": "16:04"
+    }
+  ]
+}
