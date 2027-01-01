@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "long-beach-state-mbb",
-  "collectedOn": "2026-12-23",
+  "collectedOn": "2027-01-01",
   "games": [
     {
       "teamId": "long-beach-state-mbb",
@@ -507,6 +507,17 @@
       "opponent": "Portland",
       "venueId": "walter-pyramid",
       "attendance": 1441,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "long-beach-state-mbb",
+      "season": 2027,
+      "date": "2026-12-31",
+      "start": null,
+      "opponent": "UC Irvine",
+      "venueId": "walter-pyramid",
+      "attendance": 1673,
       "kind": "announced",
       "sourceId": "sidearm"
     }

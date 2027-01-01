@@ -1,0 +1,1131 @@
+{
+  "schema": 1,
+  "metroId": "st-louis",
+  "metroName": "St. Louis",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2027-01-01",
+  "capturedAt": "2027-01-01T16:41:38.440Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2027-01-01",
+    "through": "2027-01-15"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 6
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 13
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 20
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2027-01-02-sa-lindenwoodlions-com-27973",
+      "metroId": "st-louis",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Lindenwood vs. UT Martin",
+      "place": {
+        "type": "venue",
+        "venueId": "hyland-performance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "lindenwood-wbb",
+        "away": "UT Martin",
+        "awayOpponent": "ut-martin"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-02-sa-lindenwoodlions-com-27856",
+      "metroId": "st-louis",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Lindenwood vs. Minnesota State University, Mankato",
+      "place": {
+        "type": "venue",
+        "venueId": "centene-community-ice-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "lindenwood-whockey",
+        "away": "Minnesota State University, Mankato",
+        "awayOpponent": "minnesota-state-university-mankato"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1AAA0fy",
+      "metroId": "st-louis",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+      "place": {
+        "type": "venue",
+        "venueId": "fabulous-fox-theatre-stl"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA0fy",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-espn-slu-mbb-401927222",
+      "metroId": "st-louis",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Saint Louis vs. St Bonaventure",
+      "broadcast": "CBSSN",
+      "place": {
+        "type": "venue",
+        "venueId": "chaifetz-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "slu-mbb",
+        "away": "st-bonaventure",
+        "awayOpponent": "st-bonaventure"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 7483,
+        "low": 5503,
+        "high": 8796,
+        "fromCrowds": true,
+        "games": 18,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 18 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-lindenwoodlions-com-27948",
+      "metroId": "st-louis",
+      "date": "2027-01-02",
+      "start": "15:30",
+      "kind": "game",
+      "title": "Lindenwood vs. UT Martin",
+      "place": {
+        "type": "venue",
+        "venueId": "hyland-performance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "lindenwood-mbb",
+        "away": "UT Martin",
+        "awayOpponent": "ut-martin"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 787,
+        "low": 669,
+        "high": 887,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 7 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1AAA04Z",
+      "metroId": "st-louis",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+      "place": {
+        "type": "venue",
+        "venueId": "fabulous-fox-theatre-stl"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA04Z",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-03-sa-lindenwoodlions-com-27857",
+      "metroId": "st-louis",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Lindenwood vs. Minnesota State University, Mankato",
+      "place": {
+        "type": "venue",
+        "venueId": "centene-community-ice-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "lindenwood-whockey",
+        "away": "Minnesota State University, Mankato",
+        "awayOpponent": "minnesota-state-university-mankato"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1AAA04v",
+      "metroId": "st-louis",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+      "place": {
+        "type": "venue",
+        "venueId": "fabulous-fox-theatre-stl"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA04v",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-03-espn-blues-401893063",
+      "metroId": "st-louis",
+      "date": "2027-01-03",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Blues vs. Flames",
+      "place": {
+        "type": "venue",
+        "venueId": "enterprise-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "blues",
+        "away": "flames",
+        "awayOpponent": "flames"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17895,
+        "low": 17824,
+        "high": 18186,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 5 games, 2025."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1AAA04e",
+      "metroId": "st-louis",
+      "date": "2027-01-03",
+      "start": "18:30",
+      "kind": "special",
+      "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+      "place": {
+        "type": "venue",
+        "venueId": "fabulous-fox-theatre-stl"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Great Gatsby (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA04e",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-06-espn-slu-wbb-401928891",
+      "metroId": "st-louis",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Saint Louis vs. George Mason",
+      "place": {
+        "type": "venue",
+        "venueId": "chaifetz-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "slu-wbb",
+        "away": "george-mason",
+        "awayOpponent": "george-mason"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 500,
+        "low": 449,
+        "high": 1011,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-tm-vv1a6ZkfAPgfMZeuv",
+      "metroId": "st-louis",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+      "place": {
+        "type": "venue",
+        "venueId": "bank-of-springfield-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Family"
+      },
+      "performer": "Harlem Globetrotters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1a6ZkfAPgfMZeuv"
+    },
+    {
+      "id": "2027-01-08-sa-lindenwoodlions-com-27841",
+      "metroId": "st-louis",
+      "date": "2027-01-08",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Lindenwood vs. University of Delaware",
+      "place": {
+        "type": "venue",
+        "venueId": "centene-community-ice-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "lindenwood-whockey",
+        "away": "University of Delaware",
+        "awayOpponent": "university-of-delaware"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-08-sa-siuecougars-com-17482",
+      "metroId": "st-louis",
+      "date": "2027-01-08",
+      "start": "18:00",
+      "kind": "game",
+      "title": "SIU Edwardsville vs. Ohio",
+      "place": {
+        "type": "venue",
+        "venueId": "siue-vadalabene-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "wrestling",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-08-espn-blues-401893097",
+      "metroId": "st-louis",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blues vs. Senators",
+      "place": {
+        "type": "venue",
+        "venueId": "enterprise-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "blues",
+        "away": "ottawa-senators",
+        "awayOpponent": "senators"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18096,
+        "low": 18096,
+        "high": 18096,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-sa-lindenwoodlions-com-27965",
+      "metroId": "st-louis",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Lindenwood vs. Maryville University",
+      "preseason": true,
+      "place": {
+        "type": "venue",
+        "venueId": "centene-community-ice-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "lindenwood-mhockey",
+        "away": "Maryville University",
+        "awayOpponent": "maryville-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-sa-lindenwoodlions-com-27966",
+      "metroId": "st-louis",
+      "date": "2027-01-09",
+      "start": "05:00",
+      "kind": "game",
+      "title": "Lindenwood vs. Maryville University",
+      "preseason": true,
+      "place": {
+        "type": "venue",
+        "venueId": "centene-community-ice-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "lindenwood-mhockey",
+        "away": "Maryville University",
+        "awayOpponent": "maryville-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-sa-lindenwoodlions-com-27842",
+      "metroId": "st-louis",
+      "date": "2027-01-09",
+      "start": "11:00",
+      "kind": "game",
+      "title": "Lindenwood vs. University of Delaware",
+      "place": {
+        "type": "venue",
+        "venueId": "centene-community-ice-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "lindenwood-whockey",
+        "away": "University of Delaware",
+        "awayOpponent": "university-of-delaware"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-sa-siuecougars-com-17483",
+      "metroId": "st-louis",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "kind": "game",
+      "title": "SIU Edwardsville vs. Bloomsburg",
+      "place": {
+        "type": "venue",
+        "venueId": "siue-vadalabene-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "wrestling",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-tm-vv1AkZkfbGkdtuPYH",
+      "metroId": "st-louis",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+      "place": {
+        "type": "venue",
+        "venueId": "enterprise-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Family"
+      },
+      "performer": "Harlem Globetrotters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkfbGkdtuPYH"
+    },
+    {
+      "id": "2027-01-09-espn-slu-mbb-401927230",
+      "metroId": "st-louis",
+      "date": "2027-01-09",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Saint Louis vs. Dayton",
+      "place": {
+        "type": "venue",
+        "venueId": "chaifetz-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "slu-mbb",
+        "away": "dayton",
+        "awayOpponent": "dayton"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 7678,
+        "low": 5646,
+        "high": 9024,
+        "fromCrowds": true,
+        "games": 18,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 18 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vv1AkZkfbGkdt5gYq",
+      "metroId": "st-louis",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+      "place": {
+        "type": "venue",
+        "venueId": "enterprise-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Family"
+      },
+      "performer": "Harlem Globetrotters",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AkZkfbGkdt5gYq"
+    },
+    {
+      "id": "2027-01-13-espn-slu-mbb-401927239",
+      "metroId": "st-louis",
+      "date": "2027-01-13",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Saint Louis vs. Loyola Chicago",
+      "place": {
+        "type": "venue",
+        "venueId": "chaifetz-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "slu-mbb",
+        "away": "loyola-chicago",
+        "awayOpponent": "loyola-chicago"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 7119,
+        "low": 6222,
+        "high": 7569,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-sa-lindenwoodlions-com-27976",
+      "metroId": "st-louis",
+      "date": "2027-01-14",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Lindenwood vs. Southeast Missouri State University",
+      "place": {
+        "type": "venue",
+        "venueId": "hyland-performance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "lindenwood-wbb",
+        "away": "Southeast Missouri State University",
+        "awayOpponent": "southeast-missouri-state-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-14-sa-siuecougars-com-17299",
+      "metroId": "st-louis",
+      "date": "2027-01-14",
+      "start": "17:00",
+      "kind": "game",
+      "title": "SIU Edwardsville vs. UT Martin",
+      "place": {
+        "type": "venue",
+        "venueId": "siue-vadalabene-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "siue-wbb",
+        "away": "UT Martin",
+        "awayOpponent": "ut-martin"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1221,
+        "low": 993,
+        "high": 1380,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-sa-lindenwoodlions-com-27951",
+      "metroId": "st-louis",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Lindenwood vs. Southeast Missouri State University",
+      "place": {
+        "type": "venue",
+        "venueId": "hyland-performance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "lindenwood-mbb",
+        "away": "Southeast Missouri State University",
+        "awayOpponent": "southeast-missouri-state-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1338,
+        "low": 932,
+        "high": 1563,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-sa-siuecougars-com-17283",
+      "metroId": "st-louis",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "kind": "game",
+      "title": "SIU Edwardsville vs. UT Martin",
+      "place": {
+        "type": "venue",
+        "venueId": "siue-vadalabene-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "siue-mbb",
+        "away": "UT Martin",
+        "awayOpponent": "ut-martin"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1225,
+        "low": 1129,
+        "high": 1494,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-15-sa-lindenwoodlions-com-27843",
+      "metroId": "st-louis",
+      "date": "2027-01-15",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Lindenwood vs. RIT",
+      "place": {
+        "type": "venue",
+        "venueId": "centene-community-ice-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "lindenwood-whockey",
+        "away": "RIT",
+        "awayOpponent": "rit"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-15-sa-lindenwoodlions-com-28091",
+      "metroId": "st-louis",
+      "date": "2027-01-15",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Lindenwood vs. Penn State University",
+      "place": {
+        "type": "venue",
+        "venueId": "hyland-performance-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2027-01-02-sa-lindenwoodlions-com-27973",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-lindenwoodlions-com-27856",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1AAA0fy",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-slu-mbb-401927222",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7483,
+        "low": 5503,
+        "high": 8796
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-lindenwoodlions-com-27948",
+      "date": "2027-01-02",
+      "start": "15:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 787,
+        "low": 669,
+        "high": 887
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1AAA04Z",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-sa-lindenwoodlions-com-27857",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1AAA04v",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-blues-401893063",
+      "date": "2027-01-03",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17895,
+        "low": 17824,
+        "high": 18186
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1AAA04e",
+      "date": "2027-01-03",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-06-espn-slu-wbb-401928891",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "draw": {
+        "count": 500,
+        "low": 449,
+        "high": 1011
+      }
+    },
+    {
+      "eventId": "2027-01-06-tm-vv1a6ZkfAPgfMZeuv",
+      "date": "2027-01-06",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-sa-lindenwoodlions-com-27841",
+      "date": "2027-01-08",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-sa-siuecougars-com-17482",
+      "date": "2027-01-08",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-espn-blues-401893097",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18096,
+        "low": 18096,
+        "high": 18096
+      }
+    },
+    {
+      "eventId": "2027-01-08-sa-lindenwoodlions-com-27965",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-lindenwoodlions-com-27966",
+      "date": "2027-01-09",
+      "start": "05:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-lindenwoodlions-com-27842",
+      "date": "2027-01-09",
+      "start": "11:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-siuecougars-com-17483",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "read": {
+        "rating": 2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1AkZkfbGkdtuPYH",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 2,
+        "friction": "Low",
+        "why": "Dayton at Saint Louis (MBB) 1.4 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-slu-mbb-401927230",
+      "date": "2027-01-09",
+      "start": "17:00",
+      "read": {
+        "rating": 2,
+        "friction": "Moderate",
+        "why": "Harlem Globetrotters and Harlem Globetrotters 1.4 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7678,
+        "low": 5646,
+        "high": 9024
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1AkZkfbGkdt5gYq",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 2,
+        "friction": "Low",
+        "why": "Dayton at Saint Louis (MBB) 1.4 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-13-espn-slu-mbb-401927239",
+      "date": "2027-01-13",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7119,
+        "low": 6222,
+        "high": 7569
+      }
+    },
+    {
+      "eventId": "2027-01-14-sa-lindenwoodlions-com-27976",
+      "date": "2027-01-14",
+      "start": "17:00"
+    },
+    {
+      "eventId": "2027-01-14-sa-siuecougars-com-17299",
+      "date": "2027-01-14",
+      "start": "17:00",
+      "draw": {
+        "count": 1221,
+        "low": 993,
+        "high": 1380
+      }
+    },
+    {
+      "eventId": "2027-01-14-sa-lindenwoodlions-com-27951",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "draw": {
+        "count": 1338,
+        "low": 932,
+        "high": 1563
+      }
+    },
+    {
+      "eventId": "2027-01-14-sa-siuecougars-com-17283",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "draw": {
+        "count": 1225,
+        "low": 1129,
+        "high": 1494
+      }
+    },
+    {
+      "eventId": "2027-01-15-sa-lindenwoodlions-com-27843",
+      "date": "2027-01-15",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2027-01-15-sa-lindenwoodlions-com-28091",
+      "date": "2027-01-15",
+      "start": "17:00"
+    }
+  ]
+}

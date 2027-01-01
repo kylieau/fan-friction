@@ -1,0 +1,1451 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "metroName": "Pittsburgh",
+  "timeZone": "America/New_York",
+  "capturedOn": "2027-01-01",
+  "capturedAt": "2027-01-01T16:38:45.830Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2027-01-01",
+    "through": "2027-01-15"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 16
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 30
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 16
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2027-01-01-espn-penguins-401893046",
+      "metroId": "pittsburgh",
+      "date": "2027-01-01",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Penguins vs. Wild",
+      "broadcast": "NHL Net",
+      "place": {
+        "type": "venue",
+        "venueId": "ppg-paints-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "penguins",
+        "away": "wild",
+        "awayOpponent": "wild"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18789,
+        "low": 18529,
+        "high": 18816,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-Z7r9jZ1A7-VQF",
+      "metroId": "pittsburgh",
+      "date": "2027-01-01",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-VQF",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-espn-duquesne-wbb-401928886",
+      "metroId": "pittsburgh",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Duquesne vs. VCU",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-cooper-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duquesne-wbb",
+        "away": "vcu",
+        "awayOpponent": "vcu"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 716,
+        "low": 692,
+        "high": 892,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-pitt-mbb-401918103",
+      "metroId": "pittsburgh",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Pitt vs. Miami",
+      "broadcast": "ESPN",
+      "place": {
+        "type": "venue",
+        "venueId": "petersen-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pitt-mbb",
+        "away": "miami-hurricanes-mbb",
+        "awayOpponent": "miami"
+      },
+      "rank": {
+        "away": 18
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5055,
+        "low": 4595,
+        "high": 6091,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1A7Pk7Z",
+      "metroId": "pittsburgh",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Pk7Z",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-espn-robert-morris-wbb-401919102",
+      "metroId": "pittsburgh",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Robert Morris vs. N Illinois",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "robert-morris-wbb",
+        "away": "n-illinois",
+        "awayOpponent": "n-illinois"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 109,
+        "low": 106,
+        "high": 212,
+        "fromCrowds": true,
+        "games": 9,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 9 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-rmucolonials-com-15387",
+      "metroId": "pittsburgh",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Robert Morris vs. St. Lawrence University",
+      "place": {
+        "type": "venue",
+        "venueId": "clearview-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "robert-morris-mhockey",
+        "away": "St. Lawrence University",
+        "awayOpponent": "st-lawrence-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1A70PbE",
+      "metroId": "pittsburgh",
+      "date": "2027-01-02",
+      "start": "19:10",
+      "kind": "game",
+      "title": "Wheeling Nailers vs. Kalamazoo Wings",
+      "place": {
+        "type": "venue",
+        "venueId": "wesbanco-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Wheeling Nailers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70PbE",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1A7-VQA",
+      "metroId": "pittsburgh",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-VQA",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1A7-VQk",
+      "metroId": "pittsburgh",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "benedum-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-VQk",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-03-espn-robert-morris-mbb-401919222",
+      "metroId": "pittsburgh",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Robert Morris vs. N Illinois",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "robert-morris-mbb",
+        "away": "n-illinois",
+        "awayOpponent": "n-illinois"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 803,
+        "low": 698,
+        "high": 1314,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 10 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-espn-penguins-401893061",
+      "metroId": "pittsburgh",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Penguins vs. Oilers",
+      "place": {
+        "type": "venue",
+        "venueId": "ppg-paints-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "penguins",
+        "away": "oilers",
+        "awayOpponent": "oilers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17387,
+        "low": 16316,
+        "high": 18084,
+        "fromCrowds": true,
+        "games": 13,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 13 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-sa-rmucolonials-com-15388",
+      "metroId": "pittsburgh",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Robert Morris vs. St. Lawrence University",
+      "place": {
+        "type": "venue",
+        "venueId": "clearview-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "robert-morris-mhockey",
+        "away": "St. Lawrence University",
+        "awayOpponent": "st-lawrence-university"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-05-tm-Z7r9jZ1AAek06",
+      "metroId": "pittsburgh",
+      "date": "2027-01-05",
+      "start": "18:00",
+      "kind": "game",
+      "title": "West Virginia Mountaineers Mens Basketball vs. Oklahoma State Cowboys Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "hope-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "West Virginia Mountaineers Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAek06",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-06-espn-duquesne-mbb-401927227",
+      "metroId": "pittsburgh",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Duquesne vs. Rhode Island",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-cooper-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duquesne-mbb",
+        "away": "rhode-island",
+        "awayOpponent": "rhode-island"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2438,
+        "low": 2324,
+        "high": 2592,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-espn-robert-morris-mbb-401919227",
+      "metroId": "pittsburgh",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Robert Morris vs. Detroit Mercy",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "robert-morris-mbb",
+        "away": "detroit-mercy-mbb",
+        "awayOpponent": "detroit-mercy"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 917,
+        "low": 747,
+        "high": 1022,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-espn-robert-morris-wbb-401919108",
+      "metroId": "pittsburgh",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Robert Morris vs. IU Indy",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "robert-morris-wbb",
+        "away": "iu-indy-wbb",
+        "awayOpponent": "iu-indy"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 244,
+        "low": 133,
+        "high": 414,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-sa-pittsburghpanthers-com-15420",
+      "metroId": "pittsburgh",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pitt vs. North Carolina",
+      "place": {
+        "type": "venue",
+        "venueId": "victory-heights-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "wrestling",
+        "level": "college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1AAAtoO",
+      "metroId": "pittsburgh",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "show",
+      "title": "ZOSO",
+      "place": {
+        "type": "venue",
+        "venueId": "stage-ae-outdoor"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "ZOSO",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171R27"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAtoO",
+      "expectedDraw": {
+        "count": 5500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1A70PbJ",
+      "metroId": "pittsburgh",
+      "date": "2027-01-08",
+      "start": "19:10",
+      "kind": "game",
+      "title": "Wheeling Nailers vs. Toledo Walleye",
+      "place": {
+        "type": "venue",
+        "venueId": "wesbanco-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Wheeling Nailers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A70PbJ",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-08-tm-17AOv0G6urQckwU",
+      "metroId": "pittsburgh",
+      "date": "2027-01-08",
+      "start": "19:30",
+      "kind": "show",
+      "title": "The Fab Four",
+      "officialTitle": "The Fab Four: Tribute to the Beatles' A Hard Day's Night",
+      "place": {
+        "type": "venue",
+        "venueId": "byham-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "The Fab Four",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AOv0G6urQckwU",
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-espn-duquesne-wbb-401928896",
+      "metroId": "pittsburgh",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Duquesne vs. Fordham",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-cooper-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duquesne-wbb",
+        "away": "fordham",
+        "awayOpponent": "fordham"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 706,
+        "low": 682,
+        "high": 879,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-espn-robert-morris-mbb-401919236",
+      "metroId": "pittsburgh",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Robert Morris vs. Oakland",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "robert-morris-mbb",
+        "away": "oakland",
+        "awayOpponent": "oakland"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1097,
+        "low": 1001,
+        "high": 1221,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 7 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-10-espn-pitt-wbb-401918317",
+      "metroId": "pittsburgh",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Pitt vs. SMU",
+      "place": {
+        "type": "venue",
+        "venueId": "petersen-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pitt-wbb",
+        "away": "smu-wbb",
+        "awayOpponent": "smu"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 863,
+        "low": 599,
+        "high": 894,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-Z7r9jZ1A7Pvbe",
+      "metroId": "pittsburgh",
+      "date": "2027-01-10",
+      "start": "14:30",
+      "kind": "show",
+      "title": "Pittsburgh Symphony Orchestra",
+      "officialTitle": "Pittsburgh Symphony Orchestra presents Dvorak's Seventh",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Pittsburgh Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Pvbe",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 2676,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-Z7r9jZ1AAvU1f",
+      "metroId": "pittsburgh",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "kind": "game",
+      "title": "West Virginia Mountaineers Womens Basketball vs. TCU Horned Frogs Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "hope-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "West Virginia Mountaineers Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvU1f",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-10-tm-1AvbZ_4GkngN9dQ",
+      "metroId": "pittsburgh",
+      "date": "2027-01-10",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Portugal. The Man",
+      "officialTitle": "PORTUGAL.THE MAN: IN THE MOUNTAIN IN THE CLOUD- 15 Year Anniv. Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "roxian-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Portugal. The Man",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AvbZ_4GkngN9dQ",
+      "expectedDraw": {
+        "count": 1400,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-12-espn-penguins-401893122",
+      "metroId": "pittsburgh",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Penguins vs. Avalanche",
+      "place": {
+        "type": "venue",
+        "venueId": "ppg-paints-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "penguins",
+        "away": "avalanche",
+        "awayOpponent": "avalanche"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16509,
+        "low": 16286,
+        "high": 17062,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-12-espn-pitt-mbb-401918127",
+      "metroId": "pittsburgh",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pitt vs. Syracuse",
+      "place": {
+        "type": "venue",
+        "venueId": "petersen-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pitt-mbb",
+        "away": "syracuse",
+        "awayOpponent": "syracuse"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6097,
+        "low": 5369,
+        "high": 7577,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-12-tm-Z7r9jZ1AAek0F",
+      "metroId": "pittsburgh",
+      "date": "2027-01-12",
+      "start": "20:30",
+      "kind": "game",
+      "title": "West Virginia Mountaineers Mens Basketball vs. Kansas State Wildcats Mens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "hope-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "West Virginia Mountaineers Men's Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAek0F",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-13-tm-Z7r9jZ1AAvU19",
+      "metroId": "pittsburgh",
+      "date": "2027-01-13",
+      "start": "17:00",
+      "kind": "game",
+      "title": "West Virginia Mountaineers Womens Basketball vs. Kansas State Wildcats Womens Basketball",
+      "place": {
+        "type": "venue",
+        "venueId": "hope-coliseum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "West Virginia Mountaineers Womens Basketball",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvU19",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-13-espn-duquesne-wbb-401928907",
+      "metroId": "pittsburgh",
+      "date": "2027-01-13",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Duquesne vs. Saint Joseph's",
+      "place": {
+        "type": "venue",
+        "venueId": "upmc-cooper-fieldhouse"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "duquesne-wbb",
+        "away": "saint-joseph-s",
+        "awayOpponent": "saint-joseph-s"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 660,
+        "low": 566,
+        "high": 735,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-espn-pitt-wbb-401918324",
+      "metroId": "pittsburgh",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Pitt vs. Louisville",
+      "place": {
+        "type": "venue",
+        "venueId": "petersen-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "pitt-wbb",
+        "away": "louisville",
+        "awayOpponent": "louisville"
+      },
+      "rank": {
+        "away": 9
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 468,
+        "low": 363,
+        "high": 721,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-tm-1AvbZ_pGkTaplo-",
+      "metroId": "pittsburgh",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Baz Luhrmanns Romeo & Juliet (NZL)",
+      "officialTitle": "William Shakespeare's Romeo + Juliet Film In Concert",
+      "place": {
+        "type": "venue",
+        "venueId": "citizens-live-wylie"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Baz Luhrmanns Romeo & Juliet (NZL)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1AvbZ_pGkTaplo-",
+      "expectedDraw": {
+        "count": 4500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-15-sa-rmucolonials-com-15262",
+      "metroId": "pittsburgh",
+      "date": "2027-01-15",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Robert Morris vs. Penn State",
+      "place": {
+        "type": "venue",
+        "venueId": "clearview-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "robert-morris-whockey",
+        "away": "Penn State",
+        "awayOpponent": "penn-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-15-sa-rmucolonials-com-15284",
+      "metroId": "pittsburgh",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Robert Morris vs. Army",
+      "place": {
+        "type": "venue",
+        "venueId": "clearview-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "robert-morris-mhockey",
+        "away": "Army",
+        "awayOpponent": "army"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-15-tm-Z7r9jZ1A7Pe7N",
+      "metroId": "pittsburgh",
+      "date": "2027-01-15",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Pittsburgh Symphony Orchestra",
+      "officialTitle": "Pittsburgh Symphony Orchestra presents Pictures at an Exhibition",
+      "place": {
+        "type": "venue",
+        "venueId": "heinz-hall"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Classical"
+      },
+      "performer": "Pittsburgh Symphony Orchestra",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7Pe7N",
+      "occasionFacts": {
+        "run": 4
+      },
+      "expectedDraw": {
+        "count": 2676,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2027-01-01-espn-penguins-401893046",
+      "date": "2027-01-01",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18789,
+        "low": 18529,
+        "high": 18816
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-Z7r9jZ1A7-VQF",
+      "date": "2027-01-01",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-duquesne-wbb-401928886",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "draw": {
+        "count": 716,
+        "low": 692,
+        "high": 892
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-pitt-mbb-401918103",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "draw": {
+        "count": 5055,
+        "low": 4595,
+        "high": 6091
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1A7Pk7Z",
+      "date": "2027-01-02",
+      "start": "14:00"
+    },
+    {
+      "eventId": "2027-01-02-espn-robert-morris-wbb-401919102",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "draw": {
+        "count": 109,
+        "low": 106,
+        "high": 212
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-rmucolonials-com-15387",
+      "date": "2027-01-02",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1A70PbE",
+      "date": "2027-01-02",
+      "start": "19:10"
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1A7-VQA",
+      "date": "2027-01-02",
+      "start": "19:30"
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1A7-VQk",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-robert-morris-mbb-401919222",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 803,
+        "low": 698,
+        "high": 1314
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-penguins-401893061",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17387,
+        "low": 16316,
+        "high": 18084
+      }
+    },
+    {
+      "eventId": "2027-01-03-sa-rmucolonials-com-15388",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-05-tm-Z7r9jZ1AAek06",
+      "date": "2027-01-05",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2027-01-06-espn-duquesne-mbb-401927227",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "draw": {
+        "count": 2438,
+        "low": 2324,
+        "high": 2592
+      }
+    },
+    {
+      "eventId": "2027-01-06-espn-robert-morris-mbb-401919227",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "draw": {
+        "count": 917,
+        "low": 747,
+        "high": 1022
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-robert-morris-wbb-401919108",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "draw": {
+        "count": 244,
+        "low": 133,
+        "high": 414
+      }
+    },
+    {
+      "eventId": "2027-01-08-sa-pittsburghpanthers-com-15420",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1AAAtoO",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5500
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1A70PbJ",
+      "date": "2027-01-08",
+      "start": "19:10"
+    },
+    {
+      "eventId": "2027-01-08-tm-17AOv0G6urQckwU",
+      "date": "2027-01-08",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-duquesne-wbb-401928896",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "draw": {
+        "count": 706,
+        "low": 682,
+        "high": 879
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-robert-morris-mbb-401919236",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "draw": {
+        "count": 1097,
+        "low": 1001,
+        "high": 1221
+      }
+    },
+    {
+      "eventId": "2027-01-10-espn-pitt-wbb-401918317",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "draw": {
+        "count": 863,
+        "low": 599,
+        "high": 894
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-Z7r9jZ1A7Pvbe",
+      "date": "2027-01-10",
+      "start": "14:30",
+      "draw": {
+        "count": 2676
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-Z7r9jZ1AAvU1f",
+      "date": "2027-01-10",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2027-01-10-tm-1AvbZ_4GkngN9dQ",
+      "date": "2027-01-10",
+      "start": "19:00",
+      "draw": {
+        "count": 1400
+      }
+    },
+    {
+      "eventId": "2027-01-12-espn-penguins-401893122",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Syracuse at Pitt (MBB) 1.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16509,
+        "low": 16286,
+        "high": 17062
+      }
+    },
+    {
+      "eventId": "2027-01-12-espn-pitt-mbb-401918127",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "Avalanche at Penguins 1.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6097,
+        "low": 5369,
+        "high": 7577
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-Z7r9jZ1AAek0F",
+      "date": "2027-01-12",
+      "start": "20:30"
+    },
+    {
+      "eventId": "2027-01-13-tm-Z7r9jZ1AAvU19",
+      "date": "2027-01-13",
+      "start": "17:00"
+    },
+    {
+      "eventId": "2027-01-13-espn-duquesne-wbb-401928907",
+      "date": "2027-01-13",
+      "start": "18:00",
+      "draw": {
+        "count": 660,
+        "low": 566,
+        "high": 735
+      }
+    },
+    {
+      "eventId": "2027-01-14-espn-pitt-wbb-401918324",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "draw": {
+        "count": 468,
+        "low": 363,
+        "high": 721
+      }
+    },
+    {
+      "eventId": "2027-01-14-tm-1AvbZ_pGkTaplo-",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "draw": {
+        "count": 4500
+      }
+    },
+    {
+      "eventId": "2027-01-15-sa-rmucolonials-com-15262",
+      "date": "2027-01-15",
+      "start": "15:00"
+    },
+    {
+      "eventId": "2027-01-15-sa-rmucolonials-com-15284",
+      "date": "2027-01-15",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-15-tm-Z7r9jZ1A7Pe7N",
+      "date": "2027-01-15",
+      "start": "19:30",
+      "draw": {
+        "count": 2676
+      }
+    }
+  ]
+}

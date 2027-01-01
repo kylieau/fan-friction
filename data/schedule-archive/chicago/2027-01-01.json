@@ -1,0 +1,3161 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "metroName": "Chicago",
+  "timeZone": "America/Chicago",
+  "capturedOn": "2027-01-01",
+  "capturedAt": "2027-01-01T16:37:24.224Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2027-01-01",
+    "through": "2027-01-15"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 20
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 4
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 70
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 18
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2027-01-01-espn-blackhawks-401893043",
+      "metroId": "chicago",
+      "date": "2027-01-01",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Blackhawks vs. Bruins",
+      "broadcast": "CHSN",
+      "place": {
+        "type": "venue",
+        "venueId": "united-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "blackhawks",
+        "away": "bruins",
+        "awayOpponent": "bruins"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19420,
+        "low": 18991,
+        "high": 19824,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in January: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-Z7r9jZ1AAvwqt",
+      "metroId": "chicago",
+      "date": "2027-01-01",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Notre Dame Fighting Irish Hockey vs. Stonehill Skyhawks Mens Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "compton-family-ice-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Notre Dame Men's Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvwqt",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-espn-chicago-state-mbb-401919596",
+      "metroId": "chicago",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Chicago St vs. C Connecticut",
+      "place": {
+        "type": "venue",
+        "venueId": "jones-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "chicago-state-mbb",
+        "away": "c-connecticut",
+        "awayOpponent": "c-connecticut"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 150,
+        "low": 127,
+        "high": 213,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-depaul-mbb-401920584",
+      "metroId": "chicago",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "kind": "game",
+      "title": "DePaul vs. Providence",
+      "broadcast": "FS1",
+      "place": {
+        "type": "venue",
+        "venueId": "wintrust-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "depaul-mbb",
+        "away": "providence",
+        "awayOpponent": "providence"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6342,
+        "low": 6116,
+        "high": 6762,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-loyolaramblers-com-7352",
+      "metroId": "chicago",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Loyola Chicago vs. Saint Louis",
+      "place": {
+        "type": "venue",
+        "venueId": "gentile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "loyola-chicago-wbb",
+        "away": "Saint Louis",
+        "awayOpponent": "saint-louis"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 343,
+        "low": 299,
+        "high": 344,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1AAvw8d",
+      "metroId": "chicago",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Notre Dame Fighting Irish Hockey vs. Stonehill Skyhawks Mens Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "compton-family-ice-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Notre Dame Men's Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvw8d",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vv178Z_3Gkluum-U",
+      "metroId": "chicago",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "show",
+      "title": "Baby Smoove",
+      "officialTitle": "Baby Smoove Live!",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-chicago"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Baby Smoove",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv178Z_3Gkluum-U",
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-bulls-401910246",
+      "metroId": "chicago",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Bulls vs. Lakers",
+      "broadcast": "Spectrum Sports Net",
+      "place": {
+        "type": "venue",
+        "venueId": "united-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "bulls",
+        "away": "lakers",
+        "awayOpponent": "lakers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 21679,
+        "low": 20497,
+        "high": 22470,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-ht-chicago-wolves-1029595",
+      "metroId": "chicago",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Wolves vs. Wild",
+      "place": {
+        "type": "venue",
+        "venueId": "allstate-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "chicago-wolves",
+        "away": "wild"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 10780,
+        "low": 9360,
+        "high": 11739,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2023–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 8 games, 2023–2025."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-rZ7HnEZ1Afok-0",
+      "metroId": "chicago",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Face the Music",
+      "officialTitle": "Gimme More: The Britney Experience & Face the Music",
+      "place": {
+        "type": "venue",
+        "venueId": "joes-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Face the Music",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Afok-0",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-03-sa-loyolaramblers-com-7386",
+      "metroId": "chicago",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Loyola Chicago vs. Windsor",
+      "place": {
+        "type": "venue",
+        "venueId": "gentile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-03-espn-depaul-wbb-401923035",
+      "metroId": "chicago",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "kind": "game",
+      "title": "DePaul vs. UConn",
+      "broadcast": "NBC",
+      "place": {
+        "type": "venue",
+        "venueId": "wintrust-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "depaul-wbb",
+        "away": "uconn",
+        "awayOpponent": "uconn"
+      },
+      "rank": {
+        "away": 11
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2851,
+        "low": 2744,
+        "high": 2937,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-espn-bears-401873169",
+      "metroId": "chicago",
+      "date": "2027-01-03",
+      "start": "15:25",
+      "kind": "game",
+      "title": "Bears vs. Lions",
+      "broadcast": "Fox",
+      "place": {
+        "type": "venue",
+        "venueId": "soldier-field"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "bears",
+        "away": "lions",
+        "awayOpponent": "lions"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 59337,
+        "low": 58103,
+        "high": 59763,
+        "fromCrowds": true,
+        "games": 13,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 13 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-espn-northwestern-mbb-401921899",
+      "metroId": "chicago",
+      "date": "2027-01-03",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Northwestern vs. Minnesota",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "welsh-ryan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "northwestern-mbb",
+        "away": "gophers-mbb",
+        "awayOpponent": "minnesota"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5407,
+        "low": 4699,
+        "high": 5863,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 6 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-05-espn-uic-mbb-401922533",
+      "metroId": "chicago",
+      "date": "2027-01-05",
+      "start": "18:00",
+      "kind": "game",
+      "title": "UIC vs. S Illinois",
+      "place": {
+        "type": "venue",
+        "venueId": "credit-union-1-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "uic-mbb",
+        "away": "s-illinois",
+        "awayOpponent": "s-illinois"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 969,
+        "low": 637,
+        "high": 1209,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-espn-bulls-401910270",
+      "metroId": "chicago",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Bulls vs. Bucks",
+      "broadcast": "MyMi",
+      "place": {
+        "type": "venue",
+        "venueId": "united-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "bulls",
+        "away": "bucks",
+        "awayOpponent": "bucks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18789,
+        "low": 18244,
+        "high": 19829,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-tm-vv17jZ_pGkmSg93b",
+      "metroId": "chicago",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmSg93b",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2027-01-06-sa-gocsucougars-com-8003",
+      "metroId": "chicago",
+      "date": "2027-01-06",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Chicago State vs. FDU",
+      "place": {
+        "type": "venue",
+        "venueId": "jones-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "chicago-state-wbb",
+        "away": "FDU",
+        "awayOpponent": "fdu"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-06-ht-chicago-wolves-1029619",
+      "metroId": "chicago",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Wolves vs. IceHogs",
+      "place": {
+        "type": "venue",
+        "venueId": "allstate-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "chicago-wolves",
+        "away": "icehogs"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 4469,
+        "low": 3901,
+        "high": 4803,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2023–2024",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 3 games, 2023–2024."
+      }
+    },
+    {
+      "id": "2027-01-06-sa-loyolaramblers-com-7353",
+      "metroId": "chicago",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Loyola Chicago vs. Duquesne",
+      "place": {
+        "type": "venue",
+        "venueId": "gentile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "loyola-chicago-wbb",
+        "away": "Duquesne",
+        "awayOpponent": "duquesne"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 252,
+        "low": 236,
+        "high": 253,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-tm-vv17jZ_pGkmSM630",
+      "metroId": "chicago",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmSM630",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2027-01-06-tm-vvG18Z_1miP6i3",
+      "metroId": "chicago",
+      "date": "2027-01-06",
+      "start": "20:00",
+      "kind": "show",
+      "title": "KATSEYE",
+      "officialTitle": "KATSEYE: THE WILDWORLD TOUR",
+      "place": {
+        "type": "venue",
+        "venueId": "united-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "KATSEYE",
+      "act": true,
+      "performerIds": [
+        "K8vZ917q517"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG18Z_1miP6i3",
+      "expectedDraw": {
+        "count": 13395,
+        "note": "57% of the concert setup, the typical fill of arenas that publish their numbers. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-07-espn-northwestern-wbb-401922081",
+      "metroId": "chicago",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Northwestern vs. Michigan St",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "welsh-ryan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "northwestern-wbb",
+        "away": "michigan-st",
+        "awayOpponent": "michigan-st"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1200,
+        "low": 1095,
+        "high": 1405,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-sa-uicflames-com-21635",
+      "metroId": "chicago",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "UIC vs. UNI",
+      "place": {
+        "type": "venue",
+        "venueId": "credit-union-1-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uic-wbb",
+        "away": "UNI",
+        "awayOpponent": "uni"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 418,
+        "low": 298,
+        "high": 686,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 10 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-tm-vv17jZ_pGkmSy6Kv",
+      "metroId": "chicago",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmSy6Kv",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2027-01-07-tm-vvG18Z_2ep4bpO",
+      "metroId": "chicago",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "bmo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG18Z_2ep4bpO",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-07-tm-vv178ZbgGkMMraib",
+      "metroId": "chicago",
+      "date": "2027-01-07",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Matt Rife: Stay Golden World Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "united-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Matt Rife",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv178ZbgGkMMraib"
+    },
+    {
+      "id": "2027-01-08-sa-loyolaramblers-com-7387",
+      "metroId": "chicago",
+      "date": "2027-01-08",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Loyola Chicago vs. Roosevelt",
+      "place": {
+        "type": "venue",
+        "venueId": "gentile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-08-tm-vv178Z_3GkTa7uVR",
+      "metroId": "chicago",
+      "date": "2027-01-08",
+      "start": "18:30",
+      "kind": "show",
+      "title": "Led Zeppelin 2",
+      "officialTitle": "Led Zeppelin 2: Celebrating 50 Years of the 1977 North American Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-chicago"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Led Zeppelin 2",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv178Z_3GkTa7uVR",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vvG18Z_2eppzpP",
+      "metroId": "chicago",
+      "date": "2027-01-08",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "bmo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG18Z_2eppzpP",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-08-espn-windy-city-bulls-401914797",
+      "metroId": "chicago",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Windy City Bulls vs. Magic",
+      "broadcast": "CHSN",
+      "place": {
+        "type": "venue",
+        "venueId": "now-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "windy-city-bulls",
+        "away": "magic",
+        "awayOpponent": "magic"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "homeOpener": true,
+      "expectedDraw": {
+        "count": 1645,
+        "low": 1613,
+        "high": 1834,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home opener: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vv17fZ_oGkSNc3Km",
+      "metroId": "chicago",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "show",
+      "title": "The Elvis Tribute Artist Spectacular",
+      "place": {
+        "type": "venue",
+        "venueId": "hard-rock-live-northern-indiana"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "The Elvis Tribute Artist Spectacular",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17fZ_oGkSNc3Km",
+      "expectedDraw": {
+        "count": 1894,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vv17jZ_pGkmSBEKE",
+      "metroId": "chicago",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmSBEKE",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vv1A6ZkfYGkdhJEJV",
+      "metroId": "chicago",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "show",
+      "title": "The Temptations",
+      "officialTitle": "The Temptations Farewell Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "genesee-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "The Temptations",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A6ZkfYGkdhJEJV",
+      "expectedDraw": {
+        "count": 2403,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vv1kvYvPqaGA1Nf6_",
+      "metroId": "chicago",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Marcello Hernández",
+      "place": {
+        "type": "venue",
+        "venueId": "the-chicago-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Marcello Hernández",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kvYvPqaGA1Nf6_",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1AAASQ9",
+      "metroId": "chicago",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Cold Court",
+      "place": {
+        "type": "venue",
+        "venueId": "ramova-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Cold Court",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAASQ9",
+      "expectedDraw": {
+        "count": 1800,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-sa-uicflames-com-21597",
+      "metroId": "chicago",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Valparaiso vs. UIC",
+      "place": {
+        "type": "venue",
+        "venueId": "athletics-recreation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1AA7f38",
+      "metroId": "chicago",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Echoes of Pompeii",
+      "place": {
+        "type": "venue",
+        "venueId": "des-plaines-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "Echoes of Pompeii",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7f38",
+      "expectedDraw": {
+        "count": 998,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG18Z_2epbFpH",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "10:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "bmo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG18Z_2epbFpH",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-sa-gocsucougars-com-8004",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Chicago State vs. Wagner College",
+      "place": {
+        "type": "venue",
+        "venueId": "jones-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "chicago-state-wbb",
+        "away": "Wagner College",
+        "awayOpponent": "wagner-college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-sa-loyolaramblers-com-7335",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Loyola Chicago vs. Duquesne",
+      "place": {
+        "type": "venue",
+        "venueId": "gentile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "loyola-chicago-mbb",
+        "away": "Duquesne",
+        "awayOpponent": "duquesne"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 2559,
+        "low": 2138,
+        "high": 3037,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-uicflames-com-21636",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UIC vs. Drake",
+      "place": {
+        "type": "venue",
+        "venueId": "credit-union-1-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uic-wbb",
+        "away": "Drake",
+        "awayOpponent": "drake"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 304,
+        "low": 237,
+        "high": 399,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vv17jZ_pGkmSW9Ky",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmSW9Ky",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG18Z_2epQI98",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "14:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "bmo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG18Z_2epQI98",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-espn-depaul-mbb-401920594",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "15:00",
+      "kind": "game",
+      "title": "DePaul vs. Butler",
+      "broadcast": "FS1",
+      "place": {
+        "type": "venue",
+        "venueId": "wintrust-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "depaul-mbb",
+        "away": "butler-mbb",
+        "awayOpponent": "butler"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6155,
+        "low": 5937,
+        "high": 6563,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vv178Z_3GkTapqMj",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "18:30",
+      "kind": "show",
+      "title": "Led Zeppelin 2",
+      "officialTitle": "Led Zeppelin 2: Jimmy's Picks Birthday Bash",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-chicago"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Led Zeppelin 2",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv178Z_3GkTapqMj",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG18Z_2ep_b9F",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "bmo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG18Z_2ep_b9F",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-espn-windy-city-bulls-401914807",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Windy City Bulls vs. Magic",
+      "place": {
+        "type": "venue",
+        "venueId": "now-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "windy-city-bulls",
+        "away": "magic",
+        "awayOpponent": "magic"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2634,
+        "low": 2048,
+        "high": 2743,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 10 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-ht-chicago-wolves-1029640",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Wolves vs. IceHogs",
+      "place": {
+        "type": "venue",
+        "venueId": "allstate-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "chicago-wolves",
+        "away": "icehogs"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 13312,
+        "low": 11558,
+        "high": 14496,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2023–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 8 games, 2023–2025."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-loyolaramblers-com-7388",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Loyola Chicago vs. Daemen",
+      "place": {
+        "type": "venue",
+        "venueId": "gentile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-tm-vv1kvYvPqaGA1Ef6W",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Marcello Hernández",
+      "place": {
+        "type": "venue",
+        "venueId": "the-chicago-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Marcello Hernández",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kvYvPqaGA1Ef6W",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1AAASQb",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "special",
+      "title": "killmoves",
+      "place": {
+        "type": "venue",
+        "venueId": "ramova-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "killmoves",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAASQb"
+    },
+    {
+      "id": "2027-01-09-tm-vv17jZ_pGkmSDMKw",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmSDMKw",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2027-01-09-tm-rZ7HnEZ1Af8-A0",
+      "metroId": "chicago",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Whiskey Friends: The Morgan Wallen Experience",
+      "place": {
+        "type": "venue",
+        "venueId": "joes-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Whiskey Friends: The Morgan Wallen Experience",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Af8-A0",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vvG18Z_2ephz9_",
+      "metroId": "chicago",
+      "date": "2027-01-10",
+      "start": "10:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "bmo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG18Z_2ephz9_",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-10-espn-northwestern-wbb-401922092",
+      "metroId": "chicago",
+      "date": "2027-01-10",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Northwestern vs. Washington",
+      "place": {
+        "type": "venue",
+        "venueId": "welsh-ryan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "northwestern-wbb",
+        "away": "uw-wbb",
+        "awayOpponent": "washington"
+      },
+      "rank": {
+        "away": 16
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1394,
+        "low": 1273,
+        "high": 1785,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vv17jZ_pGkmVZEfk",
+      "metroId": "chicago",
+      "date": "2027-01-10",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmVZEfk",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2027-01-10-espn-depaul-wbb-401923042",
+      "metroId": "chicago",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "kind": "game",
+      "title": "DePaul vs. Marquette",
+      "place": {
+        "type": "venue",
+        "venueId": "wintrust-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "depaul-wbb",
+        "away": "marquette-wbb",
+        "awayOpponent": "marquette"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 1507,
+        "low": 1451,
+        "high": 1553,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vvG18Z_2epqF9P",
+      "metroId": "chicago",
+      "date": "2027-01-10",
+      "start": "14:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Magic of Family",
+      "place": {
+        "type": "venue",
+        "venueId": "bmo-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Magic of Family",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG18Z_2epqF9P",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-10-ht-chicago-wolves-1029651",
+      "metroId": "chicago",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Wolves vs. Wild",
+      "place": {
+        "type": "venue",
+        "venueId": "allstate-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "chicago-wolves",
+        "away": "wild"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 7632,
+        "low": 6609,
+        "high": 8235,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2023–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday in January: 4 games, 2023–2025."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vv17jZ_pGkmST6KT",
+      "metroId": "chicago",
+      "date": "2027-01-10",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmST6KT",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2027-01-12-espn-blackhawks-401893124",
+      "metroId": "chicago",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Blackhawks vs. Mammoth",
+      "broadcast": "CHSN",
+      "place": {
+        "type": "venue",
+        "venueId": "united-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "blackhawks",
+        "away": "utah-mammoth",
+        "awayOpponent": "mammoth"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17103,
+        "low": 16535,
+        "high": 17543,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-12-tm-vv17jZ_pGkmVe6fC",
+      "metroId": "chicago",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmVe6fC",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2027-01-12-tm-Z7r9jZ1AAAaPd",
+      "metroId": "chicago",
+      "date": "2027-01-12",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Portugal. The Man",
+      "officialTitle": "Portugal. The Man: In The Mountain In The Cloud 15 Year Anniversary Tour - Ages 18+",
+      "place": {
+        "type": "venue",
+        "venueId": "metro"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Alternative"
+      },
+      "performer": "Portugal. The Man",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAaPd",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 1150,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-13-tm-vv17jZ_pGkmV7MfQ",
+      "metroId": "chicago",
+      "date": "2027-01-13",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmV7MfQ",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2027-01-13-espn-chicago-state-mbb-401919746",
+      "metroId": "chicago",
+      "date": "2027-01-13",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Chicago St vs. Long Island",
+      "place": {
+        "type": "venue",
+        "venueId": "jones-convocation-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "chicago-state-mbb",
+        "away": "long-island",
+        "awayOpponent": "long-island"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 143,
+        "low": 87,
+        "high": 282,
+        "fromCrowds": true,
+        "games": 10,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 10 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-tm-vv17jZ_pGkmVd9f4",
+      "metroId": "chicago",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmVd9f4",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2027-01-13-espn-northwestern-mbb-401921918",
+      "metroId": "chicago",
+      "date": "2027-01-13",
+      "start": "20:00",
+      "kind": "game",
+      "title": "Northwestern vs. Illinois",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "welsh-ryan-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "northwestern-mbb",
+        "away": "illinois",
+        "awayOpponent": "illinois"
+      },
+      "rank": {
+        "away": 1
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5325,
+        "low": 5210,
+        "high": 6371,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-tm-Z7r9jZ1AA7tPO",
+      "metroId": "chicago",
+      "date": "2027-01-13",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Portugal. The Man",
+      "officialTitle": "Portugal the Man (18 and Over)",
+      "place": {
+        "type": "venue",
+        "venueId": "metro"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Alternative"
+      },
+      "performer": "Portugal. The Man",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7tPO",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 1150,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-14-espn-bulls-401910338",
+      "metroId": "chicago",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Bulls vs. Timberwolves",
+      "place": {
+        "type": "venue",
+        "venueId": "united-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "bulls",
+        "away": "timberwolves",
+        "awayOpponent": "timberwolves"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18513,
+        "low": 17975,
+        "high": 19537,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-espn-windy-city-bulls-401914833",
+      "metroId": "chicago",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Windy City Bulls vs. Raptors 905",
+      "place": {
+        "type": "venue",
+        "venueId": "now-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "windy-city-bulls",
+        "away": "raptors-905",
+        "awayOpponent": "905"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 502,
+        "low": 482,
+        "high": 566,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-tm-vv17jZ_pGkmVk9f-",
+      "metroId": "chicago",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmVk9f-",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2027-01-14-tm-vv1A6ZkfKGkeDgJfW",
+      "metroId": "chicago",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Michael Cavanaugh",
+      "officialTitle": "The Music Of Billy Joel & Elton John - Starring Michael Cavanaugh",
+      "place": {
+        "type": "venue",
+        "venueId": "genesee-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Michael Cavanaugh",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A6ZkfKGkeDgJfW",
+      "expectedDraw": {
+        "count": 2403,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-vv17jZ_pGkmV6MfJ",
+      "metroId": "chicago",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Maybe Happy Ending (Chicago)",
+      "place": {
+        "type": "venue",
+        "venueId": "james-m-nederlander-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Maybe Happy Ending (Chicago)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv17jZ_pGkmV6MfJ",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2027-01-15-tm-vv1A6Zk4MGkdKrI7B",
+      "metroId": "chicago",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Marcello Hernández",
+      "place": {
+        "type": "venue",
+        "venueId": "the-chicago-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Marcello Hernández",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1A6Zk4MGkdKrI7B",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-15-tm-vv1FvZvPb-8kZ751vd",
+      "metroId": "chicago",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "kind": "show",
+      "title": "In The End",
+      "officialTitle": "In the End - Linkin Park Experience",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-chicago"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "In The End",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1FvZvPb-8kZ751vd",
+      "expectedDraw": {
+        "count": 1300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-Z7r9jZ1AAvyGa",
+      "metroId": "chicago",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Notre Dame Fighting Irish Hockey vs. Michigan Wolverines Hockey",
+      "place": {
+        "type": "venue",
+        "venueId": "compton-family-ice-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Notre Dame Men's Hockey",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvyGa",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-15-tm-rZ7HnEZ1AfGpqV",
+      "metroId": "chicago",
+      "date": "2027-01-15",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Braxton Keith - Told You Once Tour with Caden Gillard",
+      "place": {
+        "type": "venue",
+        "venueId": "joes-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Braxton Keith - Told You Once Tour with Caden Gillard",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1AfGpqV",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-vv1kvZvPodGA5phKX",
+      "metroId": "chicago",
+      "date": "2027-01-15",
+      "start": "20:00",
+      "kind": "show",
+      "title": "The Roots",
+      "officialTitle": "The Roots with Ric Wilson",
+      "place": {
+        "type": "venue",
+        "venueId": "salt-shed"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "The Roots",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171hof",
+        "K8vZ9179IUV"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1kvZvPodGA5phKX",
+      "expectedDraw": {
+        "count": 5000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-Z7r9jZ1AAvz_F",
+      "metroId": "chicago",
+      "date": "2027-01-15",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Braxton Keith",
+      "place": {
+        "type": "venue",
+        "venueId": "joes-live"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Braxton Keith",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAvz_F",
+      "expectedDraw": {
+        "count": 2000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2027-01-01-espn-blackhawks-401893043",
+      "date": "2027-01-01",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19420,
+        "low": 18991,
+        "high": 19824
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-Z7r9jZ1AAvwqt",
+      "date": "2027-01-01",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2027-01-02-espn-chicago-state-mbb-401919596",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "read": {
+        "rating": 2.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 150,
+        "low": 127,
+        "high": 213
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-depaul-mbb-401920584",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "read": {
+        "rating": 2.8,
+        "friction": "Low",
+        "why": "Lakers at Bulls 3.3 mi away, earlier in the day.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6342,
+        "low": 6116,
+        "high": 6762
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-loyolaramblers-com-7352",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "read": {
+        "rating": 2.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 343,
+        "low": 299,
+        "high": 344
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1AAvw8d",
+      "date": "2027-01-02",
+      "start": "16:00"
+    },
+    {
+      "eventId": "2027-01-02-tm-vv178Z_3Gkluum-U",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "read": {
+        "rating": 2.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-bulls-401910246",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 2.8,
+        "friction": "Moderate",
+        "why": "Wild at Wolves 14 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 21679,
+        "low": 20497,
+        "high": 22470
+      }
+    },
+    {
+      "eventId": "2027-01-02-ht-chicago-wolves-1029595",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 2.8,
+        "friction": "Moderate",
+        "why": "Lakers at Bulls 14 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10780,
+        "low": 9360,
+        "high": 11739
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-rZ7HnEZ1Afok-0",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "read": {
+        "rating": 2.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2027-01-03-sa-loyolaramblers-com-7386",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-depaul-wbb-401923035",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2851,
+        "low": 2744,
+        "high": 2937
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-bears-401873169",
+      "date": "2027-01-03",
+      "start": "15:25",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 59337,
+        "low": 58103,
+        "high": 59763
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-northwestern-mbb-401921899",
+      "date": "2027-01-03",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 5407,
+        "low": 4699,
+        "high": 5863
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-uic-mbb-401922533",
+      "date": "2027-01-05",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 969,
+        "low": 637,
+        "high": 1209
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-bulls-401910270",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18789,
+        "low": 18244,
+        "high": 19829
+      }
+    },
+    {
+      "eventId": "2027-01-05-tm-vv17jZ_pGkmSg93b",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-06-sa-gocsucougars-com-8003",
+      "date": "2027-01-06",
+      "start": "18:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "KATSEYE · The Wildworld Tour 12 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-06-ht-chicago-wolves-1029619",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4469,
+        "low": 3901,
+        "high": 4803
+      }
+    },
+    {
+      "eventId": "2027-01-06-sa-loyolaramblers-com-7353",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 252,
+        "low": 236,
+        "high": 253
+      }
+    },
+    {
+      "eventId": "2027-01-06-tm-vv17jZ_pGkmSM630",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "read": {
+        "rating": 1.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-06-tm-vvG18Z_1miP6i3",
+      "date": "2027-01-06",
+      "start": "20:00",
+      "read": {
+        "rating": 1.5,
+        "friction": "Low",
+        "why": "FDU at Chicago State (WBB) 12 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 13395
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-northwestern-wbb-401922081",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200,
+        "low": 1095,
+        "high": 1405
+      }
+    },
+    {
+      "eventId": "2027-01-07-sa-uicflames-com-21635",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 418,
+        "low": 298,
+        "high": 686
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-vv17jZ_pGkmSy6Kv",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-vvG18Z_2ep4bpO",
+      "date": "2027-01-07",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-07-tm-vv178ZbgGkMMraib",
+      "date": "2027-01-07",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-08-sa-loyolaramblers-com-7387",
+      "date": "2027-01-08",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-vv178Z_3GkTa7uVR",
+      "date": "2027-01-08",
+      "start": "18:30",
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vvG18Z_2eppzpP",
+      "date": "2027-01-08",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2027-01-08-espn-windy-city-bulls-401914797",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "draw": {
+        "count": 1645,
+        "low": 1613,
+        "high": 1834
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vv17fZ_oGkSNc3Km",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "draw": {
+        "count": 1894
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vv17jZ_pGkmSBEKE",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-vv1A6ZkfYGkdhJEJV",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "draw": {
+        "count": 2403
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vv1kvYvPqaGA1Nf6_",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1AAASQ9",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "draw": {
+        "count": 1800
+      }
+    },
+    {
+      "eventId": "2027-01-08-sa-uicflames-com-21597",
+      "date": "2027-01-08",
+      "start": "20:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1AA7f38",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "draw": {
+        "count": 998
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG18Z_2epbFpH",
+      "date": "2027-01-09",
+      "start": "10:30"
+    },
+    {
+      "eventId": "2027-01-09-sa-gocsucougars-com-8004",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Moderate",
+        "why": "Butler at DePaul (MBB) 9.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-loyolaramblers-com-7335",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2559,
+        "low": 2138,
+        "high": 3037
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-uicflames-com-21636",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 304,
+        "low": 237,
+        "high": 399
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv17jZ_pGkmSW9Ky",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG18Z_2epQI98",
+      "date": "2027-01-09",
+      "start": "14:30"
+    },
+    {
+      "eventId": "2027-01-09-espn-depaul-mbb-401920594",
+      "date": "2027-01-09",
+      "start": "15:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Moderate",
+        "why": "Wagner College at Chicago State (WBB) 9.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6155,
+        "low": 5937,
+        "high": 6563
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv178Z_3GkTapqMj",
+      "date": "2027-01-09",
+      "start": "18:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG18Z_2ep_b9F",
+      "date": "2027-01-09",
+      "start": "18:30"
+    },
+    {
+      "eventId": "2027-01-09-espn-windy-city-bulls-401914807",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2634,
+        "low": 2048,
+        "high": 2743
+      }
+    },
+    {
+      "eventId": "2027-01-09-ht-chicago-wolves-1029640",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "friction": "Low",
+        "why": "Butler at DePaul (MBB) 17 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 13312,
+        "low": 11558,
+        "high": 14496
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-loyolaramblers-com-7388",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1kvYvPqaGA1Ef6W",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1AAASQb",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv17jZ_pGkmSDMKw",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-rZ7HnEZ1Af8-A0",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "read": {
+        "rating": 2.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG18Z_2ephz9_",
+      "date": "2027-01-10",
+      "start": "10:30"
+    },
+    {
+      "eventId": "2027-01-10-espn-northwestern-wbb-401922092",
+      "date": "2027-01-10",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1394,
+        "low": 1273,
+        "high": 1785
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-vv17jZ_pGkmVZEfk",
+      "date": "2027-01-10",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-10-espn-depaul-wbb-401923042",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1507,
+        "low": 1451,
+        "high": 1553
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG18Z_2epqF9P",
+      "date": "2027-01-10",
+      "start": "14:30"
+    },
+    {
+      "eventId": "2027-01-10-ht-chicago-wolves-1029651",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 7632,
+        "low": 6609,
+        "high": 8235
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-vv17jZ_pGkmST6KT",
+      "date": "2027-01-10",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-12-espn-blackhawks-401893124",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17103,
+        "low": 16535,
+        "high": 17543
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-vv17jZ_pGkmVe6fC",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-Z7r9jZ1AAAaPd",
+      "date": "2027-01-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1150
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-vv17jZ_pGkmV7MfQ",
+      "date": "2027-01-13",
+      "start": "13:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-espn-chicago-state-mbb-401919746",
+      "date": "2027-01-13",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 143,
+        "low": 87,
+        "high": 282
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-vv17jZ_pGkmVd9f4",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-espn-northwestern-mbb-401921918",
+      "date": "2027-01-13",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5325,
+        "low": 5210,
+        "high": 6371
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-Z7r9jZ1AA7tPO",
+      "date": "2027-01-13",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1150
+      }
+    },
+    {
+      "eventId": "2027-01-14-espn-bulls-401910338",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18513,
+        "low": 17975,
+        "high": 19537
+      }
+    },
+    {
+      "eventId": "2027-01-14-espn-windy-city-bulls-401914833",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 502,
+        "low": 482,
+        "high": 566
+      }
+    },
+    {
+      "eventId": "2027-01-14-tm-vv17jZ_pGkmVk9f-",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-14-tm-vv1A6ZkfKGkeDgJfW",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2403
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-vv17jZ_pGkmV6MfJ",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-vv1A6Zk4MGkdKrI7B",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-vv1FvZvPb-8kZ751vd",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1300
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-Z7r9jZ1AAvyGa",
+      "date": "2027-01-15",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-15-tm-rZ7HnEZ1AfGpqV",
+      "date": "2027-01-15",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-vv1kvZvPodGA5phKX",
+      "date": "2027-01-15",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5000
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-Z7r9jZ1AAvz_F",
+      "date": "2027-01-15",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2000
+      }
+    }
+  ]
+}

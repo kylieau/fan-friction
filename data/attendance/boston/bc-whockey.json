@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "bc-whockey",
-  "collectedOn": "2026-12-05",
+  "collectedOn": "2027-01-01",
   "games": [
     {
       "teamId": "bc-whockey",
@@ -628,6 +628,17 @@
       "opponent": "Northeastern",
       "venueId": "conte-forum",
       "attendance": 271,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "bc-whockey",
+      "season": 2027,
+      "date": "2026-12-31",
+      "start": null,
+      "opponent": "Bemidji St.",
+      "venueId": "conte-forum",
+      "attendance": 213,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "indianapolis",
   "teamId": "iu-indy-wbb",
-  "collectedOn": "2026-12-29",
+  "collectedOn": "2027-01-01",
   "games": [
     {
       "teamId": "iu-indy-wbb",
@@ -12,6 +12,17 @@
       "opponent": "Grace (IN)",
       "venueId": "james-t-morris-arena",
       "attendance": 318,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iu-indy-wbb",
+      "season": 2027,
+      "date": "2026-12-31",
+      "start": null,
+      "opponent": "Wright St.",
+      "venueId": "james-t-morris-arena",
+      "attendance": 336,
       "kind": "announced",
       "sourceId": "sidearm"
     }

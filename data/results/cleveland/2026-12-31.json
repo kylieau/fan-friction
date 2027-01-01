@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "cleveland",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-cavaliers-401910228",
+      "metroId": "cleveland",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "rocket-arena",
+      "homeTeamId": "cavaliers",
+      "home": {
+        "name": "Cavaliers",
+        "score": 135
+      },
+      "away": {
+        "name": "Clippers",
+        "score": 123
+      },
+      "capturedAt": "2027-01-01T16:42:02.575Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "15:10"
+    }
+  ]
+}

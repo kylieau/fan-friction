@@ -1,0 +1,1493 @@
+{
+  "schema": 1,
+  "metroId": "las-vegas",
+  "metroName": "Las Vegas",
+  "timeZone": "America/Los_Angeles",
+  "capturedOn": "2027-01-01",
+  "capturedAt": "2027-01-01T16:40:04.271Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2027-01-01",
+    "through": "2027-01-15"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 5
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 2
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 35
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 5
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2027-01-01-tm-1A9ZkffGkeiiHrX",
+      "metroId": "las-vegas",
+      "date": "2027-01-01",
+      "start": "11:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeiiHrX",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-01-tm-17AYv0G62ThoIS9",
+      "metroId": "las-vegas",
+      "date": "2027-01-01",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Backstreet Boys",
+      "officialTitle": "Backstreet Boys: Into The Millennium",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Backstreet Boys",
+      "act": true,
+      "performerIds": [
+        "K8vZ91719tf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AYv0G62ThoIS9",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 17600,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-1A9ZkffGkeimjL5",
+      "metroId": "las-vegas",
+      "date": "2027-01-02",
+      "start": "11:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeimjL5",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2027-01-02-sa-unlvrebels-com-18158",
+      "metroId": "las-vegas",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UNLV vs. UTEP",
+      "place": {
+        "type": "venue",
+        "venueId": "cox-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "unlv-wbb",
+        "away": "UTEP",
+        "awayOpponent": "utep"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-02-espn-unlv-mbb-401924917",
+      "metroId": "las-vegas",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "game",
+      "title": "UNLV vs. North Dakota",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unlv-mbb",
+        "away": "north-dakota",
+        "awayOpponent": "north-dakota"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5240,
+        "low": 5099,
+        "high": 5379,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-golden-knights-401893059",
+      "metroId": "las-vegas",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Golden Knights vs. Avalanche",
+      "broadcast": "Altitude Sports",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "golden-knights",
+        "away": "avalanche",
+        "awayOpponent": "avalanche"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16917,
+        "low": 16850,
+        "high": 17047,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-17AYv0G62Th3ISS",
+      "metroId": "las-vegas",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Backstreet Boys",
+      "officialTitle": "Backstreet Boys: Into The Millennium",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Backstreet Boys",
+      "act": true,
+      "performerIds": [
+        "K8vZ91719tf"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "17AYv0G62Th3ISS",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 17600,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-1A9ZkffGkeVhqQD",
+      "metroId": "las-vegas",
+      "date": "2027-01-03",
+      "start": "11:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeVhqQD",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2027-01-03-tm-1A9ZkffGkeiRHL_",
+      "metroId": "las-vegas",
+      "date": "2027-01-03",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeiRHL_",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2027-01-04-tm-1A9ZkffGkeisGLl",
+      "metroId": "las-vegas",
+      "date": "2027-01-04",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeisGLl",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2027-01-06-ht-henderson-silver-knights-1029623",
+      "metroId": "las-vegas",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Silver Knights vs. Reign",
+      "place": {
+        "type": "venue",
+        "venueId": "lees-family-forum"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "henderson-silver-knights",
+        "away": "reign"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech",
+      "expectedDraw": {
+        "count": 2395,
+        "low": 2005,
+        "high": 2502,
+        "fromCrowds": true,
+        "games": 15,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 15 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-07-tm-1A9ZkffGkeiwiLw",
+      "metroId": "las-vegas",
+      "date": "2027-01-07",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeiwiLw",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2027-01-07-espn-golden-knights-401893095",
+      "metroId": "las-vegas",
+      "date": "2027-01-07",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Golden Knights vs. Wild",
+      "broadcast": "ESPN",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "golden-knights",
+        "away": "wild",
+        "awayOpponent": "wild"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16684,
+        "low": 16625,
+        "high": 16767,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-tm-Z7r9jZ1AAZNa9",
+      "metroId": "las-vegas",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In (Costumes not permitted for guests 14 years and older)",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZNa9",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-08-tm-1A9ZkffGkeiVGLD",
+      "metroId": "las-vegas",
+      "date": "2027-01-08",
+      "start": "11:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeiVGLD",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1AAZNab",
+      "metroId": "las-vegas",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In (Costumes not permitted for guests 14 years and older)",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZNab",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-08-tm-1A9Zk4eGkdcMDNS",
+      "metroId": "las-vegas",
+      "date": "2027-01-08",
+      "start": "20:30",
+      "kind": "show",
+      "title": "Eagles",
+      "officialTitle": "Eagles Live at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Eagles",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171ob7"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9Zk4eGkdcMDNS",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 17600,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-1A9ZkffGkeV-uhr",
+      "metroId": "las-vegas",
+      "date": "2027-01-09",
+      "start": "11:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeV-uhr",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1AAZNa_",
+      "metroId": "las-vegas",
+      "date": "2027-01-09",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In (Costumes not permitted for guests 14 years and older)",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZNa_",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1AAZNaO",
+      "metroId": "las-vegas",
+      "date": "2027-01-09",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In (Costumes not permitted for guests 14 years and older)",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZNaO",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1AAZNa-",
+      "metroId": "las-vegas",
+      "date": "2027-01-09",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In (Costumes not permitted for guests 14 years and older)",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZNa-",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-09-espn-golden-knights-401893112",
+      "metroId": "las-vegas",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Golden Knights vs. Kraken",
+      "broadcast": "KONG",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "golden-knights",
+        "away": "kraken",
+        "awayOpponent": "kraken"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16816,
+        "low": 16750,
+        "high": 16945,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-1A9Zk4eGkdmAhP8",
+      "metroId": "las-vegas",
+      "date": "2027-01-09",
+      "start": "20:30",
+      "kind": "show",
+      "title": "Eagles",
+      "officialTitle": "Eagles Live at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Eagles",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171ob7"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9Zk4eGkdmAhP8",
+      "occasionFacts": {
+        "run": 4
+      },
+      "expectedDraw": {
+        "count": 17600,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-Z7r9jZ1AAZNax",
+      "metroId": "las-vegas",
+      "date": "2027-01-10",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In (Costumes not permitted for guests 14 years and older)",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZNax",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-10-ht-pwhl-las-vegas-417",
+      "metroId": "las-vegas",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Vanguards vs. Charge",
+      "place": {
+        "type": "venue",
+        "venueId": "t-mobile-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "pwhl-las-vegas",
+        "away": "charge"
+      },
+      "crowd": [],
+      "sourceId": "hockeytech"
+    },
+    {
+      "id": "2027-01-10-tm-1A9ZkffGkeI3hVA",
+      "metroId": "las-vegas",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeI3hVA",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-10-tm-Z7r9jZ1AAZNaN",
+      "metroId": "las-vegas",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In (Costumes not permitted for guests 14 years and older)",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZNaN",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-10-tm-1A9ZkffGkeV0uhw",
+      "metroId": "las-vegas",
+      "date": "2027-01-10",
+      "start": "20:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeV0uhw",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-11-tm-1A9ZkffGkeVJWjZ",
+      "metroId": "las-vegas",
+      "date": "2027-01-11",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeVJWjZ",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-12-tm-1A9ZkffGkeVtWjC",
+      "metroId": "las-vegas",
+      "date": "2027-01-12",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeVtWjC",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-12-espn-unlv-mbb-401924902",
+      "metroId": "las-vegas",
+      "date": "2027-01-12",
+      "start": "20:00",
+      "kind": "game",
+      "title": "UNLV vs. New Mexico",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "unlv-mbb",
+        "away": "new-mexico",
+        "awayOpponent": "new-mexico"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 4657,
+        "low": 4057,
+        "high": 5043,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-tm-1A9ZkffGkeViWjE",
+      "metroId": "las-vegas",
+      "date": "2027-01-13",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeViWjE",
+      "occasionFacts": {
+        "run": 14
+      }
+    },
+    {
+      "id": "2027-01-13-sa-unlvrebels-com-18161",
+      "metroId": "las-vegas",
+      "date": "2027-01-13",
+      "start": "18:30",
+      "kind": "game",
+      "title": "UNLV vs. Air Force",
+      "place": {
+        "type": "venue",
+        "venueId": "cox-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "unlv-wbb",
+        "away": "Air Force",
+        "awayOpponent": "air-force"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-14-tm-1A9ZkffGkeVRWqK",
+      "metroId": "las-vegas",
+      "date": "2027-01-14",
+      "start": "17:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeVRWqK",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2027-01-15-tm-1A9ZkffGkeVsuqq",
+      "metroId": "las-vegas",
+      "date": "2027-01-15",
+      "start": "11:00",
+      "kind": "special",
+      "title": "The Wizard of Oz at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Spectacular"
+      },
+      "performer": "The Wizard of Oz at Sphere",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9ZkffGkeVsuqq",
+      "occasionFacts": {
+        "run": 15
+      }
+    },
+    {
+      "id": "2027-01-15-sa-unlvrebels-com-17968",
+      "metroId": "las-vegas",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "UNLV vs. UTEP",
+      "place": {
+        "type": "venue",
+        "venueId": "thomas-mack-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "unlv-mbb",
+        "away": "UTEP",
+        "awayOpponent": "utep"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 4726,
+        "low": 4157,
+        "high": 5310,
+        "fromCrowds": true,
+        "games": 43,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 43 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-1A9Zk3dGkdpXRs0",
+      "metroId": "las-vegas",
+      "date": "2027-01-15",
+      "start": "20:30",
+      "kind": "show",
+      "title": "Eagles",
+      "officialTitle": "Eagles Live at Sphere",
+      "place": {
+        "type": "venue",
+        "venueId": "sphere"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Eagles",
+      "act": true,
+      "performerIds": [
+        "K8vZ9171ob7"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "1A9Zk3dGkdpXRs0",
+      "occasionFacts": {
+        "run": 5
+      },
+      "expectedDraw": {
+        "count": 17600,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2027-01-01-tm-1A9ZkffGkeiiHrX",
+      "date": "2027-01-01",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-17AYv0G62ThoIS9",
+      "date": "2027-01-01",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17600
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-1A9ZkffGkeimjL5",
+      "date": "2027-01-02",
+      "start": "11:00",
+      "read": {
+        "rating": 2.5,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-unlvrebels-com-18158",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 2.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-unlv-mbb-401924917",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "read": {
+        "rating": 2.5,
+        "friction": "Moderate",
+        "why": "Backstreet Boys and Avalanche at Golden Knights 1.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5240,
+        "low": 5099,
+        "high": 5379
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-golden-knights-401893059",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 2.5,
+        "friction": "Low",
+        "why": "Backstreet Boys 1.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16917,
+        "low": 16850,
+        "high": 17047
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-17AYv0G62Th3ISS",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "read": {
+        "rating": 2.5,
+        "friction": "Low",
+        "why": "Avalanche at Golden Knights 1.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17600
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-1A9ZkffGkeVhqQD",
+      "date": "2027-01-03",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-1A9ZkffGkeiRHL_",
+      "date": "2027-01-03",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-04-tm-1A9ZkffGkeisGLl",
+      "date": "2027-01-04",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-06-ht-henderson-silver-knights-1029623",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "draw": {
+        "count": 2395,
+        "low": 2005,
+        "high": 2502
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-1A9ZkffGkeiwiLw",
+      "date": "2027-01-07",
+      "start": "17:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Disney On Ice and Wild at Golden Knights 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-golden-knights-401893095",
+      "date": "2027-01-07",
+      "start": "18:30",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Disney On Ice and The Wizard of Oz at Sphere 1.9 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16684,
+        "low": 16625,
+        "high": 16767
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-Z7r9jZ1AAZNa9",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "friction": "Low",
+        "why": "The Wizard of Oz at Sphere and Wild at Golden Knights 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-1A9ZkffGkeiVGLD",
+      "date": "2027-01-08",
+      "start": "11:00",
+      "read": {
+        "rating": 1.9,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1AAZNab",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 1.9,
+        "friction": "Low",
+        "why": "Eagles Live at Sphere 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-1A9Zk4eGkdcMDNS",
+      "date": "2027-01-08",
+      "start": "20:30",
+      "read": {
+        "rating": 1.9,
+        "friction": "Low",
+        "why": "Disney On Ice 1.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17600
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-1A9ZkffGkeV-uhr",
+      "date": "2027-01-09",
+      "start": "11:00",
+      "read": {
+        "rating": 4.6,
+        "friction": "Moderate",
+        "why": "Disney On Ice and Disney On Ice 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1AAZNa_",
+      "date": "2027-01-09",
+      "start": "11:00",
+      "read": {
+        "rating": 4.6,
+        "friction": "Low",
+        "why": "The Wizard of Oz at Sphere 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1AAZNaO",
+      "date": "2027-01-09",
+      "start": "15:00",
+      "read": {
+        "rating": 4.6,
+        "friction": "Moderate",
+        "why": "The Wizard of Oz at Sphere and Kraken at Golden Knights 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1AAZNa-",
+      "date": "2027-01-09",
+      "start": "18:30",
+      "read": {
+        "rating": 4.6,
+        "friction": "Moderate",
+        "why": "Eagles Live at Sphere 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-golden-knights-401893112",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 4.6,
+        "friction": "Moderate",
+        "why": "Eagles Live at Sphere and Disney On Ice 1.6 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16816,
+        "low": 16750,
+        "high": 16945
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-1A9Zk4eGkdmAhP8",
+      "date": "2027-01-09",
+      "start": "20:30",
+      "read": {
+        "rating": 4.6,
+        "friction": "Moderate",
+        "why": "Disney On Ice and Kraken at Golden Knights 1.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17600
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-Z7r9jZ1AAZNax",
+      "date": "2027-01-10",
+      "start": "11:00",
+      "read": {
+        "rating": 4.3,
+        "friction": "Low",
+        "why": "The Wizard of Oz at Sphere and Charge at Vanguards 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-10-ht-pwhl-las-vegas-417",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "read": {
+        "rating": 4.3,
+        "friction": "Moderate",
+        "why": "Disney On Ice and Disney On Ice 1.9 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-1A9ZkffGkeI3hVA",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "read": {
+        "rating": 4.3,
+        "friction": "Moderate",
+        "why": "Disney On Ice and Disney On Ice 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-Z7r9jZ1AAZNaN",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "read": {
+        "rating": 4.3,
+        "friction": "Moderate",
+        "why": "The Wizard of Oz at Sphere and Charge at Vanguards 1.5 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-1A9ZkffGkeV0uhw",
+      "date": "2027-01-10",
+      "start": "20:00",
+      "read": {
+        "rating": 4.3,
+        "friction": "Low",
+        "why": "Disney On Ice 1.5 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-11-tm-1A9ZkffGkeVJWjZ",
+      "date": "2027-01-11",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-1A9ZkffGkeVtWjC",
+      "date": "2027-01-12",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-12-espn-unlv-mbb-401924902",
+      "date": "2027-01-12",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4657,
+        "low": 4057,
+        "high": 5043
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-1A9ZkffGkeViWjE",
+      "date": "2027-01-13",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-13-sa-unlvrebels-com-18161",
+      "date": "2027-01-13",
+      "start": "18:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-14-tm-1A9ZkffGkeVRWqK",
+      "date": "2027-01-14",
+      "start": "17:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-1A9ZkffGkeVsuqq",
+      "date": "2027-01-15",
+      "start": "11:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-15-sa-unlvrebels-com-17968",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4726,
+        "low": 4157,
+        "high": 5310
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-1A9Zk3dGkdpXRs0",
+      "date": "2027-01-15",
+      "start": "20:30",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17600
+      }
+    }
+  ]
+}

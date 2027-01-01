@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "columbia-mbb",
-  "collectedOn": "2026-12-17",
+  "collectedOn": "2027-01-01",
   "games": [
     {
       "teamId": "columbia-mbb",
@@ -573,6 +573,17 @@
       "opponent": "Norfolk St.",
       "venueId": "levien-gymnasium",
       "attendance": 623,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "columbia-mbb",
+      "season": 2027,
+      "date": "2026-12-31",
+      "start": null,
+      "opponent": "Sarah Lawrence",
+      "venueId": "levien-gymnasium",
+      "attendance": 641,
       "kind": "announced",
       "sourceId": "sidearm"
     }

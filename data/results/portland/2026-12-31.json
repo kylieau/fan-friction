@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "metroId": "portland",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-psu-wbb-401914362",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "viking-pavilion",
+      "homeTeamId": "psu-wbb",
+      "home": {
+        "name": "Portland St",
+        "score": 49
+      },
+      "away": {
+        "name": "Montana St",
+        "score": 95
+      },
+      "attendance": 537,
+      "capturedAt": "2027-01-01T16:42:07.390Z",
+      "duration": {
+        "minutes": 111,
+        "kind": "estimated"
+      },
+      "startedAt": "17:02"
+    },
+    {
+      "eventId": "2026-12-31-espn-rip-city-remix-401914750",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "chiles-center",
+      "homeTeamId": "rip-city-remix",
+      "home": {
+        "name": "Remix",
+        "score": 133
+      },
+      "away": {
+        "name": "Skyforce",
+        "score": 127
+      },
+      "attendance": 860,
+      "capturedAt": "2027-01-01T16:42:07.390Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    },
+    {
+      "eventId": "2026-12-31-ht-portland-winterhawks-1023477",
+      "metroId": "portland",
+      "date": "2026-12-31",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "veterans-memorial-coliseum",
+      "homeTeamId": "portland-winterhawks",
+      "home": {
+        "name": "Winterhawks",
+        "score": 6
+      },
+      "away": {
+        "name": "Oil Kings",
+        "score": 2
+      },
+      "attendance": 6837,
+      "capturedAt": "2027-01-01T16:42:07.390Z"
+    }
+  ]
+}

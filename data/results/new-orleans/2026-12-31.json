@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-pelicans-401910232",
+      "metroId": "new-orleans",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "smoothie-king-center",
+      "homeTeamId": "pelicans",
+      "home": {
+        "name": "Pelicans",
+        "score": 111
+      },
+      "away": {
+        "name": "Lakers",
+        "score": 116
+      },
+      "attendance": 16470,
+      "capturedAt": "2027-01-01T16:42:06.060Z",
+      "duration": {
+        "minutes": 140,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-uwm-wbb-401919095",
+      "metroId": "milwaukee",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "klotsche-center",
+      "homeTeamId": "uwm-wbb",
+      "home": {
+        "name": "Milwaukee",
+        "score": 61
+      },
+      "away": {
+        "name": "Purdue FW",
+        "score": 60
+      },
+      "attendance": 363,
+      "capturedAt": "2027-01-01T16:42:00.654Z",
+      "duration": {
+        "minutes": 115,
+        "kind": "estimated"
+      },
+      "startedAt": "13:01"
+    }
+  ]
+}

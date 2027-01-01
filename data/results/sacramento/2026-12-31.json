@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "sacramento",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-sac-state-mbb-401917391",
+      "metroId": "sacramento",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hornet-pavilion",
+      "homeTeamId": "sac-state-mbb",
+      "home": {
+        "name": "Sacramento St",
+        "score": 66
+      },
+      "away": {
+        "name": "CSU Northridge",
+        "score": 81
+      },
+      "attendance": 1412,
+      "capturedAt": "2027-01-01T16:42:03.772Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    },
+    {
+      "eventId": "2026-12-31-espn-sacramento-kings-401910231",
+      "metroId": "sacramento",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "golden-1-center",
+      "homeTeamId": "sacramento-kings",
+      "home": {
+        "name": "Sac Kings",
+        "score": 105
+      },
+      "away": {
+        "name": "Nets",
+        "score": 129
+      },
+      "attendance": 15455,
+      "capturedAt": "2027-01-01T16:42:03.772Z",
+      "duration": {
+        "minutes": 132,
+        "kind": "estimated"
+      },
+      "startedAt": "18:11"
+    }
+  ]
+}

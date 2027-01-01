@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "boston",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-bc-wbb-401918044",
+      "metroId": "boston",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "conte-forum",
+      "homeTeamId": "bc-wbb",
+      "home": {
+        "name": "Boston College",
+        "score": 59
+      },
+      "away": {
+        "name": "Louisville",
+        "score": 78
+      },
+      "attendance": 1586,
+      "capturedAt": "2027-01-01T16:42:00.922Z",
+      "duration": {
+        "minutes": 111,
+        "kind": "estimated"
+      },
+      "startedAt": "12:02"
+    }
+  ]
+}

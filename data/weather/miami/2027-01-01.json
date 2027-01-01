@@ -506,6 +506,42 @@
       "shortwave": 0,
       "cloudCover": 21,
       "code": 1
+    },
+    {
+      "metroId": "miami",
+      "venueId": "city",
+      "date": "2027-01-01",
+      "hour": 19,
+      "basis": "forecast",
+      "capturedAt": "2027-01-01T16:26:57.716Z",
+      "feelsLikeF": 61.4,
+      "tempF": 63,
+      "humidity": 72,
+      "windMph": 6.7,
+      "uvIndex": 0,
+      "precipProbability": 0,
+      "precipMm": 0,
+      "shortwave": 0,
+      "cloudCover": 78,
+      "code": 2
+    },
+    {
+      "metroId": "miami",
+      "venueId": "city",
+      "date": "2027-01-01",
+      "hour": 23,
+      "basis": "forecast",
+      "capturedAt": "2027-01-01T16:26:57.716Z",
+      "feelsLikeF": 56.8,
+      "tempF": 58.3,
+      "humidity": 87,
+      "windMph": 6.8,
+      "uvIndex": 0,
+      "precipProbability": 0,
+      "precipMm": 0,
+      "shortwave": 0,
+      "cloudCover": 0,
+      "code": 0
     }
   ],
   "days": [
@@ -687,6 +723,18 @@
       "feelsLikeLowF": 51.2,
       "code": 3,
       "precipProbability": 3,
+      "precipMm": 0
+    },
+    {
+      "metroId": "miami",
+      "venueId": "city",
+      "date": "2027-01-01",
+      "basis": "forecast",
+      "capturedAt": "2027-01-01T16:26:57.716Z",
+      "feelsLikeHighF": 70.2,
+      "feelsLikeLowF": 54.7,
+      "code": 3,
+      "precipProbability": 0,
       "precipMm": 0
     }
   ]

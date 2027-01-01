@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "tampa",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-lightning-401893037",
+      "metroId": "tampa",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "benchmark-international-arena",
+      "homeTeamId": "lightning",
+      "home": {
+        "name": "Lightning",
+        "score": 1
+      },
+      "away": {
+        "name": "Canadiens",
+        "score": 4
+      },
+      "attendance": 19092,
+      "capturedAt": "2027-01-01T16:42:01.953Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "14:09"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "denver",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-du-wbb-401917774",
+      "metroId": "denver",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hamilton-gymnasium",
+      "homeTeamId": "du-wbb",
+      "home": {
+        "name": "Denver",
+        "score": 82
+      },
+      "away": {
+        "name": "Santa Clara",
+        "score": 73
+      },
+      "attendance": 505,
+      "capturedAt": "2027-01-01T16:42:08.199Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "16:02"
+    }
+  ]
+}

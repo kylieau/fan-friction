@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-raptors-905-401914749",
+      "metroId": "toronto",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mississauga-sports-centre",
+      "homeTeamId": "raptors-905",
+      "home": {
+        "name": "Raptors 905",
+        "score": 106
+      },
+      "away": {
+        "name": "Boom",
+        "score": 135
+      },
+      "capturedAt": "2027-01-01T16:42:05.500Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

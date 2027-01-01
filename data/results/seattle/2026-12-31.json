@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "metroId": "seattle",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-ht-seattle-torrent-402",
+      "metroId": "seattle",
+      "date": "2026-12-31",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "climate-pledge-arena",
+      "homeTeamId": "seattle-torrent",
+      "home": {
+        "name": "Torrent",
+        "score": 6
+      },
+      "away": {
+        "name": "Sirens",
+        "score": 2
+      },
+      "attendance": 11994,
+      "capturedAt": "2027-01-01T16:41:57.654Z"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-lipscomb-mbb-401917911",
+      "metroId": "nashville",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "allen-arena",
+      "homeTeamId": "lipscomb-mbb",
+      "home": {
+        "name": "Lipscomb",
+        "score": 83
+      },
+      "away": {
+        "name": "West Georgia",
+        "score": 74
+      },
+      "attendance": 947,
+      "capturedAt": "2027-01-01T16:42:02.838Z",
+      "duration": {
+        "minutes": 131,
+        "kind": "estimated"
+      },
+      "startedAt": "15:03"
+    },
+    {
+      "eventId": "2026-12-31-espn-vanderbilt-wbb-401912831",
+      "metroId": "nashville",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "vanderbilt-memorial-gymnasium",
+      "homeTeamId": "vanderbilt-wbb",
+      "home": {
+        "name": "Vanderbilt",
+        "score": 118
+      },
+      "away": {
+        "name": "Arkansas",
+        "score": 78
+      },
+      "attendance": 3385,
+      "capturedAt": "2027-01-01T16:42:02.838Z",
+      "duration": {
+        "minutes": 116,
+        "kind": "estimated"
+      },
+      "startedAt": "21:02"
+    }
+  ]
+}

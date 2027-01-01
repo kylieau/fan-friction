@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "raleigh-durham",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-nc-state-wbb-401918273",
+      "metroId": "raleigh-durham",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "reynolds-coliseum",
+      "homeTeamId": "nc-state-wbb",
+      "home": {
+        "name": "NC State",
+        "score": 69
+      },
+      "away": {
+        "name": "Miami",
+        "score": 68
+      },
+      "attendance": 5271,
+      "capturedAt": "2027-01-01T16:42:07.664Z",
+      "duration": {
+        "minutes": 120,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    }
+  ]
+}

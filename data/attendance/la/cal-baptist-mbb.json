@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-baptist-mbb",
-  "collectedOn": "2026-11-26",
+  "collectedOn": "2027-01-01",
   "games": [
     {
       "teamId": "cal-baptist-mbb",
@@ -573,6 +573,17 @@
       "opponent": "Seattle U",
       "venueId": "fowler-events-center",
       "attendance": 2364,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-baptist-mbb",
+      "season": 2027,
+      "date": "2026-12-31",
+      "start": null,
+      "opponent": "UC Santa Barbara",
+      "venueId": "fowler-events-center",
+      "attendance": 2422,
       "kind": "announced",
       "sourceId": "sidearm"
     }

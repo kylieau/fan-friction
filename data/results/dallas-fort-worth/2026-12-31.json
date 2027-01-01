@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "metroId": "dallas-fort-worth",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-dallas-stars-401893041",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "american-airlines-center",
+      "homeTeamId": "dallas-stars",
+      "home": {
+        "name": "Stars",
+        "score": 4
+      },
+      "away": {
+        "name": "Rangers",
+        "score": 5
+      },
+      "attendance": 18532,
+      "capturedAt": "2027-01-01T16:41:59.679Z",
+      "duration": {
+        "minutes": 156,
+        "kind": "estimated"
+      },
+      "startedAt": "21:08"
+    },
+    {
+      "eventId": "2026-12-31-espn-uta-mbb-401920885",
+      "metroId": "dallas-fort-worth",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "college-park-center",
+      "homeTeamId": "uta-mbb",
+      "home": {
+        "name": "UT Arlington",
+        "score": 65
+      },
+      "away": {
+        "name": "Jacksonville",
+        "score": 76
+      },
+      "attendance": 966,
+      "capturedAt": "2027-01-01T16:41:59.679Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "15:02"
+    }
+  ]
+}

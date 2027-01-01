@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "metroId": "atlanta",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-gsu-mbb-401911960",
+      "metroId": "atlanta",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gsu-convocation-center",
+      "homeTeamId": "gsu-mbb",
+      "home": {
+        "name": "Georgia St",
+        "score": 82
+      },
+      "away": {
+        "name": "Southern Miss",
+        "score": 64
+      },
+      "attendance": 1480,
+      "capturedAt": "2027-01-01T16:41:58.681Z",
+      "duration": {
+        "minutes": 114,
+        "kind": "estimated"
+      },
+      "startedAt": "13:02"
+    },
+    {
+      "eventId": "2026-12-31-espn-gt-wbb-401918272",
+      "metroId": "atlanta",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mccamish-pavilion",
+      "homeTeamId": "gt-wbb",
+      "home": {
+        "name": "Georgia Tech",
+        "score": 82
+      },
+      "away": {
+        "name": "Florida St",
+        "score": 76
+      },
+      "attendance": 2991,
+      "note": "OT",
+      "capturedAt": "2027-01-01T16:41:58.681Z",
+      "duration": {
+        "minutes": 162,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2026-12-31-espn-hawks-401910227",
+      "metroId": "atlanta",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "state-farm-arena",
+      "homeTeamId": "hawks",
+      "home": {
+        "name": "Hawks",
+        "score": 128
+      },
+      "away": {
+        "name": "Bucks",
+        "score": 111
+      },
+      "attendance": 16592,
+      "capturedAt": "2027-01-01T16:41:58.681Z",
+      "duration": {
+        "minutes": 126,
+        "kind": "estimated"
+      },
+      "startedAt": "15:10"
+    },
+    {
+      "eventId": "2026-12-31-espn-ksu-mbb-401905605",
+      "metroId": "atlanta",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ksu-convocation-center",
+      "homeTeamId": "ksu-mbb",
+      "home": {
+        "name": "Kennesaw St",
+        "score": 61
+      },
+      "away": {
+        "name": "Western KY",
+        "score": 65
+      },
+      "attendance": 1426,
+      "capturedAt": "2027-01-01T16:41:58.681Z",
+      "duration": {
+        "minutes": 122,
+        "kind": "estimated"
+      },
+      "startedAt": "18:01"
+    }
+  ]
+}

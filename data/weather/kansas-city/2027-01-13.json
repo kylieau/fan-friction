@@ -38,6 +38,24 @@
       "shortwave": 0,
       "cloudCover": 5,
       "code": 0
+    },
+    {
+      "metroId": "kansas-city",
+      "venueId": "city",
+      "date": "2027-01-13",
+      "hour": 19,
+      "basis": "forecast",
+      "capturedAt": "2027-01-01T16:29:49.795Z",
+      "feelsLikeF": 21.2,
+      "tempF": 26.5,
+      "humidity": 98,
+      "windMph": 1.6,
+      "uvIndex": 0,
+      "precipProbability": 3,
+      "precipMm": 0,
+      "shortwave": 0,
+      "cloudCover": 100,
+      "code": 3
     }
   ],
   "days": [
@@ -75,6 +93,18 @@
       "feelsLikeLowF": 17.9,
       "code": 3,
       "precipProbability": 23,
+      "precipMm": 0
+    },
+    {
+      "metroId": "kansas-city",
+      "venueId": "city",
+      "date": "2027-01-13",
+      "basis": "forecast",
+      "capturedAt": "2027-01-01T16:29:49.795Z",
+      "feelsLikeHighF": 22.9,
+      "feelsLikeLowF": 6.7,
+      "code": 3,
+      "precipProbability": 3,
       "precipMm": 0
     }
   ]

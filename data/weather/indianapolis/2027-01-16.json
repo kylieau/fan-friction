@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2027-01-16",
+  "rows": [],
+  "days": [
+    {
+      "metroId": "indianapolis",
+      "venueId": "city",
+      "date": "2027-01-16",
+      "basis": "forecast",
+      "capturedAt": "2027-01-01T16:31:03.006Z",
+      "feelsLikeHighF": 30.6,
+      "feelsLikeLowF": 23.4,
+      "code": 3,
+      "precipProbability": 26,
+      "precipMm": 0
+    }
+  ]
+}

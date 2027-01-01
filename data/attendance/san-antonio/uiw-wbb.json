@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-antonio",
   "teamId": "uiw-wbb",
-  "collectedOn": "2026-12-20",
+  "collectedOn": "2027-01-01",
   "games": [
     {
       "teamId": "uiw-wbb",
@@ -463,6 +463,17 @@
       "opponent": "Nicholls",
       "venueId": "mcdermott-convocation-center",
       "attendance": 70,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "uiw-wbb",
+      "season": 2027,
+      "date": "2026-12-31",
+      "start": null,
+      "opponent": "UTRGV",
+      "venueId": "mcdermott-convocation-center",
+      "attendance": 320,
       "kind": "announced",
       "sourceId": "sidearm"
     }

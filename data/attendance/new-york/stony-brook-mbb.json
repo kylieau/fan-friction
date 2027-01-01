@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "stony-brook-mbb",
-  "collectedOn": "2026-12-19",
+  "collectedOn": "2027-01-01",
   "games": [
     {
       "teamId": "stony-brook-mbb",
@@ -595,6 +595,17 @@
       "opponent": "New Haven",
       "venueId": "island-federal-arena",
       "attendance": 1265,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-mbb",
+      "season": 2027,
+      "date": "2026-12-31",
+      "start": null,
+      "opponent": "Monmouth",
+      "venueId": "island-federal-arena",
+      "attendance": 1473,
       "kind": "announced",
       "sourceId": "sidearm"
     }

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "san-diego",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-sdsu-mbb-401929147",
+      "metroId": "san-diego",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "viejas-arena",
+      "homeTeamId": "sdsu-mbb",
+      "home": {
+        "name": "San Diego St",
+        "score": 99
+      },
+      "away": {
+        "name": "Life Pacific",
+        "score": 67
+      },
+      "attendance": 9236,
+      "capturedAt": "2027-01-01T16:41:57.157Z",
+      "duration": {
+        "minutes": 123,
+        "kind": "estimated"
+      },
+      "startedAt": "17:02"
+    }
+  ]
+}

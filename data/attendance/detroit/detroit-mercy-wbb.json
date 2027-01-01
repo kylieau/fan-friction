@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "detroit",
   "teamId": "detroit-mercy-wbb",
-  "collectedOn": "2026-12-14",
+  "collectedOn": "2027-01-01",
   "games": [
     {
       "teamId": "detroit-mercy-wbb",
@@ -551,6 +551,17 @@
       "opponent": "St. Thomas (MN)",
       "venueId": "calihan-hall",
       "attendance": 309,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "detroit-mercy-wbb",
+      "season": 2027,
+      "date": "2026-12-31",
+      "start": null,
+      "opponent": "Robert Morris",
+      "venueId": "calihan-hall",
+      "attendance": 267,
       "kind": "announced",
       "sourceId": "sidearm"
     }

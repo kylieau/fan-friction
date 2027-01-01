@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "cal-state-fullerton-mbb",
-  "collectedOn": "2026-12-23",
+  "collectedOn": "2027-01-01",
   "games": [
     {
       "teamId": "cal-state-fullerton-mbb",
@@ -529,6 +529,17 @@
       "opponent": "Grace (CA)",
       "venueId": "titan-gym",
       "attendance": 450,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "cal-state-fullerton-mbb",
+      "season": 2027,
+      "date": "2026-12-31",
+      "start": null,
+      "opponent": "UC San Diego",
+      "venueId": "titan-gym",
+      "attendance": 484,
       "kind": "announced",
       "sourceId": "sidearm"
     }

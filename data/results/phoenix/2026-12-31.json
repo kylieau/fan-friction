@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "phoenix",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-suns-401910234",
+      "metroId": "phoenix",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "mortgage-matchup-center",
+      "homeTeamId": "suns",
+      "home": {
+        "name": "Suns",
+        "score": 121
+      },
+      "away": {
+        "name": "Knicks",
+        "score": 102
+      },
+      "attendance": 17071,
+      "capturedAt": "2027-01-01T16:42:03.302Z",
+      "duration": {
+        "minutes": 149,
+        "kind": "estimated"
+      },
+      "startedAt": "21:11"
+    }
+  ]
+}

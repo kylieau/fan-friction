@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "san-diego",
   "teamId": "ucsd-wbb",
-  "collectedOn": "2026-12-15",
+  "collectedOn": "2027-01-01",
   "games": [
     {
       "teamId": "ucsd-wbb",
@@ -595,6 +595,17 @@
       "opponent": "Pacific",
       "venueId": "liontree-arena",
       "attendance": 386,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "ucsd-wbb",
+      "season": 2027,
+      "date": "2026-12-31",
+      "start": null,
+      "opponent": "Cal St. Fullerton",
+      "venueId": "liontree-arena",
+      "attendance": 488,
       "kind": "announced",
       "sourceId": "sidearm"
     }

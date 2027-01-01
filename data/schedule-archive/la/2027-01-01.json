@@ -1,0 +1,7152 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "metroName": "Los Angeles",
+  "timeZone": "America/Los_Angeles",
+  "capturedOn": "2027-01-01",
+  "capturedAt": "2027-01-01T16:35:35.048Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2027-01-01",
+    "through": "2027-01-15"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 30
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 137
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 50
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2027-01-01-espn-ducks-401893044",
+      "metroId": "la",
+      "date": "2027-01-01",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Ducks vs. Devils",
+      "broadcast": "MSGSN",
+      "place": {
+        "type": "venue",
+        "venueId": "honda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ducks",
+        "away": "devils",
+        "awayOpponent": "devils"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17532,
+        "low": 17280,
+        "high": 17532,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a holiday in January: 3 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vvG1iZ_2BM7Po-",
+      "metroId": "la",
+      "date": "2027-01-01",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In!",
+      "place": {
+        "type": "venue",
+        "venueId": "long-beach-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_2BM7Po-",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vvG1iZ_2BMAgow",
+      "metroId": "la",
+      "date": "2027-01-01",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In!",
+      "place": {
+        "type": "venue",
+        "venueId": "long-beach-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_2BMAgow",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vvG1iZ_o4q_sQU",
+      "metroId": "la",
+      "date": "2027-01-01",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Rose Bowl Game: Wake Forest vs Texas",
+      "place": {
+        "type": "venue",
+        "venueId": "rose-bowl"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "performer": "Rose Bowl Game",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_o4q_sQU"
+    },
+    {
+      "id": "2027-01-01-tm-Z7r9jZ1AAAvGA",
+      "metroId": "la",
+      "date": "2027-01-01",
+      "start": "17:30",
+      "kind": "special",
+      "title": "Magic of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "empire-polo-club"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "Magic Of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAvGA",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vvG1iZ_dNCz4df",
+      "metroId": "la",
+      "date": "2027-01-01",
+      "start": "19:00",
+      "kind": "special",
+      "title": "Test",
+      "place": {
+        "type": "venue",
+        "venueId": "alex-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Test",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_dNCz4df"
+    },
+    {
+      "id": "2027-01-01-tm-vv170Z_3GkI423Lh",
+      "metroId": "la",
+      "date": "2027-01-01",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Totally Tubular Festival",
+      "place": {
+        "type": "venue",
+        "venueId": "the-show-agua-caliente"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Totally Tubular Festival",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv170Z_3GkI423Lh",
+      "expectedDraw": {
+        "count": 2057,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-Z7r9jZ1A7-Jq_",
+      "metroId": "la",
+      "date": "2027-01-01",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Book of Mormon (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "segerstrom-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Book of Mormon (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-Jq_",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-01-tm-vv1AaZk4kGkdDN9en",
+      "metroId": "la",
+      "date": "2027-01-01",
+      "start": "20:00",
+      "kind": "show",
+      "title": "ARMNHMR",
+      "officialTitle": "Lost In Dreams Presents: ARMNHMR (18+)",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-anaheim"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "ARMNHMR",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZk4kGkdDN9en",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 1700,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-rZ7HnEZ1Af8z00",
+      "metroId": "la",
+      "date": "2027-01-01",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Eli & Fur",
+      "place": {
+        "type": "venue",
+        "venueId": "exchange-la"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Eli & Fur",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Af8z00",
+      "expectedDraw": {
+        "count": 1150,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-01-tm-rZ7HnEZ1AfugC7",
+      "metroId": "la",
+      "date": "2027-01-01",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Tokimonsta",
+      "place": {
+        "type": "venue",
+        "venueId": "avalon-hollywood"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Tokimonsta",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1AfugC7",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-LvZ18Qn-AXOdsIb7NEweo",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "08:00",
+      "kind": "special",
+      "title": "Jurassic Quest",
+      "place": {
+        "type": "venue",
+        "venueId": "anaheim-convention-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Fairs & Festivals"
+      },
+      "performer": "Jurassic Quest",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Qn-AXOdsIb7NEweo",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1iZ_2BM6AoM",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In!",
+      "place": {
+        "type": "venue",
+        "venueId": "long-beach-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_2BM6AoM",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-tm-LvZ18Qn-AXOdsIb7NEweK",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "12:00",
+      "kind": "special",
+      "title": "Jurassic Quest",
+      "place": {
+        "type": "venue",
+        "venueId": "anaheim-convention-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Fairs & Festivals"
+      },
+      "performer": "Jurassic Quest",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Qn-AXOdsIb7NEweK",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-sa-broncoathletics-com-10523",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Cal Poly Pomona vs. Fresno Pacific",
+      "place": {
+        "type": "venue",
+        "venueId": "kellogg-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "cal-poly-pomona-wbb",
+        "away": "Fresno Pacific",
+        "awayOpponent": "fresno-pacific"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 185,
+        "low": 143,
+        "high": 227,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1iZ_8Rp9UwK",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8Rp9UwK",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2027-01-02-espn-usc-wbb-401922073",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "USC vs. Northwestern",
+      "place": {
+        "type": "venue",
+        "venueId": "galen-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "usc-wbb",
+        "away": "northwestern-wbb",
+        "awayOpponent": "northwestern"
+      },
+      "rank": {
+        "home": 4
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 10903,
+        "low": 9529,
+        "high": 11597,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-athletics-apu-edu-21501",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Azusa Pacific vs. La Verne",
+      "place": {
+        "type": "venue",
+        "venueId": "felix-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "azusa-pacific-wbb",
+        "away": "La Verne",
+        "awayOpponent": "la-verne"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 85,
+        "low": 66,
+        "high": 122,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-gomatadors-com-17719",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "CSUN vs. Utah Valley",
+      "place": {
+        "type": "venue",
+        "venueId": "premier-america-credit-union-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "csun-wbb",
+        "away": "Utah Valley",
+        "awayOpponent": "utah-valley"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 190,
+        "low": 153,
+        "high": 254,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-pepperdinewaves-com-16681",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Pepperdine vs. Seattle",
+      "place": {
+        "type": "venue",
+        "venueId": "the-mountain-at-mullin-park"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "pepperdine-wbb",
+        "away": "Seattle",
+        "awayOpponent": "seattle"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-02-sa-ucirvinesports-com-14668",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "game",
+      "title": "UC Irvine vs. Cal State Fullerton",
+      "place": {
+        "type": "venue",
+        "venueId": "bren-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uc-irvine-wbb",
+        "away": "cal-state-fullerton-wbb",
+        "awayOpponent": "cal-state-fullerton"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 596,
+        "low": 593,
+        "high": 697,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1A7-JqO",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Book of Mormon (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "segerstrom-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Book of Mormon (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-JqO",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1iZ_2BMFPoW",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In!",
+      "place": {
+        "type": "venue",
+        "venueId": "long-beach-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_2BMFPoW",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-sa-clusports-com-12399",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Cal Lutheran vs. Occidental College",
+      "place": {
+        "type": "venue",
+        "venueId": "gilbert-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "cal-lutheran-mbb",
+        "away": "Occidental College",
+        "awayOpponent": "occidental-college"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 205,
+        "low": 150,
+        "high": 217,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-fullertontitans-com-7978",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Cal State Fullerton vs. UC Irvine",
+      "place": {
+        "type": "venue",
+        "venueId": "titan-gym"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "cal-state-fullerton-mbb",
+        "away": "uc-irvine-mbb",
+        "awayOpponent": "uc-irvine"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 618,
+        "low": 587,
+        "high": 743,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 8 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-chargers-401873158",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Chargers vs. Chiefs",
+      "place": {
+        "type": "venue",
+        "venueId": "sofi-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "chargers",
+        "away": "chiefs",
+        "awayOpponent": "chiefs"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 68603,
+        "low": 67852,
+        "high": 68920,
+        "fromCrowds": true,
+        "games": 15,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 15 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-espn-ucla-wbb-401922072",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "game",
+      "title": "UCLA vs. Nebraska",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "pauley-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "ucla-wbb",
+        "away": "nebraska",
+        "awayOpponent": "nebraska"
+      },
+      "rank": {
+        "home": 14,
+        "away": 25
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5643,
+        "low": 3057,
+        "high": 8458,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-cbulancers-com-17140",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Cal Baptist vs. Cal Poly",
+      "place": {
+        "type": "venue",
+        "venueId": "fowler-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "cal-baptist-mbb",
+        "away": "Cal Poly",
+        "awayOpponent": "cal-poly"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 3318,
+        "low": 3051,
+        "high": 3555,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-LvZ18QnJr2ub66t5ikORB",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "kind": "special",
+      "title": "Jurassic Quest",
+      "place": {
+        "type": "venue",
+        "venueId": "anaheim-convention-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Fairs & Festivals"
+      },
+      "performer": "Jurassic Quest",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QnJr2ub66t5ikORB",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1AAAvG_",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "17:30",
+      "kind": "special",
+      "title": "Magic of Lights",
+      "place": {
+        "type": "venue",
+        "venueId": "empire-polo-club"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "Magic Of Lights",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAvG_",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-espn-kings-401893057",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Kings vs. Devils",
+      "broadcast": "MSG",
+      "place": {
+        "type": "venue",
+        "venueId": "crypto-com-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "kings",
+        "away": "devils",
+        "awayOpponent": "devils"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17583,
+        "low": 17583,
+        "high": 17583,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-sa-longbeachstate-com-10565",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Long Beach State vs. UC San Diego",
+      "place": {
+        "type": "venue",
+        "venueId": "walter-pyramid"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "long-beach-state-mbb",
+        "away": "UC San Diego",
+        "awayOpponent": "uc-san-diego"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1596,
+        "low": 1131,
+        "high": 2101,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1iZ_2BMag3Z",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In!",
+      "place": {
+        "type": "venue",
+        "venueId": "long-beach-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_2BMag3Z",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vv1AaZkfIGkeNfM1n",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Neurosis",
+      "place": {
+        "type": "venue",
+        "venueId": "wiltern"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Neurosis",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZkfIGkeNfM1n",
+      "expectedDraw": {
+        "count": 1850,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vv1AaZkpaGkeJnalK",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "kind": "show",
+      "title": "D-Skarados",
+      "officialTitle": "Skabashed Ft. Dskarados, Happy Drunk Cartel, Bill Skasby +More (18+)",
+      "place": {
+        "type": "venue",
+        "venueId": "regent-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "D-Skarados",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZkpaGkeJnalK",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1A7JF4t",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "19:10",
+      "kind": "game",
+      "title": "Bakersfield Condors vs. Ontario Reign",
+      "place": {
+        "type": "venue",
+        "venueId": "dignity-health-arena-bakersfield"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Bakersfield Condors",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7JF4t",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1iZ_8Rppkwu",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8Rppkwu",
+      "occasionFacts": {
+        "run": 7
+      }
+    },
+    {
+      "id": "2027-01-02-tm-Z7r9jZ1A7-Jq-",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "kind": "special",
+      "title": "The Book of Mormon (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "segerstrom-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Book of Mormon (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-Jq-",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vv1ke8vPfNGAuRsXh",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Azyr",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-palladium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Azyr",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1ke8vPfNGAuRsXh",
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vv1ke8vPoIGA5jk1e",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "kind": "show",
+      "title": "ARMNHMR",
+      "officialTitle": "Lost In Dreams Presents: ARMNHMR(18+) (FROM OBS OC FESTIVAL GROUNDS)",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-anaheim"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "ARMNHMR",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1ke8vPoIGA5jk1e",
+      "occasionFacts": {
+        "run": 2
+      },
+      "expectedDraw": {
+        "count": 1700,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-vvG1iZ_2wnzS0J",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Smokey Robinson",
+      "place": {
+        "type": "venue",
+        "venueId": "cerritos-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Smokey Robinson",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_2wnzS0J",
+      "expectedDraw": {
+        "count": 1721,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-rZ7HnEZ1AfCojV",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Timmy Trumpet",
+      "place": {
+        "type": "venue",
+        "venueId": "exchange-la"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Timmy Trumpet",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1AfCojV",
+      "expectedDraw": {
+        "count": 1150,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-02-tm-rZ7HnEZ1AfugCf",
+      "metroId": "la",
+      "date": "2027-01-02",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Markus Schulz",
+      "place": {
+        "type": "venue",
+        "venueId": "avalon-hollywood"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Markus Schulz",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1AfugCf",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-LvZ18Qn-AX0WIKKlmqfCR",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "09:00",
+      "kind": "special",
+      "title": "Jurassic Quest",
+      "place": {
+        "type": "venue",
+        "venueId": "anaheim-convention-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Fairs & Festivals"
+      },
+      "performer": "Jurassic Quest",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Qn-AX0WIKKlmqfCR",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vvG1iZ_2BM5A3d",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "11:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In!",
+      "place": {
+        "type": "venue",
+        "venueId": "long-beach-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_2BM5A3d",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-03-tm-LvZ18Qn-AX0WIKKlmqfCY",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Jurassic Quest",
+      "place": {
+        "type": "venue",
+        "venueId": "anaheim-convention-center"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Fairs & Festivals"
+      },
+      "performer": "Jurassic Quest",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18Qn-AX0WIKKlmqfCY",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vvG1iZ_8RpQJwh",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8RpQJwh",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1A7-JqN",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "kind": "special",
+      "title": "The Book of Mormon (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "segerstrom-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Book of Mormon (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-JqN",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1AAAxv8",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "kind": "special",
+      "title": "The Night in LA 2027: K-Ballet Gala",
+      "place": {
+        "type": "venue",
+        "venueId": "wilshire-ebell-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Miscellaneous"
+      },
+      "performer": "Ballet Gala",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAAxv8"
+    },
+    {
+      "id": "2027-01-03-tm-vvG1iZ_2BMGP3G",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "kind": "special",
+      "title": "Disney On Ice presents Jump In!",
+      "place": {
+        "type": "venue",
+        "venueId": "long-beach-arena"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Ice Shows"
+      },
+      "performer": "Disney On Ice presents Jump In!",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_2BMGP3G",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1A7J6ZV",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "kind": "game",
+      "title": "Ontario Reign vs. Coachella Valley Firebirds",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-arena-ontario"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Ontario Reign",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6ZV",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-03-espn-ducks-401893064",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "17:00",
+      "kind": "game",
+      "title": "Ducks vs. Flyers",
+      "broadcast": "NBC Sports Phil",
+      "place": {
+        "type": "venue",
+        "venueId": "honda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ducks",
+        "away": "flyers",
+        "awayOpponent": "flyers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17292,
+        "low": 17121,
+        "high": 18126,
+        "fromCrowds": true,
+        "games": 19,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 19 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1A7J81F",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "17:10",
+      "kind": "game",
+      "title": "Bakersfield Condors vs. Colorado Eagles",
+      "place": {
+        "type": "venue",
+        "venueId": "dignity-health-arena-bakersfield"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Bakersfield Condors",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J81F",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vvG10Z_1PkqMTs",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "18:00",
+      "kind": "show",
+      "title": "Lupe Fiasco",
+      "officialTitle": "HIERO DAY L.A. 2027",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-palladium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Hip-Hop/Rap"
+      },
+      "performer": "Lupe Fiasco",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG10Z_1PkqMTs",
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vvG1iZ_8Rp_kw4",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8Rp_kw4",
+      "occasionFacts": {
+        "run": 8
+      }
+    },
+    {
+      "id": "2027-01-03-tm-Z7r9jZ1A7-Jqx",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "18:30",
+      "kind": "special",
+      "title": "The Book of Mormon (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "segerstrom-hall"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "The Book of Mormon (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7-Jqx",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-03-tm-vv1AaZkpFGkd0Vj0P",
+      "metroId": "la",
+      "date": "2027-01-03",
+      "start": "20:30",
+      "kind": "special",
+      "title": "50 First Jokes LA 2027",
+      "place": {
+        "type": "venue",
+        "venueId": "regent-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Adam Conover",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZkpFGkd0Vj0P"
+    },
+    {
+      "id": "2027-01-04-espn-kings-401893071",
+      "metroId": "la",
+      "date": "2027-01-04",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Kings vs. Flyers",
+      "broadcast": "NBC Sports Phil +",
+      "place": {
+        "type": "venue",
+        "venueId": "crypto-com-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "kings",
+        "away": "flyers",
+        "awayOpponent": "flyers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17575,
+        "low": 17216,
+        "high": 18283,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-espn-ducks-401893081",
+      "metroId": "la",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Ducks vs. Wild",
+      "place": {
+        "type": "venue",
+        "venueId": "honda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ducks",
+        "away": "wild",
+        "awayOpponent": "wild"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16537,
+        "low": 15906,
+        "high": 17310,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-espn-usc-wbb-401922076",
+      "metroId": "la",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "kind": "game",
+      "title": "USC vs. Nebraska",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "galen-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "usc-wbb",
+        "away": "nebraska",
+        "awayOpponent": "nebraska"
+      },
+      "rank": {
+        "home": 4,
+        "away": 25
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5812,
+        "low": 5575,
+        "high": 6229,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-05-tm-vvG1iZ_8RphUwN",
+      "metroId": "la",
+      "date": "2027-01-05",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8RphUwN",
+      "occasionFacts": {
+        "run": 9
+      }
+    },
+    {
+      "id": "2027-01-06-espn-kings-401893084",
+      "metroId": "la",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Kings vs. Capitals",
+      "broadcast": "ABTV",
+      "place": {
+        "type": "venue",
+        "venueId": "crypto-com-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "kings",
+        "away": "capitals",
+        "awayOpponent": "capitals"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17437,
+        "low": 17080,
+        "high": 18139,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-sa-athletics-apu-edu-21502",
+      "metroId": "la",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Azusa Pacific vs. Occidental",
+      "place": {
+        "type": "venue",
+        "venueId": "felix-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "azusa-pacific-wbb",
+        "away": "Occidental",
+        "awayOpponent": "occidental"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 100,
+        "low": 64,
+        "high": 151,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-sa-clusports-com-12449",
+      "metroId": "la",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Cal Lutheran vs. University of La Verne",
+      "place": {
+        "type": "venue",
+        "venueId": "gilbert-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "cal-lutheran-wbb",
+        "away": "University of La Verne",
+        "awayOpponent": "university-of-la-verne"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 67,
+        "low": 37,
+        "high": 82,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-06-tm-vv170Z_pGkSDkMn-",
+      "metroId": "la",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "kind": "game",
+      "title": "LA Orbit vs. LOVB Nebraska",
+      "place": {
+        "type": "venue",
+        "venueId": "intuit-dome"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "performer": "LA Orbit",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv170Z_pGkSDkMn-"
+    },
+    {
+      "id": "2027-01-06-tm-vvG1iZ_8RpqpwE",
+      "metroId": "la",
+      "date": "2027-01-06",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8RpqpwE",
+      "occasionFacts": {
+        "run": 10
+      }
+    },
+    {
+      "id": "2027-01-07-sa-broncoathletics-com-10524",
+      "metroId": "la",
+      "date": "2027-01-07",
+      "start": "17:30",
+      "kind": "game",
+      "title": "Cal Poly Pomona vs. Cal State Dominguez Hills",
+      "place": {
+        "type": "venue",
+        "venueId": "kellogg-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "cal-poly-pomona-wbb",
+        "away": "Cal State Dominguez Hills",
+        "awayOpponent": "cal-state-dominguez-hills"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 190,
+        "low": 134,
+        "high": 251,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-sa-cbulancers-com-17257",
+      "metroId": "la",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Cal Baptist vs. CSUN",
+      "place": {
+        "type": "venue",
+        "venueId": "fowler-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "cal-baptist-wbb",
+        "away": "csun-wbb",
+        "awayOpponent": "csun"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 461,
+        "low": 395,
+        "high": 559,
+        "fromCrowds": true,
+        "games": 13,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 13 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-sa-longbeachstate-com-10545",
+      "metroId": "la",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Long Beach State vs. Cal Poly",
+      "place": {
+        "type": "venue",
+        "venueId": "walter-pyramid"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "long-beach-state-wbb",
+        "away": "Cal Poly",
+        "awayOpponent": "cal-poly"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 585,
+        "low": 576,
+        "high": 597,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-espn-lakers-401910289",
+      "metroId": "la",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Lakers vs. Celtics",
+      "broadcast": "Spectrum Sports Net",
+      "place": {
+        "type": "venue",
+        "venueId": "crypto-com-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "lakers",
+        "away": "celtics",
+        "awayOpponent": "celtics"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18831,
+        "low": 18333,
+        "high": 18971,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-sa-fullertontitans-com-8012",
+      "metroId": "la",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Cal State Fullerton vs. UC Santa Barbara",
+      "place": {
+        "type": "venue",
+        "venueId": "titan-gym"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "cal-state-fullerton-wbb",
+        "away": "UC Santa Barbara",
+        "awayOpponent": "uc-santa-barbara"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 148,
+        "low": 141,
+        "high": 171,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-sa-gomatadors-com-17671",
+      "metroId": "la",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "CSUN vs. California Baptist",
+      "place": {
+        "type": "venue",
+        "venueId": "premier-america-credit-union-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "csun-mbb",
+        "away": "cal-baptist-mbb",
+        "awayOpponent": "california-baptist"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 610,
+        "low": 580,
+        "high": 862,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-sa-ucirvinesports-com-14454",
+      "metroId": "la",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "UC Irvine vs. Sacramento State",
+      "place": {
+        "type": "venue",
+        "venueId": "bren-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "uc-irvine-mbb",
+        "away": "Sacramento State",
+        "awayOpponent": "sacramento-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 2870,
+        "low": 2352,
+        "high": 3103,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-07-tm-vv1AaZk4YGkeTqbLH",
+      "metroId": "la",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Los Angeles Thunder vs. Minnesota Forge",
+      "place": {
+        "type": "venue",
+        "venueId": "honda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "performer": "Los Angeles Thunder",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZk4YGkeTqbLH"
+    },
+    {
+      "id": "2027-01-07-tm-vvG1iZ_8RprJwg",
+      "metroId": "la",
+      "date": "2027-01-07",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8RprJwg",
+      "occasionFacts": {
+        "run": 11
+      }
+    },
+    {
+      "id": "2027-01-07-tm-vv16aZkfVGxZACkkFC",
+      "metroId": "la",
+      "date": "2027-01-07",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Tall Black Guy",
+      "officialTitle": "Tall Black Guy with Special Guests: DiBiase, Linafornia, i4kt (18+)",
+      "place": {
+        "type": "venue",
+        "venueId": "regent-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Tall Black Guy",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv16aZkfVGxZACkkFC",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-LvZ18QtemBDQ5u5Q-dLN5",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "14:00",
+      "kind": "special",
+      "title": "X3 Expo 2027",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-palladium"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "X3 Expo 2027",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "LvZ18QtemBDQ5u5Q-dLN5"
+    },
+    {
+      "id": "2027-01-08-espn-ucla-mvb-401939811",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "17:00",
+      "kind": "game",
+      "title": "UCLA vs. Lindenwood",
+      "place": {
+        "type": "venue",
+        "venueId": "pauley-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "teams": {
+        "home": "ucla-mvb",
+        "away": "lindenwood",
+        "awayOpponent": "lindenwood"
+      },
+      "rank": {
+        "home": 5,
+        "away": 17
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "homeOpener": true
+    },
+    {
+      "id": "2027-01-08-espn-ducks-401893099",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Ducks vs. Stars",
+      "broadcast": "KCOP",
+      "place": {
+        "type": "venue",
+        "venueId": "honda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ducks",
+        "away": "dallas-stars",
+        "awayOpponent": "stars"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 15874,
+        "low": 14923,
+        "high": 16962,
+        "fromCrowds": true,
+        "games": 17,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 17 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-espn-lakers-401910297",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Lakers vs. Pistons",
+      "broadcast": "Spectrum Sports Net",
+      "place": {
+        "type": "venue",
+        "venueId": "crypto-com-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "lakers",
+        "away": "pistons",
+        "awayOpponent": "pistons"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 19054,
+        "low": 18923,
+        "high": 19054,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-08-sa-longbeachstate-com-11288",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Long Beach State vs. St. Thomas Aquinas",
+      "place": {
+        "type": "venue",
+        "venueId": "walter-pyramid"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-08-tm-vv170Z_fGkUUdnks",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Wild Child - Doors Tribute",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-anaheim"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Wild Child - Doors Tribute",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv170Z_fGkUUdnks",
+      "expectedDraw": {
+        "count": 1700,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vv1AaZkfUGkdwL20Z",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "LA is Unrivaled (Rose vs. Lunar Owls, Hive vs. Laces)",
+      "place": {
+        "type": "venue",
+        "venueId": "intuit-dome"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Unrivaled Basketball League",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZkfUGkdwL20Z"
+    },
+    {
+      "id": "2027-01-08-tm-vvG1IZ_o5jUfmd",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Coachella Valley Firebirds vs. Henderson Silver Knights",
+      "place": {
+        "type": "venue",
+        "venueId": "acrisure-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Coachella Valley Firebirds",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1IZ_o5jUfmd",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-08-tm-Z7r9jZ1A7J6Zg",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Ontario Reign vs. Milwaukee Admirals",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-arena-ontario"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Ontario Reign",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6Zg",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vvG1iZ_8RpOkSZ",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8RpOkSZ",
+      "occasionFacts": {
+        "run": 12
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vv170Z_4Gklf1Gox",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Marc Martel",
+      "officialTitle": "One Vision Of Queen Featuring Marc Martel",
+      "place": {
+        "type": "venue",
+        "venueId": "the-show-agua-caliente"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Marc Martel",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv170Z_4Gklf1Gox",
+      "expectedDraw": {
+        "count": 2057,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-vv170Z_KGkBJ0GKe",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Peaches Christ Presents SLEEPAWAY CAMP: The Midnight Mass Experience",
+      "place": {
+        "type": "venue",
+        "venueId": "regent-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Performance Art"
+      },
+      "performer": "Peaches Christ",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv170Z_KGkBJ0GKe"
+    },
+    {
+      "id": "2027-01-08-tm-rZ7HnEZ1A479ed",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Flashback: A 2010s EDM Tribute Party",
+      "place": {
+        "type": "venue",
+        "venueId": "avalon-hollywood"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Flashback: A 2010s EDM Tribute Party",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1A479ed",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-tm-rZ7HnEZ1Af8tP0",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Luca Lush",
+      "officialTitle": "Luca Lush w/ Angel Cannon",
+      "place": {
+        "type": "venue",
+        "venueId": "exchange-la"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Luca Lush",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Af8tP0",
+      "expectedDraw": {
+        "count": 1150,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-08-sa-usctrojans-com-35601",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": null,
+      "kind": "game",
+      "title": "USC vs. Bruin Diving Invitational",
+      "place": {
+        "type": "venue",
+        "venueId": "spieker-aquatics-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "swimming",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-08-tm-vv1AaZkpaGkdtoeR2",
+      "metroId": "la",
+      "date": "2027-01-08",
+      "start": null,
+      "kind": "special",
+      "title": "Dine with the Common Kings: VIP Steakhouse Dinner",
+      "place": {
+        "type": "venue",
+        "venueId": "the-show-agua-caliente"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Dine with the Common Kings: VIP Steakhouse Dinner",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZkpaGkdtoeR2"
+    },
+    {
+      "id": "2027-01-09-sa-broncoathletics-com-10525",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Cal Poly Pomona vs. Cal State LA",
+      "place": {
+        "type": "venue",
+        "venueId": "kellogg-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "cal-poly-pomona-wbb",
+        "away": "cal-state-la-wbb",
+        "awayOpponent": "cal-state-la"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 197,
+        "low": 152,
+        "high": 241,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-cbulancers-com-17258",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "kind": "game",
+      "title": "Cal Baptist vs. CSU Bakersfield",
+      "place": {
+        "type": "venue",
+        "venueId": "fowler-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "cal-baptist-wbb",
+        "away": "CSU Bakersfield",
+        "awayOpponent": "csu-bakersfield"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 455,
+        "low": 416,
+        "high": 485,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG1iZ_8RpxUS3",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8RpxUS3",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-09-sa-athletics-apu-edu-21503",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Azusa Pacific vs. Chapman",
+      "place": {
+        "type": "venue",
+        "venueId": "felix-event-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "azusa-pacific-wbb",
+        "away": "Chapman",
+        "awayOpponent": "chapman"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 85,
+        "low": 66,
+        "high": 122,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-clusports-com-12663",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Cal Lutheran vs. Hope International University",
+      "place": {
+        "type": "venue",
+        "venueId": "gilbert-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-sa-fullertontitans-com-8013",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Cal State Fullerton vs. Cal Poly",
+      "place": {
+        "type": "venue",
+        "venueId": "titan-gym"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "cal-state-fullerton-wbb",
+        "away": "Cal Poly",
+        "awayOpponent": "cal-poly"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 163,
+        "low": 146,
+        "high": 170,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-longbeachstate-com-10546",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "kind": "game",
+      "title": "Long Beach State vs. UC Santa Barbara",
+      "place": {
+        "type": "venue",
+        "venueId": "walter-pyramid"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "long-beach-state-wbb",
+        "away": "UC Santa Barbara",
+        "awayOpponent": "uc-santa-barbara"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 583,
+        "low": 573,
+        "high": 620,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-gotoros-com-13905",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "15:00",
+      "kind": "game",
+      "title": "CSUDH vs. Cal State San Marcos",
+      "place": {
+        "type": "venue",
+        "venueId": "torodome"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-espn-ucla-mbb-401921911",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "17:00",
+      "kind": "game",
+      "title": "UCLA vs. Michigan St",
+      "broadcast": "Fox",
+      "place": {
+        "type": "venue",
+        "venueId": "pauley-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "ucla-mbb",
+        "away": "michigan-st",
+        "awayOpponent": "michigan-st"
+      },
+      "rank": {
+        "home": 10,
+        "away": 5
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5234,
+        "low": 5116,
+        "high": 5738,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 4 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-gomatadors-com-17672",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "17:00",
+      "kind": "game",
+      "title": "CSUN vs. UC Riverside",
+      "place": {
+        "type": "venue",
+        "venueId": "premier-america-credit-union-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "csun-mbb",
+        "away": "UC Riverside",
+        "awayOpponent": "uc-riverside"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 688,
+        "low": 483,
+        "high": 714,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-espn-kings-401893110",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Kings vs. Stars",
+      "broadcast": "ABTV",
+      "place": {
+        "type": "venue",
+        "venueId": "crypto-com-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "kings",
+        "away": "dallas-stars",
+        "awayOpponent": "stars"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17873,
+        "low": 17873,
+        "high": 17873,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-sa-pepperdinewaves-com-16677",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Pepperdine vs. LMU",
+      "place": {
+        "type": "venue",
+        "venueId": "the-mountain-at-mullin-park"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "pepperdine-mbb",
+        "away": "lmu-mbb",
+        "awayOpponent": "lmu"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-tm-vv1F0Z_pCvoVZduA6",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "kind": "show",
+      "title": "Common Kings",
+      "place": {
+        "type": "venue",
+        "venueId": "the-show-agua-caliente"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Reggae"
+      },
+      "performer": "Common Kings",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1F0Z_pCvoVZduA6",
+      "expectedDraw": {
+        "count": 2057,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vv1k0Z__vSG7weYL",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "kind": "special",
+      "title": "Madoka Magica -Walpurgisnacht: Rising- U.S. Premiere",
+      "place": {
+        "type": "venue",
+        "venueId": "orpheum-theatre-los-angeles"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Foreign"
+      },
+      "performer": "Madoka Magica -Walpurgisnacht: Rising- U.S. Premiere",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1k0Z__vSG7weYL"
+    },
+    {
+      "id": "2027-01-09-tm-vvG1IZ_o5jUVmA",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Coachella Valley Firebirds vs. Henderson Silver Knights: Pride Night",
+      "place": {
+        "type": "venue",
+        "venueId": "acrisure-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Coachella Valley Firebirds",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1IZ_o5jUVmA",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1A7J6ZU",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Ontario Reign vs. Milwaukee Admirals",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-arena-ontario"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Ontario Reign",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6ZU",
+      "occasionFacts": {
+        "run": 5
+      }
+    },
+    {
+      "id": "2027-01-09-sa-longbeachstate-com-11289",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Long Beach State vs. Lindenwood",
+      "place": {
+        "type": "venue",
+        "venueId": "walter-pyramid"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-09-sa-ucirvinesports-com-14456",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "game",
+      "title": "UC Irvine vs. Utah Valley",
+      "place": {
+        "type": "venue",
+        "venueId": "bren-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "uc-irvine-mbb",
+        "away": "Utah Valley",
+        "awayOpponent": "utah-valley"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 3145,
+        "low": 2675,
+        "high": 3313,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vv1AaZk4KGkdXTwxs",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Black Flag",
+      "place": {
+        "type": "venue",
+        "venueId": "observatory-orange-county"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Black Flag",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZk4KGkdXTwxs",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-espn-clippers-401910304",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Clippers vs. Celtics",
+      "place": {
+        "type": "venue",
+        "venueId": "intuit-dome"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "clippers",
+        "away": "celtics",
+        "awayOpponent": "celtics"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17981,
+        "low": 17981,
+        "high": 17981,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Saturday in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG1iZ_8Rp-JSC",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8Rp-JSC",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vv170Z_pGknMnDtO",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "kind": "special",
+      "title": "Conan O'Brien & The Vigodas",
+      "place": {
+        "type": "venue",
+        "venueId": "the-bellwether"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Comedy"
+      },
+      "performer": "Conan O'Brien",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv170Z_pGknMnDtO"
+    },
+    {
+      "id": "2027-01-09-tm-vv1k0Z_KZwG7TQXT",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "CID",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-palladium"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "CID",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1k0Z_KZwG7TQXT",
+      "expectedDraw": {
+        "count": 4000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vvG1IZ_2L8dh94",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Jodeci",
+      "officialTitle": "Jodeci - 35th Anniversary Tour of Forever My Lady",
+      "place": {
+        "type": "venue",
+        "venueId": "youtube-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Jodeci",
+      "act": true,
+      "performerIds": [
+        "K8vZ91711H7"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1IZ_2L8dh94",
+      "expectedDraw": {
+        "count": 6000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-Z7r9jZ1AAZ3Fp",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Beth Hart",
+      "officialTitle": "Beth Hart w/ Rome",
+      "place": {
+        "type": "venue",
+        "venueId": "oxnard-performing-arts-center"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Blues"
+      },
+      "performer": "Beth Hart",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAZ3Fp",
+      "expectedDraw": {
+        "count": 1604,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vv170Z_pGkli8siV",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Judith Hill",
+      "officialTitle": "Afro Bowie",
+      "place": {
+        "type": "venue",
+        "venueId": "regent-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "R&B"
+      },
+      "performer": "Judith Hill",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv170Z_pGkli8siV",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-rZ7HnEZ1A4eFad",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Space Yacht: Big Bass Ting (12 Year Anniversary Party)",
+      "place": {
+        "type": "venue",
+        "venueId": "exchange-la"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Space Yacht: Big Bass Ting (12 Year Anniversary Party)",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1A4eFad",
+      "expectedDraw": {
+        "count": 1150,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-09-tm-vv1AaZkpaGkdqd-Li",
+      "metroId": "la",
+      "date": "2027-01-09",
+      "start": null,
+      "kind": "special",
+      "title": "Common Kings: VIP Soundcheck",
+      "place": {
+        "type": "venue",
+        "venueId": "the-show-agua-caliente"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Undefined"
+      },
+      "performer": "Common Kings: VIP Soundcheck",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZkpaGkdqd-Li"
+    },
+    {
+      "id": "2027-01-10-espn-ducks-401893116",
+      "metroId": "la",
+      "date": "2027-01-10",
+      "start": "12:30",
+      "kind": "game",
+      "title": "Ducks vs. Capitals",
+      "broadcast": "KCOP",
+      "place": {
+        "type": "venue",
+        "venueId": "honda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ducks",
+        "away": "capitals",
+        "awayOpponent": "capitals"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17395,
+        "low": 17223,
+        "high": 18234,
+        "fromCrowds": true,
+        "games": 19,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 19 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vvG1iZ_8RpPJS9",
+      "metroId": "la",
+      "date": "2027-01-10",
+      "start": "13:00",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8RpPJS9",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-10-sa-usctrojans-com-35671",
+      "metroId": "la",
+      "date": "2027-01-10",
+      "start": "17:00",
+      "kind": "game",
+      "title": "USC vs. Harvard",
+      "place": {
+        "type": "venue",
+        "venueId": "galen-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-10-tm-vvG10Z_2Ug7bzu",
+      "metroId": "la",
+      "date": "2027-01-10",
+      "start": "18:30",
+      "kind": "show",
+      "title": "Lord Huron",
+      "officialTitle": "An Evening with Lord Huron",
+      "place": {
+        "type": "venue",
+        "venueId": "wiltern"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Lord Huron",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG10Z_2Ug7bzu",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 1850,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-10-tm-vvG1iZ_8Rp0kSf",
+      "metroId": "la",
+      "date": "2027-01-10",
+      "start": "18:30",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8Rp0kSf",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-10-espn-rams-401873185",
+      "metroId": "la",
+      "date": "2027-01-10",
+      "start": null,
+      "kind": "game",
+      "title": "Rams vs. Seahawks",
+      "place": {
+        "type": "venue",
+        "venueId": "sofi-stadium"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "football"
+      },
+      "teams": {
+        "home": "rams",
+        "away": "seahawks",
+        "awayOpponent": "seahawks"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 73120,
+        "low": 72188,
+        "high": 74402,
+        "fromCrowds": true,
+        "games": 11,
+        "seasons": "2024–2025",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Sunday: 11 games, 2024–2025."
+      }
+    },
+    {
+      "id": "2027-01-11-tm-vvG10Z_2UgkFzf",
+      "metroId": "la",
+      "date": "2027-01-11",
+      "start": "18:30",
+      "kind": "show",
+      "title": "Lord Huron",
+      "officialTitle": "An Evening with Lord Huron",
+      "place": {
+        "type": "venue",
+        "venueId": "wiltern"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Lord Huron",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG10Z_2UgkFzf",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 1850,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-11-espn-kings-401893119",
+      "metroId": "la",
+      "date": "2027-01-11",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Kings vs. Rangers",
+      "broadcast": "MSG",
+      "place": {
+        "type": "venue",
+        "venueId": "crypto-com-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "kings",
+        "away": "ny-rangers",
+        "awayOpponent": "rangers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17506,
+        "low": 17148,
+        "high": 18211,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-11-espn-clippers-401910318",
+      "metroId": "la",
+      "date": "2027-01-11",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Clippers vs. Lakers",
+      "broadcast": "Spectrum Sports Net",
+      "place": {
+        "type": "venue",
+        "venueId": "intuit-dome"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "clippers",
+        "away": "lakers",
+        "awayOpponent": "lakers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 15845,
+        "low": 14004,
+        "high": 18449,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-12-tm-vvG10Z_2D_Gilx",
+      "metroId": "la",
+      "date": "2027-01-12",
+      "start": "18:30",
+      "kind": "show",
+      "title": "Lord Huron",
+      "officialTitle": "An Evening with Lord Huron",
+      "place": {
+        "type": "venue",
+        "venueId": "wiltern"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Lord Huron",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG10Z_2D_Gilx",
+      "occasionFacts": {
+        "run": 3
+      },
+      "expectedDraw": {
+        "count": 1850,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-12-espn-ducks-401893129",
+      "metroId": "la",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Ducks vs. Rangers",
+      "broadcast": "MSG",
+      "place": {
+        "type": "venue",
+        "venueId": "honda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ducks",
+        "away": "ny-rangers",
+        "awayOpponent": "rangers"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16837,
+        "low": 16195,
+        "high": 17625,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-12-espn-usc-mbb-401921917",
+      "metroId": "la",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "USC vs. Michigan St",
+      "place": {
+        "type": "venue",
+        "venueId": "galen-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "usc-mbb",
+        "away": "michigan-st",
+        "awayOpponent": "michigan-st"
+      },
+      "rank": {
+        "home": 15,
+        "away": 5
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 5712,
+        "low": 5277,
+        "high": 6758,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-12-tm-vv170Z_aGkMEsJCw",
+      "metroId": "la",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Olivia Rodrigo",
+      "officialTitle": "Olivia Rodrigo: The Unraveled Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "intuit-dome"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Olivia Rodrigo",
+      "act": true,
+      "performerIds": [
+        "K8vZ917_Su0",
+        "K8vZ917Qs-V",
+        "K8vZ917hrK0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv170Z_aGkMEsJCw",
+      "occasionFacts": {
+        "run": 4
+      },
+      "expectedDraw": {
+        "count": 10308,
+        "note": "This room's average per reported show: Billboard, 402K over 39 shows, Oct 2024 – Sep 2025. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-12-tm-vvG1IZ_KLjPd81",
+      "metroId": "la",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Coachella Valley Lakers vs. Salt Lake City Stars",
+      "place": {
+        "type": "venue",
+        "venueId": "acrisure-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Coachella Valley Lakers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1IZ_KLjPd81",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-12-tm-Z7r9jZ1AAA-8o",
+      "metroId": "la",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "kind": "game",
+      "title": "US Women's National Soccer vs. Panama Womens National Soccer Team",
+      "place": {
+        "type": "venue",
+        "venueId": "dignity-health-sports-park"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "soccer"
+      },
+      "performer": "U.S. Women's National Soccer Team",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA-8o"
+    },
+    {
+      "id": "2027-01-12-espn-ucla-wbb-401922095",
+      "metroId": "la",
+      "date": "2027-01-12",
+      "start": "19:30",
+      "kind": "game",
+      "title": "UCLA vs. Minnesota",
+      "broadcast": "BTN",
+      "place": {
+        "type": "venue",
+        "venueId": "pauley-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "ucla-wbb",
+        "away": "gophers-wbb",
+        "awayOpponent": "minnesota"
+      },
+      "rank": {
+        "home": 14,
+        "away": 12
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 2563,
+        "low": 2182,
+        "high": 3057,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-12-tm-vvG1iZ_8RpJUS_",
+      "metroId": "la",
+      "date": "2027-01-12",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8RpJUS_",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-13-sa-clusports-com-12402",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "16:00",
+      "kind": "game",
+      "title": "Cal Lutheran vs. Pomona-Pitzer Colleges",
+      "place": {
+        "type": "venue",
+        "venueId": "gilbert-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "cal-lutheran-mbb",
+        "away": "Pomona-Pitzer Colleges",
+        "awayOpponent": "pomona-pitzer-colleges"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 250,
+        "low": 159,
+        "high": 425,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-tm-vvG1iZ_9SuINVv",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "16:00",
+      "kind": "special",
+      "title": "WHPS presents 41st Annual Winter Show",
+      "place": {
+        "type": "venue",
+        "venueId": "fred-kavli-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Variety"
+      },
+      "performer": "WHPS presents 41st Annual Winter Show",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_9SuINVv"
+    },
+    {
+      "id": "2027-01-13-sa-pepperdinewaves-com-16678",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "18:30",
+      "kind": "game",
+      "title": "Pepperdine vs. Denver",
+      "place": {
+        "type": "venue",
+        "venueId": "the-mountain-at-mullin-park"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "pepperdine-mbb",
+        "away": "Denver",
+        "awayOpponent": "denver"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-13-tm-Z7r9jZ1A7J81a",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "18:40",
+      "kind": "game",
+      "title": "Bakersfield Condors vs. Manitoba Moose",
+      "place": {
+        "type": "venue",
+        "venueId": "dignity-health-arena-bakersfield"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Bakersfield Condors",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J81a",
+      "occasionFacts": {
+        "run": 3
+      }
+    },
+    {
+      "id": "2027-01-13-espn-kings-401893134",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Kings vs. Blues",
+      "broadcast": "ABTV",
+      "place": {
+        "type": "venue",
+        "venueId": "crypto-com-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "kings",
+        "away": "blues",
+        "awayOpponent": "blues"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 15899,
+        "low": 15574,
+        "high": 16539,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-13-sa-longbeachstate-com-11290",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Long Beach State vs. Ball State",
+      "place": {
+        "type": "venue",
+        "venueId": "walter-pyramid"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-13-sa-ucirvinesports-com-14834",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "game",
+      "title": "UC Irvine vs. Harvard",
+      "place": {
+        "type": "venue",
+        "venueId": "bren-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-13-tm-vv170Z_aGkMETJ8b",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Olivia Rodrigo",
+      "officialTitle": "Olivia Rodrigo: The Unraveled Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "intuit-dome"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Pop"
+      },
+      "performer": "Olivia Rodrigo",
+      "act": true,
+      "performerIds": [
+        "K8vZ917_Su0",
+        "K8vZ917Qs-V",
+        "K8vZ917hrK0"
+      ],
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv170Z_aGkMETJ8b",
+      "occasionFacts": {
+        "run": 5
+      },
+      "expectedDraw": {
+        "count": 10308,
+        "note": "This room's average per reported show: Billboard, 402K over 39 shows, Oct 2024 – Sep 2025. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-13-tm-vvG1IZ_o5jMVmu",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Coachella Valley Firebirds vs. Calgary Wranglers: Canadian Night",
+      "place": {
+        "type": "venue",
+        "venueId": "acrisure-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Coachella Valley Firebirds",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1IZ_o5jMVmu",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-13-tm-Z7r9jZ1A7J6ZM",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Ontario Reign vs. San Jose Barracuda",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-arena-ontario"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Ontario Reign",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6ZM",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-13-tm-vv1ke8vP-YGA5WhAu",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Arguing With Strangers (21+)",
+      "place": {
+        "type": "venue",
+        "venueId": "regent-theater"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Arguing With Strangers (21+)",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1ke8vP-YGA5WhAu"
+    },
+    {
+      "id": "2027-01-13-tm-vvG1iZ_8RpIkSr",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8RpIkSr",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-13-tm-Z7r9jZ1AAA64e",
+      "metroId": "la",
+      "date": "2027-01-13",
+      "start": "20:00",
+      "kind": "show",
+      "title": "WONHO",
+      "place": {
+        "type": "venue",
+        "venueId": "the-novo"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "WONHO",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AAA64e",
+      "expectedDraw": {
+        "count": 2300,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-14-sa-gomatadors-com-17722",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "11:30",
+      "kind": "game",
+      "title": "CSUN vs. Long Beach State",
+      "place": {
+        "type": "venue",
+        "venueId": "premier-america-credit-union-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "csun-wbb",
+        "away": "long-beach-state-wbb",
+        "awayOpponent": "long-beach-state"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 222,
+        "low": 144,
+        "high": 543,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-sa-broncoathletics-com-10526",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "17:30",
+      "kind": "game",
+      "title": "Cal State San Bernardino vs. Cal Poly Pomona",
+      "place": {
+        "type": "venue",
+        "venueId": "james-and-aerianthi-coussoulis-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-14-sa-lagoldeneagles-com-6526",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "17:30",
+      "kind": "game",
+      "title": "Cal State LA vs. Cal Poly Humboldt",
+      "place": {
+        "type": "venue",
+        "venueId": "cal-state-la-university-gym"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "cal-state-la-wbb",
+        "away": "Cal Poly Humboldt",
+        "awayOpponent": "cal-poly-humboldt"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 198,
+        "low": 119,
+        "high": 232,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-sa-ucirvinesports-com-14671",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "18:00",
+      "kind": "game",
+      "title": "UC Irvine vs. California Baptist",
+      "place": {
+        "type": "venue",
+        "venueId": "bren-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "women"
+      },
+      "teams": {
+        "home": "uc-irvine-wbb",
+        "away": "California Baptist",
+        "awayOpponent": "california-baptist"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 526,
+        "low": 389,
+        "high": 560,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-espn-ducks-401893145",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Ducks vs. Blues",
+      "broadcast": "KCOP",
+      "place": {
+        "type": "venue",
+        "venueId": "honda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ducks",
+        "away": "blues",
+        "awayOpponent": "blues"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16386,
+        "low": 15762,
+        "high": 17153,
+        "fromCrowds": true,
+        "games": 4,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 4 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-espn-lakers-401910341",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Lakers vs. Magic",
+      "broadcast": "NBA TV",
+      "place": {
+        "type": "venue",
+        "venueId": "crypto-com-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "lakers",
+        "away": "magic",
+        "awayOpponent": "magic"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 18793,
+        "low": 18297,
+        "high": 18934,
+        "fromCrowds": true,
+        "games": 7,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 7 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-sa-cbulancers-com-17143",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Cal Baptist vs. UC Irvine",
+      "place": {
+        "type": "venue",
+        "venueId": "fowler-events-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "cal-baptist-mbb",
+        "away": "uc-irvine-mbb",
+        "awayOpponent": "uc-irvine"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 2567,
+        "low": 2264,
+        "high": 3676,
+        "fromCrowds": true,
+        "games": 5,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 5 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-sa-fullertontitans-com-7981",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Cal State Fullerton vs. CSU Bakersfield",
+      "place": {
+        "type": "venue",
+        "venueId": "titan-gym"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "cal-state-fullerton-mbb",
+        "away": "CSU Bakersfield",
+        "awayOpponent": "csu-bakersfield"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 545,
+        "low": 465,
+        "high": 1408,
+        "fromCrowds": true,
+        "games": 3,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 3 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-sa-longbeachstate-com-10568",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Long Beach State vs. CSUN",
+      "place": {
+        "type": "venue",
+        "venueId": "walter-pyramid"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "long-beach-state-mbb",
+        "away": "csun-mbb",
+        "awayOpponent": "csun"
+      },
+      "crowd": [],
+      "sourceId": "sidearm",
+      "expectedDraw": {
+        "count": 1822,
+        "low": 1484,
+        "high": 1992,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2024–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2024–2026."
+      }
+    },
+    {
+      "id": "2027-01-14-tm-vv170Z_pGkSD6Mnl",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "LA Orbit vs. San Francisco Signal",
+      "place": {
+        "type": "venue",
+        "venueId": "intuit-dome"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "performer": "LA Orbit",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv170Z_pGkSD6Mnl"
+    },
+    {
+      "id": "2027-01-14-tm-vvG10Z_CxyHa-_",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "show",
+      "title": "THE LEGEND OF KORRA IN CONCERT",
+      "officialTitle": "The Legend of Korra In Concert Tour",
+      "place": {
+        "type": "venue",
+        "venueId": "wiltern"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Other"
+      },
+      "performer": "THE LEGEND OF KORRA IN CONCERT",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG10Z_CxyHa-_",
+      "expectedDraw": {
+        "count": 1850,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-14-tm-vvG1IZ_KLjPN8b",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Coachella Valley Lakers vs. Santa Cruz Warriors",
+      "place": {
+        "type": "venue",
+        "venueId": "acrisure-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "performer": "Coachella Valley Lakers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1IZ_KLjPN8b",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-14-tm-vv1AaZk4YGkd0PnTY",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Empire Strykers vs Tacoma Stars",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-arena-ontario"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "soccer"
+      },
+      "performer": "Empire Strykers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZk4YGkd0PnTY"
+    },
+    {
+      "id": "2027-01-14-sa-gotoros-com-13906",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "kind": "game",
+      "title": "CSUDH vs. UC Merced",
+      "place": {
+        "type": "venue",
+        "venueId": "torodome"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-14-tm-vv1AaZk4pGkez_bFZ",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "kind": "show",
+      "title": "Greensky Bluegrass",
+      "place": {
+        "type": "venue",
+        "venueId": "the-bellwether"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Country"
+      },
+      "performer": "Greensky Bluegrass",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZk4pGkez_bFZ",
+      "expectedDraw": {
+        "count": 1500,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-14-tm-vvG1iZ_8RptJSN",
+      "metroId": "la",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8RptJSN",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-15-sa-gomatadors-com-17766",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "18:00",
+      "kind": "game",
+      "title": "CSUN vs. Northern Kentucky",
+      "place": {
+        "type": "venue",
+        "venueId": "premier-america-credit-union-arena"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "teams": {
+        "home": "csun-mvb",
+        "away": "Northern Kentucky",
+        "awayOpponent": "northern-kentucky"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-15-sa-pepperdinewaves-com-17828",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "18:00",
+      "kind": "game",
+      "title": "Pepperdine vs. UC Irvine",
+      "place": {
+        "type": "venue",
+        "venueId": "the-mountain-at-mullin-park"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-15-espn-ucla-wbb-401922103",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "UCLA vs. Penn State",
+      "place": {
+        "type": "venue",
+        "venueId": "pauley-pavilion"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "ucla-wbb",
+        "away": "penn-state",
+        "awayOpponent": "penn-state"
+      },
+      "rank": {
+        "home": 14
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 3841,
+        "low": 2600,
+        "high": 4888,
+        "fromCrowds": true,
+        "games": 24,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 24 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-15-espn-usc-wbb-401922102",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "USC vs. Minnesota",
+      "place": {
+        "type": "venue",
+        "venueId": "galen-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "usc-wbb",
+        "away": "gophers-wbb",
+        "awayOpponent": "minnesota"
+      },
+      "rank": {
+        "home": 4,
+        "away": 12
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 6259,
+        "low": 4669,
+        "high": 7972,
+        "fromCrowds": true,
+        "games": 29,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a home game: 29 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-15-sa-longbeachstate-com-11291",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Long Beach State vs. Princeton",
+      "place": {
+        "type": "venue",
+        "venueId": "walter-pyramid"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball",
+        "level": "college",
+        "division": "men"
+      },
+      "crowd": [],
+      "sourceId": "sidearm"
+    },
+    {
+      "id": "2027-01-15-tm-vv170Z_fGkRGvzjO",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "kind": "show",
+      "title": "Red NOT Chili Peppers",
+      "officialTitle": "Red NOT Chili Peppers w/Velzy & Cold Spring Harbor",
+      "place": {
+        "type": "venue",
+        "venueId": "house-of-blues-anaheim"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Red NOT Chili Peppers",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv170Z_fGkRGvzjO",
+      "expectedDraw": {
+        "count": 1700,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-vv1AaZk4YGkeTrILX",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Los Angeles Thunder vs. Dallas Pulse Volleyball",
+      "place": {
+        "type": "venue",
+        "venueId": "honda-center"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "volleyball"
+      },
+      "performer": "Los Angeles Thunder",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZk4YGkeTrILX",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-15-tm-Z7r9jZ1A7J6Zz",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Ontario Reign vs. Calgary Wranglers",
+      "place": {
+        "type": "venue",
+        "venueId": "toyota-arena-ontario"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Ontario Reign",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7J6Zz",
+      "occasionFacts": {
+        "run": 6
+      }
+    },
+    {
+      "id": "2027-01-15-tm-Z7r9jZ1A7JF40",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "19:10",
+      "kind": "game",
+      "title": "Bakersfield Condors vs. Manitoba Moose",
+      "place": {
+        "type": "venue",
+        "venueId": "dignity-health-arena-bakersfield"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Bakersfield Condors",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1A7JF40",
+      "occasionFacts": {
+        "run": 4
+      }
+    },
+    {
+      "id": "2027-01-15-espn-clippers-401910350",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "19:30",
+      "kind": "game",
+      "title": "Clippers vs. Magic",
+      "broadcast": "NBA TV",
+      "place": {
+        "type": "venue",
+        "venueId": "intuit-dome"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "basketball"
+      },
+      "teams": {
+        "home": "clippers",
+        "away": "magic",
+        "awayOpponent": "magic"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 17549,
+        "low": 17133,
+        "high": 17549,
+        "fromCrowds": true,
+        "games": 8,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a Friday: 8 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-vvG1iZ_8RpnUSl",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "19:30",
+      "kind": "special",
+      "title": "Disney Presents The Lion King (Touring)",
+      "place": {
+        "type": "venue",
+        "venueId": "hollywood-pantages-theatre"
+      },
+      "audience": {
+        "domain": "other",
+        "tag": "Theatre"
+      },
+      "performer": "Disney Presents The Lion King (Touring)",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vvG1iZ_8RpnUSl",
+      "occasionFacts": {
+        "run": 13
+      }
+    },
+    {
+      "id": "2027-01-15-tm-vv170Z_4GkmMM5B6",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "20:00",
+      "kind": "show",
+      "title": "Victor Trevino Jr.",
+      "place": {
+        "type": "venue",
+        "venueId": "the-show-agua-caliente"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Undefined"
+      },
+      "performer": "Victor Trevino Jr.",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv170Z_4GkmMM5B6",
+      "expectedDraw": {
+        "count": 2057,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-vv1AaZk4YGkdkIaeG",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Emo Night Karaoke",
+      "place": {
+        "type": "venue",
+        "venueId": "regent-theater"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Rock"
+      },
+      "performer": "Emo Night Karaoke",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZk4YGkdkIaeG",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-vv1AaZkpvGkeOKkGv",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Electric Feels",
+      "officialTitle": "Electric feels: Indie Rock + Electronic Dance Party - 18 +",
+      "place": {
+        "type": "venue",
+        "venueId": "observatory-orange-county"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Electric Feels",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "vv1AaZkpvGkeOKkGv",
+      "expectedDraw": {
+        "count": 1000,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-Z7r9jZ1AA7e-e",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "21:00",
+      "kind": "show",
+      "title": "Twinsick",
+      "officialTitle": "Twinsick - Ages 18+",
+      "place": {
+        "type": "venue",
+        "venueId": "fonda-theatre"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Twinsick",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "Z7r9jZ1AA7e-e",
+      "expectedDraw": {
+        "count": 1200,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-rZ7HnEZ1Afo3F0",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Chan",
+      "place": {
+        "type": "venue",
+        "venueId": "avalon-hollywood"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Chan",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1Afo3F0",
+      "expectedDraw": {
+        "count": 1100,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-rZ7HnEZ1AfoFZf",
+      "metroId": "la",
+      "date": "2027-01-15",
+      "start": "22:00",
+      "kind": "show",
+      "title": "Pawlowski x Airod x Flash Gea",
+      "place": {
+        "type": "venue",
+        "venueId": "exchange-la"
+      },
+      "audience": {
+        "domain": "music",
+        "genre": "Dance/Electronic"
+      },
+      "performer": "Pawlowski x Airod x Flash Gea",
+      "act": false,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "rZ7HnEZ1AfoFZf",
+      "expectedDraw": {
+        "count": 1150,
+        "note": "The room, full: a venue built for shows, with no published average on file. An estimate."
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2027-01-01-espn-ducks-401893044",
+      "date": "2027-01-01",
+      "start": "13:00",
+      "read": {
+        "rating": 10,
+        "friction": "Moderate",
+        "why": "Texas · Rose Bowl Game 30 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17532,
+        "low": 17280,
+        "high": 17532
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-vvG1iZ_2BM7Po-",
+      "date": "2027-01-01",
+      "start": "13:00",
+      "read": {
+        "rating": 10,
+        "friction": "Moderate",
+        "why": "Texas · Rose Bowl Game 27 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-vvG1iZ_2BMAgow",
+      "date": "2027-01-01",
+      "start": "17:00",
+      "read": {
+        "rating": 10,
+        "friction": "Moderate",
+        "why": "Texas · Rose Bowl Game 27 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-vvG1iZ_o4q_sQU",
+      "date": "2027-01-01",
+      "start": "17:00",
+      "read": {
+        "rating": 10,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-Z7r9jZ1AAAvGA",
+      "date": "2027-01-01",
+      "start": "17:30"
+    },
+    {
+      "eventId": "2027-01-01-tm-vvG1iZ_dNCz4df",
+      "date": "2027-01-01",
+      "start": "19:00",
+      "read": {
+        "rating": 10,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-vv170Z_3GkI423Lh",
+      "date": "2027-01-01",
+      "start": "19:30",
+      "draw": {
+        "count": 2057
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-Z7r9jZ1A7-Jq_",
+      "date": "2027-01-01",
+      "start": "19:30",
+      "read": {
+        "rating": 10,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-vv1AaZk4kGkdDN9en",
+      "date": "2027-01-01",
+      "start": "20:00",
+      "read": {
+        "rating": 10,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1700
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-rZ7HnEZ1Af8z00",
+      "date": "2027-01-01",
+      "start": "22:00",
+      "read": {
+        "rating": 10,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1150
+      }
+    },
+    {
+      "eventId": "2027-01-01-tm-rZ7HnEZ1AfugC7",
+      "date": "2027-01-01",
+      "start": "22:00",
+      "read": {
+        "rating": 10,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-LvZ18Qn-AXOdsIb7NEweo",
+      "date": "2027-01-02",
+      "start": "08:00",
+      "read": {
+        "rating": 7.7,
+        "friction": "Moderate",
+        "why": "Disney On Ice · Jump In! 16 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1iZ_2BM6AoM",
+      "date": "2027-01-02",
+      "start": "11:00",
+      "read": {
+        "rating": 7.7,
+        "friction": "Moderate",
+        "why": "Northwestern at USC (WBB) and Chiefs at Chargers 19 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-LvZ18Qn-AXOdsIb7NEweK",
+      "date": "2027-01-02",
+      "start": "12:00",
+      "read": {
+        "rating": 7.7,
+        "friction": "Heavy",
+        "why": "Chiefs at Chargers and Disney On Ice · Jump In! 26 mi away, back to back.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-broncoathletics-com-10523",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 185,
+        "low": 143,
+        "high": 227
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1iZ_8Rp9UwK",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-usc-wbb-401922073",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 7.7,
+        "friction": "Heavy",
+        "why": "Chiefs at Chargers 5.8 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10903,
+        "low": 9529,
+        "high": 11597
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-athletics-apu-edu-21501",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 85,
+        "low": 66,
+        "high": 122
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-gomatadors-com-17719",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 190,
+        "low": 153,
+        "high": 254
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-pepperdinewaves-com-16681",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-ucirvinesports-com-14668",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 596,
+        "low": 593,
+        "high": 697
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1A7-JqO",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1iZ_2BMFPoW",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "read": {
+        "rating": 7.7,
+        "friction": "Heavy",
+        "why": "Chiefs at Chargers 16 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-clusports-com-12399",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 205,
+        "low": 150,
+        "high": 217
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-fullertontitans-com-7978",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 618,
+        "low": 587,
+        "high": 743
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-chargers-401873158",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "read": {
+        "rating": 7.7,
+        "friction": "Low",
+        "why": "Devils at Kings and Disney On Ice · Jump In! 7.4 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 68603,
+        "low": 67852,
+        "high": 68920
+      }
+    },
+    {
+      "eventId": "2027-01-02-espn-ucla-wbb-401922072",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 5643,
+        "low": 3057,
+        "high": 8458
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-cbulancers-com-17140",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "draw": {
+        "count": 3318,
+        "low": 3051,
+        "high": 3555
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-LvZ18QnJr2ub66t5ikORB",
+      "date": "2027-01-02",
+      "start": "17:00",
+      "read": {
+        "rating": 7.7,
+        "friction": "Heavy",
+        "why": "Chiefs at Chargers 26 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1AAAvG_",
+      "date": "2027-01-02",
+      "start": "17:30"
+    },
+    {
+      "eventId": "2027-01-02-espn-kings-401893057",
+      "date": "2027-01-02",
+      "start": "18:00",
+      "read": {
+        "rating": 7.7,
+        "friction": "Heavy",
+        "why": "Chiefs at Chargers 7.4 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17583,
+        "low": 17583,
+        "high": 17583
+      }
+    },
+    {
+      "eventId": "2027-01-02-sa-longbeachstate-com-10565",
+      "date": "2027-01-02",
+      "start": "18:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1596,
+        "low": 1131,
+        "high": 2101
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1iZ_2BMag3Z",
+      "date": "2027-01-02",
+      "start": "18:30",
+      "read": {
+        "rating": 7.7,
+        "friction": "Moderate",
+        "why": "Chiefs at Chargers 16 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vv1AaZkfIGkeNfM1n",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1850
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vv1AaZkpaGkeJnalK",
+      "date": "2027-01-02",
+      "start": "19:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1A7JF4t",
+      "date": "2027-01-02",
+      "start": "19:10"
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1iZ_8Rppkwu",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-Z7r9jZ1A7-Jq-",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vv1ke8vPfNGAuRsXh",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vv1ke8vPoIGA5jk1e",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1700
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-vvG1iZ_2wnzS0J",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1721
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-rZ7HnEZ1AfCojV",
+      "date": "2027-01-02",
+      "start": "22:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1150
+      }
+    },
+    {
+      "eventId": "2027-01-02-tm-rZ7HnEZ1AfugCf",
+      "date": "2027-01-02",
+      "start": "22:00",
+      "read": {
+        "rating": 7.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-LvZ18Qn-AX0WIKKlmqfCR",
+      "date": "2027-01-03",
+      "start": "09:00",
+      "read": {
+        "rating": 7.1,
+        "friction": "Moderate",
+        "why": "Disney On Ice · Jump In! 16 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vvG1iZ_2BM5A3d",
+      "date": "2027-01-03",
+      "start": "11:00",
+      "read": {
+        "rating": 7.1,
+        "friction": "Moderate",
+        "why": "Coachella Valley Firebirds at Ontario Reign and Jurassic Quest 42 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-LvZ18Qn-AX0WIKKlmqfCY",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 7.1,
+        "friction": "Heavy",
+        "why": "Flyers at Ducks and Disney On Ice · Jump In! 2.6 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vvG1iZ_8RpQJwh",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 7.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1A7-JqN",
+      "date": "2027-01-03",
+      "start": "13:00",
+      "read": {
+        "rating": 7.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1AAAxv8",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "read": {
+        "rating": 7.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vvG1iZ_2BMGP3G",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "read": {
+        "rating": 7.1,
+        "friction": "Moderate",
+        "why": "Flyers at Ducks 18 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1A7J6ZV",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "read": {
+        "rating": 7.1,
+        "friction": "Heavy",
+        "why": "Flyers at Ducks 26 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-03-espn-ducks-401893064",
+      "date": "2027-01-03",
+      "start": "17:00",
+      "read": {
+        "rating": 7.1,
+        "friction": "Moderate",
+        "why": "Coachella Valley Firebirds at Ontario Reign 26 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17292,
+        "low": 17121,
+        "high": 18126
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1A7J81F",
+      "date": "2027-01-03",
+      "start": "17:10"
+    },
+    {
+      "eventId": "2027-01-03-tm-vvG10Z_1PkqMTs",
+      "date": "2027-01-03",
+      "start": "18:00",
+      "read": {
+        "rating": 7.1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vvG1iZ_8Rp_kw4",
+      "date": "2027-01-03",
+      "start": "18:30",
+      "read": {
+        "rating": 7.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-Z7r9jZ1A7-Jqx",
+      "date": "2027-01-03",
+      "start": "18:30",
+      "read": {
+        "rating": 7.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-03-tm-vv1AaZkpFGkd0Vj0P",
+      "date": "2027-01-03",
+      "start": "20:30",
+      "read": {
+        "rating": 7.1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-04-espn-kings-401893071",
+      "date": "2027-01-04",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17575,
+        "low": 17216,
+        "high": 18283
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-ducks-401893081",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "Nebraska at USC (WBB) 27 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16537,
+        "low": 15906,
+        "high": 17310
+      }
+    },
+    {
+      "eventId": "2027-01-05-espn-usc-wbb-401922076",
+      "date": "2027-01-05",
+      "start": "19:00",
+      "read": {
+        "rating": 1.4,
+        "friction": "Low",
+        "why": "Wild at Ducks 27 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5812,
+        "low": 5575,
+        "high": 6229
+      }
+    },
+    {
+      "eventId": "2027-01-05-tm-vvG1iZ_8RphUwN",
+      "date": "2027-01-05",
+      "start": "19:30",
+      "read": {
+        "rating": 1.4,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-06-espn-kings-401893084",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17437,
+        "low": 17080,
+        "high": 18139
+      }
+    },
+    {
+      "eventId": "2027-01-06-sa-athletics-apu-edu-21502",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 100,
+        "low": 64,
+        "high": 151
+      }
+    },
+    {
+      "eventId": "2027-01-06-sa-clusports-com-12449",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 67,
+        "low": 37,
+        "high": 82
+      }
+    },
+    {
+      "eventId": "2027-01-06-tm-vv170Z_pGkSDkMn-",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-06-tm-vvG1iZ_8RpqpwE",
+      "date": "2027-01-06",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-07-sa-broncoathletics-com-10524",
+      "date": "2027-01-07",
+      "start": "17:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 190,
+        "low": 134,
+        "high": 251
+      }
+    },
+    {
+      "eventId": "2027-01-07-sa-cbulancers-com-17257",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "draw": {
+        "count": 461,
+        "low": 395,
+        "high": 559
+      }
+    },
+    {
+      "eventId": "2027-01-07-sa-longbeachstate-com-10545",
+      "date": "2027-01-07",
+      "start": "18:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 585,
+        "low": 576,
+        "high": 597
+      }
+    },
+    {
+      "eventId": "2027-01-07-espn-lakers-401910289",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18831,
+        "low": 18333,
+        "high": 18971
+      }
+    },
+    {
+      "eventId": "2027-01-07-sa-fullertontitans-com-8012",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 148,
+        "low": 141,
+        "high": 171
+      }
+    },
+    {
+      "eventId": "2027-01-07-sa-gomatadors-com-17671",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 610,
+        "low": 580,
+        "high": 862
+      }
+    },
+    {
+      "eventId": "2027-01-07-sa-ucirvinesports-com-14454",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2870,
+        "low": 2352,
+        "high": 3103
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-vv1AaZk4YGkeTqbLH",
+      "date": "2027-01-07",
+      "start": "19:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-vvG1iZ_8RprJwg",
+      "date": "2027-01-07",
+      "start": "19:30",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-07-tm-vv16aZkfVGxZACkkFC",
+      "date": "2027-01-07",
+      "start": "20:00",
+      "read": {
+        "rating": 1,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-LvZ18QtemBDQ5u5Q-dLN5",
+      "date": "2027-01-08",
+      "start": "14:00",
+      "read": {
+        "rating": 5.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-espn-ucla-mvb-401939811",
+      "date": "2027-01-08",
+      "start": "17:00",
+      "read": {
+        "rating": 5.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-espn-ducks-401893099",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 5.2,
+        "friction": "Heavy",
+        "why": "Pistons at Lakers 28 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15874,
+        "low": 14923,
+        "high": 16962
+      }
+    },
+    {
+      "eventId": "2027-01-08-espn-lakers-401910297",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 5.2,
+        "friction": "Heavy",
+        "why": "Lunar Owls, Hive vs. Laces and Stars at Ducks 8.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 19054,
+        "low": 18923,
+        "high": 19054
+      }
+    },
+    {
+      "eventId": "2027-01-08-sa-longbeachstate-com-11288",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 5.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vv170Z_fGkUUdnks",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 5.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1700
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vv1AaZkfUGkdwL20Z",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 5.2,
+        "friction": "Moderate",
+        "why": "Pistons at Lakers 8.0 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vvG1IZ_o5jUfmd",
+      "date": "2027-01-08",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-08-tm-Z7r9jZ1A7J6Zg",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "read": {
+        "rating": 5.2,
+        "friction": "Heavy",
+        "why": "Pistons at Lakers and Stars at Ducks 40 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vvG1iZ_8RpOkSZ",
+      "date": "2027-01-08",
+      "start": "19:30",
+      "read": {
+        "rating": 5.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vv170Z_4Gklf1Gox",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "draw": {
+        "count": 2057
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vv170Z_KGkBJ0GKe",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "read": {
+        "rating": 5.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-rZ7HnEZ1A479ed",
+      "date": "2027-01-08",
+      "start": "22:00",
+      "read": {
+        "rating": 5.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-rZ7HnEZ1Af8tP0",
+      "date": "2027-01-08",
+      "start": "22:00",
+      "read": {
+        "rating": 5.2,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1150
+      }
+    },
+    {
+      "eventId": "2027-01-08-sa-usctrojans-com-35601",
+      "date": "2027-01-08",
+      "start": null,
+      "read": {
+        "rating": 5.2,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-08-tm-vv1AaZkpaGkdtoeR2",
+      "date": "2027-01-08",
+      "start": null
+    },
+    {
+      "eventId": "2027-01-09-sa-broncoathletics-com-10525",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 197,
+        "low": 152,
+        "high": 241
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-cbulancers-com-17258",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "draw": {
+        "count": 455,
+        "low": 416,
+        "high": 485
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG1iZ_8RpxUS3",
+      "date": "2027-01-09",
+      "start": "13:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-athletics-apu-edu-21503",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 85,
+        "low": 66,
+        "high": 122
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-clusports-com-12663",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-fullertontitans-com-8013",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 163,
+        "low": 146,
+        "high": 170
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-longbeachstate-com-10546",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 583,
+        "low": 573,
+        "high": 620
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-gotoros-com-13905",
+      "date": "2027-01-09",
+      "start": "15:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-ucla-mbb-401921911",
+      "date": "2027-01-09",
+      "start": "17:00",
+      "read": {
+        "rating": 4.5,
+        "friction": "Heavy",
+        "why": "Celtics at Clippers 11 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5234,
+        "low": 5116,
+        "high": 5738
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-gomatadors-com-17672",
+      "date": "2027-01-09",
+      "start": "17:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 688,
+        "low": 483,
+        "high": 714
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-kings-401893110",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "read": {
+        "rating": 4.5,
+        "friction": "Moderate",
+        "why": "Milwaukee Admirals at Ontario Reign 40 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17873,
+        "low": 17873,
+        "high": 17873
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-pepperdinewaves-com-16677",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1F0Z_pCvoVZduA6",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "draw": {
+        "count": 2057
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1k0Z__vSG7weYL",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG1IZ_o5jUVmA",
+      "date": "2027-01-09",
+      "start": "18:00"
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1A7J6ZU",
+      "date": "2027-01-09",
+      "start": "18:00",
+      "read": {
+        "rating": 4.5,
+        "friction": "Heavy",
+        "why": "Stars at Kings 40 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-longbeachstate-com-11289",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-sa-ucirvinesports-com-14456",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3145,
+        "low": 2675,
+        "high": 3313
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1AaZk4KGkdXTwxs",
+      "date": "2027-01-09",
+      "start": "19:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2027-01-09-espn-clippers-401910304",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "read": {
+        "rating": 4.5,
+        "friction": "Moderate",
+        "why": "Michigan St at UCLA (MBB) and Stars at Kings 11 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17981,
+        "low": 17981,
+        "high": 17981
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG1iZ_8Rp-JSC",
+      "date": "2027-01-09",
+      "start": "19:30",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv170Z_pGknMnDtO",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1k0Z_KZwG7TQXT",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 4000
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vvG1IZ_2L8dh94",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "read": {
+        "rating": 4.5,
+        "friction": "Heavy",
+        "why": "Celtics at Clippers and Stars at Kings 0.5 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 6000
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-Z7r9jZ1AAZ3Fp",
+      "date": "2027-01-09",
+      "start": "20:00",
+      "draw": {
+        "count": 1604
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv170Z_pGkli8siV",
+      "date": "2027-01-09",
+      "start": "21:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-rZ7HnEZ1A4eFad",
+      "date": "2027-01-09",
+      "start": "22:00",
+      "read": {
+        "rating": 4.5,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1150
+      }
+    },
+    {
+      "eventId": "2027-01-09-tm-vv1AaZkpaGkdqd-Li",
+      "date": "2027-01-09",
+      "start": null
+    },
+    {
+      "eventId": "2027-01-10-espn-ducks-401893116",
+      "date": "2027-01-10",
+      "start": "12:30",
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "Seahawks at Rams 28 mi away, back to back.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17395,
+        "low": 17223,
+        "high": 18234
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG1iZ_8RpPJS9",
+      "date": "2027-01-10",
+      "start": "13:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-10-sa-usctrojans-com-35671",
+      "date": "2027-01-10",
+      "start": "17:00",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG10Z_2Ug7bzu",
+      "date": "2027-01-10",
+      "start": "18:30",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1850
+      }
+    },
+    {
+      "eventId": "2027-01-10-tm-vvG1iZ_8Rp0kSf",
+      "date": "2027-01-10",
+      "start": "18:30",
+      "read": {
+        "rating": 1.7,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-10-espn-rams-401873185",
+      "date": "2027-01-10",
+      "start": null,
+      "read": {
+        "rating": 1.7,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 73120,
+        "low": 72188,
+        "high": 74402
+      }
+    },
+    {
+      "eventId": "2027-01-11-tm-vvG10Z_2UgkFzf",
+      "date": "2027-01-11",
+      "start": "18:30",
+      "read": {
+        "rating": 1.8,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1850
+      }
+    },
+    {
+      "eventId": "2027-01-11-espn-kings-401893119",
+      "date": "2027-01-11",
+      "start": "19:00",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "Lakers at Clippers 8.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17506,
+        "low": 17148,
+        "high": 18211
+      }
+    },
+    {
+      "eventId": "2027-01-11-espn-clippers-401910318",
+      "date": "2027-01-11",
+      "start": "19:30",
+      "read": {
+        "rating": 1.8,
+        "friction": "Low",
+        "why": "Rangers at Kings 8.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15845,
+        "low": 14004,
+        "high": 18449
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-vvG10Z_2D_Gilx",
+      "date": "2027-01-12",
+      "start": "18:30",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1850
+      }
+    },
+    {
+      "eventId": "2027-01-12-espn-ducks-401893129",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "read": {
+        "rating": 3.6,
+        "friction": "Moderate",
+        "why": "Panama Womens National Soccer Team at US Women's National Soccer and Olivia Rodrigo 22 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16837,
+        "low": 16195,
+        "high": 17625
+      }
+    },
+    {
+      "eventId": "2027-01-12-espn-usc-mbb-401921917",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "read": {
+        "rating": 3.6,
+        "friction": "Moderate",
+        "why": "Panama Womens National Soccer Team at US Women's National Soccer and Rangers at Ducks 11 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 5712,
+        "low": 5277,
+        "high": 6758
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-vv170Z_aGkMEsJCw",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "read": {
+        "rating": 3.6,
+        "friction": "Moderate",
+        "why": "Panama Womens National Soccer Team at US Women's National Soccer and Rangers at Ducks 7.3 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10308
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-vvG1IZ_KLjPd81",
+      "date": "2027-01-12",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-12-tm-Z7r9jZ1AAA-8o",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "read": {
+        "rating": 3.6,
+        "friction": "Low",
+        "why": "Rangers at Ducks and Olivia Rodrigo 22 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-12-espn-ucla-wbb-401922095",
+      "date": "2027-01-12",
+      "start": "19:30",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2563,
+        "low": 2182,
+        "high": 3057
+      }
+    },
+    {
+      "eventId": "2027-01-12-tm-vvG1iZ_8RpJUS_",
+      "date": "2027-01-12",
+      "start": "19:30",
+      "read": {
+        "rating": 3.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-sa-clusports-com-12402",
+      "date": "2027-01-13",
+      "start": "16:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 250,
+        "low": 159,
+        "high": 425
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-vvG1iZ_9SuINVv",
+      "date": "2027-01-13",
+      "start": "16:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-sa-pepperdinewaves-com-16678",
+      "date": "2027-01-13",
+      "start": "18:30",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-Z7r9jZ1A7J81a",
+      "date": "2027-01-13",
+      "start": "18:40"
+    },
+    {
+      "eventId": "2027-01-13-espn-kings-401893134",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "San Jose Barracuda at Ontario Reign 40 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 15899,
+        "low": 15574,
+        "high": 16539
+      }
+    },
+    {
+      "eventId": "2027-01-13-sa-longbeachstate-com-11290",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-sa-ucirvinesports-com-14834",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-vv170Z_aGkMETJ8b",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "friction": "Low",
+        "why": "Blues at Kings 8.0 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 10308
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-vvG1IZ_o5jMVmu",
+      "date": "2027-01-13",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-13-tm-Z7r9jZ1A7J6ZM",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "read": {
+        "rating": 3,
+        "friction": "Moderate",
+        "why": "Blues at Kings 40 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-vv1ke8vP-YGA5WhAu",
+      "date": "2027-01-13",
+      "start": "19:30",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-vvG1iZ_8RpIkSr",
+      "date": "2027-01-13",
+      "start": "19:30",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-13-tm-Z7r9jZ1AAA64e",
+      "date": "2027-01-13",
+      "start": "20:00",
+      "read": {
+        "rating": 3,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 2300
+      }
+    },
+    {
+      "eventId": "2027-01-14-sa-gomatadors-com-17722",
+      "date": "2027-01-14",
+      "start": "11:30",
+      "read": {
+        "rating": 3.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 222,
+        "low": 144,
+        "high": 543
+      }
+    },
+    {
+      "eventId": "2027-01-14-sa-broncoathletics-com-10526",
+      "date": "2027-01-14",
+      "start": "17:30"
+    },
+    {
+      "eventId": "2027-01-14-sa-lagoldeneagles-com-6526",
+      "date": "2027-01-14",
+      "start": "17:30",
+      "read": {
+        "rating": 3.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 198,
+        "low": 119,
+        "high": 232
+      }
+    },
+    {
+      "eventId": "2027-01-14-sa-ucirvinesports-com-14671",
+      "date": "2027-01-14",
+      "start": "18:00",
+      "read": {
+        "rating": 3.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 526,
+        "low": 389,
+        "high": 560
+      }
+    },
+    {
+      "eventId": "2027-01-14-espn-ducks-401893145",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "read": {
+        "rating": 3.9,
+        "friction": "Moderate",
+        "why": "Magic at Lakers 28 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16386,
+        "low": 15762,
+        "high": 17153
+      }
+    },
+    {
+      "eventId": "2027-01-14-espn-lakers-401910341",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "read": {
+        "rating": 3.9,
+        "friction": "Moderate",
+        "why": "Blues at Ducks 28 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 18793,
+        "low": 18297,
+        "high": 18934
+      }
+    },
+    {
+      "eventId": "2027-01-14-sa-cbulancers-com-17143",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "draw": {
+        "count": 2567,
+        "low": 2264,
+        "high": 3676
+      }
+    },
+    {
+      "eventId": "2027-01-14-sa-fullertontitans-com-7981",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "read": {
+        "rating": 3.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 545,
+        "low": 465,
+        "high": 1408
+      }
+    },
+    {
+      "eventId": "2027-01-14-sa-longbeachstate-com-10568",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "read": {
+        "rating": 3.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1822,
+        "low": 1484,
+        "high": 1992
+      }
+    },
+    {
+      "eventId": "2027-01-14-tm-vv170Z_pGkSD6Mnl",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "read": {
+        "rating": 3.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-14-tm-vvG10Z_CxyHa-_",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "read": {
+        "rating": 3.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1850
+      }
+    },
+    {
+      "eventId": "2027-01-14-tm-vvG1IZ_KLjPN8b",
+      "date": "2027-01-14",
+      "start": "19:00"
+    },
+    {
+      "eventId": "2027-01-14-tm-vv1AaZk4YGkd0PnTY",
+      "date": "2027-01-14",
+      "start": "19:05",
+      "read": {
+        "rating": 3.9,
+        "friction": "Moderate",
+        "why": "Magic at Lakers 40 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-14-sa-gotoros-com-13906",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "read": {
+        "rating": 3.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-14-tm-vv1AaZk4pGkez_bFZ",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "read": {
+        "rating": 3.9,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1500
+      }
+    },
+    {
+      "eventId": "2027-01-14-tm-vvG1iZ_8RptJSN",
+      "date": "2027-01-14",
+      "start": "19:30",
+      "read": {
+        "rating": 3.9,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-15-sa-gomatadors-com-17766",
+      "date": "2027-01-15",
+      "start": "18:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-15-sa-pepperdinewaves-com-17828",
+      "date": "2027-01-15",
+      "start": "18:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-15-espn-ucla-wbb-401922103",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 3841,
+        "low": 2600,
+        "high": 4888
+      }
+    },
+    {
+      "eventId": "2027-01-15-espn-usc-wbb-401922102",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 6259,
+        "low": 4669,
+        "high": 7972
+      }
+    },
+    {
+      "eventId": "2027-01-15-sa-longbeachstate-com-11291",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-vv170Z_fGkRGvzjO",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1700
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-vv1AaZk4YGkeTrILX",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-Z7r9jZ1A7J6Zz",
+      "date": "2027-01-15",
+      "start": "19:00",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "Magic at Clippers 45 mi away, same hours.",
+        "method": "formula"
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-Z7r9jZ1A7JF40",
+      "date": "2027-01-15",
+      "start": "19:10"
+    },
+    {
+      "eventId": "2027-01-15-espn-clippers-401910350",
+      "date": "2027-01-15",
+      "start": "19:30",
+      "read": {
+        "rating": 1.6,
+        "friction": "Low",
+        "why": "Calgary Wranglers at Ontario Reign 45 mi away, same hours.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 17549,
+        "low": 17133,
+        "high": 17549
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-vvG1iZ_8RpnUSl",
+      "date": "2027-01-15",
+      "start": "19:30",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-vv170Z_4GkmMM5B6",
+      "date": "2027-01-15",
+      "start": "20:00",
+      "draw": {
+        "count": 2057
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-vv1AaZk4YGkdkIaeG",
+      "date": "2027-01-15",
+      "start": "21:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-vv1AaZkpvGkeOKkGv",
+      "date": "2027-01-15",
+      "start": "21:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1000
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-Z7r9jZ1AA7e-e",
+      "date": "2027-01-15",
+      "start": "21:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1200
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-rZ7HnEZ1Afo3F0",
+      "date": "2027-01-15",
+      "start": "22:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1100
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-rZ7HnEZ1AfoFZf",
+      "date": "2027-01-15",
+      "start": "22:00",
+      "read": {
+        "rating": 1.6,
+        "method": "nearby"
+      },
+      "draw": {
+        "count": 1150
+      }
+    }
+  ]
+}

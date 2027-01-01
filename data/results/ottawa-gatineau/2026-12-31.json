@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "ottawa-gatineau",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-ottawa-senators-401893035",
+      "metroId": "ottawa-gatineau",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "canadian-tire-centre",
+      "homeTeamId": "ottawa-senators",
+      "home": {
+        "name": "Senators",
+        "score": 6
+      },
+      "away": {
+        "name": "Penguins",
+        "score": 3
+      },
+      "attendance": 18245,
+      "capturedAt": "2027-01-01T16:42:06.580Z",
+      "duration": {
+        "minutes": 147,
+        "kind": "estimated"
+      },
+      "startedAt": "14:08"
+    }
+  ]
+}

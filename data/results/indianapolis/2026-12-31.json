@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "metroId": "indianapolis",
+  "date": "2026-12-31",
+  "results": [
+    {
+      "eventId": "2026-12-31-espn-butler-mbb-401920583",
+      "metroId": "indianapolis",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "hinkle-fieldhouse",
+      "homeTeamId": "butler-mbb",
+      "home": {
+        "name": "Butler",
+        "score": 60
+      },
+      "away": {
+        "name": "UConn",
+        "score": 72
+      },
+      "attendance": 7827,
+      "capturedAt": "2027-01-01T16:42:05.277Z",
+      "duration": {
+        "minutes": 127,
+        "kind": "estimated"
+      },
+      "startedAt": "19:10"
+    },
+    {
+      "eventId": "2026-12-31-espn-pacers-401910229",
+      "metroId": "indianapolis",
+      "date": "2026-12-31",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "gainbridge-fieldhouse",
+      "homeTeamId": "pacers",
+      "home": {
+        "name": "Pacers",
+        "score": 110
+      },
+      "away": {
+        "name": "Magic",
+        "score": 135
+      },
+      "capturedAt": "2027-01-01T16:42:05.277Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "15:10"
+    }
+  ]
+}
