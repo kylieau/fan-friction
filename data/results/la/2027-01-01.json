@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "la",
+  "date": "2027-01-01",
+  "results": [
+    {
+      "eventId": "2027-01-01-espn-ducks-401893044",
+      "metroId": "la",
+      "date": "2027-01-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "honda-center",
+      "homeTeamId": "ducks",
+      "home": {
+        "name": "Ducks",
+        "score": 3
+      },
+      "away": {
+        "name": "Devils",
+        "score": 1
+      },
+      "attendance": 17174,
+      "capturedAt": "2027-01-02T15:24:18.742Z",
+      "duration": {
+        "minutes": 146,
+        "kind": "estimated"
+      },
+      "startedAt": "16:08"
+    }
+  ]
+}

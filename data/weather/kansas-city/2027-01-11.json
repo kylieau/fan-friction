@@ -75,6 +75,18 @@
       "code": 71,
       "precipProbability": 8,
       "precipMm": 1.1
+    },
+    {
+      "metroId": "kansas-city",
+      "venueId": "city",
+      "date": "2027-01-11",
+      "basis": "forecast",
+      "capturedAt": "2027-01-02T15:12:44.622Z",
+      "feelsLikeHighF": 47.5,
+      "feelsLikeLowF": 35.4,
+      "code": 3,
+      "precipProbability": 5,
+      "precipMm": 0
     }
   ]
 }

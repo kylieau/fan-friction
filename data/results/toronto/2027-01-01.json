@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "metroId": "toronto",
+  "date": "2027-01-01",
+  "results": [
+    {
+      "eventId": "2027-01-01-espn-raptors-401910237",
+      "metroId": "toronto",
+      "date": "2027-01-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "scotiabank-arena",
+      "homeTeamId": "raptors",
+      "home": {
+        "name": "Raptors",
+        "score": 130
+      },
+      "away": {
+        "name": "Clippers",
+        "score": 95
+      },
+      "attendance": 18606,
+      "capturedAt": "2027-01-02T15:24:26.946Z",
+      "duration": {
+        "minutes": 137,
+        "kind": "estimated"
+      },
+      "startedAt": "19:42"
+    },
+    {
+      "eventId": "2027-01-01-ht-marlies-1029591",
+      "metroId": "toronto",
+      "date": "2027-01-01",
+      "sourceId": "hockeytech",
+      "status": "final",
+      "venueId": "coca-cola-coliseum",
+      "homeTeamId": "marlies",
+      "home": {
+        "name": "Marlies",
+        "score": 0
+      },
+      "away": {
+        "name": "Checkers",
+        "score": 4
+      },
+      "attendance": 6534,
+      "capturedAt": "2027-01-02T15:24:26.946Z"
+    }
+  ]
+}

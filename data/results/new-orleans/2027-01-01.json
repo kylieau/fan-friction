@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "new-orleans",
+  "date": "2027-01-01",
+  "results": [
+    {
+      "eventId": "2027-01-01-espn-laketown-squadron-401914752",
+      "metroId": "new-orleans",
+      "date": "2027-01-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "pontchartrain-center",
+      "homeTeamId": "laketown-squadron",
+      "home": {
+        "name": "Squadron",
+        "score": 113
+      },
+      "away": {
+        "name": "Herd",
+        "score": 102
+      },
+      "attendance": 1510,
+      "capturedAt": "2027-01-02T15:24:27.427Z",
+      "duration": {
+        "minutes": 125,
+        "kind": "estimated"
+      },
+      "startedAt": "14:03"
+    }
+  ]
+}

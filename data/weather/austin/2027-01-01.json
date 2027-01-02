@@ -195,6 +195,17 @@
       "code": 3,
       "precipProbability": 0,
       "precipMm": 0
+    },
+    {
+      "metroId": "austin",
+      "venueId": "city",
+      "date": "2027-01-01",
+      "basis": "observed",
+      "capturedAt": "2027-01-02T15:11:10.914Z",
+      "feelsLikeHighF": 78.6,
+      "feelsLikeLowF": 59.4,
+      "code": 3,
+      "precipMm": 0
     }
   ]
 }

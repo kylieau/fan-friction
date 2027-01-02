@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "iona-wbb",
-  "collectedOn": "2026-12-30",
+  "collectedOn": "2027-01-02",
   "games": [
     {
       "teamId": "iona-wbb",
@@ -540,6 +540,17 @@
       "opponent": "Merrimack",
       "venueId": "hynes-athletics-center",
       "attendance": 848,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "iona-wbb",
+      "season": 2027,
+      "date": "2027-01-01",
+      "start": null,
+      "opponent": "Siena",
+      "venueId": "hynes-athletics-center",
+      "attendance": 915,
       "kind": "announced",
       "sourceId": "sidearm"
     }

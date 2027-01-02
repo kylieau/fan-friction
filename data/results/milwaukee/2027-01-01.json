@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "milwaukee",
+  "date": "2027-01-01",
+  "results": [
+    {
+      "eventId": "2027-01-01-espn-bucks-401910238",
+      "metroId": "milwaukee",
+      "date": "2027-01-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "fiserv-forum",
+      "homeTeamId": "bucks",
+      "home": {
+        "name": "Bucks",
+        "score": 101
+      },
+      "away": {
+        "name": "76ers",
+        "score": 113
+      },
+      "attendance": 17341,
+      "capturedAt": "2027-01-02T15:24:22.288Z",
+      "duration": {
+        "minutes": 134,
+        "kind": "estimated"
+      },
+      "startedAt": "20:10"
+    }
+  ]
+}

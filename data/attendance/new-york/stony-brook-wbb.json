@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "new-york",
   "teamId": "stony-brook-wbb",
-  "collectedOn": "2026-12-18",
+  "collectedOn": "2027-01-02",
   "games": [
     {
       "teamId": "stony-brook-wbb",
@@ -529,6 +529,17 @@
       "opponent": "Delaware",
       "venueId": "island-federal-arena",
       "attendance": 763,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "stony-brook-wbb",
+      "season": 2027,
+      "date": "2027-01-01",
+      "start": null,
+      "opponent": "Towson",
+      "venueId": "island-federal-arena",
+      "attendance": 509,
       "kind": "announced",
       "sourceId": "sidearm"
     }

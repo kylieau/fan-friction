@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "metroId": "nashville",
+  "date": "2027-01-01",
+  "results": [
+    {
+      "eventId": "2027-01-01-espn-belmont-mbb-401922527",
+      "metroId": "nashville",
+      "date": "2027-01-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "curb-event-center",
+      "homeTeamId": "belmont-mbb",
+      "home": {
+        "name": "Belmont",
+        "score": 78
+      },
+      "away": {
+        "name": "UIC",
+        "score": 66
+      },
+      "attendance": 1327,
+      "capturedAt": "2027-01-02T15:24:24.404Z",
+      "duration": {
+        "minutes": 119,
+        "kind": "estimated"
+      },
+      "startedAt": "17:04"
+    },
+    {
+      "eventId": "2027-01-01-espn-belmont-wbb-401922386",
+      "metroId": "nashville",
+      "date": "2027-01-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "curb-event-center",
+      "homeTeamId": "belmont-wbb",
+      "home": {
+        "name": "Belmont",
+        "score": 44
+      },
+      "away": {
+        "name": "UIC",
+        "score": 55
+      },
+      "attendance": 606,
+      "capturedAt": "2027-01-02T15:24:24.404Z",
+      "duration": {
+        "minutes": 105,
+        "kind": "estimated"
+      },
+      "startedAt": "14:02"
+    },
+    {
+      "eventId": "2027-01-01-espn-predators-401893042",
+      "metroId": "nashville",
+      "date": "2027-01-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "bridgestone-arena",
+      "homeTeamId": "predators",
+      "home": {
+        "name": "Predators",
+        "score": 4
+      },
+      "away": {
+        "name": "Panthers",
+        "score": 3
+      },
+      "attendance": 17617,
+      "note": "SO",
+      "capturedAt": "2027-01-02T15:24:24.404Z",
+      "duration": {
+        "minutes": 177,
+        "kind": "estimated"
+      },
+      "startedAt": "14:09"
+    }
+  ]
+}

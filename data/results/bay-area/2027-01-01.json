@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "bay-area",
+  "date": "2027-01-01",
+  "results": [
+    {
+      "eventId": "2027-01-01-espn-sharks-401893045",
+      "metroId": "bay-area",
+      "date": "2027-01-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "sap-center",
+      "homeTeamId": "sharks",
+      "home": {
+        "name": "Sharks",
+        "score": 1
+      },
+      "away": {
+        "name": "Flyers",
+        "score": 2
+      },
+      "attendance": 17435,
+      "capturedAt": "2027-01-02T15:24:20.933Z",
+      "duration": {
+        "minutes": 143,
+        "kind": "estimated"
+      },
+      "startedAt": "16:08"
+    }
+  ]
+}

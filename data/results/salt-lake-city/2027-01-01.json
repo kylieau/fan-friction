@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "salt-lake-city",
+  "date": "2027-01-01",
+  "results": [
+    {
+      "eventId": "2027-01-01-espn-utah-jazz-401910240",
+      "metroId": "salt-lake-city",
+      "date": "2027-01-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "delta-center",
+      "homeTeamId": "utah-jazz",
+      "home": {
+        "name": "Jazz",
+        "score": 107
+      },
+      "away": {
+        "name": "Celtics",
+        "score": 121
+      },
+      "attendance": 17867,
+      "capturedAt": "2027-01-02T15:24:27.637Z",
+      "duration": {
+        "minutes": 133,
+        "kind": "estimated"
+      },
+      "startedAt": "21:40"
+    }
+  ]
+}

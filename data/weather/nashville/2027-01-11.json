@@ -75,6 +75,18 @@
       "code": 85,
       "precipProbability": 41,
       "precipMm": 0.9
+    },
+    {
+      "metroId": "nashville",
+      "venueId": "city",
+      "date": "2027-01-11",
+      "basis": "forecast",
+      "capturedAt": "2027-01-02T15:11:01.208Z",
+      "feelsLikeHighF": 48.5,
+      "feelsLikeLowF": 37.9,
+      "code": 3,
+      "precipProbability": 41,
+      "precipMm": 0
     }
   ]
 }

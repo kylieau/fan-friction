@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "la",
   "teamId": "csun-wbb",
-  "collectedOn": "2026-12-20",
+  "collectedOn": "2027-01-02",
   "games": [
     {
       "teamId": "csun-wbb",
@@ -551,6 +551,17 @@
       "opponent": "New Mexico St.",
       "venueId": "premier-america-credit-union-arena",
       "attendance": 184,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "csun-wbb",
+      "season": 2027,
+      "date": "2026-12-31",
+      "start": null,
+      "opponent": "Sacramento St.",
+      "venueId": "premier-america-credit-union-arena",
+      "attendance": 250,
       "kind": "announced",
       "sourceId": "sidearm"
     }

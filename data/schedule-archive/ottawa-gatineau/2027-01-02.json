@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "metroId": "ottawa-gatineau",
+  "metroName": "Ottawa–Gatineau",
+  "timeZone": "America/Toronto",
+  "capturedOn": "2027-01-02",
+  "capturedAt": "2027-01-02T15:23:21.607Z",
+  "horizonDays": 14,
+  "window": {
+    "from": "2027-01-02",
+    "through": "2027-01-16"
+  },
+  "note": "Saved schedule for later stamps. Not shown in the app. A night before the first file in this folder is reconstructed. The stamp uses the latest daily file saved before an event starts. A missing read is not a guess. Draft words copied from a seeded row are not a locked stamp.",
+  "sources": [
+    {
+      "id": "mlb",
+      "name": "MLB schedule",
+      "inWindow": 0
+    },
+    {
+      "id": "espn",
+      "name": "ESPN schedules",
+      "inWindow": 1
+    },
+    {
+      "id": "hockeytech",
+      "name": "HockeyTech schedules",
+      "inWindow": 0
+    },
+    {
+      "id": "seed",
+      "name": "Hand-seeded test nights",
+      "inWindow": 0
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster listings",
+      "inWindow": 4
+    },
+    {
+      "id": "sidearm",
+      "name": "School calendars",
+      "inWindow": 0
+    },
+    {
+      "id": "fan",
+      "name": "Fan-added events",
+      "inWindow": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "2027-01-02-tm-177Zv0G625WJHCG",
+      "metroId": "ottawa-gatineau",
+      "date": "2027-01-02",
+      "start": "16:05",
+      "kind": "game",
+      "title": "Kingston Frontenacs vs. London Knights",
+      "place": {
+        "type": "venue",
+        "venueId": "slush-puppie-place"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kingston Frontenacs",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "177Zv0G625WJHCG"
+    },
+    {
+      "id": "2027-01-13-tm-177Zv0G625WIGCE",
+      "metroId": "ottawa-gatineau",
+      "date": "2027-01-13",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Kingston Frontenacs vs. Saginaw Spirit",
+      "place": {
+        "type": "venue",
+        "venueId": "slush-puppie-place"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kingston Frontenacs",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "177Zv0G625WIGCE",
+      "occasionFacts": {
+        "run": 2
+      }
+    },
+    {
+      "id": "2027-01-14-espn-ottawa-senators-401893138",
+      "metroId": "ottawa-gatineau",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "kind": "game",
+      "title": "Senators vs. Winnipeg Jets",
+      "place": {
+        "type": "venue",
+        "venueId": "canadian-tire-centre"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "teams": {
+        "home": "ottawa-senators",
+        "away": "jets",
+        "awayOpponent": "jets"
+      },
+      "crowd": [],
+      "sourceId": "espn",
+      "expectedDraw": {
+        "count": 16051,
+        "low": 15539,
+        "high": 16230,
+        "fromCrowds": true,
+        "games": 6,
+        "seasons": "2025–2026",
+        "basis": "team",
+        "note": "Typical announced crowd here for a weeknight in January: 6 games, 2025–2026."
+      }
+    },
+    {
+      "id": "2027-01-15-tm-177Zv0G625WtG2Z",
+      "metroId": "ottawa-gatineau",
+      "date": "2027-01-15",
+      "start": "19:05",
+      "kind": "game",
+      "title": "Kingston Frontenacs vs. Sudbury Wolves",
+      "place": {
+        "type": "venue",
+        "venueId": "slush-puppie-place"
+      },
+      "audience": {
+        "domain": "sports",
+        "sport": "hockey"
+      },
+      "performer": "Kingston Frontenacs",
+      "act": true,
+      "crowd": [],
+      "sourceId": "ticketmaster",
+      "ticketmasterId": "177Zv0G625WtG2Z",
+      "occasionFacts": {
+        "run": 2
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "eventId": "2027-01-02-tm-177Zv0G625WJHCG",
+      "date": "2027-01-02",
+      "start": "16:05"
+    },
+    {
+      "eventId": "2027-01-13-tm-177Zv0G625WIGCE",
+      "date": "2027-01-13",
+      "start": "19:05"
+    },
+    {
+      "eventId": "2027-01-14-espn-ottawa-senators-401893138",
+      "date": "2027-01-14",
+      "start": "19:00",
+      "read": {
+        "rating": 1.9,
+        "friction": "Low",
+        "why": "The biggest event around.",
+        "method": "formula"
+      },
+      "draw": {
+        "count": 16051,
+        "low": 15539,
+        "high": 16230
+      }
+    },
+    {
+      "eventId": "2027-01-15-tm-177Zv0G625WtG2Z",
+      "date": "2027-01-15",
+      "start": "19:05"
+    }
+  ]
+}

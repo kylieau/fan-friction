@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "chicago",
+  "date": "2027-01-01",
+  "results": [
+    {
+      "eventId": "2027-01-01-espn-blackhawks-401893043",
+      "metroId": "chicago",
+      "date": "2027-01-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "united-center",
+      "homeTeamId": "blackhawks",
+      "home": {
+        "name": "Blackhawks",
+        "score": 3
+      },
+      "away": {
+        "name": "Bruins",
+        "score": 2
+      },
+      "attendance": 20209,
+      "capturedAt": "2027-01-02T15:24:21.260Z",
+      "duration": {
+        "minutes": 154,
+        "kind": "estimated"
+      },
+      "startedAt": "15:08"
+    }
+  ]
+}

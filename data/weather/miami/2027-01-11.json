@@ -75,6 +75,18 @@
       "code": 3,
       "precipProbability": 27,
       "precipMm": 0
+    },
+    {
+      "metroId": "miami",
+      "venueId": "city",
+      "date": "2027-01-11",
+      "basis": "forecast",
+      "capturedAt": "2027-01-02T15:09:55.577Z",
+      "feelsLikeHighF": 71.8,
+      "feelsLikeLowF": 62.3,
+      "code": 53,
+      "precipProbability": 55,
+      "precipMm": 3.9
     }
   ]
 }

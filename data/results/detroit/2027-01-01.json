@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "detroit",
+  "date": "2027-01-01",
+  "results": [
+    {
+      "eventId": "2027-01-01-espn-pistons-401910236",
+      "metroId": "detroit",
+      "date": "2027-01-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "little-caesars-arena",
+      "homeTeamId": "pistons",
+      "home": {
+        "name": "Pistons",
+        "score": 119
+      },
+      "away": {
+        "name": "Magic",
+        "score": 104
+      },
+      "attendance": 20178,
+      "capturedAt": "2027-01-02T15:24:21.773Z",
+      "duration": {
+        "minutes": 141,
+        "kind": "estimated"
+      },
+      "startedAt": "19:41"
+    }
+  ]
+}

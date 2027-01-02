@@ -2,7 +2,7 @@
   "schema": 1,
   "metroId": "boston",
   "teamId": "northeastern-wbb",
-  "collectedOn": "2026-12-23",
+  "collectedOn": "2027-01-02",
   "games": [
     {
       "teamId": "northeastern-wbb",
@@ -452,6 +452,17 @@
       "opponent": "UMass Lowell",
       "venueId": "cabot-center",
       "attendance": 621,
+      "kind": "announced",
+      "sourceId": "sidearm"
+    },
+    {
+      "teamId": "northeastern-wbb",
+      "season": 2027,
+      "date": "2027-01-01",
+      "start": null,
+      "opponent": "Hofstra",
+      "venueId": "cabot-center",
+      "attendance": 161,
       "kind": "announced",
       "sourceId": "sidearm"
     }

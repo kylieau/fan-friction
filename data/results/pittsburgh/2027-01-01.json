@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "metroId": "pittsburgh",
+  "date": "2027-01-01",
+  "results": [
+    {
+      "eventId": "2027-01-01-espn-penguins-401893046",
+      "metroId": "pittsburgh",
+      "date": "2027-01-01",
+      "sourceId": "espn",
+      "status": "final",
+      "venueId": "ppg-paints-arena",
+      "homeTeamId": "penguins",
+      "home": {
+        "name": "Penguins",
+        "score": 2
+      },
+      "away": {
+        "name": "Wild",
+        "score": 5
+      },
+      "attendance": 18351,
+      "capturedAt": "2027-01-02T15:24:23.064Z",
+      "duration": {
+        "minutes": 152,
+        "kind": "estimated"
+      },
+      "startedAt": "18:08"
+    }
+  ]
+}

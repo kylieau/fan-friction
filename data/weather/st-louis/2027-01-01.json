@@ -195,6 +195,17 @@
       "code": 45,
       "precipProbability": 0,
       "precipMm": 0
+    },
+    {
+      "metroId": "st-louis",
+      "venueId": "city",
+      "date": "2027-01-01",
+      "basis": "observed",
+      "capturedAt": "2027-01-02T15:16:42.513Z",
+      "feelsLikeHighF": 57.1,
+      "feelsLikeLowF": 36.6,
+      "code": 45,
+      "precipMm": 0
     }
   ]
 }

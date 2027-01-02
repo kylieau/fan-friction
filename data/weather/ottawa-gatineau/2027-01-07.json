@@ -123,6 +123,18 @@
       "code": 55,
       "precipProbability": 28,
       "precipMm": 10.8
+    },
+    {
+      "metroId": "ottawa-gatineau",
+      "venueId": "city",
+      "date": "2027-01-07",
+      "basis": "forecast",
+      "capturedAt": "2027-01-02T15:15:31.119Z",
+      "feelsLikeHighF": 28.4,
+      "feelsLikeLowF": 22.7,
+      "code": 3,
+      "precipProbability": 21,
+      "precipMm": 0
     }
   ]
 }

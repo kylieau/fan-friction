@@ -39,6 +39,18 @@
       "code": 0,
       "precipProbability": 17,
       "precipMm": 0
+    },
+    {
+      "metroId": "new-orleans",
+      "venueId": "city",
+      "date": "2027-01-14",
+      "basis": "forecast",
+      "capturedAt": "2027-01-02T15:15:13.354Z",
+      "feelsLikeHighF": 64.1,
+      "feelsLikeLowF": 51.5,
+      "code": 3,
+      "precipProbability": 29,
+      "precipMm": 0
     }
   ]
 }
